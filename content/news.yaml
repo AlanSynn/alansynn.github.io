@@ -28,7 +28,7 @@
   body: 'Invited **panelist** at the **CEISMC virtual K-12 STEAM workshop on makerspaces**, sharing hands-on making ideas from the summer **GIFT** program with K-12 teachers.'
 
 - date: 2026-09-16
-  body: 'Gave an invited seminar at **KAIST** on _Toward Human-Centered Generative AI for Design and Making_.'
+  body: 'Gave a remote invited seminar at **KAIST** on _Toward Human-Centered Generative AI for Design and Making_.'
 
 - date: 2026-07-07
   link: https://alansynn.com/blog/what-will-change-first-in-robotics
@@ -45,7 +45,7 @@
 
 - date: 2026-04-29
   highlight: true
-  body: 'Passed my **Graphics qualifying exam** at Georgia Tech and advanced to PhD candidacy.'
+  body: 'Passed my **Graphics qualifying exam** at Georgia Tech, the next milestone of my PhD in Computer Science.'
 
 - date: 2026-04-13
   link: https://chi2026.acm.org/
@@ -57,5 +57,5 @@
   highlight: true
   body: '**MotionSmith**, my sketch-based tool for designing automata, was accepted to **CHI 2026** in Barcelona.'
 
-- date: 2026-01-15
+- date: 2025-12
   body: 'Gave an invited talk at **Korea University** on **systems-for-AI** frameworks and their pull toward industry.'

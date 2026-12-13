@@ -40,7 +40,7 @@ education:
   - period: 'Aug. 2022-Present'
     title: '[Georgia Tech](https://www.gatech.edu), Ph.D. in Computer Science'
     org: '[Georgia Institute of Technology](https://www.gatech.edu)'
-    role: 'Ph.D. Candidate in Computer Science'
+    role: 'Ph.D. Student in Computer Science'
     body: |
       - [School of Interactive Computing](https://ic.gatech.edu); advised by Profs. [Oh](https://www.cc.gatech.edu/people/hyunjoo-oh) & [Ha](https://faculty.cc.gatech.edu/~sha9/)
       - Research: computational design, mechanical artifacts, and motion synthesis (HCI/Graphics)
@@ -59,10 +59,10 @@ education:
     org: '[Korea University](https://www.korea.ac.kr)'
     role: 'B.Eng. in Electrical Engineering'
     more: |
-      - Alternative military service as a Software Engineer, 2016-2019
+      - Alternative military service as a Software Engineer, 2017-2019
 
 experience:
-  - period: 'May 2024-Aug. 2025'
+  - period: 'May-Aug. 2024'
     title: 'Ph.D. Research Intern, [Dolby Laboratories](https://www.dolby.com)'
     org: 'Dolby Laboratories'
     role: 'Ph.D. Research Intern, Experience Delivery Lab'
@@ -155,10 +155,10 @@ outreach:
     title: 'Motion, Making & Mechanical Design: GIFT Workshop, Georgia Tech CEISMC'
 
   - period: '2026'
-    title: 'Invited Talk, Korea University'
-
-  - period: '2026'
     title: 'MotionSmith Presentation, CHI'
+
+  - period: '2025'
+    title: 'Invited Talk, Korea University'
 
 activities:
   - period: '2023-2024'
