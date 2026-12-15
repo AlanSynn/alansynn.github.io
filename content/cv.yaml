@@ -76,10 +76,10 @@ experience:
     body: |
       - Led **DeepCrunch**, a model-compression library supporting multi-backend AI inference for efficient edge deployment.
 
-  - period: 'Jan. 2021-Aug. 2022'
-    title: 'Research Scientist, [Protopia AI Inc.](https://protopia.ai)'
+  - period: '2021-2022'
+    title: 'Research Scientist (Independent Contractor, remote from Seoul), [Protopia AI Inc.](https://protopia.ai)'
     org: 'Protopia AI'
-    role: 'Research Scientist'
+    role: 'Research Scientist (Independent Contractor, remote from Seoul)'
     body: |
       - Built **Stained-Glass**, a privacy-preserving deep-learning framework enabling inference without raw-data exposure.
     more: |

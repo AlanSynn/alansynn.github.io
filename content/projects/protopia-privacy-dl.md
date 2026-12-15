@@ -21,7 +21,7 @@ Protopia generates curated noise around the source signal, safeguarding data fro
 
 Related: [NetApp - Responsible AI and ethics by design](https://www.netapp.com/blog/responsible-AI-ethics-by-design/).
 
-### Work at Protopia AI (2021.01 - 2022.08 · NeurIPS-D '21)
+### Contract work for Protopia AI, remote from Seoul (2021 - 2022 · NeurIPS-D '21)
 
 - Development of Protopia AI's noise-training technology for inference privacy.
 - Development of an internal framework and system for noise-training privacy.
