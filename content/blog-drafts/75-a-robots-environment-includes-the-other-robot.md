@@ -10,9 +10,9 @@ A shared convention can make the problem easier. One robot might yield according
 
 A rule that prevents the robots from colliding may still leave both of them waiting indefinitely. We would need to examine whether the combination of policies allows useful progress as well as safe behavior. The difference becomes clear only when their actions are evaluated together over time.
 
-Shared environments make this issue a practical part of deploying autonomous systems. Evaluating a robot in an environment populated by passive objects may underestimate the difficulty of interacting with other systems that observe, plan, and adapt. The behavior of the environment partly depends on the robot's own behavior.
+Let two robots share a loading point for an afternoon. The combined number of deliveries looks excellent. Now label the deliveries by robot and draw the longest interval each spent waiting while the other was served.
 
-The important unit of evaluation is sometimes the relationship among the robots. A convention can make two otherwise capable policies compatible, and its failure can reveal a shared problem that neither policy encounters alone. Studying the combined system can tell us something that a collection of individual success rates cannot.
+One machine could be doing nearly all the work. That may be a perfectly good use of two machines with interchangeable loads. Give the waiting one an order the busy one cannot carry and leave the navigation code alone. A scheduling decision hidden inside a successful traffic demonstration has just acquired a customer.
 
 ## Editorial source notes
 

@@ -6,8 +6,9 @@
 // Uses the site's existing HTML template and registered tags. Review before publishing.
 #show: main.with(
   title: "What Will Change First in Robotics? Part 1",
-  desc: "What AI's uneven progress in systems, theory, and learning algorithms suggests about the next few years of robotics, and the work of researching it.",
+  desc: "A forecast about automation in robotics and a way to test it by measuring what the lab has to do for the next task.",
   date: "2026-06-30",
+  updatedDate: "2026-12-26",
   tags: ("robotics", "ai", "history-of-science"),
 )
 
@@ -83,7 +84,15 @@ My strongest expectation is a growing number of robot tasks developed through sh
 
 I also expect a separation between expensive discovery and fast execution. A large model can spend time investigating failures or comparing training recipes without controlling every motor command. Once a better behavior is found, a smaller policy or a piece of code may execute it. This arrangement could connect advances in general reasoning to systems with strict reaction-time requirements. The long-term architecture is uncertain, but I would not assume that stronger intelligence requires one ever-larger model to make every decision at every time scale. The question is where additional computation improves the outcome enough to justify its cost.
 
-A more consequential measure of progress would be how much less work is needed for the next task. I would count the initial setup, the real trials, the recovery, and the human attention, not only the final success rate. I would ask whether experience from one object or workcell reduces those costs for another. I would also separate first-attempt reliability from success after recovery. Recovery can be valuable; concealing its cost is not. The relevant outcome is dependable work under stated conditions, and a development process whose claimed savings remain after its supporting labor is included.
+== Send the second object after the paper is accepted
+
+Here is how I would try to find out whether my forecast is coming true. Give a lab an insertion task and let it prepare as carefully as it likes. Record the labor and equipment. Once the apparatus and software are frozen, send a second part. Within an agreed range of shapes, let someone outside the lab choose it. Pay particular attention to the first thing an engineer has to make by hand.
+
+Suppose the policy transfers immediately. Unfortunately, the fixture that returns a part to its starting position was cut to the outline of the first one. A graduate student spends two days making another fixture and then the robot learns the new insertion in an hour. Did transfer succeed? I would put the one hour in the paper. I would put the two days in the abstract.
+
+Now give the lab several more parts. Perhaps the student used those two days to build a fixture with sliding jaws and every subsequent adaptation really does take an hour. Charging two days to every object would miss precisely the advance I am looking for. Reporting only the last hour would make the result nearly useless to a lab with money for one attempt.
+
+Show me the sequence. For each new part, keep elapsed time, human hours and robot trials separate, and include the parts that never reached the agreed reliability. Repeat with a fresh team given the apparatus and its instructions. If the costs rise again when the student leaves, something important transferred from part to part by way of the student.
 
 Several developments could change this forecast. Much stronger out-of-the-box generalization could reduce the importance of task-specific adaptation. More faithful simulation could replace more physical trials than I expect. Conversely, costly resets or poor transfer could keep automatic experimentation confined to prepared stations. A high score on a familiar benchmark would not settle these alternatives. Falling adaptation costs on genuinely new tasks would be much stronger evidence. This is why I am more confident about the direction of some development practices than about a date for broad household autonomy.
 

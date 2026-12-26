@@ -12,7 +12,9 @@ There is a danger in making questions too small. We can isolate a variable so ca
 
 If the distinction concerns how a maker develops an intention, removing the opportunity to revise the goal might make the experiment easy to control while eliminating the phenomenon of interest. A narrower question is useful when it preserves the conditions under which the relationship can actually appear.
 
-A well-chosen question gives a result somewhere meaningful to go. An observation about how people reconsider a creative goal could lead to a better account of several authoring tools, even when the study itself is narrowly scoped. I would judge the ambition of the question by the relationship it makes possible to understand, rather than the breadth of the topic it names.
+I would go into the first session with an embarrassingly small question. When somebody changes their favorite drawing, can they show me what they are now looking for that they were perfectly happy to do without ten minutes ago?
+
+A maker might point to the curve of a wing in a rejected drawing. I now have something to look for in the next revision. Do they try to put that curve into a different bird? The question is small enough to follow with a pencil and large enough to make me reconsider what a menu of alternatives is for.
 
 ## Editorial source notes
 

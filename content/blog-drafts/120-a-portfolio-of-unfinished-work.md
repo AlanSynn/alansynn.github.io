@@ -10,9 +10,9 @@ An unfinished project can be particularly useful in that respect. Perhaps the pe
 
 When polished results are easy to obtain, an evaluator may have a stronger reason to examine how a potential collaborator arrived at a decision. I would be cautious, though, about treating an elaborate process record as proof of individual expertise. Such records can also be generated, and a long project can contain very little useful inquiry.
 
-A useful process record should make it possible to examine the relation between a discarded alternative and the decision that followed. A drawing of an abandoned mechanism, for example, could reveal which constraint the designer learned to recognize. The amount of unfinished work does not establish the quality of that learning, and a persuasive account of a decision still needs to be evaluated against the evidence available.
+Here is a portfolio page I would read. On the left, the last working version. On the right, the first version the designer was unwilling to finish. Between them, the email they would have sent a collaborator explaining why the project ought to stop.
 
-A portfolio becomes more informative when a reader can recognize a particular moment at which evidence changed a decision. The finished work may be the most useful record of that decision. An abandoned design may make the change clearer. What I would like to understand is how the person learned to see the problem differently.
+I would let the reader cover that middle column and make a decision of their own. The two versions give us something specific to disagree about. The most interesting discovery may be that the candidate stopped a project I would have kept funding, for a reason I wish I had noticed.
 
 ## Editorial source notes
 

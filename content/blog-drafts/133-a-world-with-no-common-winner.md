@@ -12,7 +12,9 @@ A society organized around a single score can make disagreements appear resolved
 
 The town might choose a library through a legitimate process while acknowledging that the people who wanted a workshop lost an opportunity they valued. The decision can be justified through public reasoning without establishing that their purpose was inferior. Where possible, a later arrangement could create room for that purpose elsewhere.
 
-When more alternatives become affordable, some conflicts can be resolved by letting different groups pursue different purposes. Where they depend on the same scarce resource, a legitimate procedure may still need to select an outcome. The decision can be worth defending without establishing that everyone should value the selected experience more highly than the one they hoped for.
+Give the town a wonderfully generous gift. Somebody will pay to build all three buildings. The first disagreement seems to have disappeared. Then a parent points out that all three opening nights are on Friday, and every group has asked the same dozen people to help.
+
+I take the gift seriously. It has changed a very painful choice into one a calendar might settle. But the calendar is where I would look for the next conflict. Even a town that can afford every building has only one Friday evening to spend together.
 
 ## Editorial source notes
 

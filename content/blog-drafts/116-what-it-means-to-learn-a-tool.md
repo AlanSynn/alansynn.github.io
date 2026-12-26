@@ -4,7 +4,9 @@
 
 When a drawing program changes its interface, a person can lose some of the knowledge they acquired while learning it. The commands have moved. Other parts of their understanding may remain useful: why they keep objects on separate layers, for instance, or which transformations preserve a shape. These are different kinds of knowledge about a tool.
 
-They may understand the idea of a layer, recognize that a transformation can be reversed, or know why it is useful to keep several parts of a drawing separate. These concepts help them make sense of operations even when the way those operations are presented has changed.
+Move the command for merging layers to a different menu and I can learn its new address quickly. Take away the separate layers and something more important happens. I may no longer be able to slip a cloud behind a tree without redrawing the branches.
+
+Ask a student to make that edit in a program they have never seen. I would be quite happy to watch them spend a minute opening menus if the first question they ask is whether the tree still exists on its own.
 
 As interfaces become more responsive to natural language, the ability to remember particular commands may become less important in many tools. A person can ask how to perform an operation or delegate it to an assistant. They may still benefit from understanding the possibilities and limitations of the underlying representation.
 

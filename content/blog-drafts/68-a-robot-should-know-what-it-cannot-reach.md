@@ -10,9 +10,9 @@ Consider a shelf that is barely outside a robot's reach. The robot could learn t
 
 Even a reachable object may be unavailable for a particular action. The robot might be able to touch it but unable to grasp it in an orientation that permits the intended movement. An evaluation can distinguish those conditions by changing the body or the required action while leaving the visual scene largely unchanged.
 
-This is one practical meaning of embodiment in robotics. A robot needs to understand a world in terms of its possible actions, including actions that it cannot currently perform. The same environment offers a different set of possibilities to another robot, or to the same robot after an attachment has been changed.
+Draw the part of the shelf the robot's fingers can touch. Now draw the places from which it can bring back a plate, keeping it level and clearing the lip of the shelf. A whole strip may disappear between the two drawings. Put a second plate on top. The drawing changes again.
 
-A useful test of embodied understanding can keep the scene fixed and change the robot that is supposed to act in it. Does the system recognize that a previously possible action has become infeasible? Can it find another way to obtain the result? The ability to answer those questions reveals something about a world understood in relation to a particular body.
+I would put all three maps beside the robot's answer to “Can you get that for me?” The answer I am hoping for may be as modest as “If you take the top one.” That sentence describes a way for two limited bodies to finish a job together.
 
 ## Editorial source notes
 

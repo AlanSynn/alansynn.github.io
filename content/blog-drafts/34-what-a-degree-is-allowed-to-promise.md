@@ -2,7 +2,9 @@
 
 **Status:** editorial draft / argument development | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, academia, sociology-of-science
 
-A degree can establish that someone has completed a course of study, acquired a particular ability, or become eligible for a role. These promises have often been connected, and we sometimes use a degree as evidence of a person's more general competence. I expect the connections among them to become more difficult to justify as common intellectual work becomes increasingly accessible through machines.
+Imagine a diploma with a small space for a verb. The graduate can *produce* a working program, *inspect* one written by somebody else, or *take over* a service after its authors have left. I would have a very hard time picking a single exam that justified all three verbs.
+
+For the third I would hand over a program that works, then change one thing about the world it runs in. A beautifully written replacement that loses yesterday's orders tells me something quite specific about which promise I should take off the diploma.
 
 Consider a graduate who produces excellent software with an assistant. An employer may want to know whether the resulting software is useful, whether the graduate can recognize a problem in the implementation, or whether they can maintain the system after the available tools change. These are reasonable questions about different abilities. A record of the completed project cannot establish all of them.
 

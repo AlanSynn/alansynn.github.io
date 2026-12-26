@@ -12,7 +12,9 @@ There are good reasons for tools to use different representations. A manufacturi
 
 Consider a circular hole constrained to remain concentric with a shaft. A mesh can preserve the shape of the hole at the moment of export. It need not preserve the relationship as something the next tool can maintain when the shaft changes. A successful transfer for fabrication can therefore be an unsuccessful transfer for editing.
 
-The right exchange format depends on what someone wants to do after the transfer. A description sufficient for cutting a part may be poor material for revising its design. A useful account of a fabrication workflow follows the decisions across those boundaries and identifies which relationships the next activity needs to retain.
+Here is the round trip I would demonstrate at a conference. Export the part, open it in the other tool and move the center of the circle. Bring it home. Ask the first program to change the diameter.
+
+A misplaced center is easy to see. A missing rule about concentricity can hide until the next edit. A perfect overlay of the two files before moving anything is a remarkably weak receipt for the information a maker thought they had sent.
 
 ## Editorial source notes
 

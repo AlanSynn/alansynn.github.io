@@ -10,9 +10,9 @@ The opposite can also happen. A new job title can describe a familiar kind of wo
 
 For example, a team could retain the title of programmer while reorganizing its work around interpreting requirements, inspecting generated programs, and responding to deployment failures. We would need evidence about the activities before concluding that the same amount of programming work survives. The profession's institutional identity and the demand for particular skills may move at different rates.
 
-Many important changes may occur before they become visible in occupational names. People may be asked to take on different responsibilities or learn new ways of contributing while continuing to occupy the same positions. The availability of new tools can also change the activities through which beginners enter a profession.
+At the start of a year, give a programmer the task of writing an importer. At the end, give the same programmer five plausible importers and ask them to decide which one the company can live with. I can put both assignments under the same heading in a budget.
 
-To understand a profession's future, examine the work before examining the name of the occupation. Which responsibilities are being removed, which have become more consequential, and which experiences allow a newcomer to take them on? A profession can undergo a profound change without disappearing from the list of job titles.
+Follow the bug reports. In the first assignment a difficult afternoon might be spent getting one strange file to open. In the second it might be spent finding the strange file that causes four apparently excellent candidates to disagree. If that is where the work is moving, I would like our programming courses to let a student earn full credit for bringing in the file.
 
 ## Editorial source notes
 

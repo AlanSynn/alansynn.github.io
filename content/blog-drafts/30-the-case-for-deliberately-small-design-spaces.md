@@ -2,7 +2,9 @@
 
 **Status:** editorial draft / argument development | **Theme:** Graphics, fabrication, and making | **Candidate tags:** computer-science, participatory-design, philosophy-of-science
 
-A tool that can produce almost anything can be surprisingly difficult to think with. Sometimes the activity of making something becomes more interesting when the maker has a small collection of operations whose consequences they can understand. The size of a design space is therefore a poor general measure of its creative value.
+Give me a wheel with six holes and a pin I can move between them. I can try every setting before lunch. If none of them makes the movement I want, I have learned something unusually definite about the afternoon ahead. I need to move a hole, change the rod, or revise the movement.
+
+Give me an apparently unlimited generator and six disappointing answers, and I may reasonably spend the afternoon asking a seventh time. One attraction of a small design space is that I can finish exploring it.
 
 Consider a tool for making small moving figures from a few standard components. Someone can learn how the components respond to changes, try different combinations, and begin to anticipate which arrangements will produce a useful motion. A more general generator may produce an impressive figure in much less time. The smaller tool gives the person a different way to participate in developing the design.
 

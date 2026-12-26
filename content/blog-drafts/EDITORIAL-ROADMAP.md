@@ -1,4 +1,6 @@
-# Editorial roadmap: 136 individual manuscripts
+# Editorial roadmap for essays 01–136
+
+The [later collection](INDEX-137-188.md) contains essays 137–188 with source and claim notes in each manuscript.
 
 This is an argument-level editorial plan, not certification that every cited study or every short draft has been verified. The status **Long manuscript** means standalone long-form prose has been developed and source/claim notes are recorded in that file. **Expansion required** means a shorter essay has been edited but still requires long-form development. All 136 have received a body revision; see the [editorial review log](EDITORIAL-REVIEW.md) for the additional focused interventions. Every row names a distinct claim boundary, a concrete case to examine, and a serious test or caveat. The examples for unfinished drafts are research leads or planned worked examples, not findings. No dates are assigned and no posts have been published.
 

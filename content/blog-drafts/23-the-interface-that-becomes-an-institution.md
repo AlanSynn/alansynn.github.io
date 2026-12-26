@@ -14,9 +14,9 @@ An exception can reveal the boundaries of delegation. If a purchase exceeds an a
 
 It would be tiring to expose every internal decision during a routine activity. Part of the value of delegation is that a person can proceed without having to understand the entire procedure. But a system should make consequential decisions intelligible when their legitimacy or accuracy needs to be examined.
 
-Agents could make organizations more consistent, improve records of decisions, and make complicated procedures accessible to people who previously needed extensive assistance. Whether that occurs depends on how the institutions distribute responsibility through the systems. The important change may become visible in an unusual case rather than the many routine cases that the agent handles successfully.
+Try making a purchase one unit over a spending limit. Ask for the reason it failed. Then ask what would happen if the request were split in two. There is a world of difference between a tool that can explain an exception, one that can file for it, and one that quietly restructures the purchase to avoid it.
 
-An interface can carry a person's request into a set of institutional decisions. Its design matters because it helps determine whether the person will have a way to understand and challenge those decisions when the result is one they did not expect.
+From the buyer's point of view all three conversations might end with a box arriving on Tuesday. I would inspect the record available to the person responsible for the budget. Can they even tell that a question about an exception arose? An organization can lose the opportunity to reconsider a bad rule by becoming extremely good at living around it.
 
 ## Source plan
 

@@ -8,11 +8,9 @@ Perhaps the official categories do not describe the work very well. People might
 
 This does not mean we should preserve every workaround. Informal conventions can be fragile, difficult for newcomers to learn, and dangerous when important information is interpreted incorrectly. But removing a workaround without understanding its purpose can make the actual work harder.
 
-Imagine a form whose date field is used to indicate when someone needs a colleague's attention because the interface has no way to express urgency. Validating the date format would remove the unofficial signal. The useful change may be to represent urgency explicitly, provided the organization agrees about how that information should affect the work.
+Imagine a shop in which a dash in the delivery-date field means “Call me before you send this.” A programmer replaces the free-text box with a calendar. In the first week every order has a valid date. In the second a customer receives a cabinet while their doorway is still being rebuilt.
 
-Agents that follow formal procedures consistently can expose this discrepancy. An agent can follow the official rules consistently. It may still encounter situations in which the people doing the work depend on conventions that the rules do not describe. A better system might help them make those conventions explicit, or give them a reason to develop a different practice.
-
-Before making the form stricter, the designer could follow the information to the person who needs it. If the practice serves a legitimate purpose, a new field or a different procedure may support it more reliably. The discrepancy gives us a way to discover what an organizational system needs to represent, rather than merely an opportunity to improve compliance with its existing categories.
+Follow the dash to the person who used to make the call. A checkbox would let the buyer request one. It would take a further decision to say who has to place it and whether the truck waits for an answer. A tiny mark on a form had been doing the work of an agreement between departments.
 
 ## Editorial source notes
 

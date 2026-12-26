@@ -16,7 +16,9 @@ One way to make the obligation intelligible is to agree in advance on who will o
 
 A useful evaluation of a deployed prototype might therefore continue after the first demonstration. Can another person identify a problem and obtain what they need to address it? Can the organization change the artifact when its circumstances change? Is there an agreed way to retire the system if maintaining it ceases to make sense?
 
-The period after the researchers leave can reveal a great deal about the design. It shows which knowledge and resources have actually become available to the people who will live with the result. A successful handover can be an important achievement of a research project, even if it is difficult to represent in the paper's original comparison table.
+I would schedule the first day without the research team while the research team is still on salary. Let someone else open the room, find the files, start the device and deal with an ordinary interruption. Ask them to keep a list of the moments when they wanted to call us. Be available if needed.
+
+A missing password or an unlabeled cable can be a small discovery on that day. The same discovery six months later may be the last thing anybody learns from the prototype.
 
 ## Source plan
 

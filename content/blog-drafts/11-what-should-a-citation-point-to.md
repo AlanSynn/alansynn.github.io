@@ -14,7 +14,9 @@ For example, a later paper might cite the original article for the definition of
 
 We can improve the situation without demanding an exhaustive history of every operation. Give the reader a route from the claim to the evidence, identify the artifacts required to examine it, and describe the particular contributions that changed the course of the investigation. The appropriate level of detail depends on whether we are establishing priority, enabling verification, or recognizing a person.
 
-The point of attribution is not to divide every result into perfectly measured shares of credit. It is to make the history and the basis of the knowledge intelligible. As more of that knowledge is produced through combinations of people and machines, the distinction between locating a discovery and explaining who made it possible will deserve particular attention.
+Try the following small edit to a paper. Cover up a citation and write what you hope to find at the other end. “The first person to suggest this idea.” “The exact weights I need to run the example.” “The paragraph that supports this sentence.”
+
+If I have written all three beside a single link, I have probably given a reader some detective work. A paper can survive the disappearance of a software release as a historical reference. It cannot download the missing weights for me.
 
 ## Source plan
 

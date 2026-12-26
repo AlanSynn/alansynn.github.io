@@ -10,9 +10,9 @@ This helps explain the problem addressed by [Birth and Death of a Rose](https://
 
 A successful relighting demonstration does not guarantee that the recovered material is physically correct. Inverse rendering can admit several explanations of an observed image, and a generative system may supply a plausible explanation rather than identify a unique physical one. A method should be evaluated in relation to the property it claims to recover or generate.
 
-An informative intervention would change the illumination in a way that makes an appearance baked into the material difficult to conceal. For a generated object, the test can establish consistency with the chosen representation and renderer. A claim about the reflectance of an actual observed object requires additional evidence about that object.
+Suppose I paint a gray stripe on a white card and let a narrow shadow fall precisely over it. In the first image I can make a fairly persuasive argument for either a dark material or a deep shadow. Slide the lamp. Part of the darkness travels and part stays home.
 
-An evaluation of relighting should examine the result under a change in illumination that makes the distinction consequential. The image under the original light may remain beautiful in either representation. The response to a new light reveals which relations the method has made available for further use, and whether they support the claim about the material.
+I would save the instant when the two stripes first separate. A model can be very good at moving shadows and very bad at leaving the right amount of gray behind. A single judgment of whether the new picture looks convincing can be surprisingly forgiving of that mistake.
 
 ## Editorial source notes
 

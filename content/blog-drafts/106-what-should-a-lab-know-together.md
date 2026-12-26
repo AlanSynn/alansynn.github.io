@@ -10,9 +10,9 @@ This suggests that the shared knowledge of a lab deserves deliberate attention. 
 
 The group might maintain an account of the system's dependencies that each person can use from their own position. The designer needs to know which movement constraints are consequential; the controller engineer needs to know which changes the designer considers acceptable. Sharing those relations can be much more useful than expecting everyone to learn the entire implementation.
 
-Agents may make each specialist much more productive and provide access to the expertise of other fields. That could help a lab develop a shared account. It could also make the specialists less dependent on conversations in which they would have discovered differences in their assumptions.
+Here is a lab meeting I would enjoy. Put one bad frame from a robot demonstration on the wall. Ask everybody, including the newest student, to draw an arrow to the person they would consult first. Then have each of those people explain what they would need from the others before they could answer.
 
-The kind of knowledge I would like a lab to share is an understanding of where its members need one another. A designer need not understand every line of the controller. They should have a way to recognize when a design decision raises a question the controller engineer can help investigate. Shared knowledge makes specialized knowledge usable across the group.
+A ring of arrows is quite revealing. The controller student wants the time of the camera exposure. The vision student wants to know which clock the controller logged. There may be two experts in the room and nobody responsible for the relationship between the clocks. I think that relationship belongs on the board where the whole lab can see it.
 
 ## Editorial source notes
 

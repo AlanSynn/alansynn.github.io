@@ -14,7 +14,9 @@ A student might be able to explain the corrected code but still predict the wron
 
 It is also worth making room for students who understand a mistake through demonstration rather than a fluent verbal explanation. Learning can become apparent in how a person approaches the next problem.
 
-The useful evidence of understanding may arrive in the student's next attempt. They might anticipate a similar error, distinguish it from another one, or recognize the conditions under which the earlier correction would be inappropriate. A tutor that helps produce that understanding has accomplished something beyond repairing the program.
+Ask the student to put the mistake back in a different program. If a loop used to miss the last item, can they make it miss the first one instead? Give them a list with just one item. Now ask for a list on which somebody watching only the printed values might fail to notice which end was lost.
+
+A child who fills a list with three identical names has discovered something useful about testing. I would be sorry to lose that answer because I was waiting for a formal explanation of an index.
 
 ## Editorial source notes
 

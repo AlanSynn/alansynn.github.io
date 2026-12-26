@@ -12,7 +12,9 @@ There are important limits. A rough surface can interfere with a joint or create
 
 The relevant design variables can belong to the process as well as the surface. Two parts with the same outline might acquire different appearances because the cutting paths differ. If the maker wants to control the traces, the interface needs to communicate what can be changed in the process without compromising the dimensions the assembly requires.
 
-I would like fabrication tools to make these choices available where the activity calls for them. A maker can treat the path of the cutting tool as something to compose, subject to the material and safety requirements of the object. What counts as a desirable finish then depends on the purpose for which the surface is being made.
+Imagine a wooden face whose cheek carries fine parallel lines. The maker wants them to follow the smile. Rotating the entire drawing on a sheet might change the relationship to the grain. Rotating only the direction of the finishing passes might change how the cheek catches the light.
+
+A little sample tile cut beside the face could give the maker a vocabulary of marks to choose from. Once a particular mark has been chosen, the instructions for the next copy have to remember how the tool crossed the surface. A drawing of the cheek alone has become an incomplete description of the smile.
 
 ## Editorial source notes
 

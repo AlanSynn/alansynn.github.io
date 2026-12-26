@@ -34,6 +34,10 @@ The problem with introducing the term too early is that the reader has to guess 
 
 This helps explain why writing that is appropriate for a specialist can be difficult for another reader. In systems research, I can use the word throughput without explaining the idea of completing many operations over time to another systems researcher. In an essay that also concerns the experience of a person using the system, I may need to show how that measurement relates to the activity before continuing.
 
+There is a test I can do with a pencil. In the sentence “The system preserves the original motion while the maker refines it,” underline *it*. Does the maker refine the motion, the mechanism, or the system? Even after I settle the pronoun, I am left with the problem of changing something while preserving it.
+
+“Move the pivot to the left. The hand should still arrive at the flower when the head turns.” I have used more words and made a more modest promise. A reader can now draw a machine that breaks it. I would happily trade the generality of my first sentence for the drawing I can get from the second.
+
 ## Where the paragraph is going
 
 There is another difficulty that does not appear at the level of an individual sentence. I can read a paragraph whose sentences are clear and still find myself wondering why I am being told any of these things together.

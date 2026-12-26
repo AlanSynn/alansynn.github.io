@@ -5,8 +5,9 @@
 // passages. Compare with the original English manuscript before publication.
 #show: main.with(
   title: "When the Score Stops Mattering",
-  desc: "A ten-year forecast of AI's dominance in quantified competition, the collapse of score-based merit, and the emergence of qualitative niches.",
+  desc: "A ten-year forecast about AI, the authority of a winning score, and the people who still have to earn a living after the score becomes cheap.",
   date: "2026-11-18",
+  updatedDate: "2026-12-26",
   tags: ("sociology-of-science", "philosophy-of-science", "ai"),
   draft: true,
 )
@@ -153,7 +154,13 @@ By 2029, I expect automated search to become an ordinary baseline in areas such 
 
 By 2032, I expect tool-permitted software hiring and benchmark-driven research evaluation to give substantially less authority to a submitted performance score as evidence of exceptional individual merit. I would look for changed hiring and review criteria, a reduced advantage from the score when access to tools is disclosed, and less willingness among evaluators to treat it as a warrant for wider professional status. Responsibility and consequences in use should carry more of the decision. This prediction requires changes in selection as well as rhetoric. If common scores retain their present weight across repeated cohorts after strong tools become broadly accessible, the institutional part of my forecast has failed, even if the automation premise is correct.
 
-Over the next decade, I expect common performance to enter the infrastructure and research and production centered on particular people, bodies, materials, places, and shared practices to become more visible. Qualitative inquiry will help shape these activities and the questions they raise, often in collaboration with AI. Some of its procedures will enter automation as they become repeatable. The boundary will continue to shift with what can be represented, evaluated, and supplied cheaply. Getting away from numbers will therefore involve repeated moves, without a final protected destination.
+I can imagine fooling myself about this second prediction quite easily. A hiring committee might stop asking for scores because every applicant now submits a perfect one. The committee could buy a harder test the following year. The old score would have disappeared and the old bargain would be doing beautifully.
+
+So I want to follow the people who lose a decision. Consider two applicants with access to the same tools. One has the faster program on the announced workload. The other has found a class of requests the workload leaves out, shown that the ordering reverses there, and made a persuasive case that the missing requests matter. What happens to the second applicant? Does the committee hire them, add their requests to next year's test, or do both? The second response alone would be a victory for measurement. It would leave the power of a leaderboard to allocate jobs largely intact.
+
+Even hiring the second applicant once would tell me little. They might simply have won an unannounced contest on a workload the employer already cared about. A stronger sign would be a repeated willingness to give people authority over which comparisons deserve to exist, including when their own entries lose on the accepted measure. This is where the social part of my forecast takes a risk that a prediction about faster code can avoid.
+
+By 2036 I expect more research and production organized around particular bodies, materials, places and shared practices. Some of the work of discovering these differences will itself become cheap. The unresolved question for my own career is who will get paid to pursue a difference once it has been discovered.
 
 A competing future could preserve all these differences while automating much of the work of discovering and responding to them. Systems might learn changing preferences separately for each person, produce the corresponding artifacts, and carry out much of the contextual inquiry. Qualitative activity could then expand while human researchers lost ground within it. I would count that as evidence against any professional refuge implied by these bets. A different failure would occur if familiar common rankings continued to organize these activities and their participants accepted them as adequate accounts of value. Meanwhile, if scores kept deciding opportunities through inherited power, the institutional collapse I predicted would still require observable changes in acceptance and selection. An unchanged system cannot be rescued for this forecast by calling it secretly hollow.
 

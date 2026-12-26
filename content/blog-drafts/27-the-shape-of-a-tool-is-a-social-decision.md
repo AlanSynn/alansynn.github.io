@@ -14,9 +14,9 @@ Personal fabrication offers a particularly useful way to investigate such differ
 
 There are important constraints. A customized handle has to satisfy the relevant mechanical and safety requirements. A collection of incompatible designs could make a shared workshop difficult to maintain. An alternative that looks accessible on a screen may require skills or assistance its designer has overlooked.
 
-These conditions should inform the evaluation of the artifact rather than be treated as reasons to seek one shape that will serve everyone. A mechanical comparison can establish the properties of a set of designs. Observing how people use them can help us understand which relationships of assistance, independence, and participation the designs have changed.
+Put a large, comfortable handle on a shared machine. Let a person who previously needed help operate it alone. Now ask them to pass it to the next person. Can either of them change the handle? Where do they keep the original? Who has to arrive early next Wednesday to put everything back?
 
-I would like research on physical tools to take those relationships seriously. A shape can be an intervention in the organization of an activity, and that intervention deserves an account as precise as the account of its mechanical behavior.
+If the answer is always the person we meant to help, we may have traded a request for assistance during the activity for a standing appointment before it. The coupling that lets two handles use the same shaft deserves as much design attention as either grip.
 
 ## Source plan
 

@@ -10,9 +10,9 @@ When datasets become widely reused, it is easy to forget the original activity t
 
 This is why the history of a dataset can be scientifically valuable. It helps another researcher identify what was observed, why it was observed that way, and which other situations remain open. It also helps people decide whether a new use of the data is appropriate for the people who provided it.
 
-For example, a dataset collected from successful grasps could be appropriate for learning a nominal trajectory. A researcher investigating recovery from a failed grasp would need to know whether unsuccessful attempts were excluded and how they were identified. The documentation becomes useful through the relationship between those choices and the new learning task.
+Suppose the archive contains ninety successful lifts of a wooden block and ten of a small cup. Perhaps the team tried each object a hundred times. Perhaps they stopped after the first success on each of a hundred objects and owned ninety blocks.
 
-The examples in a dataset can be useful to a learner long after the collection conditions have been forgotten. Good documentation gives another researcher a way to determine whether an apparent regularity belongs to the task, to the way the task was arranged, or to a decision about which examples were worth keeping. That distinction can change the next experiment.
+The photographs in those two archives could be identical. In one I have a reason to investigate the cup. In the other I have learned something about the contents of a cupboard. I would ask the person collecting the images for a second, surprisingly short file. What made you move on to the next object?
 
 ## Editorial source notes
 

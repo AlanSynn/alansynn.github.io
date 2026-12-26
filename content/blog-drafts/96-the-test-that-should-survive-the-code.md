@@ -12,7 +12,9 @@ There are also cases in which testing an internal property is essential. A secur
 
 A performance test, for example, may preserve a bound on allocation or response time that would disappear from a test of the visible output alone. Its usefulness comes from a consequential requirement, not from its knowledge of the current implementation. The engineer should be able to explain why a later implementation must satisfy that property.
 
-If replacing a program and its tests becomes inexpensive, we should make a deliberate decision about which commitments the new program inherits. A useful test can preserve evidence about a behavior that another person depends on while leaving the implementation free to change. That makes the test part of the continuity of the system.
+Imagine a test that insists a program read a file exactly once. The next implementation reads it twice and finishes sooner. Before deleting the test, I want to know what a second read used to cost.
+
+If the file was merely large, the new measurements may settle the matter. If the second read could return a new price after the customer had already accepted the first one, the test had been guarding something quite a bit more valuable than time. Write down the price the customer should pay. Then let the next programmer decide how often to read.
 
 ## Editorial source notes
 

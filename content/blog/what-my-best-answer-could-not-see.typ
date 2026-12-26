@@ -4,8 +4,9 @@
 
 #show: main.with(
   title: "What My Best Answer Could Not See",
-  desc: "What Participatory Design taught me about uncertainty, care, and what even a well-reasoned answer can miss.",
+  desc: "A designer can understand every person in the room and still lack the authority to decide which of them should carry a new responsibility.",
   date: "2026-07-16",
+  updatedDate: "2026-12-26",
   tags: ("participatory-design", "humility", "ethics"),
 )
 
@@ -27,14 +28,15 @@ Instead, the picture became more complicated.
 
 A feature that looked helpful to me created more work for someone else. Giving one person more freedom placed more responsibility on another. A rule meant to protect someone also narrowed that person's choices, even when those choices involved real risk.
 
-At first, I thought we were looking at the same problem from different angles. Over time, I realized that we were often trying to protect different things.
+Here is an imaginary design problem that explains why this stayed with me. Two people share the care of a relative. One of them usually visits in the evening. They want a way to let the other know that the visit happened. I could put a button on a phone that says “I'm here.”
 
-I wanted the system to be clearer and more efficient. Someone else wanted to reduce the chance of an accident. Another person wanted to keep the right to make decisions about their own life. Someone else was thinking about who might be hurt by those decisions.
+It takes a second to press. At first I would probably have worried about the person making the visit. Would they remember? Could I spare them even that second by detecting their arrival?
 
-They were not simply protecting themselves. Often, they were also thinking about the people who depended on them. A choice that put their own job, health, or safety at risk could reach far beyond them.
+Now try being the person at the other end of the message. It is nine in the evening. You have received a message every day for two weeks. Tonight there is nothing. How late can you go to bed without calling?
 
-The difficulty was that their care did not always point in the same direction.
-Giving someone more freedom may require accepting more risk. Trying to remove that risk may take away part of that person's freedom. Sometimes every available choice seems to leave someone behind.
+I have given someone an evening shift. I could do it without writing a single line of code about shifts and without asking that person to take one. All I had to do was make a message regular enough for its absence to mean something.
+
+The visitor might want the reassurance of knowing someone else will notice. The relative might want an evening alone without having to explain it. The person watching the phone might be quite willing to help on some nights. I could understand all three positions perfectly and still have no special authority to volunteer any of them.
 
 From the outside, hesitation can look like indecision. Sometimes that criticism is fair. Waiting can cause harm, and eventually someone may have to decide.
 
@@ -46,12 +48,9 @@ Before asking why someone failed to decide quickly, I try to ask what they were 
 
 = What my answer could not see
 
-Each time I worked on a PD project, I was struck by how many reasonable ways there were to understand the same situation.
+I used to think that a missing requirement was a piece of information I needed to collect. In this example I can collect a preference for an alert from every person involved and still know very little about the arrangement I am proposing.
 
-From where I stood, something could look plainly wrong. From another person's position, I could see that they had very few choices left. A useful feature for a researcher could become another task for a frontline worker. A convenient process for one person could create more checking and responsibility for another.
-
-A decision that looked careless from one side could look almost unavoidable from the other.
-Understanding the circumstances does not make a harmful decision harmless. The person who was hurt is still hurt. But calling one person bad is often not enough to explain how the harm came to be.
+Ask each person separately whether an alert would be useful. Then ask them together who should make the call at nine, who can say they are off duty, and what the others can count on during that time. The second conversation gives people a chance to make a commitment, decline one, or invent a different way of looking after each other. A more accurate prediction of the answers to the first question cannot do that work for them.
 
 A person's actions carry more than the action itself. They also carry the responsibilities that person held, the risks they could see, the information they did not have, and the choices that were actually available to them.
 
@@ -68,7 +67,7 @@ Everyone was describing a kind of best answer, but those answers did not always 
 My task was not always to lead everyone toward the answer I had already found.
 Sometimes my task was to ask what my answer had failed to see.
 
-= PD was not about producing agreement
+= What a prototype lets us disagree about
 
 This idea is not new to Participatory Design. A simple principle runs through its history:
 
@@ -95,54 +94,14 @@ When these conflicts appear, PD has not necessarily failed. It may mean that peo
 
 For me, PD is not a method for making everyone happy. It is a practice of trying not to erase people while making a decision.
 
-= “The least bad option” was too small a phrase
+= The first evening without a message
 
-Eventually, a decision still has to be made. There may be no perfect answer, and every available option may create some kind of loss. We often describe such a decision as choosing the least bad option.
+There is one small change I would make to the way I present this prototype. I would bring two phones. On the first I would show the button. On the second I would show an empty screen and ask the people in the room to play out the rest of the evening.
 
-The phrase is not wrong. It is simply too thin.
+Suppose everyone agrees on a schedule. A month later the same person has covered every evening, including the ones they had reserved for themselves. Perhaps they chose to. Perhaps the person who was supposed to replace them never learned how. Perhaps they discovered that saying no once had a cost that agreeing to the schedule never did.
 
-It describes the visible result: one imperfect option was selected over another. It says little about the work that came before it.
-People may have spent a long time trying to understand lives different from their own. They may have searched for a way to protect one person without hurting another. They may have asked who had been left out, and who would carry the cost.
+I would want that month to count as part of the design process. Someone who agreed in good faith should be able to come back with a reason they could only have learned by living with the arrangement. As a designer I can make that easier or harder. I can put a permanent name in a settings screen. I can also ask when an agreement expires and who will check that it still works.
 
-Those efforts may still fail to protect everyone.
-From the outside, the result may be called good, bad, or merely the least bad. But that judgment captures only one face of the process. The real work was trying to understand different fears and hopes without discarding any of them too easily.
-It was also the painful recognition that even after everyone had tried, someone might still be hurt.
+I still have an engineer's affection for removing a step from a process. An automatic arrival message is a lovely solution to the problem of someone forgetting to press a button. What unsettles me is how long I could have spent making that solution reliable before asking who had to stay awake.
 
-A caring process does not excuse a harmful result. It means the work cannot end when the decision is made. We still have to ask who was hurt, listen to people we failed to see, and change the decision when it proves wrong.
-
-For me, PD is not primarily a way to select the least bad answer.
-It is a way to remember the people who remain after the answer has been chosen.
-
-= Learning to look a little longer
-
-I used to think that simplifying complexity was one of a researcher's most important jobs.
-I still believe that, to some extent. Research requires us to define a scope, choose variables, and build models that leave some details out. Without simplification, it would be difficult to understand a problem or build anything new.
-
-But I no longer want to mistake the simplicity of a model for the shape of the world itself.
-Something left out of a model does not become unimportant in real life. A cost that a system does not measure is still paid by someone. A number can improve while a person's work becomes harder.
-
-Perhaps the world was not complicated because I had failed to solve it.
-Perhaps part of the problem was my desire to make it fit into a single answer.
-
-Complexity is not always a bug waiting to be removed. It may simply be what it looks like when many people are trying to live together.
-
-Accepting that complexity does not mean refusing to judge. It does not mean every position is equally right, or that we should avoid making decisions. We still have to choose. Harm still requires responsibility.
-
-It only means that, before we decide, we can look a little longer.
-
-What was this person trying to protect? What could they see from where they stood? What choices were actually available to them?
-
-These questions are not meant to excuse harm. They help us understand more precisely what went wrong. They keep us from ending the story with one person to blame.
-
-I will never understand another person's life completely. No matter how carefully I listen, something will remain outside my view.
-But the limits of my understanding do not give me permission to judge someone carelessly.
-
-PD did not teach me to give up on finding good answers. It taught me to hold my own answer with a little more humility.
-
-I can keep searching for what I believe is best while leaving room for someone else's best to exist. I can refuse to reduce a person to one choice. I can make a decision and still look back at the people who were left outside it.
-
-I may never see the whole world.
-
-But I can learn to look a little longer.
-
-I now think that is part of building better systems, and part of seeing the world as it is, not only as I expect it to be.
+I will never understand another person's life completely. I can still change the question I ask when I show them what I have built. I used to want to know whether they could use it. Now I also want to know what they would have to keep doing, every night, if it worked.

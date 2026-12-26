@@ -14,7 +14,7 @@ The distinction also explains why one counterexample should sometimes change the
 
 As agents become capable of searching for difficult cases, it may become inexpensive to find failures that a researcher would never have tried. The value of a discovered counterexample will depend on the claim it addresses. A robot operating outside its stated sensor range, for instance, does not contradict a theorem that explicitly assumes observations within that range. It might still reveal a serious practical limitation if the system will encounter those conditions in use.
 
-I would like to see criticism organized around the promises a paper actually makes. A failure is scientifically consequential when it changes our reason to believe a claim or reveals the circumstances under which a result stops being useful. Its importance cannot be read directly from the number of times it happened.
+The most generous response to a counterexample may be to make it smaller. Take objects out of the scene one at a time. If the controller still violates its promise in an empty room with a single moving target, the authors have lost an excuse and gained a much cheaper experiment. If the failure disappears when we remove a second object, we have the beginnings of a better theorem. We know where to look for a missing assumption.
 
 ## Source plan
 

@@ -36,6 +36,10 @@ We can ask whether a design recommendation follows from the analysis, and also w
 
 If we require the findings to justify one particular system, we can make it difficult to preserve that possibility. The inquiry may become a story about why the proposed features were necessary, and the parts of people's lives that suggest another interpretation may become harder to see.
 
+Imagine a person who keeps a second calendar because they do not want coworkers to know how uncertain a plan still is. I can turn that observation into a requirement for a tentative status and add it by Friday.
+
+The person might have wanted the freedom to think about a trip without having to announce that they were thinking about one. “Tentative” is an excellent description of the plan and quite a consequential disclosure. What I learned about the calendar might be a reason to leave one part of their working life entirely outside my product.
+
 ## What changes when implementing the features becomes cheap?
 
 A team can already use language models to help summarize interviews and develop candidate designs. As the ability to generate software improves, it will be increasingly feasible to turn those designs into working prototypes. We could gather many proposed requirements, produce several versions of a system, and investigate how well they perform.

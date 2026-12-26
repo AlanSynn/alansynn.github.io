@@ -12,7 +12,9 @@ A useful comparison could retain the character's shape while changing the timing
 
 We should be careful when treating human likeness as a general purpose. A child designing a moving figure might want exaggerated motion. An artist might want a gesture that is deliberately mechanical. The useful question is what the motion communicates within the expressive form that the maker has chosen.
 
-A designer working with an unusual body can investigate how that particular form makes a movement intelligible. The opportunity is to develop ways of expressing something through the relations among its parts, rather than evaluate every motion according to how closely it resembles the movement of a human body.
+Let a lamp turn toward a sound. Halfway there it turns back toward the book it was illuminating. I can try to give it a face, or I can spend the next hour adjusting how long it seems willing to leave the reader in the dark.
+
+I am much more curious about the hour spent on timing. A person has eyelids and eyebrows. A lamp can take the light away from somebody else's page. I would hate to spend all my time borrowing expressive resources from a human body and miss the one that came with the bulb.
 
 ## Editorial source notes
 

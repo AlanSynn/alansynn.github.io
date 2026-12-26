@@ -48,6 +48,10 @@ There are some reasons to expect this arrangement. Parents and schools may want 
 
 These reasons concern the institution of education. They do not follow automatically from a benchmark comparing teaching performance.
 
+Consider a teacher who promised a quiet child a turn to lead a group next week. On Monday a new student arrives, the groups change size and the plan becomes inconvenient. An assistant with perfect memory could remind everyone about the promise. I want to know who is expected to rearrange Monday.
+
+There are several defensible decisions here, including asking the child whether they still want the turn. The revealing part comes afterward. Whom can the child approach to say that last week's agreement was broken? A school could retain a human face in every classroom and move the power to answer that complaint somewhere a child can never go.
+
 ## A society has to choose this arrangement
 
 The prediction is not guaranteed. It costs money to maintain a school in which teachers can establish meaningful relationships with their students. A school facing serious staffing difficulties may have a strong reason to reduce the amount of time students spend with a human teacher. Families may develop positive experiences with automated learning arrangements and come to prefer them.

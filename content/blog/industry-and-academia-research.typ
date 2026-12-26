@@ -2,20 +2,21 @@
 
 #show: main.with(
   title: "Industry and Academia Ask Different Things of Research",
-  desc: "The difference between research in industry and academia may lie less in what researchers study than in what their answers are expected to do, survive, and become.",
+  desc: "What should a researcher save when the product has to change today and the change will destroy the evidence?",
   date: "2026-09-14",
+  updatedDate: "2026-12-26",
   tags: ("sociology-of-science", "philosophy-of-science", "academia"),
 )
 
-When people compare research in academia and industry, the differences arrive quickly. Industry moves faster. Academia has more freedom. Companies have more data and engineering resources. Universities publish papers. Companies build products. Academic researchers are supposed to ask fundamental questions, while industry researchers are supposed to solve practical ones.
+Imagine a team discovering that its scheduler sends short jobs to the back of a queue just when a service is busiest. A fix is ready. The engineer on call has an excellent reason to install it immediately. The researcher who found the problem wants one more afternoon with the old system.
 
-I have repeated versions of this comparison myself. Most of them contain some truth, and in some places they may describe daily life very well. But one part of the story has always felt too clean to me: the idea that academia produces knowledge while industry mainly applies it.
+I can imagine being both people.
 
-Some of the industrial research I admire most does not fit that description. (It is difficult for me to think about Bell Labs, Xerox PARC, or Disney Research and still believe that "industry research is applied research" explains very much.) The reverse is also easy to find. Academic research can be deeply tied to a particular system, community, or practical problem.
+Once the fix goes in, the queue will change. Clients who used to give up may wait for their results. Some will stop submitting the same job twice. If I save a trace of everything that arrived yesterday, I can replay yesterday's requests against the new scheduler. I cannot replay the requests people would have made yesterday had the scheduler already been faster.
 
-So I have become less interested in asking which side is more fundamental, practical, fast, or free. Those differences matter, but they move too easily across institutions and projects to explain what I am trying to understand.
+The same intervention that makes the research useful can destroy the easiest way to answer the question it raised.
 
-The question I keep returning to appears one step later:
+I used to describe the difference between academic and industrial research in terms of freedom, resources, speed, or distance from an application. Then I would think of Bell Labs, Xerox PARC, or an academic lab so closely involved with a single community that none of these descriptions seemed to work very well. I find a different question more revealing.
 
 #blockquote[
 What does an answer have to become after we find it?
@@ -115,11 +116,13 @@ The point is not that situated knowledge is better than general knowledge. Eithe
 
 = When research changes the world it observes
 
-The problem becomes stranger when researchers can deploy the system they are studying. Research is often drawn as a sequence: understand the problem, build something, evaluate it, then perhaps deploy it. In practice, deployment can become part of how the next question is discovered.
+Go back to the queue. A month after the fix, the team finds that the average wait has gone _up_. Is the original analysis wrong?
 
-A product is released. People use it in expected and unexpected ways. New failures appear. The system changes, behavior changes, and new evidence becomes visible. The product is no longer only an output of research. It becomes part of the apparatus through which the organization learns.
+Suppose two short jobs used to wait ten seconds each. A third client abandoned a long job before it could be served and the report counted only completions. Now the short jobs each wait two seconds and the long job completes after waiting forty. The reported mean rises from ten seconds to almost fifteen. The most interesting improvement may belong to the person who just made the graph look worse.
 
-That can be enormously powerful. Questions that were impossible to answer in a controlled setting become observable under real use. But the instrument is not passive. A recommendation system changes what people see, which changes what they choose, which becomes data for the next system. An interface changes which actions are easy, and the resulting behavior may later be interpreted as evidence of what people prefer.
+The first thing I would like to have saved is the record of clients who left. If all I kept was yesterday's average, I may never discover that a missing observation became an unusually large one. If I kept the attempts, I can ask how many finished within a given time, counting from the first submission and including the people who gave up.
+
+Even that comparison leaves the question about demand open. Some clients who arrived after the change may never have tried the old service. A trace replay, a report about the people who used each version, and a prediction about what the same people would have done under either version are three different answers. The organization may already have ample reason to keep the fix.
 
 This loop exists outside industry too. Researchers in many settings intervene in the situations they study. What a large product organization may have is the ability to repeat the loop of deployment, measurement, and redesign at unusual scale and speed.
 
@@ -211,14 +214,10 @@ Neither pressure is sufficient by itself. A general claim can fail the moment it
 
 The research I admire most often moves between the two. It stays close enough to reality to be changed by what happens there, then explains what it learned clearly enough that the insight can leave.
 
-= Where knowledge has to live
+= What I would ask for before the release
 
-I no longer find the question _Is industry or academia better for research?_ very useful without another question attached: _Better for what kind of answer?_
+If I got my extra afternoon, I would spend it making sure we could recognize a returning request and see when someone had left the queue. I would write down which behavior we expected to change. Then I would want the team to install the fix.
 
-Some answers need to become public claims that can survive strangers, criticism, reinterpretation, and time. Some need to become decisions that can survive implementation, constraints, and consequences. Many of the most interesting answers need to do both, even if no institution makes both equally easy.
+A stranger trying to reproduce my claim will want to know who disappeared from the denominator. The engineer deciding whether to roll back the release will need the same information for a different reason. Each has a good chance of noticing a mistake the other can afford to overlook.
 
-The institutional differences we usually talk about still matter. Funding, publication incentives, intellectual property, career structures, access to data, engineering resources, time horizons, and responsibility for deployed systems all shape what researchers can do. But I increasingly see these as forces that change the future of an answer. They influence what must be written down, what can remain local, who needs to be convinced, how long we can wait, and who can return later to ask whether we were wrong.
-
-When I look at a research environment now, those are the questions I want to ask. Where is this answer supposed to go? What must it survive when it gets there? And who will still be able to question it after the people who produced it have moved on?
-
-Perhaps the deeper difference is not where the researcher works. It is what kind of life the institution expects an answer to have after the researcher is finished with it.
+I would judge a research environment partly by whether there is someone who can say, just before a successful change, “After this afternoon we may never be able to find that out again.” And by whether that person has time to do something about it.

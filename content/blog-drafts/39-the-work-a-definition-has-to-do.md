@@ -12,7 +12,9 @@ For instance, two researchers may agree that a robot completed a task without in
 
 There are cases where established terminology should be preserved. Replacing precise technical terms with everyday synonyms can make an argument less accurate. The challenge is to introduce the term when the reader has enough of the underlying idea to recognize it.
 
-A useful definition identifies the relationship a writer intends to discuss and the boundary at which a reader should reconsider applying it. Researchers can use different definitions for different purposes. Making the commitments of each definition visible gives them a better opportunity to understand one another's evidence.
+I like definitions that can settle the fate of an awkward minute of film. A robot leaves its station alone, crosses a room and delivers a package. Just before it returns, someone props a door open. Draw a bracket around the delivery and the claim may stand. Draw it around the round trip and the authors owe us an account of the door.
+
+A reader who disagrees with the bracket now knows where to start a second experiment. Leave the door alone and keep the camera running.
 
 ## Editorial source notes
 

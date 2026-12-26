@@ -12,7 +12,9 @@ A shorter session could be especially useful for examining how a person discover
 
 AI and automation may make some previously infeasible experiments affordable. Other experiments will remain constrained by the time needed for people, institutions, and physical processes to change. We should not assume a larger number of short trials will always substitute for a longer observation.
 
-A feasible study can be much more informative when we explain why its particular observations are useful. Rather than presenting an expensive long-term question as though a brief session has answered it, we can establish what the session revealed and identify the next evidence that would distinguish the accounts still open.
+Suppose I could have my ideal year of observation for just one maker. Which afternoon am I most afraid of missing? For a tool that offers variations, it might be the first afternoon the maker begins a new project by borrowing a detail from an idea they rejected months ago.
+
+If all I can afford is one visit, I can ask to sit in on the beginning of a project and invite the maker to bring old files. I have given up measuring the effect of sustained use. I have kept a chance to discover how a supposedly discarded result acquires a second life.
 
 ## Editorial source notes
 

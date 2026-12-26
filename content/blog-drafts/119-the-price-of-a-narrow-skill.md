@@ -12,7 +12,9 @@ Suppose a small community needs a tool only occasionally. Reducing the cost of b
 
 The opportunity created by cheaper production is therefore partly an opportunity to change the organization of work. A person could serve several related communities, maintain a common tool used by many practitioners, or contribute to a practice alongside another form of employment. Different arrangements can sustain different kinds of knowledge.
 
-A small community that values a particular form of making may sustain it through paid work, a shared institution, or the contributions of people who earn a living elsewhere. The existence of an interesting activity tells us little about which arrangement is available. A society with abundant technical capabilities may need new ways of supporting practices that matter to a few people without asking every practice to become a profitable market.
+Imagine a hundred people each willing to pay twenty dollars a year to keep a particular drawing tool alive. That is two thousand dollars before a single expense. Cutting the cost of delivering a copy almost to zero can make this a very nice way to support a weekend project. It still leaves two thousand dollars.
+
+Now let fifty such communities share the same troublesome file reader. A person who maintains that reader may have a better chance of earning a living than the person who invented the feature that brought any one of the communities together. An economy full of beautiful niches can be quite an ordinary place to look for work.
 
 ## Editorial source notes
 

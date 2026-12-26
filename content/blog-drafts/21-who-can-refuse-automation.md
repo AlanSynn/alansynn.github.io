@@ -2,7 +2,9 @@
 
 **Status:** editorial draft / argument development | **Theme:** HCI, institutions, and value | **Candidate tags:** ethics, participatory-design, sociology-of-science
 
-A person may have the formal right to choose a manual service and very little practical ability to use it. The difference becomes apparent when the alternative requires much more time, money, or help than the automated service. An interface can offer a choice while the institution makes exercising it prohibitively expensive.
+At noon a person declines an automated appointment. The next appointment with a human being is in six weeks. I want to know what it cost to say no.
+
+Six weeks might be a trivial delay for a service they plan to use next year. For an application due on Friday, the two buttons on the screen amount to one available course of action. The calendar has done the work of closing the other door.
 
 Imagine an organization introducing an assistant that completes a routine task. Initially, a worker can use the assistant or carry out the task themselves. The organization's expectations gradually change as the assistant becomes more widely used. Schedules are shortened, staffing is reduced, and support for the manual process disappears. A worker who prefers the older practice now has to absorb costs that were once part of ordinary work.
 

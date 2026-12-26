@@ -10,7 +10,9 @@ Someone designing a mechanism for a specific trajectory may want to minimize the
 
 A design tool can help by making these relationships visible and adjustable. It can also help a maker understand which timing relationships require a different mechanism, and which can be changed within the current one. More automation in mechanical synthesis could give people much greater access to this form of expression.
 
-The constraint of a single crank gives the maker a particular medium for composing events. Some sequences will be difficult or impossible to realize mechanically. Within the possible sequences, a difference in phase or in the shape of a cam may determine when the viewer recognizes one movement as a response to another. That relationship belongs to the expressive design of the mechanism.
+Here is a story I could write very badly on a single crank. The figure reaches the door, listens, and opens it only if somebody knocks. I can make a lovely sequence in which the knock always arrives on cue. Leave out the knock and the door opens anyway.
+
+To give the listener a genuine choice, I need another input or a person prepared to stop turning. A crank can bind several events into an extraordinarily precise sentence. Asking it to say *if* gives me a reason to look for a second author.
 
 ## Editorial source notes
 

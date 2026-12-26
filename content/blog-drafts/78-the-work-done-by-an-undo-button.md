@@ -12,7 +12,9 @@ One approach is to make changes inspectable before committing them. Another is t
 
 It helps to distinguish restoring a previous state from compensating for an action. A drawing can often be restored exactly. A message that another person has read cannot be made unread by restoring a local record. An interface can offer a correction or another action in response, but the original consequence needs to remain intelligible.
 
-An agent that helps me explore a design should make it possible to recognize which consequences I can recover from and which will extend beyond the current workspace. That knowledge can give me more room to try something unfamiliar. The usefulness of undo lies partly in the decisions a person becomes willing to make because recovery is available.
+I would study Undo by looking carefully at the actions people take *before* the first time they use it. Give two groups the same drawing and a reliable way to restore it. Show one group the restoration before they begin. Let the other discover it in the ordinary course of work.
+
+Look for the first decision to cut through a finished part of the picture. A difference could reflect the demonstration itself, so ask what each person expected to be able to recover. I am interested in a benefit of Undo that would be invisible in a log of how often the button was pressed.
 
 ## Editorial source notes
 

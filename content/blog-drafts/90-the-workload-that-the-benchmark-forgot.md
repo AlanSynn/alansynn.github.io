@@ -10,9 +10,9 @@ The benchmark has to be reconsidered when the workload itself changes. An effici
 
 A system that reduces the cost of generating a temporary program could encourage a workload consisting of many short executions rather than a few long-lived applications. Optimizing for the original workload might then miss the cost of preparing and starting those programs. This is a conditional example of how a capability could change the importance of different system operations.
 
-Software development with agents offers a useful case to investigate. Programs might be generated, executed, revised, and discarded much more often than before. The relative importance of initialization, execution, and storage could change. These are hypotheses about workloads, rather than conclusions we can draw from an existing benchmark.
+Imagine a compiler tuned for programs that will run a million times. A research agent generates a million small programs and runs each one once. Both workloads contain a million executions. Only the first can afford to spend a minute compiling each program in the hope of saving a millisecond on each run.
 
-An agent that optimizes a workload benchmark could be extremely effective at reproducing the improvements the benchmark rewards. I would also want to investigate how the resulting capability changes the activities that produce the workload. We may discover that the next important optimization concerns a kind of work that was too expensive to be common when the benchmark was designed.
+Even those numbers tell us something worth checking. A million milliseconds is a thousand seconds. In the first workload the minute can pay for itself many times over. In the second the agent has spent sixty seconds to buy a thousandth of one. I want to know how often an executable gets a second performance.
 
 ## Editorial source notes
 

@@ -12,7 +12,9 @@ A useful account might identify where the method receives a drawing whose parts 
 
 There is no requirement that an interesting system solve the entire problem. A carefully designed interface between two stages can be a significant contribution. Its value may depend on a skilled person continuing the work afterward.
 
-A reader who knows which decisions are made by the method can recognize where it would fit into another project. The method may be a useful way to prepare a drawing, a useful mechanism generator, or a nearly complete fabrication workflow. Its boundary tells the reader both what the researchers made possible and where the remaining work begins.
+Print the first drawing the artist made beside the first drawing the program accepted. Highlight everything that had to happen between the two. A single seam drawn across a shoulder can tell an algorithm where an arm ends, what moves with it, and which piece is supposed to hide the joint.
+
+I would rather see a paper give that seam a full paragraph than bury it in a minute of setup time. I need to know whether I can draw one. More importantly, it might be the one idea in the paper I can take back to my own tool tomorrow.
 
 ## Editorial source notes
 

@@ -56,6 +56,10 @@ The possibility is worth taking seriously because digital tools can make the rec
 
 There are meaningful design questions about which activities should produce enduring records, which records should remain local, and what people can remove or prevent others from using. These questions are relevant even when the measurement itself is extremely accurate.
 
+Imagine a piano that tells me how steadily I am playing. On Tuesday I turn the display on because I want to improve. On Wednesday my teacher receives a graph of both days, with a conspicuous gap where I turned it off. On Thursday I practice with the display on to avoid explaining the gap.
+
+The teacher may never open the graph. The possibility of a future audience was enough to give the missing observations a meaning. A private practice mode has to let an afternoon pass without leaving a conspicuously empty box on somebody else's desk.
+
 ## Where measurement has a legitimate role
 
 There are circumstances in which people have good reasons to insist on assessment. A person preparing a structure that other people will use needs evidence that the structure is safe. An educational institution may need to establish that someone has developed a particular ability before entrusting them with a consequential responsibility. Shared environments can require records that allow people to examine how a decision was made.

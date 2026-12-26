@@ -12,9 +12,9 @@ A different issue arises when a property is missing from the representation enti
 
 A rigid-object simulator could still teach a robot a useful approach to a flexible object if the task never depends on the deformation. An omitted property becomes a limitation when the claim relies on behavior that the property would change. We should establish which part of the learned behavior is meant to transfer before deciding how much fidelity the simulation needs.
 
-This is why I would like evaluations of simulation to make clear which properties of the task the simulated experiments are intended to investigate. Increasingly powerful learned simulators may include behaviors that were previously difficult to model. Improving their fidelity can also enter automated research loops. The important condition is whether the resulting representation supports the particular interventions and observations through which a claim is supposed to be established.
+Consider a paper cup. I can model its outside as a rigid cylinder and get a useful estimate of where the fingers will first touch. Close them a little farther and the first dent becomes part of what the camera sees. A model adequate at the beginning of a grasp may leave its area of competence halfway through the very same action.
 
-A simulator can be an excellent approximation for one purpose and a poor instrument for another. The fact that it produces a large number of trials tells us little about the possibilities it has omitted. Before drawing a conclusion from a simulated world, I would want to understand which parts of the real problem were allowed to vary inside it.
+I would mark that instant on a film of the trial. Asking for a more realistic simulator is an expensive request. Asking what observations the policy uses after the first dent gives us somewhere to start.
 
 ## Source plan
 

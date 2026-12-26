@@ -10,9 +10,9 @@ There are several kinds of help a robot might need. It can ask for missing infor
 
 A request for permission should not be evaluated as though it were a failure of perception. The robot may know exactly how to perform an action and need another person's authorization to perform it. Making that request brief and understandable can be an improvement even if the robot's physical capability remains unchanged.
 
-Improvements in sensing and manipulation can remove the need for some requests. The requests that remain may become more particular to the setting. A system could be very good at sensing and manipulation yet need to ask who is allowed to use an object in a shared environment.
+Give the person receiving the request a pencil and ask them to cross out every word the robot already had the means to find out. Then let them underline the one thing they are willing to decide.
 
-The number of requests is a poor general measure of the quality of help-seeking. I would also want to know what each request transferred to the person and whether the person could respond without taking over the entire activity. A capable robot should be able to turn an appropriate request for assistance into a useful part of collaboration.
+A robot that asks where the cups are may be borrowing my eyes. One that asks whether to bring out the good cups for a particular guest is offering me a decision I might enjoy making. I would gladly answer the second question more often if the machine would walk around the corner before asking the first.
 
 ## Editorial source notes
 

@@ -14,7 +14,9 @@ A policy that produces a new motion every few seconds might remain useful if a s
 
 The experience of a person interacting with the robot provides another reason to examine timing. Two robots can complete the same handover with similar success rates while responding quite differently to a person's movement. A delay can change whether the person feels able to influence what happens next. That quality belongs to the sequence of interactions, rather than the total duration of the task alone.
 
-More capable inference can help the robot understand the purpose of a difficult action. It is also worth asking which decisions should not have to wait for that inference. A useful architecture can give an earlier decision enough continuity to guide action while giving the robot a way to recognize when the world has moved beyond it.
+Suppose a mark travels past a camera at twenty centimeters per second. The exposure is already fifty milliseconds old when the program receives it. A decision takes another fifty, and the mechanism takes a hundred more to begin moving. The mark has gone four centimeters. Even an instantaneous replacement for the decision code buys back only one.
+
+A controller that predicts the next four centimeters might do better, until the mark changes direction. I want the timeline beside the accuracy curve. It tells me whether I should spend tomorrow on a faster model, a fresher image or a reason to believe the mark will keep going.
 
 ## Source plan
 

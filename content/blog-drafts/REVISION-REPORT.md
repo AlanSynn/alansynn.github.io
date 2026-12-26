@@ -1,8 +1,18 @@
-# Revision report: full-library editorial revision and prior audit
+# Editorial revisions
+
+## December 26, 2026
+
+[Essays 137–188](INDEX-137-188.md) are new Markdown manuscripts. Each includes a question or argument developed in prose and a note distinguishing analytic examples, forecasts, proposed work and documented sources. See the individual notes for assumptions and limits.
+
+The first 136 essays retain their IDs, filenames and source notes. The revisions develop worked cases, challenge alternatives and replace broad conclusions with more specific consequences. In 06 a circle rules out a family of mechanisms. In 98 the same four ablation results support two different allocations of credit. In 136 the dates of a hiring change and a technical change become separate evidence about a forecast.
+
+The November ledger and inventory describe the earlier collection. The new examples are illustrative. A fresh literature audit of all inherited claims, author approval and independent reader evaluation remain open.
+
+## November 25, 2026
 
 **Reviewed:** 2026-11-25. **Baseline:** `f80a771669c046ac2c714e68d3d6eca4c557392a`. All work remains in the unpublished draft library. No author approval, independent human-reader test, Typst build, site deployment, or complete claim-level audit of the 136 essays is represented as having occurred.
 
-## Collection-wide editorial revision
+### Collection-wide editorial revision
 
 Comparison base: `6a0bfa3767f7f36d4799f67e8520071edbb97882`. The current main blog collection was inspected before editing. Eight non-draft Typst posts were identified; no numbered draft matched their titles or slugs. The published files are outside the changed paths. The existing usage guide is a separate draft and was also left alone.
 
@@ -14,7 +24,7 @@ Comparison base: `6a0bfa3767f7f36d4799f67e8520071edbb97882`. The current main bl
 
 The word counts in the prior revision section below refer to that earlier snapshot, not the current prose. Publication and build checks remain pending; all work stays outside the website's published collection.
 
-## Previous revision inventory (historical snapshot)
+### Previous revision inventory (historical snapshot)
 
 - 136 numbered drafts retained, with no change to their filenames or IDs.
 - 20 developed long-form editorial manuscripts, approximately 29,947 words of revised prose (rough word count excluding title, status line and editorial notes).
@@ -22,7 +32,7 @@ The word counts in the prior revision section below refer to that earlier snapsh
 - All 136 baseline Markdown contents were reconstructed from complete added-file patches in the original PR and checked for presence, word count, paragraph blocks, editorial notes, explicit source URLs, and em dashes. The baseline contains 134 essays under 500 prose words, median 265; all 136 have source notes, 100 have no explicit URL, and the 34 unique explicit URLs were reviewed at the levels in SOURCE-AUDIT. These are mechanical and source-level checks, not verification of every factual assertion.
 - The 20 revised source files were individually retrieved from the new Git tree, checked for the long-form status and editorial source/claim-note section, and counted. No em dashes were found in those files. The exact passages or limited source-access levels are in the individual editorial notes. Examples are marked as hypothetical where they are not empirical reports.
 
-## Long-form manuscripts
+### Long-form manuscripts
 
 | ID | Manuscript | Approx. words |
 |---|---|---:|
@@ -47,13 +57,13 @@ The word counts in the prior revision section below refer to that earlier snapsh
 | 98 | [the most difficult part of an ablation](98-the-most-difficult-part-of-an-ablation.md) | 1,558 |
 | 134 | [the right to remain unmeasured](134-the-right-to-remain-unmeasured.md) | 1,692 |
 
-## What the collection-wide review found
+### What the collection-wide review found
 
 The original short drafts are useful as seeds, but their uniform length and repeated hypothetical opening/forecast structures can make independent questions sound like variants of a single article. The audit found 45 drafts using the phrase "I expect" and 21 opening with "Imagine", "Suppose", or "Consider". These are diagnostic observations, not defects automatically inferred from word counts. The expanded articles develop different explanatory routes; further revisions should avoid replicating their structures mechanically.
 
 The current most consequential risks are (1) presenting a source lead as an inspected finding, (2) conflating visual evidence, subjective quantitative evaluation and qualitative inquiry, (3) turning a technical forecast about optimization into an unqualified social or economic conclusion, (4) repeatedly using MotionSmith for the same argument, and (5) inventing first-person or participant details to make prose sound personal. The revised guide addresses these directly. The 136-entry roadmap includes a concrete case, a distinct claim, and a counterpoint for each draft, plus clusters of related topics that require separation.
 
-## Publication and verification boundary
+### Publication and verification boundary
 
 All 136 drafts are in `content/blog-drafts/`, outside the blog collection. The PR remains open as a draft. The updated guide defines the steps for moving from editorial manuscript to publication candidate. This revision does not claim that the remaining 116 have been expanded, that every named reading lead has been retrieved, that every DOI could be resolved, or that the author's voice and human readability have been independently evaluated. These distinctions are intentional and should remain visible in the repository.
 

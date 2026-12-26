@@ -12,9 +12,9 @@ Shared resources do not automatically invalidate an experiment. A common dataset
 
 There is a practical difference between recovering a missing software version and recovering a missing scientific assumption. An agent that repairs an environment can make the original experiment accessible. If it fills in an unspecified model choice with a common convention, however, the resulting success may tell us more about that convention than about what the authors' description establishes.
 
-For a stronger test of a claim about a mechanism, I might want the agent to reconstruct it using a description that excludes certain implementation details, or to test a different implementation under a condition that distinguishes competing explanations. For a claim about generalization, I would want to understand how the new task differs from the original one. The evidence would be informative because we know what has changed.
+Imagine two implementations that use the same little program to convert coordinates. Both turn a left-handed motion into a right-handed one and agree to six decimal places. I would like a third result obtained with a sheet of paper. Start a point on the right of a wheel, turn it a quarter turn counterclockwise as seen by the reader, and mark where it ought to land.
 
-As reproduction becomes less expensive, I expect researchers to encounter many more agreements among experiments. Their significance will depend on which parts of the original inquiry were repeated and which parts were independently reconsidered. A program that runs again and an observation that survives a change in the way it was obtained are both useful scientific accomplishments. I would like reports of automated reproduction to make it possible to tell which one occurred.
+The paper calculation tests very little of the program. It happens to cross the one bridge the other two tests shared. If I had a small budget for independent replication, that is where I would begin spending it.
 
 ## Source plan
 

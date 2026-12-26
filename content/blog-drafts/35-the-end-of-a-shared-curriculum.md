@@ -14,9 +14,9 @@ We should therefore distinguish common educational experiences from identical in
 
 For a class investigating a moving object, one student might need help with the mathematics and another with the construction. They need not encounter the same explanation or move at the same pace. They can nevertheless discuss the same object and confront disagreements about how it works. The common experience consists in what their different contributions allow them to investigate together.
 
-As AI makes individualized instruction more feasible, it may give schools greater freedom to determine which experiences deserve to remain shared. Those decisions concern the society that children are being invited to participate in, and the opportunities they have to encounter people and ideas beyond their existing interests.
+I would be happy to let every student take a different route to the same peculiar afternoon. Put a pendulum in the middle of the room. Ask the class to settle whether changing the length affected the time it took to swing. Halfway through, reveal that some students counted a return trip and others counted each crossing.
 
-A curriculum organized entirely around the preferences and progress of each learner can perform very well according to some educational measures. Whether it gives the learners a useful way to encounter a shared world will depend on what else the school makes possible. We should examine that achievement on its own terms.
+The value of having been in the room together is that each child can dispute the account of an event the others also saw. An individually excellent explanation of a pendulum could miss the pleasure and difficulty of discovering that one class has made two different counts from the same swing.
 
 ## Source plan
 

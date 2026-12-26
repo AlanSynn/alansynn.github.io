@@ -14,9 +14,9 @@ Exact matching of resources can itself create an artificial comparison. A new ar
 
 I would therefore describe the comparison before naming the winner. A faster method at a fixed quality, a higher-quality result at a fixed budget, and a workflow that lets a person obtain a previously inaccessible result are three different achievements. A paper can make more than one of these claims, provided it explains what each comparison holds fixed.
 
-When a new method offers a representation or operation that the older methods cannot provide, there may be only a limited common task on which to compare them. A better score on that task is useful evidence. The new capability deserves its own account.
+Consider a reconstruction program that asks me to draw the outline of the object in the first photograph. I can give the same outline to a competing program, only to discover that it has no place to put it. We can compare the two products as sold. We can also pay somebody to make an adapter and study how much of the gap survives. I would keep both rows.
 
-A comparison table becomes more interesting when we understand the conditions under which the numbers have acquired their meaning. I would read those conditions as carefully as I read the numbers.
+The cost of the adapter tells me something the adjusted scores cannot. An artist with a stack of carefully prepared outlines may be willing to buy the first program precisely because somebody has already done the work of admitting those drawings into the computation.
 
 ## Source plan
 

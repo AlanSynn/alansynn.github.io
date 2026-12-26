@@ -10,9 +10,9 @@ The activity extends beyond the person sitting in front of the screen. In an org
 
 Automation makes this easy to miss. A system may respond well because staff continually clean its data, check its decisions, or solve the cases it cannot handle. Those people are part of the system through which the apparent ease is achieved.
 
-We might follow a particular request from the moment it enters the interface until the underlying work is complete. If the visible task becomes shorter while an exception creates new work for another person, the two changes should appear in the account. A total time saving may still be worthwhile; we also need to understand where the remaining responsibility has moved.
+Imagine that the teacher can now order a box of pencils with one tap. On Friday the supply clerk opens a spreadsheet with twelve nearly identical rows. Some are separate classes. Some came from a teacher who tapped again because the box had yet to arrive. The old form used to ask for a room number.
 
-A useful account of usability should be able to follow a request through the people and systems that make it possible. We may discover that an automation removed substantial work, concentrated it in a more appropriate place, or made another person's responsibilities harder to sustain. Those are different outcomes, and a study of the visible interface may give us no way to distinguish them.
+A request for a room number could be a tedious little obstacle. It could also be a cheap way to spare a colleague twelve telephone calls. I would put the spreadsheet in the usability session and invite both people to decide where to write the number down.
 
 ## Editorial source notes
 

@@ -10,9 +10,9 @@ This becomes more consequential with agents. A person can ask a system to arrang
 
 An acknowledgment of receipt, a report that a change was committed, and a statement that another service has confirmed the change can all be useful messages. They should not have the same implication. A person who will close the application or rely on the new state needs to know which condition the system has established.
 
-A designer can begin by identifying the commitments represented by each response. What can the person expect after a particular response? Which changes are already in effect? What will the system do if an operation fails later? In some situations, a simple confirmation is enough. In others, the person needs access to the details.
+Close the laptop the instant the word “Saved” appears. Open the project on a second machine. If it is missing, ask the designer to finish the sentence the button began.
 
-When a person delegates several operations, the response should preserve the distinctions that matter to their next decision. They may need to know which changes have taken effect, which remain pending, and which failed. The interface should give them a reasonable account of the world the system has actually changed.
+“Saved on this laptop” might be exactly the assurance I wanted before a train entered a tunnel. “Available to my collaborator” is the assurance I needed before telling them to start work. There is a moment when the first sentence is true and the second is a promise about an uncertain future. A few extra words in the interface could give me my last chance to stay on the platform.
 
 ## Editorial source notes
 

@@ -48,6 +48,10 @@ Another form of influence concerns access to the evidence. A research group may 
 
 There is no requirement that every institution make all of its infrastructure available to everyone. Some experiments require careful restrictions, and maintaining equipment is expensive. The question is how a field organizes opportunities for independent inquiry when some of its most consequential observations depend on facilities that few people can access.
 
+A very revealing privilege is the right to interrupt a run. Suppose the first image in a sequence shows a phenomenon I had never seen. Can I spend my remaining time looking at it from another angle? Or have I purchased a hundred views from positions I had to specify last Tuesday?
+
+Those arrangements could give two researchers the same number of images at the same price. One has the freedom to discover a question during the experiment and pursue it before the object is taken away. I would ask about that interval when a facility publishes its access statistics.
+
 ## A more open arrangement is possible
 
 I can imagine a much more encouraging direction for the same technological development. An automated laboratory may make the use of scientific instruments considerably less dependent on being physically present with someone who knows how to operate them. Several universities and communities could share experimental services. Small groups could have opportunities to examine questions that would previously have required building a laboratory of their own.

@@ -10,9 +10,9 @@ Suppose the person wants to fabricate a second copy or change the length of a ne
 
 A useful update could preserve the nominal dimension and record the measured dimension of the actual part. The nominal dimension may still be appropriate for future copies made under different conditions. The measured one may be necessary for fitting a new component to this particular object. Replacing one value with the other would discard a distinction the maker needs.
 
-As more capable software connects design and fabrication, I expect this problem of keeping the two versions in relation to become easier to investigate. A tool could preserve the intended design, observations of the existing object, and the changes that link them. It could make clear which version a future operation will use.
+Imagine finding a pencil note on the drawing. “Take another half millimeter off this edge.” Did the maker discover that the drawing was wrong, compensate for one oversized neighbor, or make room for paint that will go on every copy?
 
-A useful representation of an ongoing fabrication project could preserve the intended dimensions, the observed object, and the reasons for particular changes. The maker would then have a way to decide which of those properties the next part should fit. Keeping the two versions intelligible is more valuable than assuming that one must always replace the other.
+I would ask which other part I could replace to make that instruction expire. If a new neighbor cancels the adjustment, the note belongs to a particular pair of parts. If the next coat of paint brings it back, I need to keep the finishing instructions close to the dimensions.
 
 ## Editorial source notes
 

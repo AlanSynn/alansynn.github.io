@@ -12,7 +12,9 @@ There are different kinds of limits. A mathematical bound, a physical constraint
 
 A mathematical limit can be useful because it identifies assumptions under which no alternative implementation can remove the constraint. An empirical frontier may instead reveal a trade-off for the methods and resources we examined. Both can guide another researcher. Only the first justifies an impossibility claim under its stated assumptions.
 
-When an agent finds a better mechanism, I want to know which boundary it has moved. Has it achieved more within the original constraints, found a way to change them, or revealed that the apparent limit belonged to an earlier implementation? A well-explained limitation gives us the vocabulary through which to recognize that advance.
+Imagine a reviewer showing me a beautifully simple mechanism that beats the bound in my paper. Then I notice the table. The device leans on a guide cut into the tabletop, and my count included every guide the designer had to supply.
+
+I could insist on counting the table and defend the result. I would also want a photograph for my next talk. In a workshop where the guide already exists, the reviewer has found a very useful way to escape the cost that made my result interesting.
 
 ## Editorial source notes
 

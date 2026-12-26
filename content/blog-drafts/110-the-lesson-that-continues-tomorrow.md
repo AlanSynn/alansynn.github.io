@@ -14,7 +14,9 @@ The same problem can arise across longer periods of independent learning. An age
 
 The ability to resume work can change which kinds of lesson are feasible. A project that is difficult to resume favors activities that can be completed in one sitting. A system that helps people return to unfinished work can support a different kind of exploration.
 
-A saved file preserves a particular representation. A well-supported return to a project lets the learner recognize what they were investigating and make their next decision. That can allow a classroom to undertake inquiries whose value depends on several days of exploration, rather than arranging every meaningful task around the length of a class period.
+I would put a little envelope beside the project at the end of class. Into it goes the piece we nearly used. On the front, write what would have made us choose it.
+
+The next morning there are two ways to start. Ask the students to describe the finished part of the machine, or put the rejected piece back on the table. The first asks them to recover yesterday's answer. The second might let them recover the disagreement that made them want to come back today.
 
 ## Editorial source notes
 

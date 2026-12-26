@@ -12,9 +12,9 @@ A later task can help us examine what has been learned. If the student recognize
 
 A capable tutor could help the learner identify a manageable revision, examine the difference it makes, and reconsider the original explanation. It could demonstrate an improved version when that example gives the learner a useful way to understand the problem. In another setting, it might be appropriate to give the student a finished revision so they can continue with a larger project.
 
-The amount of revision a student performs independently is an imperfect measure of what they learn. A well-chosen worked example can reveal a relationship more clearly than a long period of unaided effort. The appropriate form of assistance depends on the purpose of the exercise and the understanding the learner already has.
+Try returning a paper with just one question in the margin. “Which sentence would you have to withdraw if the second paragraph disappeared?” Give the writer ten minutes to move, replace or defend that paragraph. Then let them read the rest of the comments.
 
-As detailed feedback becomes inexpensive, the educational bottleneck may move toward a person's opportunities to understand and act on it. We should evaluate the sequence of work, feedback, revision, and subsequent activity, rather than treating the quality of an individual response as the whole educational achievement. A student who recognizes the same structural problem in their next essay has gained something that an excellent revision of the first essay cannot establish on its own.
+The interesting record for me is the version that exists just before the remaining advice arrives. It shows what one piece of feedback set in motion, including changes the teacher never proposed. If the student has a good reason to leave the paragraph alone, I want that reason in the record too.
 
 ## Source plan
 

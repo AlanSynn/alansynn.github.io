@@ -52,6 +52,10 @@ What I would like to investigate is the cost of preserving something through cha
 
 A useful authoring tool can make the relevant relationships accessible without forcing the person to understand every internal detail of the representation. An animator may not need to know how a motion is stored. They may need to understand that changing the length of a gesture will affect its relationship to another event. The design of the operation should make that distinction intelligible.
 
+I would give the chair a second job. Make a dining set of six and ask the designer to shorten the legs of just one. Then ask them to change the shape of the back on all six. The first request rewards the ability to separate a copy. The second rewards the ability to keep an old relationship alive through that separation.
+
+A file that offers a choice between six independent objects and six identical instances can be maddening here. I want to know which relationships between the chairs I can still name after my first exception. That seems to me a more discriminating description of the artifact than the number of parameters in the file.
+
 ## Evaluating what happens afterward
 
 Suppose we are comparing two systems that generate a three-dimensional object. We can examine the quality of their renderings and the efficiency with which they produce them. If the intended use involves further authoring, I would like the evaluation to continue beyond that point.

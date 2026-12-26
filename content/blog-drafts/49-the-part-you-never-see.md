@@ -2,7 +2,9 @@
 
 **Status:** English working draft | **Theme:** H. Graphics, vision, and perception | **Candidate tags:** computer-science, philosophy-of-science
 
-A convincing reconstruction can contain parts of an object that nobody has observed. A drawing of a chair may hide one of its legs. We can infer a plausible shape for the missing leg, but several shapes would be consistent with the drawing. The distinction between observation and completion matters when someone needs to use the result.
+A photograph shows the front of a cabinet. The reconstruction gives it a beautiful wooden back. A second reconstruction leaves it open so that cables can pass through. Both reproduce the photograph.
+
+Now ask a carpenter to put the cabinet in the middle of a room. The camera has become a very poor witness at exactly the moment the carpenter needs one. A convenient way to finish a picture has quietly turned into a claim about a piece of furniture.
 
 Generative graphics has become very good at supplying plausible answers to questions like these. That capability is valuable. It also changes the meaning of a reconstructed object. Some of its properties may be supported by observations. Others may come from the model's prior knowledge of what chairs usually look like.
 

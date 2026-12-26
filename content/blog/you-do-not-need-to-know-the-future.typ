@@ -4,8 +4,9 @@
 
 #show: main.with(
   title: "You Do Not Need to Know the Future to Have One",
-  desc: "What I would tell someone choosing a life when no one can tell them what the world will become.",
+  desc: "I went from audio to electronics, servers, games and research. What can an eighteen-year-old learn from a path that only makes sense backward?",
   date: "2026-06-12",
+  updatedDate: "2026-12-26",
   tags: ("career-advice", "uncertainty", "education"),
 )
 
@@ -79,13 +80,13 @@ Those questions lead to different kinds of education.
 
 If I am trying to predict the future, I look for the safest major, the hottest field, the skill with the longest expected half-life. I optimize for the current forecast. But if the forecast itself is unstable, this strategy becomes fragile. I may end up preparing very efficiently for a world that changed while I was preparing for it.
 
-Preparation can be broader and deeper. Learn something hard enough to discover what deep learning feels like. Build things that fail. Stay with a difficult problem long enough to learn the difference between confusion and impossibility. Learn to work with people who do not think like you. Learn how evidence changes your mind. Learn how to become competent without needing to feel competent every day.
+If an eighteen-year-old asked me to choose between studying audio and studying computers, I would be tempted to say that both taught me how to solve problems. I dislike that answer. It claims a benefit so broad that there is no way to tell whether a particular education gave it to you.
 
-None of these are "AI-proof skills." I do not think we know what those are, and I am not sure such a category will remain useful.
+Here is a smaller thing worth learning. Imagine hearing an unwanted click in a recording. Play it again. Does it happen at the same instant in the recording, or at the same interval after you press play? Start in the middle. The two explanations now make different predictions. One small change in what you do can save you an afternoon of inspecting the wrong equipment.
 
-That is almost a relief. You do not have to discover the one skill machines will never touch. You do not have to choose a profession that will remain unchanged for forty years. You do not have to turn your first expertise into your final identity.
+Now imagine an animation that stutters. Is it the same frame every time, or does it happen after the player has been running for a minute? I have no idea which audio program today's student will use in twenty years. I can tell them quite precisely what I would want them to have learned from trying to find that click.
 
-You need enough depth to build something real, and enough looseness in your identity to learn again when reality changes.
+There is a catch. You need enough time in one place to be wrong about a click, take apart a perfectly good piece of equipment, and learn to ask the cheaper question next time. Skimming a dozen fields in the hope of keeping every option open can cost you the very experience that would have traveled between them.
 
 == This is not "adapt or die"
 
@@ -103,21 +104,11 @@ So when I say that I am not afraid of becoming a beginner again, I do not mean e
 
 The freedom I want is different. It is the freedom to discover that the map changed without feeling that your life is therefore ruined.
 
-== The future has always been hard to see
+== Who gets to try again?
 
-There is a line people often repeat: history does not repeat, but it rhymes. I understand why that idea is comforting. When the present feels unstable, the past gives uncertainty a shape. We look backward and find wars that ended, technologies that were absorbed, institutions that were rebuilt, and generations that entered worlds their parents could not have imagined.
+When I tell a young person that my early work turned out to be useful, I am reporting on a life in which I got the chance to use it. There are other people who learned just as much and never got that chance. One of the easiest mistakes in giving advice is to describe a door I walked through as a quality I possess.
 
-But I do not think history promises that everything will be fine. Similarity is not destiny. A previous generation surviving its crisis does not guarantee that we will handle ours well. New technologies can create new kinds of concentration, new forms of inequality, and new failures that do not fit an old script.
-
-History offers a smaller and, to me, more useful kind of hope.
-
-People have repeatedly entered futures they could not name in advance.
-
-Someone choosing a life before the internet could not plan around the world the internet would create. Someone choosing a career before smartphones could not list all the work that would later exist around mobile computing. Entire professions, industries, and forms of expression appeared after people had already begun becoming adults.
-
-Their inability to predict those worlds did not mean they had no place in them.
-
-The future has never belonged only to the people who predicted it correctly.
+If I want someone to be able to change fields, I can do a little more than tell them my story. I can let them show me how they found a fault in a recording when the position they want is in a computer lab. Then I can give them a problem in the lab and time to find out how far the old way of thinking will take them. That second opportunity is something I can actually offer.
 
 == Hope without a forecast
 
@@ -131,14 +122,8 @@ Hope is not certainty about the outcome. It is the belief that what we do still 
 
 That is enough reason to learn something deeply. Enough reason to make things. Enough reason to care about a problem. Enough reason to become good at something even if the exact economic value of that skill may change. Learning is not valuable only when it predicts a job correctly.
 
-And if the world changes? Learn what changed. Carry what still transfers. Leave behind what no longer serves you. Become new at something again.
+I cannot tell an eighteen-year-old what to become. In my thirties I am still a little surprised by what I am becoming.
 
-I cannot tell an eighteen-year-old today what they should become. At thirties, I am not entirely sure what I will become either. I used to think that kind of uncertainty meant I had failed to plan far enough ahead. I no longer think so.
+At eighteen, I thought being a beginner meant _I do not know anything yet._ Now I think _I do not know this yet._
 
-I have been a beginner enough times to know that starting over is rarely starting from nothing.
-
-At eighteen, I thought being a beginner meant: _I do not know anything yet._ Now I think: _I do not know this yet._
-
-There will probably be many more things I do not know. I hope there are.
-
-You do not need to know the future to have one. You only need to know that when the future arrives, you are still allowed to learn, to change, to care about something new, and to take part in making what comes next.
+I hope I remember the difference the next time someone walks into a room where I am the person who already knows how things work.

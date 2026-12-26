@@ -10,9 +10,11 @@ For example, a mathematical claim can be false because one allowed case violates
 
 A language model that makes papers sound consistently fluent could improve access for authors and readers. It could also favor a narrow set of rhetorical patterns. A tentative interpretation might become a confident conclusion. A particular observation might be turned into a generalized design principle. Even if none of the reported facts changes, the relation between the evidence and the claim can change.
 
-The concern is what a style permits us to say, including the kinds of uncertainty we can express. Editing should preserve the kinds of uncertainty, specificity, and reasoning that matter to the work. Two authors can write clearly and sound quite different.
+Take the sentence “We returned to the workshop after the owner objected to our description.” It would be quite easy to turn this into “We conducted two rounds of validation.” The visit count survives. The power of a person in the workshop to send the authors back to work has disappeared.
 
-What I would preserve through editing is the relation between the form of the explanation and the kind of knowledge the author wants to share. Shared conventions can make a paper easier to read. They should also leave room for a particular discipline, and sometimes a particular researcher, to describe a problem in a way that reveals something about how it was understood.
+Now try the reverse mistake. Replace “for every input of length n” with “across a wide range of input sizes.” What used to be a promise I could break with one input has become an account of an impressive afternoon of testing.
+
+I would like a writing assistant to notice when its tidiest sentence has just changed who can call the author wrong.
 
 ## Editorial source notes
 

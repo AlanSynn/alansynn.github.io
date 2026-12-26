@@ -32,6 +32,10 @@ The introduction is a useful place to make this boundary visible. The broader pu
 
 A broad motivation should not silently turn into a broad claim. A paper about one tool may be motivated by the difficulty of creative work and establish something much more specific about revising a motion. I would rather know precisely what the work helps us understand than arrive at the method expecting it to solve every difficulty named in its introduction.
 
+Try stopping the introduction a sentence before the name of the system appears. Ask a reader what they would try with a pencil. If their idea would work, we owe them an explanation of why we built a machine. If it almost works, their first difficulty may be exactly where the technical explanation belongs.
+
+For a motion sketch the pencil does a very good job of showing me where a flower should go. Turn the sheet over. Where should I put the pivot? At this point I have a reason to read about mechanism synthesis that I did not have when I first picked up the pencil.
+
 ## The technical explanation comes at a useful moment
 
 When I explain a system to somebody, there is often a moment when the person becomes interested in a detail of the implementation. They may ask how the tool ensures that the pieces can move without interfering, or how a change to a joint affects the proposed mechanism. That question is valuable because the technical detail has acquired a purpose.

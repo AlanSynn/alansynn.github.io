@@ -12,9 +12,9 @@ A useful qualitative account often makes the circumstances of an observation ava
 
 A later opportunity to use the feature without the researcher present might reveal a workaround. A brief follow-up could help the participant explain why they took that route. These are ways to investigate competing interpretations, not reasons to presume that the silence in the first session expressed dissatisfaction.
 
-Automated analysis of interactions may help identify patterns that researchers would otherwise miss. It may also treat silence as missing data or an absence of a particular label. Sometimes the silence is itself the reason to investigate further.
+Try giving the participant a strip of pictures from the session and asking which one they would show a friend who had to do the task tomorrow. The participant may point to a completely uneventful moment and explain the little precaution they took before pressing a button.
 
-A useful account of that moment might leave several interpretations open. It can still tell us what the participant did, which alternatives were available, and why a further question would be worth asking. Sometimes the contribution of a careful observation is to reveal that a conclusion we were prepared to make is not yet warranted.
+That would give me a very useful second account. It would also tell me something about the question I just asked. Advice to a friend invites a search for trouble. I would be careful about turning it into an account of what the participant felt in the original silence.
 
 ## Editorial source notes
 

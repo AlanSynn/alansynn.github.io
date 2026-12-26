@@ -12,7 +12,9 @@ There are difficult questions here. Some people may place too much value on a pa
 
 Someone may care that an object was made by a friend because it expresses an investment of attention. Another person may value the same friend's decision to commission an object that neither could have made by hand. The relevant history belongs to the relationship between them. Verifying how the artifact was produced does not determine how the recipient should understand that history.
 
-As making a convincing object becomes easier, its history may become more relevant to some people and less relevant to others. A useful account of an artifact can make its provenance intelligible without insisting that the recipient attach a particular value to it. The two objects may be interchangeable in use and still belong to different relationships.
+Suppose the friend made two copies, disliked the first and sent me the second. Years later I find the first in a drawer. I might care about it more than a third, flawless copy made today. I now have a way to see what my friend changed after deciding that the first attempt would not do.
+
+That feeling need make no claim about the superiority of handmade things. I can imagine being just as moved by the difference between two computer files. What I have been allowed to see is the moment somebody decided to try again for me.
 
 ## Editorial source notes
 

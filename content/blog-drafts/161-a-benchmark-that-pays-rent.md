@@ -1,0 +1,37 @@
+# A Benchmark That Pays Rent
+
+**Status:** English essay draft | **Theme:** T. What the evaluator learns | **Candidate tags:** ai, computer-science, sociology-of-science
+
+I expect some of the most valuable datasets in AI to become steadily less useful for comparing models, for the excellent reason that they have been useful for improving them.
+
+Here is the arrangement I worry about. A group builds a test for a class of mistakes that used to embarrass every system in a field. Within a few years nearly every applicant to a job, contract or conference has a reason to run the test before submitting anything. The test has acquired a constituency. It has also acquired a rather odd sample of candidates.
+
+A low score used to tell a buyer that these mistakes were common. A high score today might tell the buyer something much more specific. The seller checked.
+
+## What a second test buys
+
+Imagine a buyer of animation software testing whether a character's feet slide during a turn. A developer can fix every example on the buyer's reel by editing those clips. A better developer might repair a shared cause and improve the clips no one sent. Both deserve credit for the reel if the buyer is making exactly that film. Only one has a plausible case for next year's contract.
+
+A second reel held in reserve helps for a while. As soon as its verdict influences who wins, there is a reason to learn what kinds of movement get into the reserve. Keeping the file secret does relatively little if the same curator has a stable taste for slow ballroom turns. A buyer about to make a film about children on ice has an excellent reason to hire a different curator.
+
+I keep thinking about who would pay that curator. Everybody has a private reason to get better at the existing test. Very few people can collect the full benefit of discovering that the test has stopped answering an important question. The discovery may even lower the value of a result they just paid to obtain.
+
+## A term in the contract
+
+Suppose a group of buyers reserved a fraction of each evaluation contract for the production of a case on which the winning system and a credible alternative disagree. The case would have to come from work a member actually expects to commission. Ask an independent buyer which result they would accept before showing them the rankings. Publish the disputed case when the work permits it.
+
+This arrangement has an obvious bias toward disagreement. Use it to discover missing requirements. Keep a separately sampled reel for estimating how often defects occur. Confusing the two would create a lovely new incentive to buy exotic failures by the dozen.
+
+## A buyer who benefits from being wrong
+
+There is a peculiar danger in letting the winner pay directly for each new test. A company with a fast renderer would have a reason to commission a great many perfectly legitimate experiments involving exceptionally long scenes. The choice of what to investigate would then be one of the rewards for doing well on the previous investigation.
+
+One alternative would give the next commission to a buyer whose experience was poorly predicted by the old rankings. Say the buyer purchased the winner, used both tools during a delivery crisis and finished the job with the runner-up. There are dull explanations. The staff knew the second program better. It happened to run on a spare machine. The buyer had misread the instructions. I would be interested in every one of them. A benchmark that advertises the quality of generated motion can reasonably set them aside. A benchmark that promises to tell a studio which tool to buy has considerably less freedom.
+
+In the most satisfying case the buyer leaves with a narrower question and both developers leave with a new test. In the least satisfying case everybody gets a charming anecdote about a difficult Friday. I would judge the arrangement by what happens to the next buyer. Could they have recognized *before* signing the contract that their film resembled the unlucky one? If the new test cannot do that, it has yet to earn its keep.
+
+A mature benchmark might produce a new set of examples every year and a short list of questions it no longer has the authority to answer. I would happily pay to read the second document. It tells me what I still have to find out before I can trust the winner with my film.
+
+## Editorial source and claim notes
+
+Institutional proposal based on a hypothetical procurement process. Selection for disagreement changes the sample. Neither prevalence nor buyer behavior is inferred from such cases.

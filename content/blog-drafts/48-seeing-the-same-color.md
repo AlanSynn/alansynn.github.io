@@ -12,7 +12,9 @@ Suppose a rendering reproduces the measured color of a surface under one lamp. A
 
 We can study these differences quantitatively, and many useful models of color perception do exactly that. We should still be careful about moving from an average judgment to the claim that the image has one appearance for everyone. Differences in viewing conditions, visual systems, and experience can matter.
 
-When a graphics tool lets someone change the illumination of a scene, it creates a way to examine those relations. A material that has been represented well for one purpose may still produce an unexpected appearance in another setting. We can measure the light, characterize the representation, and investigate the experience of the viewer. Each gives us evidence about a different part of the problem.
+Put a painted wooden apple beside a real one in a scene. A maker asks me to keep them the same color when I move the lamp. I could give the two apples the same value in the file. I could let the maker adjust one until they look alike in the new picture. I could save a different adjustment for every lighting cue in a performance.
+
+The last solution sounds like cheating until I remember what the maker actually asked me to do. For a stage designer those cues may be the work. For someone choosing paint to be shipped across the country, I would have to start the experiment again.
 
 ## Editorial source notes
 

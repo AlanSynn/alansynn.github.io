@@ -50,6 +50,10 @@ A difficulty is worth preserving when it gives the learner a useful opportunity 
 
 This is an interesting challenge for educational technology. We can investigate not only whether a form of assistance improves immediate performance but also whether it helps a learner develop a more useful account of the activity. It may be possible to do both. A system can help someone continue a project while occasionally creating opportunities to examine an idea that will matter to their later work.
 
+A simple way to get this wrong is to remove every inconvenience except the one we remember most vividly from our own education. I might be fond of the afternoon I spent hunting down a bad wire. A student trying to learn how a circuit works may have only that afternoon.
+
+Give one group a known bad connection and time to locate it. Give another a working circuit and ask them to predict what would change if a particular connection failed. Later ask both groups to diagnose a different failure. The exercise I remember fondly has to earn its place against another useful way to spend the afternoon.
+
 ## The future of a difficult exercise
 
 A powerful assistant may change the reasons we have for asking students to do many of the things they currently do. Some familiar exercises may become unnecessary. Others may become important for reasons quite different from the ones through which they were originally justified.

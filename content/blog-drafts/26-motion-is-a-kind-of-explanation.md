@@ -2,7 +2,9 @@
 
 **Status:** editorial draft / argument development | **Theme:** Graphics, fabrication, and making | **Candidate tags:** computer-science, robotics, philosophy-of-science
 
-A small change in timing can alter the explanation a viewer constructs from a movement. Consider two animations of a lever approaching a block. In one, the block moves after contact. In the other, it moves just before contact. Both show a similar collection of positions and motions. They invite different accounts of what caused the block to move.
+Draw two dots moving across a screen. The first reaches the second and stops. The second begins moving. Now leave a full second between the two events. Try the same delay with a third dot that flickers just before the second one moves.
+
+I can make a respectable guess about which dot a viewer will blame for the departure. The dots have given me no evidence at all about the program underneath. I could have scheduled all three movements independently yesterday. This gap between the cause of the animation and the cause a viewer sees in it is one of the things that makes motion such a powerful way to explain an idea.
 
 Animation can make relationships available through the order of events. A pause can suggest that a character is waiting for something. A change in the motion of one part can reveal a constraint imposed by another. Someone watching the movement may recognize these relations without needing a verbal explanation.
 

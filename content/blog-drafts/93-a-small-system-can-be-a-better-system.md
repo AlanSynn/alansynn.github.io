@@ -12,7 +12,9 @@ AI makes it easier to generate elaborate systems. That is useful when complexity
 
 We can sometimes compare two architectures by asking what needs to happen when a component becomes unavailable. A local program may let a person continue working without a network connection, while a shared service may make it easier for another person to recover their work. The relevant failure conditions follow from the activities each arrangement supports.
 
-The appropriate size of a system follows from what needs to remain possible and who will be responsible for making it possible. A distributed service may be essential to one activity and unnecessary for another. When generating an elaborate architecture becomes cheap, those obligations remain a useful basis on which to decide whether the architecture deserves to exist.
+Imagine taking the machine to a school where the network is down for the afternoon. A local program can start immediately. A service with excellent central administration cannot. Now imagine that an error in the lesson needs to be corrected on fifty machines before tomorrow morning.
+
+Those two afternoons pull the architecture in opposite directions. When somebody tells me their system is small, I want to know which afternoon they have made smaller and who is going to spend the evening walking from desk to desk.
 
 ## Editorial source notes
 

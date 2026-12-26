@@ -12,7 +12,9 @@ Exploratory design research has good reasons to begin with an open question. A r
 
 A statement about a preferred design can also be normative. A researcher may argue that users should be able to reconsider a decision because the decision affects their lives. A study can examine whether the interface provides that opportunity and what happens when people use it. Those observations inform the argument without deciding the normative question on their own.
 
-A hypothesis can give a researcher a useful reason to look for a particular kind of evidence. An exploratory question can help them discover what kind of claim deserves to be investigated. In either case, the paper becomes more informative when it explains how the observations could change our understanding, rather than presenting a desirable purpose as an outcome the study has already established.
+Suppose I say that showing several alternatives helps a maker notice a feature they want to preserve. I should be willing to sit through a session in which the maker points to that feature *before* we show the alternatives. The system may still be very useful. It may have helped them get something they were already looking for.
+
+I would move the first interview a few minutes earlier. The price of making this particular idea vulnerable to evidence is a chance to listen before the screen fills up.
 
 ## Editorial source notes
 

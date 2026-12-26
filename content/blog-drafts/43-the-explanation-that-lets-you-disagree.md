@@ -10,9 +10,9 @@ If the worker's delay rises with the number of workers, contention remains a pla
 
 This is a useful property of scientific writing. A reader should be able to follow an account far enough to identify where they disagree. Perhaps they accept the observations but think the mechanism is different. Perhaps the mechanism seems plausible but they think an assumption will fail in another setting. These disagreements can lead somewhere because the explanation has made its dependencies visible.
 
-AI can help generate such explanations. It can also produce several plausible stories for the same observation. A polished rationale has limited value if all of those stories predict the same evidence and the author never investigates what distinguishes them.
+Suppose the lock protects a count of jobs completed. Here is the sentence I would pay an agent to add to the diagnosis. “If I am right, giving each worker its own counter should make the delay much smaller even if we keep the total number of increments fixed.”
 
-A reader can disagree with a useful explanation at a particular point. They can propose another account of the observations or identify a condition that would distinguish them. That is a quality I would like research papers to have: a good explanation makes the next meaningful disagreement possible.
+Suppose the delay remains. Perhaps the workers are still waiting on the same output file. Perhaps the separate counters sit on the same cache line. My new sentence can be wrong in several ways, which is precisely why it is useful. The next engineer can open the program at a particular line and begin to disagree with me.
 
 ## Editorial source notes
 

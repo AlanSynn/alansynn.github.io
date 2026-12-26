@@ -34,6 +34,10 @@ It is possible for the opposite institutional effect to occur. The most powerful
 
 Losing the power to distinguish researchers is only part of the change. A common evaluation also sets a direction for the field: every team is encouraged to produce a result that performs better according to the same definition. If machines supply that improvement routinely, the definition has less reason to govern the activities of every research group. This gives us an opportunity to ask which differences the common evaluation has made difficult to see.
 
+Here is a sign that would make me revise my social forecast. Take a field where almost everyone can use the same search agent. Give a hiring committee the winning program and a faithful record of how it was produced. Then let the committee watch its author work on an unfamiliar objective. If the authors of the fastest programs keep finding better ways to express new problems, the old score may still carry information about a person I had expected it to lose.
+
+I would take that possibility seriously. A common tool can make a rare skill more visible by taking away a dozen other reasons for losing. The question is whether the advantage follows the researcher when the research question changes.
+
 ## The movement that looked human
 
 Consider research on gestures produced alongside speech. Someone makes a movement with their hand. The movement can look quite natural by itself. Whether it fits the sentence being spoken is another question.

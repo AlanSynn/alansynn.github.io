@@ -14,9 +14,11 @@ The synthesis itself can also be mistaken. Suppose two studies use the same word
 
 A synthesis should let a reader investigate a disagreement. If two papers reach different conclusions, show which tasks, populations, or assumptions differ. If an important result appears only in a supplemental experiment, preserve the route to the experiment. The reader should be able to examine the basis of the summary and discover that a proposed connection is mistaken.
 
-Reviews, textbooks, and conversations among researchers have long helped science perform this work. Their value may become more visible as producing manuscripts becomes easier. A field needs people and tools that can turn a collection of reports into something researchers can think with.
+Here is a task I would give a literature agent. Find two papers that a reader would be tempted to put in the same column. Write the footnote that would persuade an editor to separate them.
 
-The size of a literature is relatively easy to count. I would rather know whether the field is getting better at finding and using what it has already learned.
+For motion, one paper might measure the distance from a generated point to the nearest point on a target path. A second measures distance to the target at the same instant. A dancer who arrives a beat late can trace the entire first path perfectly. I want the agent to bring me that dancer, along with the two lines in the methods sections that explain why the scores would differ.
+
+A bibliography arranged around the smallest example that separates two methods would be worth reading even in a field with very few papers.
 
 ## Source plan
 

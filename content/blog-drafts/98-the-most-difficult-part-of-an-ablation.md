@@ -45,6 +45,10 @@ The [NIST Engineering Statistics Handbook](https://itl.nist.gov/div898/handbook/
 
 It would be a mistake to require every systems or machine learning paper to test every possible combination. The number grows rapidly as more factors are introduced, and some combinations may not define meaningful systems. The example suggests a more modest principle. When we have a reason to believe that a particular interaction explains a result, we should consider a comparison that can reveal it.
 
+Imagine having to divide those twenty points of improvement between two authors. Add A first and the ledger gives A two points and B eighteen. Reverse the order and it gives B four and A sixteen. Split the difference between the two histories and A gets nine, B eleven. The arithmetic is perfectly respectable, right down to the last point.
+
+I have quietly introduced an assumption. Each history deserves equal weight. If B was already part of every system a customer owns, that customer has an excellent reason to care only about the sixteen points available from adding A. A person trying to decide what to buy and a committee trying to assign credit can read the same four cells correctly and walk away with different numbers.
+
 ## What should happen to the rest of the system?
 
 Suppose we remove a component from a trained model. We can examine the behavior of the remaining model immediately. We could also retrain it after removing the component.
@@ -91,5 +95,6 @@ That is what I would like a reader to carry away from the table. The change in t
 
 - NIST Engineering Statistics Handbook §5.3.3.3, [Full factorial designs](https://itl.nist.gov/div898/handbook/pri/section3/pri333.htm), and §5.4.3, [How to model DOE data](https://itl.nist.gov/div898/handbook/pri/section4/pri43.htm), relevant passages inspected. These support the general description of factorial settings and interactions, not a universal prescription for model ablations.
 - Four scores are invented, not experimental results. Arithmetic checked: (90−74)−(72−70)=14; equivalent (90−70)−[(72−70)+(74−70)]=14. The scale matters to the interaction interpretation; no significance inference.
+- Allocating the twenty-point gain equally across the two orders gives A (2 + 16)/2 = 9 and B (18 + 4)/2 = 11. Equal weighting is a choice in the example.
 - The motion-authoring experiment and model cases are hypothetical. A later empirical illustration may use an actual published ablation after confirming its claim and conditions, but no fabricated paper is introduced here.
 - Distinct from 04 (comparison contract), 43 (explanatory disagreement), and 102 (method boundaries). Author approval and independent human reading remain pending.

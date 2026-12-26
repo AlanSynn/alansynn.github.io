@@ -10,9 +10,9 @@ Agents will make it easier to produce records of work. They may also complete su
 
 A handoff for debugging may need a record of failed attempts and the reason a workaround was introduced. A handoff for routine operation may need a much smaller account of the current state and the conditions under which someone should seek help. The useful level of detail depends on what responsibility has been transferred.
 
-We can study collaboration through the recipient's next activity. Rather than evaluate a handoff by the speed of transferring information, examine whether the recipient can perform the next meaningful activity. Can they revise a decision, investigate a problem, and recognize a condition that requires help?
+Ask the departing engineer to make a list of three changes they expect the next person to attempt. Seal it. Ask the new engineer to open the project and tell you which change they are afraid to make. Then compare the lists.
 
-For a project that has to survive changes in people or tools, I would test the handoff through a concrete next task. Can the recipient make an appropriate revision, explain why a constraint matters, or recognize when another person needs to be involved? The transfer of an artifact is part of a successful handoff; the transfer of a useful opportunity to act is what makes it consequential.
+The gap might be a paragraph of missing instructions. It could also be a decision nobody has authorized the successor to revisit. A handoff can leave a person in possession of the code, the history and the responsibility for a system whose most consequential choice still belongs to someone who has left.
 
 ## Editorial source notes
 

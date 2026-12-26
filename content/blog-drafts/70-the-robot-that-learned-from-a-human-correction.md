@@ -12,7 +12,9 @@ We should also allow for the possibility that a person does not want to teach th
 
 The robot might respond to a correction by preserving the changed position for the current task while leaving the general placement policy unchanged. If a similar correction recurs, it could ask whether the person wants a new rule. This gives the user a way to introduce a temporary exception without having to explain every aspect of the preference in advance.
 
-An effective learning interface would let the person correct today's behavior without accidentally establishing a rule for tomorrow. When a correction does imply a lasting change, the robot should make the relevant interpretation understandable and revisable. The quality of what the robot learns depends partly on the authority the person retains over what their actions will mean.
+Here is a rather exacting test for an assistant that claims to learn from my corrections. Today I move a vase away from the edge because I want to spread out a newspaper. Tomorrow there is no newspaper. On Wednesday I get the paper out again. On Thursday I put the vase back at the edge myself.
+
+By Friday I should be able to ask what arrangement the robot is preparing for and undo an inference without undoing the tidying. I resent having to live with a theory of my habits merely because I once wanted to read the paper.
 
 ## Editorial source notes
 

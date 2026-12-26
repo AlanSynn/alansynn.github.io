@@ -12,9 +12,9 @@ One useful observation is what happens when the children exchange roles. Does th
 
 I find this a useful question for the design of educational technology. Which decisions can several learners make together? Which activities need to be available to each person? How easily can a group exchange roles when someone wants to try something unfamiliar?
 
-Individual AI tutors may become very good at supporting each child. Shared activities will still pose questions about what the children can learn through their relationships with one another. We may need to understand the common artifacts and tools around which those relationships develop.
+Invite the child who drew the figure to ask for a movement that the mechanism cannot quite make. Listen to the reply. “It can't” closes the job. “It could if the sleeve ended here” returns a decision to the person with the pencil.
 
-The object is evidence of what the group managed to make. The children's explanations, decisions, and opportunities to exchange roles give us evidence of another achievement: learning through the experience of contributing to someone else's work. A shared tool can make those exchanges easier to recognize and participate in.
+I would love a record of the sleeve over the next few minutes. Did the artist shorten it? Did the builder move a joint instead? Did either child begin to anticipate the other's difficulty? A shared object becomes a particularly good place to study collaboration when each person can still make trouble for the other.
 
 ## Editorial source notes
 

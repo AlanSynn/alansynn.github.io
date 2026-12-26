@@ -12,7 +12,9 @@ A repairable design has to be understood relative to the person who will maintai
 
 Consider an automaton in which a wooden piece wears out after repeated use. A maker who understands how the piece participates in the motion can inspect the problem and make a replacement. A more compact mechanism could make that process much harder. The first design has given the maker a capability that remains after the software is gone.
 
-For an automated design system, the useful definition of simplicity should follow the operations a maker needs to perform. A design can reduce the number of components while increasing the expertise or equipment required for a later repair. A mechanism that a person can understand, build, and restore provides a different kind of simplicity from a mechanism that uses the fewest parts.
+Ask the maker to replace the worn piece without looking at the original drawing. The piece itself might be an excellent template, except at the one edge that wore away. Put a second, unused copy of that profile on the inside of the frame and a repairer has a record of the dimension the machine is slowly forgetting.
+
+This adds material to the mechanism and contributes nothing to its first performance. I can imagine it being the simplest part of the entire design to justify ten years later.
 
 ## Editorial source notes
 

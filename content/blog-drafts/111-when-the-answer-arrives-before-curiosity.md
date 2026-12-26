@@ -14,7 +14,9 @@ The sequence of encounters matters because curiosity can develop during the inve
 
 I would be careful about turning curiosity into a reason to withhold information. A learner who is frustrated or working toward another goal may benefit greatly from a direct explanation. The choice belongs to the educational purpose and the person's situation.
 
-The important choice for a tutor is whether to provide information, help someone acquire an observation, or give them a chance to investigate an idea. A direct answer can be exactly what a learner needs. Sometimes a well-chosen hint makes the eventual explanation much more intelligible because the learner has already encountered the problem it addresses.
+Imagine a child watching a wheel wobble. A tutor could explain the off-center hole. It could also put a second wheel on the table, identical except for the hole, and ask which one the child wants to keep for the clown's bicycle.
+
+The second move risks replacing a perfectly good question about how the wheel works with a question about clowns. I would watch what the child reaches for. If they are already holding the wheel up to the light and pointing at its center, the clearest explanation I have may finally be right on time.
 
 ## Editorial source notes
 

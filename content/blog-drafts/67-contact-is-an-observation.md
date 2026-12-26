@@ -12,7 +12,9 @@ The evidence obtained through a pull depends on the force applied and the other 
 
 Of course, gathering information through contact can also change or damage the thing being examined. A good exploratory action depends on what the robot is allowed to disturb. This matters when handling a delicate object or sharing space with a person.
 
-A useful experiment in robotic perception could ask which actions allow a robot to distinguish between plausible accounts of an object. Its success would depend on acquiring enough evidence to choose an appropriate next action while respecting the limits of what it can safely disturb. A camera image would be one source of evidence within that inquiry.
+Suppose the drawer does not move. A second pull in the same direction might tell us a little more about the resistance. A glance at a neighboring drawer could reveal that both fronts are painted on a single door. Trying harder with the handle was never going to tell us which edge had the hinge.
+
+Before paying for a better force reading I would ask the robot to name two pieces of furniture still consistent with the reading it has. Does its next observation separate them? I think this would be a very entertaining way to examine a robot's understanding of a room.
 
 ## Editorial source notes
 

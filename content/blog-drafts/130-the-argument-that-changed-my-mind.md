@@ -12,9 +12,9 @@ The disagreement can become more useful if they identify a situation in which th
 
 I find this a valuable way to think about criticism. The purpose of a good argument is partly to expose the assumptions connecting observations to conclusions. A person can reconsider one assumption without having to reject every part of the work that depended on it.
 
-As AI makes persuasive arguments inexpensive, we may encounter more well-formed reasons to accept or reject almost any position. It becomes important to know what an argument has actually changed in our understanding. Which observation did we overlook? Which relationship had we misunderstood? Which alternative would we now examine?
+Imagine sitting down together to remove one of the controls. The researcher who cares about freedom agrees immediately, provided people can still get to the underlying setting when they need it. The one worried about responsibility objects. The automatic choice can now change without anybody noticing.
 
-A productive disagreement can leave both people with a more specific account of what they believe and why. They may discover that they were using the same term to protect different purposes, or that an assumption explains their different judgments. The result worth carrying forward is the part of the world that has become clearer through the argument.
+I like the moment when two people trade sides on a particular design. I have learned that what one person wanted was a way back into a decision and what the other feared was being held responsible for a decision made out of sight. I have a much better chance of drawing the next version after that conversation.
 
 ## Editorial source notes
 

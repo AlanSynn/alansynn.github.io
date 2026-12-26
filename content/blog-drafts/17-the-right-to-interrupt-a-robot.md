@@ -14,7 +14,9 @@ A useful test would give a person a reason to change the plan at an intermediate
 
 There are physical constraints on what a robot can safely do while yielding control. It might need to place an object somewhere stable before moving away, or prevent an action that would endanger someone. The user needs an intelligible account of such a constraint. More capable automation could also make some interruptions unnecessary by recognizing the person's intended change earlier.
 
-The test of a useful interruption is what the people involved can do afterward. Can someone introduce a change without reconstructing the entire task? Can the robot resume the part of the plan that remains relevant? As robots become capable of carrying out longer sequences of activity, preserving a meaningful route for other people to change those sequences will become an increasingly consequential part of collaboration.
+I would film the first movement after the interruption. Suppose I move a plate to make room for a drawing. As soon as I say “continue,” the machine puts the plate back. The pause worked perfectly. The robot has treated my contribution to the table as a disturbance to be corrected.
+
+What I needed was a way to make the new arrangement count as the beginning of the remaining job. That is a more demanding thing to ask of a button.
 
 ## Source plan
 

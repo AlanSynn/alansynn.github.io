@@ -12,7 +12,9 @@ There are good reasons to make practical knowledge explicit. Descriptions can he
 
 An explanation can identify the part of a movement to which a learner should attend. The learner may recognize it for the first time while holding the tool. That recognition can make a previously unhelpful instruction intelligible. The useful relation between language and practical knowledge can run in both directions as a person develops their ability to act.
 
-A good description of a practice can help a learner recognize what they should attend to. The next encounter with the material may provide a distinction that no description alone could give them. Research on tools that support this kind of learning should examine how an explanation and an experience work together, including the occasions when the experience reveals something that changes the explanation.
+Here is a way to learn something from an expert who says “You can feel it.” Offer two scraps, one just a little too stiff for the job. Ask them to stop at the first instant they could tell the difference. Watch which part of the scrap is still on the table and which fingers are moving.
+
+The reply might be a better question for the next student. Can you feel the edge lift under your other hand? A complete description of pressure has eluded us. We may still have discovered where the beginner should put a finger.
 
 ## Editorial source notes
 

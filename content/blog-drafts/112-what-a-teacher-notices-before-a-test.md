@@ -12,7 +12,9 @@ These observations suggest a different way to organize assessment. AI systems co
 
 I expect the social role of teachers to matter here. A person who knows a student over time can bring the observations into conversation and reconsider an earlier judgment. That capability is connected to the relationship, not simply the amount of data collected.
 
-A teacher's observation becomes useful evidence when it gives the learner and teacher a way to understand a particular difficulty together. A formal test may help with that inquiry; so may another example or a conversation. The result should inform the next educational decision without becoming a permanent explanation of the person who made the mistake.
+Suppose a student who rarely speaks has been quietly resetting everybody's mechanism after each trial. Ask the student what has to be in exactly the same place before the next turn. Now deliberately put one part a little out of place and let them predict the consequence.
+
+The teacher's observation has earned us a question the written test never asked. A correct prediction could support quite a precise claim about what this student understands. A missed prediction would give us a reason to reconsider what the apparently expert routine meant. Both possibilities are kinder to the student than a permanent reputation for being quiet.
 
 ## Editorial source notes
 

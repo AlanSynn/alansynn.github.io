@@ -12,7 +12,9 @@ There are two plausible reasons a person might make a correct placement: the est
 
 A useful visual representation must therefore be evaluated partly through the decisions people make with it. Do they recognize where contact occurs? Can they notice a misalignment? Does the cue remain useful when the lighting or viewpoint changes? Perceptual realism and correct physical registration both matter, but they are distinct achievements.
 
-A useful rendering can help someone make a better spatial judgment, even when the change does not improve the underlying estimate of geometry. That is an opportunity for graphics research. It asks us to understand how a visual relationship becomes evidence to the person who needs to act on it.
+Give a viewer a little wheel that adjusts the height of the virtual object. Ask them to lower it until it just touches the table. Repeat with the shadow displaced and keep the actual geometry in the file. The distance between the chosen stopping place and the table is now an interesting measurement.
+
+If viewers learn to compensate after a few attempts, I would keep the first attempt in a separate column. A shadow can be a poor guide to a stranger and a perfectly serviceable convention for a person who has learned where to stop.
 
 ## Editorial source notes
 

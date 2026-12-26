@@ -4,15 +4,13 @@
 
 Two parts can meet perfectly in a digital model and fail to move together after fabrication. The shaft may be slightly larger than expected or the hole smaller. When the operation depends on the clearance between the parts, small differences from the ideal geometry can change whether the mechanism works.
 
-A designer working in a digital environment can specify a hole and a shaft with precise dimensions. The fabricated hole may be slightly smaller than its digital counterpart. The shaft may change shape when it is cut or printed. If several parts introduce small deviations, the resulting assembly can behave quite differently from the one shown in simulation.
-
-This makes tolerance an interesting part of a design representation. A nominal dimension describes the intended size. A tolerance describes some of the variation the design needs to accommodate. A maker may also have a local way of dealing with variation, such as sanding a joint until it moves smoothly. The design system should understand which of these practices it is supporting.
+A drawing can say two things about the shaft. The nominal dimension tells me what to aim for. The tolerance tells me how far the actual piece may depart from it and still be accepted. If the maker sands every joint until it runs freely, the unfinished parts may have a different agreement from the parts that finally go in the box.
 
 For a simple shaft and hole, the smallest possible clearance depends on the largest shaft and smallest hole permitted by their dimensional ranges. A model containing only nominal dimensions cannot establish that clearance. The calculation can guide the design, but the relevant ranges need evidence about the actual material and fabrication process.
 
-We can optimize for robust manufacturing, model variation, and generate parts with appropriate clearances. Those are exactly the sorts of technical problems that increasingly capable computation can address. The important question for a tool is how the maker encounters the remaining uncertainty. Can they see which joint is sensitive? Can they adjust it with the equipment they have? Do the suggested changes preserve the movement they wanted?
+Work through a small example in millimeters. The hole has a nominal diameter of 5.2 and the shaft a diameter of 5.0. Allow each diameter to vary by up to 0.1 in either direction. In the least favorable combination each is 5.1. All of the apparent margin has disappeared. And the original 0.2 difference in diameters was only 0.1 on each side of a centered shaft.
 
-An account of the mechanism's geometry should give the maker a way to understand the variations the construction can tolerate and where an adjustment may be needed. The final millimeter is interesting because it connects a precise digital relationship with the capabilities of a physical process. A tool that helps people work with that relationship has contributed more than an accurate drawing.
+If the drawing shows the two nominal circles, a maker looking at an enlarged view can admire a gap no one has promised to deliver. I would put a second pair of circles beside them, drawn from the limits the shop actually agreed to meet.
 
 ## Editorial source notes
 

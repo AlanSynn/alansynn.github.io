@@ -12,9 +12,11 @@ An apparently accurate prediction can therefore have more than one explanation. 
 
 I still think it is worth making strong predictions. They can help people examine assumptions that are otherwise difficult to question. But a useful prediction should make clear which mechanisms it expects to operate. If a forecast becomes true partly because people acted on it, we should be able to investigate that history rather than treating the outcome as straightforward confirmation of the original explanation.
 
-There is also a responsibility involved in describing a future that other people will use to make decisions. We should make it possible for them to understand where our confidence comes from and which conditions might change. We should not turn a forecast into an instruction that everyone must organize their life around.
+Here is the pair of dates I would put beside a forecast about the end of a profession. When did employers stop offering the first job? When did the machine first do the work of the person who used to get it?
 
-When looking back at a technological forecast, I would want to examine the decisions it helped bring about as well as the accuracy of its description of technical change. A prediction can be useful because it leads people to prevent an anticipated outcome. It can also become true through a mechanism the author did not understand. The future provides evidence about both the prediction and what people did with it.
+If the first date comes years earlier, I want to know what the firm did in between. Did senior staff take the work home? Did a supplier hire the beginners under another title? Did the work simply go undone? A vanished job can leave a surprisingly busy trail behind it.
+
+I am quite prepared to be judged on the future I predict. I would also like to be judged on what a reader has a reason to do tomorrow morning if they believe me.
 
 ## Editorial source notes
 

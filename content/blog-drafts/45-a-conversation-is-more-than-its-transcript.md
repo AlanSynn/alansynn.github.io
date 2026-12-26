@@ -12,7 +12,9 @@ The difference matters when a group asks an agent to summarize a meeting. The su
 
 Recording more of a conversation is not always the answer. People may speak differently when recorded, and participants have reasons to limit the collection or later use of their interactions. A richly documented exchange can carry costs that a transcript avoids. We need to understand what the inquiry requires before deciding what should be preserved.
 
-When a system summarizes an exchange, I would like to know which parts of the exchange were available to it and what kind of account it has produced. A record of decisions can be excellent for continuing the work. A question about whose concerns were heard may require an account of the interaction through which the decisions were reached.
+Imagine the line “That one is fine” beside three drawings on a table. The interviewer has written a number in the margin. A camera shows a finger pointing between two sheets. A participant later says they were referring to a color the two drawings shared.
+
+I can quote the words with considerable confidence. I would have a hard time putting a check mark beside one of the drawings. The most honest summary may be the one that leaves an apparently simple question unanswered and preserves the disagreement between the available records.
 
 ## Editorial source notes
 

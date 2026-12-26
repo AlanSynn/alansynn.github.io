@@ -2,7 +2,9 @@
 
 **Status:** English working draft | **Theme:** H. Graphics, vision, and perception | **Candidate tags:** computer-science, robotics
 
-The quality of a geometric representation can remain invisible until someone performs an operation on it. Two meshes may produce nearly identical images, yet behave quite differently when an animator bends a joint or a maker sends the model to a fabrication tool. Those later activities reveal properties the initial image could not establish.
+Copy a square. In one file it is a sheet. In another it is two triangles whose edges touch perfectly along the diagonal but share no vertices. Put the same flat color on both. At this point I am willing to concede a tie.
+
+Now lift one corner of one triangle on the diagonal. In one file the neighboring face has to come along. In the other I can open a crack without asking permission. The most important difference between the two squares was a piece of information about which points had to move together.
 
 Some of the most important properties of geometry become apparent through operations on it. A surface may have edges arranged in ways that support deformation. A mesh may contain a small hole that becomes a problem when it is sent to a fabrication tool. A geometric model may permit efficient collision checks even though those properties make little difference to its appearance.
 

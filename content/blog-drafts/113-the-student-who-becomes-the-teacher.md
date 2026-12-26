@@ -12,9 +12,9 @@ AI can offer a helpful explanation at any of these moments. It may reduce the ti
 
 We should not assume that every learner is ready to teach a particular idea. Incorrect explanations can spread, and some students can be asked to carry an unfair share of the work. Guidance and opportunities to check an explanation remain important.
 
-An educational arrangement could give both learners an opportunity to examine the explanation. The person receiving it might try a related example and ask why the result differs from their expectation. This allows the learner who offered the explanation to reconsider it, and helps prevent a confident but mistaken account from becoming the group's shared knowledge.
+Here is a small reversal for a lesson on gears. After the first child explains which way the last gear will turn, invite the listener to make the smallest change that would make the explanation fail. Let the first child decide whether to repair the machine or repair the explanation.
 
-In a well-supported shared project, knowledge can move among learners rather than always arriving from the person designated to teach. A child can become someone whose understanding is useful to another child, even while needing help with much of the project. That change in their place within the group is one of the educational possibilities I would like a tool to support.
+Somebody may move a gear just far enough that the teeth no longer meet. It is quite a good objection to an explanation in which every wheel simply turns the opposite way from its neighbor. The student who knew the answer has received a lesson from the one who was supposed to be learning it.
 
 ## Editorial source notes
 

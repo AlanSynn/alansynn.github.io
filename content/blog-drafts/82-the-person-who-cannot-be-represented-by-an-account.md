@@ -12,7 +12,9 @@ Suppose a person often asks an agent to make decisions for them at work. The age
 
 The scope becomes consequential when a system carries information across several parts of a person's life. Persistent personalization can make interactions easier. It can also cause an assumption formed in one setting to follow the user into another. The person may not know which earlier activities have shaped the response they receive today.
 
-Personalization can become more useful when an inference carries information about the circumstances in which it was made. A person could revise a preference for one activity without establishing a new account of themselves in every other activity. A useful representation of someone can remain deliberately incomplete.
+Say I have asked for short answers all week. On Friday I open a document and spend forty minutes trying to understand one sentence. The system knows me well enough to give me a very brief explanation.
+
+A better guess might start with the week. I was answering messages on the train. Now I am sitting at a desk with a pencil. If the assistant can remember “on the train” as carefully as it remembers “short,” it may need a much smaller theory of my personality.
 
 ## Editorial source notes
 

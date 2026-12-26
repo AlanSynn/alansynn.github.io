@@ -12,9 +12,9 @@ An agent can help reconstruct that history from old commits, discussions, and te
 
 A record of the reason for a decision can be particularly valuable when it names the condition that would allow the decision to be reversed. A workaround introduced for an earlier library version might no longer be needed after an upgrade. If we can identify that dependency and test whether it has disappeared, simplifying the code becomes a better-informed engineering decision.
 
-A record of design decisions can make that history usable. Preserve the reasons for decisions at the places where those reasons are likely to matter again. We do not need a diary of every line of code. We need enough of the history to recognize when changing the system would reintroduce a problem someone had already understood.
+Suppose a program waits before reading a newly arrived file. A comment says “required for the old importer.” The importer was replaced three years ago. Can I take the wait out?
 
-A useful history of a system makes it possible to connect an implementation decision to the problem it addressed. When the surrounding conditions change, the next engineer has a reason to examine whether the decision should survive. The aim of preserving the history is to make better changes possible, including the decision to remove code that no longer serves a purpose.
+I want one more sentence. “The importer used to create the final filename before it finished writing.” Now I can ask a precise question of the new importer. Does the name appear only after the last byte is in place? The best comment in the old code may be the one that gives a future engineer a way to delete it.
 
 ## Editorial source notes
 

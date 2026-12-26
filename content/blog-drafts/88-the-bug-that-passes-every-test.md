@@ -12,7 +12,9 @@ Automated programming can make the consequences of this distinction especially v
 
 Sometimes the expected behavior can be specified rigorously. Other times, the important rule becomes apparent only when we examine how the program is used. A cancellation may carry obligations to several people, and the relevant meaning of cancellation may differ between organizations. A test can encode a decision once the people responsible for that decision have made it.
 
-A useful test suite gives engineers a way to examine the commitments they have established about the program. It can also become part of an inquiry into commitments that are missing. When the tests pass, we should be able to explain what has been established and which expectations we still need to investigate.
+Put the words on cards and move them around. Read the old time. Cancel the appointment. Write the new time. If the last operation recreates whatever record it cannot find, a person who has just been told the appointment is canceled may be on the calendar again.
+
+Now try the two possible orders of the complete actions. Change and then cancel. Cancel and then try to change a missing appointment. If our agreed rules leave no appointment in either case, the three cards show us a history the service had no business offering to anyone.
 
 ## Editorial source notes
 

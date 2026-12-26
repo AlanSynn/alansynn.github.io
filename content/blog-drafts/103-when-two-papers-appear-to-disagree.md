@@ -10,9 +10,9 @@ This is not a reason to explain away every inconsistent result. Researchers can 
 
 The next investigation could compare experienced and novice users under a common task while examining how each understands the available operations. If the predicted difference does not appear, the expertise-based explanation deserves reconsideration. This makes a possible reconciliation of two papers into a question that can be investigated.
 
-As research becomes more abundant, we may have many accounts of similar methods in different settings. An agent can summarize those accounts and identify contradictory sentences. The more demanding work is to recover the relation between each claim and the conditions under which its evidence was obtained.
+Here is a result worth hoping for in a follow-up. Novices are faster with the new interface, experienced people are slower with it, and both original groups estimated their own average correctly. A class of beginners and a roomful of professionals would now have excellent reasons to buy different products.
 
-A useful literature review should let a reader see which conditions might account for a disagreement and where a real contradiction remains. Sometimes that will lead to a new experiment. Sometimes it will give us a better explanation of why two defensible pieces of evidence belong to different questions. That is scientific progress made through reading.
+I would give this explanation one chance to fail before repeating it. Ask both teams for the comparison *within* each level of experience they actually observed. If the studies disagree even there, a very satisfying story about the mix of participants has bought us remarkably little.
 
 ## Editorial source notes
 

@@ -6,8 +6,9 @@
 // Uses the site's existing HTML template and registered tags. Review before publishing.
 #show: main.with(
   title: "When Doing the Task Is Not Enough, Part 2",
-  desc: "What graphics, perceptual evaluation, and human-robot interaction suggest about the next demands on capable robots, and where new research may begin.",
+  desc: "Once a robot can fold a towel, can I change one fold without having to teach it everything I still like about the others?",
   date: "2026-07-07",
+  updatedDate: "2026-12-26",
   tags: ("robotics", "ai", "philosophy-of-science"),
 )
 
@@ -63,7 +64,17 @@ Correction will also need a scope. If I say, "Please move this cup more slowly,"
 
 Graphics suggests a richer interface than a single text box. An animator can identify a frame, select a region, constrain a joint, or preserve one part of a motion while changing another. In robotics, I would expect analogous ways to point to a placement, show an acceptable alternative, revise one stage, or mark something that must remain unchanged. This is a design forecast, not a claim that physical action can inherit every affordance of animation. A virtual edit can be undone in ways a physical spill cannot. The interface must account for that difference rather than merely provide more controls.
 
-The generalization of such corrections is an especially important research question. Can a robot transfer a placement preference to another object while preserving contact constraints? Can it change timing without disturbing a successful grasp? Can a user understand what the system changed well enough to stop an inappropriate update? A demonstration that one correction worked once would not answer these questions. I would want to know which corrections remain local, which transfer, and which damage previously reliable behavior. Making robots easier to change will require representations and evaluations that expose these relationships.
+== The towel I would leave out of the lesson
+
+Suppose a robot already folds my towels to fit a shelf. I show it how to keep the embroidered edge visible on a gift towel. It copies me beautifully. I teach it with three more gifts and get three more successes. I have learned surprisingly little about what it took my correction to mean.
+
+Every gift so far was blue. Every blue towel had embroidery. Every embroidered towel was a gift. An impeccable student of any of these three rules would have passed my lesson.
+
+I want to try a plain blue towel, an embroidered towel I use every day, and a white embroidered gift. Before I show those cases to the robot, I should say which ones I want handled differently. This is harder than it sounds. Perhaps I discover, looking at my everyday towel, that I quite like seeing the embroidery there too. That would be a good reason to change the lesson. It would be a poor reason to report that the robot had misunderstood a distinction I had just made up.
+
+Now imagine that the robot asks me about the everyday towel _first_. Of all the folds I could have demonstrated, it chose one that helped me discover the scope of my own request. That is the kind of intelligence in a teaching interface that excites me. In a comparison of two systems I would count the time I spent resolving the question, then check how many later corrections it spared me, including repairs to folds I had been perfectly happy with.
+
+There is a limit to what a more informative example can do. If two identical towels have different destinations and only I know which is a gift, no amount of staring at the terrycloth will tell the robot. At that point the engineering question is how cheaply I can tell it what the towel is for.
 
 == When quality becomes ordinary engineering
 
@@ -87,4 +98,6 @@ A related change may occur in what organizations purchase and measure. Instead o
 
 These forecasts could be wrong in useful ways. Stronger models might infer local expectations so well that elaborate correction interfaces become unnecessary. Good defaults could matter more than extensive control. Conversely, preference learning might work on curated examples yet fail to reduce effort in everyday collaboration. To distinguish these futures, I would study unfamiliar users and tasks over repeated use, including what happens when preferences change. If satisfaction rises only because people learn to avoid the robot's weak points, that is a different achievement from a system that adapts to their work.
 
-The lesson I take from graphics is not that robotics will eventually become a matter of taste. It is that making a capability available changes the questions we can ask of it. Once a character can move, we can investigate how to make its movement expressive, controllable, and practical to author. As particular robot capabilities become dependable, we may be able to investigate their use with a depth that fragile prototypes have made difficult. Some of yesterday's research will become ordinary engineering. That can be a sign that it has succeeded. The next research question is what we can now understand and make possible without asking every person to become an expert in the machinery beneath it.
+An animator can show me a beautiful shot. I might be even more impressed if I could sit beside them and ask for one change. In a few seconds I would find out what they can select, what the system couples together, what it remembers, and which parts of the performance they are afraid of losing.
+
+That is the second demonstration I want from a robot. Let me bring a towel.

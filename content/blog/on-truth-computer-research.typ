@@ -2,31 +2,27 @@
 
 #show: main.with(
   title: "Same Computer Science, Different Senses of Reality",
-  desc: "Computer-science subfields often disagree not because one is more rigorous, but because they protect different kinds of rigor: possibility, constraint, and principle.",
+  desc: "One drawing of a moving hand can settle a question about geometry, leave a systems claim open, and give an artist the wrong answer.",
   date: "2026-04-04",
+  updatedDate: "2026-12-26",
   tags: ("computer-science", "philosophy-of-science", "sociology-of-science"),
-  updatedDate: "2026-08-21",
 )
 
-Computer science looks like one field from far away.
+Suppose I claim that I can turn a drawing of a hand's movement into a working machine. I bring a drawing and a machine to a talk. I turn the crank. The hand traces the line. What have I proved?
 
-Up close, it contains many research cultures.
-A theory paper, a systems paper, a vision paper, an NLP paper, a graphics paper, and an HCI paper may all contain algorithms, experiments, datasets, and software. But they can disagree sharply about what makes a contribution convincing.
+I am drawn to this question because I work on #link("/projects/motionsmith")[tools for making motion]. I can imagine giving what I think is an exceptionally clear demonstration, taking questions from three researchers I respect, and leaving convinced that each saw a different talk.
 
-The difference is not simply that they use different methods.
-They learn to see different things first.
+One asks whether an artist can now design a gesture they previously had to ask an engineer to make. A second wants to know how long the search took and how many designs I discarded before bringing this one onstage. A third draws a figure eight and asks which way the hand will go at the crossing.
 
-A systems researcher may first see workload, latency, locality, resource cost, and failure modes. An HCI researcher may first see interpretation, context, agency, appropriation, and sensemaking. A theory researcher may first see definitions, assumptions, quantifiers, counterexamples, and proof obligations. A graphics researcher may have to see representation, optimization, perception, interaction, and speed at the same time.
+I especially like the last question. On paper the crossing is a single point. In the performance it happens twice. A drawing that says only which points the hand visits allows several orders of visiting them. If my machine turns the wrong way, I can still put a pen in its hand and reproduce the drawing beautifully.
 
-Computer vision, NLP, machine learning, visualization, robotics, programming languages, and other areas develop their own versions of this research vocabulary.
-
-So before asking which field is “more rigorous,” it helps to ask a simpler question:
+A reviewer could reasonably call this a counterexample. Another could reasonably want to build on the system. Before deciding which reviewer is being unfair, I need to tell them what I promised to preserve when I said I could turn a drawing into a machine.
 
 #blockquote[
 What does this field learn to notice first?
 ]
 
-That question explains a surprising amount about how computer scientists write papers, evaluate evidence, criticize one another, and sometimes talk past one another.
+I think a great deal of disagreement in computer science begins here. We learn to notice a different way in which a persuasive result could come apart. The habit is valuable enough to carry across fields, and strong enough to get us into trouble when we do.
 
 = A rough map of computer science research cultures
 
@@ -1118,43 +1114,12 @@ Then theory may ask which mechanism or scaling relation explains the behavior.
 
 Research areas mature by moving among different questions, not by permanently graduating from one kind of rigor to another.
 
-= The broader skill is knowing which question is needed now
+= Back at the crossing
 
-The same paper can be read through several standards of truth.
+Give the artist a pencil and ask them to trace the figure eight in the order they want it performed. Have the software keep that order. The original ambiguity is gone. I have also quietly changed my research problem.
 
-*Possibility* asks whether the work makes something newly visible or newly doable.
-*Constraint* asks whether the work survives the machine, workload, resource budget, physical world, or deployment environment.
-*Principle* asks whether the work states a claim precisely enough to prove, bound, falsify, or break.
+Suppose the first half of the gesture came out beautifully and the artist wants to redraw the second. The editor now has to distinguish two visits to exactly the same place. Moving the crossing on one visit might separate the two loops. Moving both visits might spoil the part the artist liked. An extra piece of information that settled a mathematical objection has become an interaction problem.
 
-Different fields also add their own dimensions.
+I could spend a year making the original solver faster and come back with exactly the same ambiguity. I could also insist on a complete mathematical specification from the artist and give away the reason I wanted to build the tool in the first place.
 
-Vision asks whether the representation captures the relevant visual structure.
-NLP asks whether linguistic behavior, meaning, and correctness survive changes in context and evaluation.
-Graphics asks whether representation, computation, perception, physical plausibility, and control align.
-
-HCI asks whether the interpretation of people and practices supports the claim.
-Robotics asks whether the computation survives embodiment.
-Visualization asks whether the representation actually supports reasoning.
-
-None of these standards is automatically more mature than another.
-They do different jobs.
-
-The mistake is to take one field’s first question and treat it as the only legitimate question.
-
-A better habit is to ask:
-
-#examples(
-  "Which kind of claim is this paper making right now?",
-  "What evidence would support that claim?",
-  "What would break it?",
-  "Which research culture is this sentence speaking from?",
-  "And what question would the next field ask?",
-)
-
-That is the real cross-field skill.
-
-Not flattening every area of computer science into one standard.
-
-Not pretending that every kind of contribution should be evaluated by the same metric.
-
-But making the claim clear enough that researchers from different fields can understand what is being claimed, what is not being claimed, and what would count as progress.
+This is the kind of exchange I hope for when I take a paper outside my field. The question about a crossing gives me a design for a new editing operation. The artist's attempt to use it gives me a better problem to formalize. Now I can ask the systems researcher for a very particular kind of speed. Can we show the consequence of that choice while the pencil is still down?

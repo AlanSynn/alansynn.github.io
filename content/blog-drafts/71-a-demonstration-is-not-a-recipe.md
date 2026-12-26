@@ -12,7 +12,9 @@ A second demonstration can be useful because it changes a condition the first de
 
 Different purposes for a demonstration call for different forms of evidence. It could show an exact motion, identify a sequence of steps, establish a constraint, or illustrate a quality that the person wants to preserve. A learner needs different forms of evidence for these purposes.
 
-I would evaluate a robot that learns from demonstrations by changing a condition that makes the distinction consequential. If the cup has another shape, can the robot preserve the relevant relation between the cup and its destination? If an obstacle disappears, does it still reproduce the detour? Those observations help establish which parts of the demonstration became useful knowledge.
+In the pouring example I would keep a small library of differences between demonstrations. Take away the obstacle. Move it twice as far from the cup. Leave it alone and change which side the person pours from. A hand that still rises to exactly the same height in all three cases has given us a puzzle worth pursuing.
+
+Then let the demonstrator see the robot's imitation. The most informative moment might be when they laugh and say that the flourish was for the camera. The whole experiment had treated the audience as a piece of equipment.
 
 ## Editorial source notes
 

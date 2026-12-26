@@ -12,7 +12,9 @@ There is a danger in placing someone's name on a process they cannot understand 
 
 A person reviewing a generated analysis may discover that the data needed to verify its central claim are held by another organization. Giving them responsibility for the analysis without arranging access to that evidence makes their role difficult to fulfill. A meaningful commitment requires conditions under which the signatory can investigate and, if necessary, decline to authorize the result.
 
-A signature becomes meaningful when the institution gives the signatory a way to carry the obligations it represents. That includes access to the relevant evidence, time to examine it, and the authority to challenge the result. Assigning responsibility to a person who cannot exercise those powers gives an institution a name to point to without establishing that anyone can fulfill the commitment.
+I would ask an institution that requires a human signature to show me the last report delayed by a refusal to sign. What happened to the deadline? Who paid for a second analysis? Did the next report arrive early enough to permit the same objection?
+
+There may be a long run of excellent reports and no refusals at all. Then try the question in advance. If my name is needed on Friday and I discover a missing column on Thursday night, how do I get Monday? That small piece of the calendar tells me quite a lot about what my name is worth.
 
 ## Editorial source notes
 

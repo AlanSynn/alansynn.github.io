@@ -46,6 +46,10 @@ For automata making, the physical arrangement can matter as much as the appearan
 
 This is why it can be useful to support movement between the stages of the workflow. If a person discovers a desirable property in a mechanism, they should have some way to bring that property into their evolving motion idea. If the desired movement changes, they should have a way to revise the mechanism without discarding everything they have already learned.
 
+I keep thinking about a facility that a sketchbook provides almost accidentally. I can turn back a page. The earlier drawing is there even if I cannot explain what I was trying to do when I made it.
+
+Suppose I like the height of a gesture in a rejected linkage and the timing in the one I kept. Let me play the old movement beside the new one and point to the small interval I miss. I may have a very precise opinion about that interval without having a word for it. The rejected candidate has become a second sketch, drawn for me by a machine.
+
 ## A consequence for generative design
 
 The same issue appears when people use more general generative tools. Someone describes a character, an object, or a scene in words. A system produces an interpretation. The person may recognize what they want only after encountering that interpretation.

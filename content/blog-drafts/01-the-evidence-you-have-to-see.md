@@ -50,6 +50,10 @@ An interactive demonstration can provide another kind of evidence. A viewer can 
 
 We should also distinguish the evidence a viewer obtains by examining a video from the evidence obtained through a study of people using a system. A study can investigate how people interpret a movement, how they develop a design, or how their activities change over time. These questions require observations of people in an appropriate setting. A rendered result cannot stand in for such a study.
 
+Imagine sending the authors a peculiar request for a supplementary video. Start with the wilted flower, hold the camera still, and wind the flower back to the bud. Now move the camera to the other side and wind it forward. Stop at the same intermediate instant in both films. Pick one bent petal and ask a colleague to find it again.
+
+If the same petal appears attached to a different part of the stem when I change the view, I have something quite specific to show the authors. If its attachment and its neighbors agree across views, I have learned a little about the consistency of this representation. I still know almost nothing about whether a living rose could have grown that way. I like this request because it gives the skeptical reader a job a more beautiful trailer cannot do for them.
+
 ## When new phenomena become easier to make
 
 I expect machines to dominate much of the research organized around repeatable, executable comparisons. Once a test can guide a search, an agent can propose a change, run the test, and use the result to choose the next change. More capable systems can repeat the process and improve the search procedure. This is a powerful mechanism for improving methods. It will also change what it means for a researcher to present a better number.

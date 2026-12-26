@@ -12,7 +12,9 @@ We could choose a withheld viewpoint specifically because two plausible reconstr
 
 This suggests a different use of demonstrations in graphics papers. Rather than selecting a camera path only to make the result attractive, we can choose paths that reveal the properties claimed by the method. The same idea applies when the user is allowed to move the camera. An exploratory view can reveal an assumption that a prepared sequence conceals.
 
-For a method that reconstructs or generates a three-dimensional scene, a camera path can be chosen to examine the structure the method claims to provide. A carefully selected observation from another position may be more informative than another attractive view of the same surface. The camera is part of the experiment.
+Imagine that one reconstruction contains a real handle on a cup. Another has a convincing picture of a handle painted on the side. I can spend a hundred frames approaching the cup from the front. Or I can move just far enough to see the background through the opening and slide a striped card behind it.
+
+That card is the part of the demonstration I would publish. I can tell a reader before the film begins what to watch for, which answer would surprise me, and why a much longer tour of the scene might settle less.
 
 ## Editorial source notes
 

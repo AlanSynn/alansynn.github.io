@@ -10,9 +10,9 @@ A study of a fabrication kit can therefore examine how its parts circulate among
 
 A standardized kit also imposes limitations. Some designs require shapes that the supplied parts cannot realize. Some learners may benefit from being able to alter the parts themselves. A useful kit can offer a stable beginning while giving people meaningful ways to extend it.
 
-A shared kit can also make a student's contribution understandable to someone who did not see it being made. Another student recognizes the connector, knows which adjustment is possible, and can offer a useful suggestion. This gives the common parts a role in communication. It does not require every project to resemble the others.
+Hand the same box to two groups in different rooms. After half an hour let them trade instructions without sending photographs. “Put the long red link in the third hole” may do the work of a fairly elaborate drawing. Now let one group fabricate any part they want.
 
-Even if custom parts become easy to generate, a classroom may have good reasons to keep some parts common. Students can make quite different things while developing knowledge they can share with one another. The kit creates that possibility through its physical organization, rather than through a lesson that every student must follow.
+The first time somebody has to invent a name for a new part, I would listen closely. The kit has been supplying a small shared language along with the hardware. The children are about to show us what they needed to say that the original box had no word for.
 
 ## Editorial source notes
 

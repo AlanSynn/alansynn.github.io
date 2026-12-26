@@ -4,7 +4,9 @@
 
 The explanation that a robot dropped an object because its grasp was unstable leaves several useful questions unanswered. Was the grasp poorly positioned? Was there less friction than anticipated? Did the motion place a larger load on the grasp than the robot expected? Each account suggests a different change to the system.
 
-These explanations suggest different repairs. One might change the grasp position, another the force, and another the trajectory. If the robot can identify which repair would address the problem, its explanation becomes useful to the next attempt.
+Imagine three films of the failed lift. In the first the object begins to slip before the robot moves. In the second it slips at the sharpest turn. In the third it slips immediately after brushing the shelf. A camera that starts recording at the instant of the drop gives me remarkably similar endings.
+
+For the second film I would want the proposed explanation to account for a detail. Was the object already moving between the fingers on the straight portion of the path? The answer could shift my attention back several seconds, to the first contact with the shelf of objects.
 
 Language models make it possible for a system to describe a failure fluently. The difficult part is connecting the description to evidence from the event. A useful account could point to an observation, indicate an uncertain part of the state, and propose a way to distinguish among plausible causes. Sometimes there will be too little information to settle the explanation.
 

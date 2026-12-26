@@ -12,9 +12,9 @@ A student might develop an excellent understanding through rediscovering an idea
 
 This suggests two different reasons to revisit an already solved problem. A learner may need an occasion to construct an explanation they have not yet understood. A researcher may need to examine a new condition under which the established result behaves differently. The first can be educationally productive without claiming novelty to the field; the second can contribute to the field without having been discovered unaided.
 
-I think it is useful for a research community to remain clear about which value it is recognizing. Novelty to a field matters when we are evaluating a scientific contribution. Developing the ability to discover and understand relationships matters when we are educating a researcher. A person can make considerable progress in the second activity without making a new contribution to the first.
+Give a student an afternoon with an old problem before showing them the paper that solved it. When they arrive at the same idea, ask them to draw the two routes side by side. Where did the paper need a lemma the student never used? Which assumption did the student need that the paper avoided?
 
-Research education should give someone room to develop the ability to discover relationships, including relationships that are familiar to an expert or easily supplied by an agent. A contribution to the literature has a different responsibility: it must establish what the community did not previously know. The value of the student's discovery depends on which of those activities we are evaluating.
+Most of the time I would expect a very good lesson. Once in a while the difference between the two routes might itself be news. I would like the student to have enjoyed the afternoon even if we find absolutely nothing to publish.
 
 ## Editorial source notes
 

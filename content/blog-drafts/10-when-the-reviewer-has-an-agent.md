@@ -58,6 +58,10 @@ These problems do not make assistance undesirable. A well-designed tool could be
 
 A useful review would distinguish a finding from a proposed investigation, identify the claim it addresses, and explain why the finding matters. Authors should be able to contest the evidence and scope of a criticism. The reviewing institution should decide which unresolved questions are material to the contribution, rather than treating the number of machine-generated objections as another measure of quality.
 
+Suppose the reviewer's agent has run forty variations and found one that reverses a ranking. The useful question for the reviewer is wonderfully old-fashioned. Would I have asked for that variation if it had made the authors look better?
+
+I would send the authors the other thirty-nine outcomes as well. A single reversal may settle a universal claim. For a claim about typical use, the choice of that particular case is itself an argument the reviewer owes the authors. It seems reasonable to apply the same suspicion of selective reporting on both sides of the review form.
+
 ## A better-informed disagreement
 
 An experiment that a reviewer can inspect and an author can challenge may leave both with a more precise understanding of the result. A disagreement about an interview or a rendered motion can likewise become more informative when the relevant observation is accessible. The appropriate form of criticism depends on the claim under examination.

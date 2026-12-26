@@ -14,7 +14,9 @@ A useful record might preserve why a previous change was introduced and the cond
 
 There is also an issue of control. A service provider may be able to improve its systems using information from many organizations. Individual organizations may have limited access to the representations through which those improvements were made.
 
-A useful organizational memory would preserve the observations and decisions whose meaning extends beyond the immediate task. A later team could see which assumptions were investigated and why a particular solution was appropriate at the time. That makes a delegated inquiry part of the organization's ability to learn, rather than only part of its capacity to get work done.
+Hand a second team the successful change. Then tell them that one of the original constraints has disappeared. Which line would they take out first?
+
+A log containing every command the agent issued may be a very poor way to answer. A record of one rejected version could be excellent. Before the change in circumstances, it was the only version that fit everything except the old constraint. An organization that retains only its winners can find itself paying to discover the same runner-up every time the rules change.
 
 ## Editorial source notes
 

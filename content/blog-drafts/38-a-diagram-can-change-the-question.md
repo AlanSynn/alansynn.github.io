@@ -10,7 +10,9 @@ I find this an important property of representation. A good representation can d
 
 Of course, a diagram can also suggest a relation that does not exist. A straight line between two events may imply causation. A schematic of a mechanism may omit the thickness of its parts. The freedom to make an abstraction useful brings a responsibility to explain what has been left out.
 
-A visualization that helps someone answer a known question is useful. Another visualization may arrange the information so that a person begins to investigate a relation they had not noticed. I would like evaluations of research tools to examine both achievements: the answers made easier to reach and the questions made easier to discover.
+Put tracing paper over the diagram of the two joints. Instead of copying either circle, mark the midpoint between the joints at each instant. With equal radii, a common center and a separation of half a turn, my entire drawing will consist of one dot. Shift one joint a little ahead and the dot opens into a small circle.
+
+That dot gives me a design idea. I could attach something at the midpoint and keep it still while the two ends make a great show of moving. Now I want to know how far the ends can fall out of step before somebody notices the middle trembling. An empty sheet with one dot has given me an experiment.
 
 ## Editorial source notes
 

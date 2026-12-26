@@ -12,9 +12,9 @@ The conflict could recur even if the robot knew every resident's preferences per
 
 This is one reason to distinguish generalization to a new physical environment from adaptation to a shared social practice. Stronger models can learn a great deal from repeated use, and many changes in a household will be easy to accommodate. A useful arrangement may also need ways for people to specify which activities have priority, how long an instruction applies, and how another resident can challenge it.
 
-The rules need not all become elaborate procedures. Many ordinary tasks have satisfactory defaults. An explicit negotiation may be useful only when an unfamiliar situation creates a consequential conflict. The design question concerns how the system recognizes the difference and makes its assumptions intelligible.
+Imagine that the table has to be cleared every evening except while a puzzle is in progress. On Tuesday the puzzle is finished. On Wednesday it is still there. Someone wants to show a visitor on Saturday.
 
-Domestic robotics could become particularly interesting after many physical capabilities are dependable enough to be used regularly. We would be able to investigate how the robot participates in changing practices rather than repeatedly evaluate it against a fixed description of the home. A successful robot may need to learn the household many times, because the people who inhabit it will continue to make it a different place.
+Recognizing the last piece would solve a rather impressive vision problem. It would also make Wednesday the first day the robot was especially likely to do the wrong thing. A little card that says when the table is available again could be a better household invention. Its author gets to change Saturday to Sunday without retraining anything.
 
 ## Source plan
 

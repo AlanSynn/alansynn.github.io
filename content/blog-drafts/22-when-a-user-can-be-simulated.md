@@ -14,9 +14,9 @@ A simulated response might anticipate such an objection. It could be extraordina
 
 This does not imply that a conventional user study automatically provides meaningful participation. Real people can be recruited through narrow samples and invited to make choices whose consequences are already decided. A carefully used simulation could help researchers recognize some of those limitations and prepare a broader inquiry.
 
-I would like HCI research to examine three questions separately: how accurately a simulated response represents behavior under specified conditions, how the response helps the researcher investigate a design, and who is entitled to influence the decisions the research will produce. Different methods may give useful answers to the first two. The third requires us to examine the arrangements through which actual people can have a say.
+Suppose the team has a perfect transcript of what a participant would say about the proposed design. Give the transcript to the project director. Now give the participant a seat at the meeting where the budget is divided. In which arrangement can they trade one request for a promise from another group? Who can come back next year and insist the promise be kept?
 
-A model can become a very useful means of investigating a person's possible experience. We should be able to benefit from that capability without confusing a predicted answer with an opportunity for the person to answer.
+I would use the simulation to find weak points in a proposal before asking anyone to spend an afternoon on it. That seems to me a good use of somebody's predicted objections. The afternoon I want to protect is the one in which the other people in the room can be made to answer them.
 
 ## Source plan
 

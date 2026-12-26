@@ -10,9 +10,9 @@ The value of such a description depends on what it preserves. A structured plan 
 
 Consider a plan that separates the object a robot should move, the location it should reach, and the constraints that govern the movement. A geometric test could examine one part of the plan without having to resolve every ambiguity in the original request. If the person changes the purpose of the task, the representation must also support reconsidering the earlier interpretation.
 
-We should not infer that agents must be designed like compilers. Language tasks, physical interaction, and creative activities often involve uncertainty and changing goals. The compiler analogy is useful because it encourages us to ask what information is needed at each stage and which properties should survive a transformation.
+Suppose the request is to move every red block except the one holding the bridge up. A plan listing the blocks to move may look satisfyingly explicit. I want a place in the plan for the word *except*. Otherwise, when a second camera reveals a red block that the first one missed, the system has to recover a constraint it once had in plain English.
 
-When a part of an agent's task requires verification, I would want to know which representation makes the relevant conditions available for examination. A learned representation may serve that purpose, or a more explicit structure may be useful. The design decision concerns what must survive the transformation for the next part of the system to do its work reliably.
+A useful intermediate form can keep a prohibition alive across a change in what the machine knows. I would test the representation by adding the missing block halfway through planning and asking the checker to point to the reason for leaving it alone.
 
 ## Editorial source notes
 

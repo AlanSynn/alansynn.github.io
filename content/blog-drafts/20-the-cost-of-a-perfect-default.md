@@ -52,6 +52,10 @@ Each arrangement has a cost. Offering many alternatives may make a straightforwa
 
 I think the useful question is how a tool distinguishes these situations. It can support the person who wants to finish a task quickly while keeping a route available for the person who wants to investigate what else the task could become.
 
+Imagine two identical editions of a drawing program. The first starts everyone with a beautifully balanced page. The second starts each person with one of several equally finished compositions. After a week, let everyone start from an empty page. I am much more interested in that empty page than in the first week's gallery.
+
+If the two groups keep composing differently, the effect has traveled beyond the default file. It might have traveled as a motor habit, a belief about the assignment, or a change in taste. Let people draw on paper and tell us which of their own pages they would take home. I would be wary of choosing among those explanations from the gallery alone.
+
 ## A distribution of creative work is also an outcome
 
 The design of a generative system affects more than a single person's experience. If many people use the same system to make objects, images, or descriptions, the system can become part of the environment in which other people encounter creative work.

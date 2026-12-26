@@ -48,6 +48,10 @@ Such experiments can help us distinguish successful recall from successful revis
 
 The ability to decide how to acquire the next useful observation belongs here too. Opening a drawer can be a way to discover whether a remembered location remains correct. The result of the action becomes new evidence. The activity of knowing about the world is connected to the activity of moving through it.
 
+There is a surprisingly easy way to pass a test with one missing cup. Always check the last drawer to open. To catch this shortcut, imagine two films with the same final scene. In one the cup went into the first drawer and the second opened empty. In the other the cup went into the second. The empty drawer gets just as much screen time as the full one.
+
+Now change what the robot has permission to see in the middle. If both transfers were hidden, a confident reach into a particular drawer becomes harder to defend. A system that learned to remember should also be able to tell when nobody ever gave it the memory the test is asking for.
+
 ## What the next action reveals
 
 I expect rapid improvement in visual perception and robotic memory. Much of this research can be organized around tests that distinguish useful from unsuccessful behavior. Strong agents will be able to investigate many candidate representations and learning procedures. A technical difficulty visible today offers little assurance that it will remain difficult for long.

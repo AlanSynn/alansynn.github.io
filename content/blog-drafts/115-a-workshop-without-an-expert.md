@@ -12,9 +12,9 @@ There are important limits. Some activities require expert knowledge to recogniz
 
 A group that can make a working object may still need an experienced person to judge whether the equipment or material is being used appropriately. It may be reasonable to restrict some operations and arrange access to a specialist at particular stages. The important distinction is between making knowledge accessible and transferring a responsibility that the group is not prepared to carry.
 
-The question is therefore not how to remove expertise from a workshop. It is how to make expertise available in a form that lets participants develop their own understanding and help one another. Sometimes an expert needs to be present. Sometimes shared tools and careful guidance can make a different arrangement possible.
+Imagine three people at a table. One can read a plan, one can tell when a printed part is warped, one knows how the figure should move. Give each a few minutes alone with a mechanism that binds. Then let them work together.
 
-For a workshop with limited access to specialists, the most interesting outcome may be the development of a group that can help one another undertake increasingly difficult projects. That requires meaningful opportunities to share knowledge and reliable ways of recognizing when outside expertise is needed. A finished object alone tells us relatively little about whether that arrangement has developed.
+I would save the first question one person asks that only a particular other person can answer. Perhaps the drawing shows a clearance the finished piece has lost. The group has located a boundary between two kinds of knowledge. A useful workshop tool could help them put the drawing and the part in the same orientation long enough to examine it together.
 
 ## Editorial source notes
 

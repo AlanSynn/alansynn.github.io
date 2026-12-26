@@ -12,9 +12,9 @@ The experimental arrangement therefore has to account for what an intervention c
 
 For a study of an evolving relationship, replacing a participant after each trial could remove the very history the researchers want to investigate. For a study of a controller's initial behavior, that history may instead obscure the comparison. It is the claim about the task that determines whether a reset is desirable, and which conditions a reset would need to restore.
 
-This distinction will matter as agents conduct more of the work of experimentation. Many physical activities can enter repeatable automated loops, and improving the capacity to reset the environment can make those loops much more powerful. Where an action has persistent consequences, we also need to decide which changes are permissible and how they will be represented in the evidence.
+Put a strip of paper back in exactly the same place after a robot has folded it. A photograph from above may certify a beautiful reset. The crease can do half the work of the next trial.
 
-The cost of a trial includes more than the time needed to execute it. Sometimes it includes a change to the material or to the relationship that makes the next trial possible. We should understand that cost before assuming that the most informative way to investigate a problem is to keep trying until the score improves.
+I would give some attempts fresh paper and mark the reused sheets by fold number. If the robot becomes reliable only on the third fold of the same sheet, two very different papers are available. One concerns a failed attempt to teach a robot to fold. The other concerns a cheap way to prepare a material so that an ordinary robot can finish the job. We should know which paper we are writing before throwing the creased sheets away.
 
 ## Source plan
 

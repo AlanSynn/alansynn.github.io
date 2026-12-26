@@ -50,6 +50,10 @@ The question for authoring research is therefore not simply whether language can
 
 An assistant could generate a new representation for a particular activity. For example, it could offer a way to change a repeated movement as a unit because that operation has become important to a maker. The tool's model of the activity could develop through use. That is an interesting direction for research, provided the person can understand and revise the resulting arrangement.
 
+There is a sentence I would like to hear from the person demonstrating an authoring tool. “Here is a change I cannot ask for without losing my place.”
+
+In a motion editor I might have to turn a carefully adjusted linkage back into a path before I can ask for a different rhythm. Can I bring the rhythm back to that particular linkage? If I have to begin the search again, the program has made a commitment about when the maker is done thinking about mechanisms. A diagram of the forward workflow can conceal that commitment almost perfectly.
+
 ## Evaluating the theory behind the tool
 
 Beaudouin-Lafon, Bødker, and Mackay discuss how theories grounded in human activity can help researchers analyze, criticize, and construct interactive systems in [Generative Theories of Interaction](https://doi.org/10.1145/3468505). The concept is more formal than the sense in which I have called every authoring tool a theory. Their work gives us a useful way to consider how accounts of interaction can inform the creation of new technological possibilities.

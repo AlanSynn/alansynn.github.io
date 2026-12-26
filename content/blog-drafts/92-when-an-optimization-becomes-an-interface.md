@@ -14,7 +14,9 @@ A useful migration test might exercise clients that relied on the previous order
 
 One response is to define contracts more precisely. Another is to change interfaces gradually and help clients move to a new arrangement. Each requires a way to learn what the system has become in practice.
 
-Before replacing the optimization, an engineer should understand which expectations have developed around it and which of them the service needs to preserve. Some can be made explicit in the interface; others may require a supported transition. The measured advantage of a new implementation becomes more informative when we know which commitments it can continue to honor.
+I would run the old service with a mischievous change. When two results are ready together and the written rules permit either order, reverse the usual choice for a test client. Find out who complains before committing to a new implementation.
+
+The first complaint is a good place to begin writing the next version of the contract. Some clients may be quite happy to accept a sequence number instead of a particular arrival order. The old batching trick can retire once somebody else has agreed to carry its unintended promise.
 
 ## Editorial source notes
 

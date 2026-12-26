@@ -12,7 +12,9 @@ We should distinguish a productive deviation from a fabrication failure. If a pa
 
 An unexpected deformation is worth incorporating only if the revised object continues to satisfy the constraints that matter. A load-bearing part and an expressive appendage may have entirely different conditions of acceptability. A useful fabrication workflow would let the maker examine which relations the change affects before deciding whether it belongs to the design.
 
-A fabrication workflow that lets a person bring an interesting physical variation back into the design makes another kind of inquiry possible. The maker can investigate how the material behaves and use that understanding to reconsider the intended object. Fabrication becomes one of the activities through which a design develops, rather than only the operation that realizes an earlier decision.
+Suppose the first paper wing curls in a way I love. I can scan the curve and cut an identical outline from a flat sheet. I can also find out which way the sheet lay when it was dampened and let a differently shaped piece curl under similar conditions. What I choose to copy depends on whether the next wing has to look the same at rest or change in the same way when I touch it.
+
+One kind of reverse engineering begins with a ruler. The other might begin by asking which side of the sheet was wet.
 
 ## Editorial source notes
 

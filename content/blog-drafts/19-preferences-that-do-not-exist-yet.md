@@ -48,6 +48,10 @@ An excellent preference predictor can help with that exploration. It may have le
 
 But the system needs to encounter a distinction that is easy to overlook. Predicting a choice someone would make under familiar conditions is different from arranging an experience through which they may come to value something else. If we use the same evaluation for both, we may reward the system for preserving a preference at the moment when changing it would have been valuable.
 
+I would like to see what remains when the prototype is taken away. Suppose a person discovers the pleasure of making a little machine hesitate. A month later they cut a notch in a paper disk to get that hesitation back, using none of the software we gave them. I have a better reason now to think the experience mattered to them. They have gone to some trouble to find it in another material.
+
+It still matters how they came to do that. Perhaps we paid them to teach the next workshop. Perhaps the hesitation had been part of their work for years and our vocabulary finally gave us a way to notice it. A history of the person's earlier pieces could change what I was entitled to call a discovery.
+
 ## The uncomfortable part of forming a preference
 
 We should be careful about celebrating the ability to change what a person wants. There is a difference between making a new activity available to someone and arranging their environment so that they develop a preference that serves the interests of its designer.

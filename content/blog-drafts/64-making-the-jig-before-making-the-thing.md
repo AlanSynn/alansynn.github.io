@@ -10,9 +10,9 @@ This changes the unit of evaluation for automation in fabrication. We often eval
 
 Sometimes a jig takes more effort to build than the original task. Its usefulness depends on how often the operation will recur, how much variation needs to be supported, and whether other people can use it. A very specialized jig can be an excellent tool for one practice and a poor general solution.
 
-The cost of building the guide can be worthwhile when it is shared across projects or people. It may be a poor choice for a single object that will not be made again. A design system that proposes such a guide should have a reason to believe the relevant operation will recur, rather than assume that every repeated measurement deserves another artifact.
+Suppose I spend thirty minutes making a guide that saves two minutes per part. After fifteen parts I have earned back the time. Now suppose the guide lets a colleague do the work while I am away. For a workshop with a deadline on Tuesday, the first part made on Monday might be enough to justify the entire expense.
 
-A system that can design a jig as well as the final part gives its user something reusable. The next time someone needs to perform a related operation, they may be able to work from the knowledge embodied in the guide. I would like evaluations of fabrication systems to account for the processes they make available to people, alongside the objects they produce.
+Those are two ways in which a tool can pay for itself. The first lives in a count of repeated operations. The second is only visible if I put the names of the people who can perform them on a calendar.
 
 ## Editorial source notes
 

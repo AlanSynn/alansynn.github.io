@@ -12,7 +12,9 @@ There are limits to improvisation. A tool that looks appropriate may be fragile,
 
 An evaluation should make clear what the robot can safely establish about an unfamiliar object's suitability. It might recognize a promising geometric property and still need evidence about rigidity or grip. Selecting a plausible candidate is a useful intermediate result; successful and permissible use requires more.
 
-To examine this capability, give the robot an unfamiliar object in a controlled, benign task and ask whether it can identify a usable property. Keep the physical and safety constraints explicit. A successful result would tell us something about how the robot relates visual and physical observations to a purpose, beyond the accuracy of its category labels.
+For a tabletop puzzle, hide every object name from the program and offer a picture of a familiar tool beside an odd piece of plain card. Only the card can slide under the paper tab the robot needs to raise. In the next round, glue the card to the table.
+
+I am curious whether the robot will switch its allegiance twice. Familiarity loses to geometry in the first round. Geometry loses to the ability to pick the thing up in the second. A useful category here might have a life expectancy of about one move.
 
 ## Editorial source notes
 

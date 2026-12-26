@@ -52,6 +52,10 @@ We may eventually have models that are very good at predicting those reasons. Th
 
 A maker may prefer something they did not expect to prefer. A tool can help make that discovery possible.
 
+Suppose I can spend a fixed amount of time on a movement. Smoothing a sharp reversal by beginning the turn earlier can take time from a perfectly good approach. Finishing later takes time from the next gesture. I would like to feel those two prices separately.
+
+Give the maker a way to pin the instant of arrival, then a way to pin the instant of departure. Show the two results side by side at their intended speed. If the maker will tolerate a surprisingly abrupt turn to keep the departure on time, that is a clue to what the sharp corner was doing for the piece. A still image of the curve made it look rather unattractive.
+
 ## The character of a movement
 
 A good automaton needs to move. Once it can move, a person has many ways to make the movement interesting. The movement can feel like a little effort, a moment of surprise, or a repeated gesture with a particular rhythm. Different figures can invite entirely different choices.

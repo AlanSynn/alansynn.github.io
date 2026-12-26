@@ -54,6 +54,10 @@ The important property is the relation between the event that is delayed and the
 
 This gives us a reason to study the timing of the activity itself. Observe how a person interacts with a system, identify where feedback informs their next decision, and measure the behavior of the system at those points. We might discover that a delay in one part of a workflow deserves much more attention than a larger delay somewhere else.
 
+A pause of half a second before I put the pen down gives me time to wonder whether the application is ready. The same pause after I begin drawing gives me a different problem. The line under my hand is missing. I may already be correcting a stroke the computer has yet to show me.
+
+Run the same recorded stroke through both systems and those corrections will disappear from the experiment. That is a fine way to measure the renderer. It is an unfortunate way to investigate how often a person has to draw a line twice.
+
 ## What I would ask an optimization agent to improve
 
 An agent could be extraordinarily useful in addressing latency. Given a sufficiently reliable benchmark, it could investigate implementations, choose among caching strategies, examine a trace, and test whether a change improves the reported behavior.

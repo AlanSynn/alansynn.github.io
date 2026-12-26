@@ -4,8 +4,9 @@
 
 #show: main.with(
   title: "When the Field Moves",
-  desc: "What happens to researchers when the problems, tools, and skills that shaped their field begin to change?",
+  desc: "When a model overtakes a dissertation project, what evidence would justify staying, leaving, or changing the question?",
   date: "2026-08-12",
+  updatedDate: "2026-12-26",
   tags: ("academia", "philosophy-of-science", "history-of-science"),
 )
 
@@ -81,7 +82,13 @@ The authors show case studies in which this kind of loop discovers solutions tha
 
 There is a strange inversion here. For years, a strong verifier felt like protection against nonsense. It still is. Now it can also become an engine for automated discovery. And once a machine can optimize against a verifier, another question becomes more important: _Did we build the right verifier?_
 
-A system can become very good at the objective we gave it. That does not mean the objective captured the thing we actually cared about. The faster optimization becomes, the more consequential that distinction becomes.
+There is a decision I would want a lab to make _before_ it learns whether a new model beats its student. What result would persuade us to retire our method?
+
+Imagine a dissertation on scheduling. An agent writes a better scheduler overnight. The student notices that it leaves a small group of jobs waiting indefinitely. This is potentially an important discovery. It is also exactly the kind of objection I would be tempted to invent to rescue three years of work.
+
+I would go back to the workloads and promises we made before the agent arrived. Did we ever check how long those jobs waited under our own method? Would we have rejected our best result for doing this? If we had never asked, I would want to rerun both methods under the new requirement and give the agent a chance to optimize for it too.
+
+The most uncomfortable outcome is that the agent wins again. We have learned something about starvation, improved the evaluation, and lost the original argument for our scheduler. Those are three separate entries in the record of a Ph.D. If the institution recognizes only the last one, it has given the student a powerful reason to stop after finding the first flaw.
 
 == Honesty without cruelty
 
@@ -105,6 +112,6 @@ We still play chess after machines became better at chess. We still calculate by
 
 I started my Ph.D. thinking that the challenge was to become an expert before I ran out of time. Now I think there is another challenge. What happens when expertise itself moves? We will not all answer that question in the same way. We will not move at the same speed. Some people will find a new direction quickly. Some will keep working on an old problem for good reasons. Some will discover that what they really cared about was deeper than the method they had been using. Some will lose a form of work they genuinely loved.
 
-There is no reason to pretend that nothing is lost. There is also no reason to believe that everything is. A field can move without making everything that came before it foolish. We can change our minds without treating our former selves with contempt.
+What I owe a student in that position is a decision I can make before I know who wins. If a careful comparison ends the project, which part of that work will count toward the degree? Who will pay for the time it takes to turn the result into something another lab can use?
 
-And perhaps that is the harder question a changing field leaves us with: not only what we can still do, but what we still believe is worth doing.
+It is easy to praise someone for changing their mind after the fact. I would trust a lab's commitment to scientific honesty much more if a student could afford to find out that the lab was wrong.

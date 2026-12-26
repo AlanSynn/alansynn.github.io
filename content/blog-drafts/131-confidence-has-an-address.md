@@ -12,9 +12,9 @@ This matters in evaluating other people's arguments as well. A person who is con
 
 It is also possible to have different reasons for revising related predictions. A new technical capability might change the expected speed of automation, while evidence about hiring practices changes the expected institutional response. Specifying these dependencies allows us to update the relevant part of the argument without pretending that every kind of evidence bears on every conclusion.
 
-A stronger prediction can make these locations visible. It can tell us which observations would affect which part of the forecast. Changing our mind about one condition then need not require either defending or abandoning the whole prediction.
+Suppose I predict that agents will write most of a company's code and that the company will employ fewer programmers. A year later the first thing has happened. Hiring has doubled.
 
-A useful forecast identifies the parts of its account that a new observation could change. The capabilities of a system may develop as predicted while the institutional response goes in another direction. Being precise about where confidence belongs makes it possible to learn from the second result without pretending that either the entire forecast succeeded or the entire forecast failed.
+I owe the reader two accounts. How much work did the company decide to undertake? What new obligations came with the generated software? If I cannot say what assumptions I made about demand and upkeep, I have very little right to treat the first half of my forecast as evidence of how close I came on the second.
 
 ## Editorial source notes
 

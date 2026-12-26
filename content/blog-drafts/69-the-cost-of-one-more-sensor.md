@@ -4,7 +4,9 @@
 
 Adding a sensor to a robot changes what the robot can know. It also changes the equipment someone must maintain, the observations the software must reconcile, and sometimes the information people sharing its environment must disclose. A laboratory comparison can establish the first benefit while making the other changes difficult to see.
 
-An installed sensor also becomes part of the system someone has to operate. Its observations need to remain aligned with the robot. It may introduce calibration work, extra cables, fragile connections, or new failure modes. In a shared space, it may collect information that people would prefer not to provide. The design choice extends beyond the accuracy obtained in the original experiment.
+Imagine adding a camera to see behind an arm. In the lab the second view settles an ambiguity every few seconds. At the next site somebody has mounted the same camera on a door. Each time the door closes in a slightly different position, the camera offers a beautifully sharp contradiction of the first view.
+
+I would watch the first five minutes after somebody moves that door. Who notices? Who has the means to put the two views back into agreement? For that person we have delivered a second instrument along with a new job.
 
 A meaningful comparison begins with the uncertainty that the extra sensor is supposed to resolve. Suppose a robot occasionally needs to know the precise position of an object. It might carry another sensor everywhere. It might also move to a better observation point when the information is needed. These approaches distribute complexity differently between the hardware and the behavior of the robot.
 

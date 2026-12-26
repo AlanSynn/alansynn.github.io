@@ -50,6 +50,10 @@ An assistant can simulate many of those conditions. It can also help organize a 
 
 This is an important distinction for thinking about the claim that education will become inexpensive. The instructional component may become remarkably accessible. We may still need arrangements that give people time to learn, provide relevant experiences, and allow them to develop relationships within a practice.
 
+Imagine a firm that stops hiring beginners and instead pays a premium for engineers with three years of experience. For a while it can look like a wonderfully successful experiment in automation. It is buying the graduates of somebody else's apprenticeship.
+
+The interesting year is the one in which the last cohort trained under the old arrangement has moved on. I would look for the firms still willing to hire somebody for their first six months, and then follow where those people work in month thirty-seven. A company can be very good at replacing entry-level work and still have no idea how to replace entry into the profession.
+
 ## Who carries the cost?
 
 A person learning while doing useful work can receive payment for some of the time it takes to become knowledgeable. If the work no longer needs to be done by a person, learning may become an activity they are expected to finance separately.

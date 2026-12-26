@@ -12,7 +12,9 @@ Those resources have costs. Someone must maintain them, make decisions about cha
 
 The interests of communities can diverge when a shared tool needs to change. A revision that makes one form of work easier might make another community's artifacts difficult to use. Preserving compatibility, supporting a transition, or allowing a community to maintain an alternative are different arrangements for distributing that cost. The shared infrastructure becomes part of the conditions under which their distinct practices can survive.
 
-Plurality depends in part on the things people can agree to maintain together. A useful shared resource gives small communities room to develop different purposes without making each of them carry the full cost of their infrastructure. Its governance matters because a change to that resource can determine which practices are still feasible.
+Suppose three small communities share a file format. One wants to add a feature that will make its own drawings much easier to edit. The others have shelves of old designs that still need to open. Their disagreement is now over who will pay to maintain a reader for yesterday's files.
+
+This is the meeting I would like to attend before forecasting a flowering of small creative communities. Can the group that wants to move quickly afford to carry the old reader? Can the others leave with their drawings intact? A common foundation can support a surprising variety of futures if the people who built on it can afford to disagree.
 
 ## Editorial source notes
 

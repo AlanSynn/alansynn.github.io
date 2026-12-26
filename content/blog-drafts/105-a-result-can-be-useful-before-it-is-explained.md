@@ -4,15 +4,13 @@
 
 An engineer can discover that changing a component prevents a failure before developing a convincing explanation of why it prevented the failure. The observation can be useful immediately. An explanation may become much more valuable when the engineer needs to decide whether the same intervention will work somewhere else.
 
-The distinction becomes important when the result travels. A practitioner who wants to solve a closely related problem may have a good reason to use the method. A researcher who wants to apply it under substantially different conditions may need to understand what made it effective. The same evidence can be sufficient for one decision and insufficient for another.
-
 Consider an image-processing method that works well under a particular form of lighting. We can benefit from the method without knowing whether it relies on a property of the material or a regularity in the lighting. If we take the method into another environment, the difference between those explanations may become consequential.
 
-If the method is intended for a controlled production environment, demonstrating its effectiveness there may be sufficient for adoption. If the same method will be used under unfamiliar lighting, a better account of the properties it depends on becomes valuable. The cost of misunderstanding the mechanism changes with the decisions someone needs to make.
+A workshop that controls the lights can use the method on Monday. On Tuesday the purchasing department calls.
 
-AI will make it easier to discover procedures whose behavior exceeds our understanding of them. I expect that to increase the amount of useful knowledge we have in one sense, while producing many opportunities to investigate why that knowledge travels or fails to travel.
+Before spending the entire budget looking for the explanation, I would ask the engineer what they expect to change next. If a new camera is arriving on Friday, borrow one for an hour. A successful trial may settle the purchase even while two excellent accounts of the image processing continue to disagree.
 
-The value of explanation becomes visible at the point where a result needs to travel. A useful method gives us something worth investigating; a useful explanation helps us recognize the conditions under which we have reason to take it into another setting. Research can make progress in either direction.
+A year later the company wants to support a hundred cameras it has no opportunity to borrow. Now I would dearly like to know whether our success depended on the lens, the exposure or a coincidence in the way the first two cameras stored their images. An explanation buys freedom from some future experiments. The value of that freedom depends on which experiments are coming.
 
 ## Editorial source notes
 

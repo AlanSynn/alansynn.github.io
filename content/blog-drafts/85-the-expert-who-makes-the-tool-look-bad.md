@@ -10,9 +10,9 @@ The same feature can be valuable to someone who is learning. A guided sequence o
 
 One useful comparison would let the expert use the new workflow and then ask which established operation became difficult to express. If the expert can accomplish the same operation after a small change in practice, the issue may concern learning the interface. If the representation cannot express a relationship central to the work, the design itself deserves reconsideration.
 
-Comparing beginners and experienced users can reveal how their understanding of the activity shapes the usefulness of a feature. It can reveal different ways of understanding the task. A tool may need to support movement between those ways as someone learns.
+An expert exports a drawing the instant our editor opens. The novice stays inside the editor and produces a lovely page. On a measure of engagement with our tool the novice wins by an afternoon.
 
-I would examine what the expert accomplished through their earlier practice and whether the new tool provides another way to accomplish it. Sometimes the expert needs an opportunity to learn a different workflow. Sometimes the workflow needs to change. Observing their work can help us distinguish those cases before we decide that resistance is a problem to eliminate.
+Follow the exported file. Perhaps the expert is about to use a familiar shortcut. Perhaps the drawing has to fit a shop template our editor cannot read. In the second case I want a copy of the template before I redesign a single control. The expert has just shown us where our account of the job ended.
 
 ## Editorial source notes
 

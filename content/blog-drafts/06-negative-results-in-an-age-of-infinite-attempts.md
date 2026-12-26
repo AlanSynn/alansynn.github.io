@@ -14,7 +14,9 @@ This also matters when reading a positive result. If an agent has searched a lar
 
 There is a practical limit to how much failed work can be reported. Recording every intermediate result can bury useful observations. Selective reporting can be misleading in the other direction. The useful level of detail depends on what the failure establishes, the range of alternatives actually explored, and the decisions a later researcher could reasonably make on the basis of it.
 
-When experiments are abundant, an important scientific resource may be the understanding that organizes them. The failure of one candidate is a small event in a search. The discovery that many candidates failed for the same reason can tell us something new about the problem. That is the kind of negative result I would like the scientific record to retain.
+Here is a negative result I could build on. With the pivot fixed in this hole, the tip of a rigid arm stays on a circle. Three distinct collinear targets cannot all lie on that circle. I can stop trying arm lengths immediately. Move the pivot during the stroke, or let the arm change length, and I have a reason to start again.
+
+A million failed searches might be what led someone to draw the circle. The drawing is the part I would put on the first page. It tells me exactly which expense I can avoid and which change would make spending the money sensible again.
 
 ## Source plan
 

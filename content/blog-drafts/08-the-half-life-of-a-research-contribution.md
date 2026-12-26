@@ -14,7 +14,9 @@ For a reader of a historical systems paper, it helps to ask a counterfactual: if
 
 None of this makes longevity a universal measure of research quality. An optimization that saves an enormous amount of computation for a few years can be an excellent contribution. An idea can remain influential despite being poorly supported. We should distinguish the lifespan of an implementation, the lifespan of an explanation, and the period during which a result helps people accomplish something.
 
-When reading an older paper, I would like to ask which of its conditions still describe the world in which we work. Sometimes the useful thing to carry forward is the method. Sometimes it is the account of a problem that explains why the method was needed at the time. Understanding that difference gives us a better view of what the next paper has changed.
+I like to imagine a new piece of hardware on which the old trick makes the program slower. Does the old paper give me enough information to predict the reversal before I run it? A paper that compares the cost of storing a result with the cost of computing it again might do just that. Storage can get cheaper while arithmetic gets cheaper faster.
+
+The recommendation has aged badly. The paper has just saved me from implementing it.
 
 ## Source plan
 

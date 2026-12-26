@@ -12,9 +12,9 @@ Suppose a service provides aggregate timings but no way to connect them to the u
 
 A trace can reveal that several requests waited at the same stage without telling us why that stage was slow. The next useful measurement might concern competition for a shared resource rather than another timing measurement. The value of instrumentation depends on whether it lets an investigator separate explanations that would otherwise produce similar observations.
 
-For the engineer, observability concerns what can be learned about a running system under practical constraints on the cost of observation. More instrumentation can add overhead or expose sensitive information. A useful arrangement lets the engineer or agent obtain the evidence needed for an investigation without assuming that every detail should be retained forever.
+Suppose a slow request waits a second at one service and a second at another. Two separate clocks tell me the same story whether those waits happened together or one after the other. The shortest useful addition to the record might be a line joining the beginning of the second wait to the end of the first.
 
-If agents become unusually good at interpreting performance evidence, the system's ability to supply the relevant observations may become a more visible constraint on their usefulness. A carefully chosen instrument can turn several plausible explanations into claims we have a way to investigate. Providing that opportunity is part of engineering the system.
+I could spend a week making the first service instantaneous. In one arrangement I have saved a second. In the other the second service still sets the finishing time. The missing relationship was worth a week of engineering.
 
 ## Editorial source notes
 

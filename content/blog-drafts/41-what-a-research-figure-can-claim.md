@@ -10,9 +10,9 @@ These details matter because readers often encounter the visual evidence before 
 
 Suppose the plotted mean rises while observations for one subset decline. Grouping the results differently may reveal a relationship that the original figure obscured. Neither figure is necessarily incorrect. The choice depends on whether the claim concerns the average outcome or the behavior of the method under particular conditions.
 
-I think of a figure as making a small claim in its own right. A caption should tell us enough to examine that claim, and the surrounding text should explain why the claim matters. This is different from asking the figure to prove the entire contribution of the paper.
+Imagine a graph with a dot at four on Monday and a dot at six on Friday. Draw the line between them. Now learn that the two dots describe different students.
 
-A well-designed figure gives the reader an opportunity to inspect the comparison and recognize its limits. When it makes a relationship apparent, we should also be able to see what observations establish that relationship. The finish of the figure is useful when it helps the reader do that work.
+The averages may be precisely right. The line has made it wonderfully easy to invent a child who learned two units during the week. I would try drawing the trajectories of returning students lightly behind it and putting the newcomers in a separate strip. If nobody returned, leave the space between Monday and Friday empty. It is doing useful explanatory work.
 
 ## Editorial source notes
 

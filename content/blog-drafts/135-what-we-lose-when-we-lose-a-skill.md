@@ -12,9 +12,9 @@ There are limits to what we can preserve. Every generation inherits practices th
 
 Preserving a technique in a recording and sustaining a practice among people are different arrangements. A video might help someone reconstruct an operation many years later. A community that continues the activity also provides opportunities to encounter variations, learn from others, and develop new reasons to use it. Which arrangement deserves support depends on what we value about the practice.
 
-The opportunity created by abundant capabilities may be to make some of these choices more deliberate. We can use new tools to learn about older processes, document them, and support communities that want to continue them. Whether those communities have the time and resources to do so is a separate question.
+Suppose the last person in town who can make a particular joint offers to teach it for one more winter. The museum can afford either to film the lessons beautifully or to pay a beginner to attend them and spend the spring making enough joints to furnish a room.
 
-The question for a community is which of those roles it still has a reason to support. A practice may survive as a means of learning, an enjoyable activity, or a shared way of understanding materials. Another may reasonably disappear. We should be able to make those decisions with an understanding of what is being relinquished, rather than infer from the availability of the finished object that every part of the earlier practice has been preserved.
+I would ask what we want to be possible in five years. If we want to see how the old maker held a tool, I would worry about losing the film. If we want somebody to look at an unfamiliar piece of wood and decide how the joint should change, the beginner has a strong claim on the money. Each choice saves something the other could lose forever.
 
 ## Editorial source notes
 

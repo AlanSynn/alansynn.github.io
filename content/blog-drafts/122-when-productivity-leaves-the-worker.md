@@ -10,9 +10,9 @@ The distinction matters when aggregate productivity is offered as a reason to ex
 
 The relationship can change again if the new capability creates demand for other activities. An inexpensive way of producing software might make projects feasible that nobody was previously willing to fund. Some people may find new work in those projects. Others may be unable to move into the resulting roles.
 
-Consider two organizations that obtain the same reduction in the labor required for a service. One faces growing demand and uses the additional capacity to serve more people. The other has little opportunity to expand and reduces its staffing. A measurement of the productivity improvement alone cannot distinguish the consequences for employment. Demand and the distribution of control over the resulting capacity matter.
+Imagine a team whose Friday report can now be finished on Monday. For a month everybody has time to investigate anomalies. Then the people who read the report begin to ask for one every morning. By the end of the quarter the team is producing five reports and has stopped investigating anomalies.
 
-A technological advance changes the range of arrangements an organization can afford. It leaves the distribution of the gains to decisions about ownership, demand, working time, and bargaining power. A forecast about people's lives needs an account of those decisions. A measurement of the improvement in output is only the first piece of evidence.
+The numbers in the productivity presentation are excellent. What I would like to see beside them is a dated copy of the agreement about how often a report is due. Somewhere between the first Monday and the last Friday, somebody acquired the right to spend four days of somebody else's week.
 
 ## Editorial source notes
 

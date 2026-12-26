@@ -10,9 +10,9 @@ Virtual and augmented reality bring this relationship into the system itself. Wh
 
 The relevant relationship can fail even if each displayed frame looks plausible when viewed separately. A small error that changes systematically as a person moves may make a virtual surface appear to slide relative to the physical world. An experiment intended to establish stable registration needs to examine that relationship through motion.
 
-The relevant evidence is therefore often a trajectory of observations rather than an individual image. We need to see how the representation behaves while someone changes position. A static comparison may be appropriate for a static task. It cannot establish all the properties of an interactive visual medium.
+Let a person walk slowly past a virtual window. At the end, ask them to walk back. A post outside passes behind the frame on the outward trip. Where does it emerge on the way home?
 
-To evaluate a display that is intended to support movement, I would examine the scene through a sequence of actions a viewer can take. The important evidence may be a change in the scene that occurs at the wrong moment, or a relationship that ceases to hold when the viewer moves. Those observations tell us about the experience the system makes possible, beyond the quality of a particular frame.
+Mark the two crossing places on the floor. A difference might lead us to ask about delay, tracking, or a scene that changed between trips. Try again more slowly and stop at each mark. The two marks give a display engineer a place to begin investigating a complaint that might otherwise have sounded like “Something feels strange when I move.”
 
 ## Editorial source notes
 

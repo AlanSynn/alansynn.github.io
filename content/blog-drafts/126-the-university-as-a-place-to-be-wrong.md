@@ -12,7 +12,9 @@ A student who learns that a proposed mechanism cannot realize a particular motio
 
 As agents make particular forms of research much faster, I wonder what will happen to the time available for becoming a researcher. An institution could expect students to produce more results within the same period. It could also give them more room to explore questions and understand relationships that were previously difficult to investigate.
 
-A university has to decide what time spent doing research is supposed to provide for the person doing it. An institution that values the development of a researcher has a reason to make room for examining a failed explanation, even when it could obtain another useful result more cheaply. The time available for that inquiry is part of the education.
+Imagine a student walking into a meeting with a clean argument that the machine in the grant proposal cannot work. The grant still has a year to run. Does the student spend it developing the argument, looking for a weaker assumption, or building a demonstration that works just well enough for a photograph?
+
+A university's answer to that question lives in the next year's funding decision and in the student's degree requirements. I would trust the promise of intellectual freedom most in the place where the person who found the flaw gets the time to follow it.
 
 ## Editorial source notes
 

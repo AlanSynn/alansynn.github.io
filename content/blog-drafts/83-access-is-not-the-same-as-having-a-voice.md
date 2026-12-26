@@ -10,9 +10,9 @@ Imagine a group choosing how to automate a shared workplace. An interface collec
 
 Participatory design can help make such boundaries visible. One question worth asking is which parts of the design are genuinely open to revision. Another is whether the people involved can introduce a question the researchers did not anticipate. There are legitimate constraints on a project, including budgets, safety, and responsibilities to people who are absent. Those constraints should be intelligible to participants.
 
-A workshop might allow participants to change the proposed features while leaving the decision to automate outside its scope. That can be a legitimate arrangement if its limits are explicit. It should not be described as giving participants authority over the entire project. Understanding the scope makes it possible to evaluate what their participation actually changed.
+I would like to read the invitation to the next meeting. Suppose someone argued that the proposed service ought to remain optional. The invitation asks the group to choose between three ways to enroll everybody. We have a fairly good indication of what happened to the objection, even if the last meeting's minutes reproduce it word for word.
 
-A useful evaluation of participation should make visible which decisions were open to revision and what changed through people's involvement. Constraints on the project may be reasonable and need to be explained. Giving someone a way to express a concern becomes more consequential when there is also a way for that concern to affect the work.
+A more interesting invitation might ask the people who raised the objection to describe what it would cost to keep an alternative open. They can still lose that argument. This time there is a decision in the room they could conceivably win.
 
 ## Editorial source notes
 

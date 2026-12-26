@@ -10,9 +10,9 @@ It can be difficult to know the difference in advance. A programmer might design
 
 A module that exposes a particular way of storing a result may become awkward when another application uses a different form of storage. An interface that describes the operation in terms of the relevant relation can survive that change. We can investigate the distinction by examining what a new user has to understand about the original application in order to use the module.
 
-Agents will make the construction and adaptation of software components easier. That may reduce the value of some reusable implementations because generating a new one is inexpensive. Reuse can still carry a different advantage: people and other systems can depend on a common meaning that has survived several uses.
+Take a little module that lets a program ask for the next frame of a video. A second project uses it for a camera. A third lets a user scrub backward through a recording. Suddenly a perfectly innocent word, *next*, needs a great deal of explanation.
 
-A common abstraction can let several projects rely on the same relationship without sharing a particular implementation. Its durability depends on whether that relationship continues to make sense as the applications change. The unfamiliar project can therefore reveal something about the quality of the abstraction that the project for which it was designed could not.
+The camera cannot generally supply the previous instant on demand. The file can wait while the viewer thinks. I would be happy to share the description of a frame between all three projects and give each a different way of asking for time. A failed attempt to reuse the entire module has told me exactly which half is worth keeping.
 
 ## Editorial source notes
 

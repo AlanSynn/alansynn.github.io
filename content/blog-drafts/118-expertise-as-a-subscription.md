@@ -12,9 +12,9 @@ This is not entirely new. Professionals have long depended on specialized instru
 
 The useful distinction is between knowledge a person can demonstrate in another environment and a workflow that depends on a service's particular behavior. A transition may preserve the domain knowledge, some of the artifacts, and little of the automation that connected them. Examining an actual transition would tell us more about dependence than simply counting how often someone used the service.
 
-I find this an important consideration for thinking about careers. It is useful to understand which relationships with tools can be rebuilt and which are difficult to move. Someone who has learned to describe a problem, evaluate a result, and recognize a relevant constraint may have a different kind of continuity from someone who has learned a productive sequence of commands for a particular system.
+Suppose an illustrator changes studios. They can take every finished picture with them. They can even bring the prompts. What they cannot bring is a year of adjustments stored inside a service the old studio paid for.
 
-As professional work comes to depend on more extensive computational assistance, the ability to work may increasingly be something a person has access to rather than something they can carry from one institution to another. Understanding that difference means examining which knowledge, artifacts, and workflows can survive a change in provider. Neither portability nor knowledge guarantees a livelihood, but both affect the terms on which someone can participate in the next project.
+I would ask for one additional piece of work at the interview, paid for by the new studio. Take a small familiar task and show us how you would learn to do it here. The time spent recovering a lost capability belongs in the cost of hiring an experienced person. It seems rather convenient for a company to rent part of a person's expertise and then describe them as less skilled when the rental ends.
 
 ## Editorial source notes
 

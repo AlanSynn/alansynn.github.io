@@ -1,22 +1,21 @@
 # Blog editorial draft library
 
-**Status: unpublished editorial material.** This directory is deliberately outside the Astro blog collection at `content/blog/`. It contains 136 English essays in different editorial states: 20 long-form editorial manuscripts and 116 short drafts requiring expansion. None is certified for publication.
+**188 unpublished English essays.** The manuscripts live outside the Astro blog collection. This public repository has no private review area.
 
-The library starts from the existing blog's concern with how research produces knowledge, how fields change, and how AI changes the relationship between a capability and a person's contribution. It also develops independent questions in evidence, embodied intelligence, design, graphics, fabrication, and education. Avoid turning all of these essays into variations of the same AI career argument.
+Start with [the new collection of 52 essays](INDEX-137-188.md), including six suggested first reads and three paths through the earlier manuscripts. The numbers are stable editorial IDs. They do not imply a publication order.
 
-The earlier revision expanded 20 essays into standalone long-form manuscripts and added source and claim notes. The subsequent collection-wide revision edits the prose of all 136 unpublished entries: openings, argumentative continuity, conclusions, and a specific additional intervention in each manuscript. The remaining 116 still require long-form development and claim-level source review. The original groups and numbering are unchanged. The numbers are editorial identifiers, not publication order.
+- **01–36** appear below, from evidence and automation to the education of beginners.
+- **[37–136](INDEX-037-136.md)** cover ten topics from research writing to the future of work.
+- **[137–188](INDEX-137-188.md)** develop seven new groups of arguments about motion, fabrication, robots, AI, institutions, education and evidence.
+
+The first 136 include 20 longer manuscripts and 116 shorter drafts. Their bodies were revised again in December. The new collection contains independent essays with source and claim notes. All await editorial review.
 
 ## Editorial navigation
 
-- [Revision report](REVISION-REPORT.md): long-form inventory and validation status.
-- [Complete 136-entry editorial roadmap](EDITORIAL-ROADMAP.md): specific argument, evidence or example, counterpoint and manuscript state for every essay.
-- [Source verification ledger](SOURCE-AUDIT.md): reviewed URLs, scope and unresolved sources.
-- [Baseline audit](BASELINE-AUDIT.md): original 136-file inventory and mechanical findings.
-- [Editorial philosophy and writing standard](STYLE.md): ten qualitative editorial dimensions, distinct explanatory structures, and concrete examples across fields.
-- [Editorial review log](EDITORIAL-REVIEW.md): one specific intervention in every manuscript, in addition to the collection-wide body revision.
-- [Index of entries 37–136](INDEX-037-136.md): ten additional themes and their individual questions.
-
-The original 36-entry index follows. For the latest individual status and development plan, use the roadmap.
+- [Revision report](REVISION-REPORT.md)
+- [Argument and evidence plans for 01–136](EDITORIAL-ROADMAP.md)
+- [Source ledger](SOURCE-AUDIT.md) and [original inventory](BASELINE-AUDIT.md) for the first collection
+- [Writing standard](STYLE.md) and [November review notes](EDITORIAL-REVIEW.md)
 
 ## A. Evidence after the scoreboard
 

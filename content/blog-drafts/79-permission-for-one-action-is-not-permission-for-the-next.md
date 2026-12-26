@@ -12,7 +12,9 @@ Requiring confirmation for every small operation would make delegation exhaustin
 
 The purpose of a request could remain attached to the operations through which the system carries it out. Retrieving a specified file may require reading a directory listing; retaining unrelated content for another task is a different operation. The design question is how to make the necessary scope practical without allowing technical access to determine the entire authority of the agent.
 
-A useful delegation system can connect authorization to the activity for which it was given, and let people revise that authorization as the activity changes. It should be possible to complete a request without treating everything the system can access as information it is entitled to retain or use for another purpose.
+Imagine asking the same assistant a week later for a birthday present idea. It suggests something wonderfully apt, learned from a page it happened to see while fetching the notebook. The retrieval was authorized. The surprise is how long the drawer stayed open in the assistant's account of me.
+
+A useful question for the person buying such a system is whether a task can end. I want to be able to keep the notebook on my desk while letting the errand, and what the assistant saw on the way, come to a close.
 
 ## Editorial source notes
 
