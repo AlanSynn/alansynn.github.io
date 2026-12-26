@@ -50,6 +50,10 @@ It bothers me that I might find it easier to explain an objection to a paper I c
 
 There are other issues. Several agents may rely on similar training data, assumptions, or sources. Apparent agreement among their criticisms need not be independent corroboration. A reviewer may find a persuasive claim in an agent's response and repeat it without checking the original evidence. Confidential submissions cannot simply be transmitted to whichever external system seems convenient. Venues would need clear policies about authorized access, artifact execution, confidentiality, and the responsibility for resulting judgments.
 
+## Making the reviewer spend a little time
+
+There is a useful asymmetry in what the two parties know. The authors may be able to run an experiment easily and have very little idea why I would care about it. I know exactly which sentence in the introduction made me uneasy and which conclusion I would be unwilling to draw without the experiment. Even an excellent agent with full access to the artifact will have some difficulty telling them what I have decided to leave out of my review.
+
 Here is a small change I would make to a review form. Under each experiment I ask the authors to perform, give me room to describe two plausible outcomes and how each would affect my recommendation. Allow me to leave it blank and list the experiment as a suggestion.
 
 Some of the most interesting ideas I could offer another researcher would go in that second category. I would be very happy to receive them myself. I would be even happier to be able to write back after the deadline when I had something interesting to tell the reviewer.

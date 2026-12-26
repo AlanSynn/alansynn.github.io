@@ -2,6 +2,19 @@
 
 ## December 26, 2026
 
+### Length and pacing
+
+The eight published essays range from 1,512 to 3,388 words of prose. For a reader who found the longer essays demanding, the reference here was the shortest, [What My Best Answer Could Not See](../blog/what-my-best-answer-could-not-see.typ). At 80–100% of its length, a piece runs to about 1,210–1,512 words. The five essays that go further include [188](188-what-i-want-the-next-machine-to-make-difficult.md), where the person receiving the flower gets a chance to change the mechanical problem.
+
+| Collection | Median at `14fd6d6` | Revised median | Revised range |
+| --- | ---: | ---: | ---: |
+| 01–188 | 393 | 1,249 | 1,211–1,924 |
+| 137–188 | 422 | 1,238 | 1,211–1,566 |
+
+The revision develops the 174 pieces below that range. In [153](153-the-robot-should-miss-me-when-i-leave.md), the reader can work out why switching partners costs the two teams time, then ask whether Bo would have any reason to want the original pairing back. The separate [unlisted forecast](../blog/when-the-score-stops-mattering.typ) came down from 5,893 to 3,038 words, retaining both figures and all 24 references.
+
+Counts use rendered prose and omit titles, headings, figures, tables, endnotes, bibliographies and editorial notes. They give a sense of scale. No reading time or comprehension was measured.
+
 ### Reading the argument in a drawing
 
 The revision from `b1579ef` covers all 188 numbered essays. The manuscripts contain 102 new SVG diagrams, 85 Markdown tables and one existing research figure from MotionSmith. Source notes and status now follow each essay in a disclosure. The numbers in made-up examples illustrate a calculation. They carry no claim of participant data.

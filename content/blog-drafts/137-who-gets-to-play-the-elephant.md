@@ -20,6 +20,12 @@ A useful description of the piece would plot the height of the leg against the a
 
 This has a rather inconvenient consequence for someone interested in reconstructing a mechanism from a video. Even if I manage to build something that reproduces every frame of the film, I can be wrong about what a person is going to be able to do with the object.
 
+There is something odd about the usual way of setting up that reconstruction problem. I know where I would like the leg to be at each instant. I am looking for a rigid object to put behind the elephant, and a succession of things to do to that object, that together will put the leg there. I am extremely interested in a measure of the distance between the two legs, the one I saw in the film and the one my mechanism produced. If I get that distance all the way down to zero, have I finished?
+
+Try turning the handle backward a little, just after the leg leaves the flower. Can you make the elephant reconsider? Does it take an almost imperceptible movement of the fingers or a very deliberate turn of the wrist? I could make the original film with a machine that gives me quite a bit of space on the crank to play with this moment. I could also make it with a machine on which I would have some difficulty finding the moment again.
+
+Once I have seen the piece I might have a fairly definite opinion about how I want to play it. When I am making it I might be considerably less certain. This gives me a reason to keep looking at candidates that do an equally good job of the motion I asked for. It would be unfortunate to eliminate all but one of them in the interest of giving the artist a more diverse set of films.
+
 A motion designer who asks a computer for a shy elephant has an interesting additional choice to make. Which part of the shyness should persist in the hands of an indifferent operator? Which part should a good operator be able to exaggerate, or refuse?
 
 ## Four seconds with a handle
@@ -34,7 +40,15 @@ Try it once more. Take the two seconds near the flower. Let the rest of the turn
 
 For the maker I want three short films on the screen at once. Line them up at the moment the leg begins to settle. The viewer can now see where the extra second came from. I think a person could have a sophisticated argument about the timing of a machine this way before learning what any of its parts are called.
 
+## A drawing of the hand
+
+I have been making a substantial assumption in my explanation of the two drawings. The person turning the handle is willing to perform my second drawing on whatever version of the machine I put in front of them. This is very convenient for a computer. I can take a recording of the crank angle, put a hundred different linkages behind it and have a hundred comparable performances by the same person.
+
 There is a physical reason to take the films back out of the computer. A handle can get heavy under your fingers at just the place you were hoping to speed up. If everybody slows down at the flower, I want to know what the machine felt like there. Even the drawing of what the hand did might be partly a drawing of the mechanism.
+
+There is an experiment I would particularly enjoy doing with the two imaginary elephants. Take the performances of people turning the first one and use the recordings to drive a simulation of the second. Then put the second elephant in their hands. I would be curious to see a movement in the simulation I couldn't persuade any of the original performers to make. Perhaps the crank resists them. Perhaps the instant they see the leg move they want to do something else.
+
+Give the handle to someone who can see only the mechanism. Then let them turn the box around and try it again. I could learn something about the performance by watching what changes the moment the person discovers there is a flower.
 
 What if I designed the elephant from the other end? Give the maker a plain handle and let them record a few different ways of turning it. For each mechanism the computer proposes, play the elephant with all of those performances. For a piece in a lobby that most people will encounter just once, I might choose a design for which different performances produce much the same hesitation. If I am going to play the elephant myself every evening I might be rather disappointed in that design.
 

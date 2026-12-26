@@ -16,7 +16,7 @@ Browse [the new collection of 52 essays](INDEX-137-188.md), including six sugges
 - **[37–136](INDEX-037-136.md)** cover ten topics from research writing to the future of work.
 - **[137–188](INDEX-137-188.md)** develop seven new groups of arguments about motion, fabrication, robots, AI, institutions, education and evidence.
 
-The first 136 include 20 longer manuscripts and 116 shorter drafts. The December revision covers every manuscript. The new collection contains independent essays with source and claim notes. All await author review.
+The original inventory distinguished 20 longer manuscripts and 116 shorter drafts. The December revisions brought the collection to a median of 1,249 words of prose per essay. All 188 await author review.
 
 ## Editorial navigation
 

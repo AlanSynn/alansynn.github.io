@@ -2,7 +2,7 @@
 
 One of the first things I would do to find out whether I had made a drawing program faster is to take the pen away from the person drawing.
 
-Record a few minutes of somebody drawing, keep the positions and times of the pen, and play them back against two versions of the program. This is a comparison I would be quite happy to make as an engineer. I know that the two implementations have been asked to draw exactly the same lines. If the new one takes less time, I can start looking for the part of the implementation that made the difference.
+Record a few minutes of somebody drawing, keep the positions and times of the pen, and play them back against two versions of the program. This is a comparison I would be happy to make as an engineer. I know that the two implementations have been asked to draw exactly the same lines. If the new one takes less time, I can start looking for the part of the implementation that made the difference.
 
 What if the part of the improvement I care most about is that the person no longer has to draw one of those lines?
 
@@ -30,7 +30,7 @@ There is a similar question about how much bad luck we can fit into one person's
 
 Consider a hypothetical editor with two operations. One is used frequently and normally takes 20 milliseconds. Another is used less often and takes one second. If the second operation accounts for one percent of all requests, the arithmetic mean of the two response times is 29.8 milliseconds.
 
-That average can be quite useful for a particular purpose. It tells us something about a request selected from the observed collection. It tells us little about a person whose work requires the second operation repeatedly.
+That average can be useful for a particular purpose. It tells us something about a request selected from the observed collection. It tells us little about a person whose work requires the second operation repeatedly.
 
 The distribution across requests and the distribution across people are different things. The first gives a great deal of weight to the activities that generate many requests. Someone who performs a less common activity can experience poor performance almost every time they use the feature, while having little effect on the reported mean.
 
@@ -42,7 +42,7 @@ In the first account everyone runs into the problem once. In the second a single
 
 This is especially relevant when we report an improvement for a system used by several kinds of people. Suppose an optimization improves the frequent operation from 20 to 10 milliseconds but leaves the less frequent operation unchanged. The mean improves substantially. A person using the slow feature may experience exactly the same system as before.
 
-The arithmetic mean has fallen from 29.8 to 19.9 milliseconds. I find it quite plausible that this would be the improvement I would choose to work on. If the frequent operation happens in the middle of a pen stroke, I might be willing to give up a great deal to take ten milliseconds out of it. If it happens while the application is sitting idle in the background, I would like another look at the one person who spent all afternoon waiting.
+The arithmetic mean has fallen from 29.8 to 19.9 milliseconds. I find it plausible that this would be the improvement I would choose to work on. If the frequent operation happens in the middle of a pen stroke, I might be willing to give up a great deal to take ten milliseconds out of it. If it happens while the application is sitting idle in the background, I would like another look at the one person who spent all afternoon waiting.
 
 ## Where the delay occurs in an activity
 
@@ -52,7 +52,7 @@ Run the same recorded stroke through both systems and any difference in how peop
 
 Suppose the person selects a control point, moves it, and sees a new curve. The display is part of a process through which the person decides how to move the point next. If a particular update arrives late, the person may be making their next movement on the basis of an earlier state of the drawing. They might stop, make a corrective movement, or alter the way they work.
 
-Here the record we play back has a peculiar property. A very good version of the program could be instructed to reproduce a correction that only made sense in a bad version of it. If I trace the pen, at some point I am tracing the behavior of my own software.
+Here the record we play back has a peculiar property. A good version of the program could be instructed to reproduce a correction that only made sense in a bad version of it. If I trace the pen, at some point I am tracing the behavior of my own software.
 
 Imagine I improve the renderer and repeat the original experiment with the artist. This time I see far fewer corrections. Can I conclude that the person benefited from the faster feedback? They have drawn the same thing twice. They may have learned something about the shape they were trying to draw or about how to move the pen. If I always show them the faster version second, I have made these accounts unnecessarily difficult to separate.
 
@@ -68,7 +68,7 @@ All of these goals can admit technical evaluation. Some may require a different 
 
 For the editor, I would like to give the agent a recording of the pen and a recording of when each piece of the line became visible. It could start by looking for places where an especially long stretch of movement was still missing from the display. How much could it shorten those stretches? What would we have to give up in the quality of the line while the hand was moving? Could we restore that quality once the pen was lifted?
 
-Suppose we do all of this and the system is considerably faster. I would keep the original recording. It lets me return to a problem that may have become difficult to reproduce now that the program responds so well. That is a very good reason to keep a benchmark after it has ceased to describe the way anybody works.
+Suppose we do all of this and the system is considerably faster. I would keep the original recording. It lets me return to a problem that may have become difficult to reproduce now that the program responds so well. That is a good reason to keep a benchmark after it has ceased to describe the way anybody works.
 
 I would also like to sit down beside the person with the pen again. In the comparison I began with, the highest compliment I could pay the two experiments was that the input was identical. Here I am hoping we have made enough of a difference to change it.
 

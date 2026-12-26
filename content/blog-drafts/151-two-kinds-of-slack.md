@@ -12,13 +12,43 @@ There is a second kind of looseness I might want very much to remove. Perhaps th
 
 For the drawing I am assuming that the door moves as soon as I pull and that a snag has taken up some thread. If I look only at the start and finish, the door opens and the bell rings both times. To see the mistake I have to decide how far the door ought to be open when I hear the sound.
 
+## Why I would stop halfway
+
+Put a pencil mark on the string where it disappears behind the scenery. In one performance I pull until the mark travels four centimeters and hear the bell. In another I pull three centimeters, change my mind, and let go. So far nothing very interesting has happened. Our audience has learned that sometimes the door begins to open and the visitor goes away.
+
+As somebody trying to understand this machine, I would pay quite a lot of attention to the next visitor. Can I now pull the string three centimeters without ringing the bell?
+
+If I cannot, I have a way of remembering a visit that the audience might have thought had no consequences. I could tell a story with that. The first visitor almost gets caught. The second moves the door the same small distance, trusting the experience of the first, and wakes up the whole house. I can imagine spending a fair amount of time trying to build a mechanism with exactly this property.
+
+What makes the snag a nuisance in my original piece is that I can neither count on this memory nor ask the machine to forget. I would like to know if there is something I can do to the handle between performances that brings the thread back to a condition I recognize. It might be enough to pull the door all the way open once and give the thread time to settle. It might take a trip behind the stage. To an audience those can look like exactly the same machine, provided somebody has been kind enough to go backstage.
+
 Try pulling to a few different distances, returning the handle, then making the same full pull each time. Record the door angle at the first strike. If the preceding pull changes that angle, a single number printed beside the word “slack” will be a poor instruction for reproducing the scene.
+
+I would keep the order of the trials. Imagine a little notebook with only two entries under *door angle at first sound*, twenty degrees and forty degrees, each occurring half the time. If the machine alternates reliably between the two, I can make a good decision about which scene to play next just by listening to the previous one. If the order is quite irregular, the same page in a paper reporting the average angle and its spread might leave me with a rather bad idea of what I can rehearse.
+
+There is a nice way of showing a maker why I want both columns in that notebook. Draw the angle at the first strike against the angle at the previous one. A perfect alternation gives me two points away from the diagonal. A machine that can repeat either strike gives me points on the diagonal too. I know what sequence of movements to try to reproduce the next time the maker comes over.
+
+## What did I delay?
 
 The time between the door moving and the sound also depends on how fast I pull. If the playwright wants exactly one second of suspense, a loose string is an unreliable clock. If the bell should ring when the door has opened just enough to reveal a face, the connection to distance is its best feature.
 
+Try a performance in which I open the door just short of that face and wait. I can keep you there for as long as you are willing to watch. This is one of the wonderful things about playing a machine by hand. Somebody in the audience starts to laugh. I can stay just short of the next piece of the story until they are ready for it.
+
+Now put a microphone beside the bell. Record a particularly good performance. If I supply an automatic controller with the time of every movement of the door and the sound of the bell, I can give a second audience a good reproduction of the first evening, including an inexplicable stretch of silence for a laugh that never came.
+
+I suspect this is part of what attracts me to working on these little mechanisms after working on computer systems. It makes a question about the cost of a delay look suddenly incomplete. I would like the connection between the handle and the door to be as responsive as I can afford to make it. I would like a considerable amount of travel between the first movement of the door and the bell. The first improvement lets me do something quite subtle with the second. A number for the total time between pulling and hearing gives me very little help deciding what to improve.
+
+## Editing the bell
+
 What makes this difficult for me as a tool builder is that I am tempted to give the artist a timeline with a little marker for the bell. I know how to move that marker. But does moving it change the length of the thread, the speed of my hand or the time at which a recorded sound is played?
 
-These are three different things I could build from the same drawing of the performance. Let someone else pull the string at a different speed and I will find out which choice I made for the artist.
+Suppose I do give the artist that timeline. I could let them pin a picture of the face to the bell marker. Now stretch the beginning of the film. If I have understood what the picture means, the marker should travel with the face. If they unpin it and put it one second after the start of the pull, I should be prepared to show them a performance in which the sound comes from behind a door that has barely moved.
+
+I would like the program to volunteer one variation that breaks the apparent agreement between those two instructions. Put the hesitation just before the face appears. Play it both ways. It is a question I would find unusually easy to answer with my hands and unusually difficult to answer from a list of settings on a page.
+
+If the artist wants to take that hesitation on tour, I may owe them one more drawing. It shows the person about to operate the machine which way to move the handle before the curtain opens, so that the bell can be counted on to wait.
+
+I can take three machines back to the artist that give exactly the performance we drew together. Let someone else pull the string at a different speed, hesitate, and try again. Only then will I find out which choice I made for the artist.
 
 <details>
 <summary>Editorial source and claim notes</summary>

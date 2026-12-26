@@ -25,7 +25,7 @@ Let the gesture be a wave. Here are two imaginary logs for the same number of se
 | Wave | 9 keep the wave | 9 keep the wave |
 | Nod | 9 switch to a wave | 9 keep the nod |
 
-In a product that always starts with a wave, I can collect another million observations in the first row. I will feel quite confident about an estimate of 90 percent and still have very little idea which column I am in.
+In a product that always starts with a wave, I can collect another million observations in the first row. I will feel confident about an estimate of 90 percent and still have very little idea which column I am in.
 
 The problem becomes more consequential if that record is used to determine what the system will offer in the future. Consider a hypothetical sequence in which a generated output is more likely to be accepted because it is convenient, and acceptance makes that kind of output more likely to be generated again. The system can become increasingly successful at producing the kinds of things its earlier choices made common.
 
@@ -48,6 +48,8 @@ Imagine two identical editions of a drawing program. The first starts everyone w
 If the two groups keep composing differently, the effect has traveled beyond the default file. It might have traveled as a motor habit, a belief about the assignment, or a change in taste. Let people draw on paper and tell us which of their own pages they would take home. I would be wary of choosing among those explanations from the gallery alone.
 
 ## What would I miss?
+
+Suppose the drawing program is a success. A few years later most of the pages a new student encounters on the first day of a design class have been made by people who learned from the same starting composition. I have a hard time deciding what the control condition for my experiment ought to be now. I can give the student a blank page and be perfectly sure they have never used the software. They may nevertheless arrive with a well developed idea of what a finished page looks like. The default has acquired an audience well beyond the people who pressed the button.
 
 This is not necessarily a bad outcome. Shared forms make it easier for people to understand one another, exchange knowledge, and participate in established practices. A common vocabulary is itself a useful part of culture.
 

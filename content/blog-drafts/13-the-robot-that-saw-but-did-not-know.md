@@ -26,13 +26,17 @@ Suppose a robot is placing several cups beneath a coffee machine. Each cup needs
 
 The necessary information belongs to the history of the task. The robot must maintain some account of which object it has acted upon. It may need to recognize that object after its location changes. A description such as there are three cups on the table is accurate in both situations and insufficient for choosing the next action.
 
-The choice becomes particularly interesting when the task requires both visual detail and an understanding of what has already happened. A robot reaching toward a small object may benefit from retaining recent visual observations at a useful level of detail, especially when the robot's own arm begins to obscure the object. A robot preparing a recipe may need to remember that it has already added a particular ingredient over a much longer period. A compact statement about the event may be quite sufficient for the second purpose.
+The choice becomes particularly interesting when the task requires both visual detail and an understanding of what has already happened. A robot reaching toward a small object may benefit from retaining recent visual observations at a useful level of detail, especially when the robot's own arm begins to obscure the object. A robot preparing a recipe may need to remember that it has already added a particular ingredient over a much longer period. A compact statement about the event may be sufficient for the second purpose.
 
 In [Multi-Scale Embodied Memory for Vision Language Action Models](https://arxiv.org/html/2603.03596v1), Torne and colleagues propose an architecture that combines short-term visual memory with longer-term memory expressed through language. They evaluate the approach on tasks involving object memory and longer sequences of activity. One of their analysis tasks requires a robot to retrieve an object after seeing it placed in one of four drawers. They also report results on multistage tasks lasting up to approximately fifteen minutes.
 
 The architecture offers a constructive way to examine the relation between language and visual information. The representation that is useful depends partly on when and how the information will be needed. Language can compress an account of a completed event into a form that is economical to retain. Recent visual history can supply information about a movement or spatial relation that would be difficult to express with comparable precision in a sentence.
 
 The paper does not tell us how many objects all future models will be able to remember. The four drawers belong to one experimental task. It does provide evidence that the organization of memory can make a substantial difference to the ability of a robot to carry out a task.
+
+I am curious about what happens when the statement we decided was sufficient turns out to have left out the only detail we need. A record that I put a cup in the left drawer seems adequate until somebody asks whether it was the cup with a little chip in the rim. If I had known the question when the cup was in view, I might have been able to obtain a useful answer for the price of a second look. Now even a perfect memory for my own sentence will leave me with an errand.
+
+There is an interesting advantage to a robot in this situation. I can send it back. I would be willing to give up some ability to answer unanticipated questions about the past in exchange for a very good ability to figure out when and where it could recover the information in the present. Of course, to collect it cheaply the robot had better have remembered which drawer it used.
 
 ## A memory has to be revised
 
@@ -43,6 +47,8 @@ This is where I think the experiment gets more interesting. After the cup goes i
 If I score the first drawer the robot opens against the final position of the cup, I can give a lower score to a robot that made excellent use of the evidence available to it. It had reason to look on the left. I happened to move the cup when it couldn't see me.
 
 The ability to decide how to acquire the next useful observation belongs here too. Opening a drawer can be a way to discover whether a remembered location remains correct. The result of the action becomes new evidence. The activity of knowing about the world is connected to the activity of moving through it.
+
+A particularly revealing variation would be to let the robot buy a look before choosing. Leave a small window in the side of each drawer. It takes a little time to move the camera to the window and quite a bit longer to open the drawer. Is the robot willing to spend the time to look? I can make the view through the window more or less useful by changing what it reveals. I would learn considerably more about how the robot treats an old observation if I could make it choose to pay for a new one, and then predict when it would stop paying.
 
 ## What would convince me?
 

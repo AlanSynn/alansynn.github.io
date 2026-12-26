@@ -57,7 +57,9 @@ A section must perform an argumentative task. Choose headings that expose that t
 
 Do not require a counterargument section in every article. Introduce an alternative where it bears on the argument and follow it far enough to learn something. Do not require an AI-related final section in an essay about geometry, explanation, a practice, or an educational experience. A subject can have enduring value without a technological forecast.
 
-A long article often needs 1,200–2,500 words or more. Its necessary length follows from the work its reasoning has to perform. A complex historical or speculative essay can require much more. A shorter argument may be complete without being long. Length should not be attained by repeating the thesis in different words or adding an unrelated literature survey.
+For a single idea, use [What My Best Answer Could Not See](../blog/what-my-best-answer-could-not-see.typ) as a guide to pacing. Its body runs to about 1,500 words. At roughly 80–100% of that length, there is room to let a reader try an example, form an opinion and discover why the author had to think again. A forecast with a history to explain may need more space.
+
+An effective way to find a missing paragraph is to cover the text after a figure. What would the reader predict from the figure alone? If the next paragraph asks them to believe something else, show how the author got there. If it just repeats what they can see, cut it. Stop when the reader has enough to judge the claim.
 
 ## 3. Preserve strong claims and make their reasoning visible
 

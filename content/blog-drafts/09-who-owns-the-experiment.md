@@ -4,7 +4,7 @@ A very revealing privilege is the right to interrupt a run. Suppose the first im
 
 Those arrangements could give two researchers the same number of images at the same price. One has the freedom to discover a question during the experiment and pursue it before the object is taken away. I would ask about that interval when a facility publishes its access statistics.
 
-I am interested in this because I expect much of what I do as a researcher to become extraordinarily inexpensive. Give an agent the ability to design a controller, implement it, and revise it in response to an observation. How much does my research accelerate? I have a fairly embarrassing answer if I only get to see what my robot did on Tuesday of next week.
+I am interested in this because I expect much of what I do as a researcher to become inexpensive. Give an agent the ability to design a controller, implement it, and revise it in response to an observation. How much does my research accelerate? I have a fairly embarrassing answer if I only get to see what my robot did on Tuesday of next week.
 
 ## What we bought
 
@@ -29,6 +29,12 @@ There is a more subtle inequality even if we give the groups identical robots an
 | Pictures 3 to 100 | Already specified | Depends on picture 2 |
 
 The right column also describes what I would like to give my agent. In fact, the more capable I think it is at devising a good second experiment, the more interested I am in who gets that column.
+
+Here is an objection to my account of the privilege. A researcher making a hundred decisions on the spot can spend most of an afternoon tying up an instrument while thinking. A facility that requires everybody to specify a sequence in advance might be able to accommodate many more researchers. I could easily convince myself that the policy I dislike does a better job of distributing access than the arrangement I enjoy.
+
+I would be interested in a facility that priced the two things separately. Buy a hundred exposures, or buy ten exposures and a few minutes between them in which to decide what to do. In the first arrangement I can calculate precisely what another hour of operation will give the lab. In the second I may have a hard time explaining why we have been paying to keep the camera idle.
+
+It is worth remembering that if the interesting part of the work occurs during those idle minutes, we can increase the utilization of every piece of equipment in the building by moving that part of research somewhere else. A well funded group can use its own equipment to find out where the seam is and then make very efficient use of the shared facility. For a student who needs the shared instrument to see the seam in the first place, we have managed to make the most expensive part of the experiment a prerequisite for applying.
 
 ## Which experiments get cheap?
 

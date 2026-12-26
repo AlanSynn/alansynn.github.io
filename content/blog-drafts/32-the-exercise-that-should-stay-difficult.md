@@ -4,7 +4,7 @@ I can give you a programming exercise in which I will happily write every line o
 
 A character is supposed to move across the screen at sixty pixels a second. Every time we draw a frame we move it one pixel to the right. It looks fine on my computer. I send it to you and the character runs away.
 
-If the learner is building a larger project, this can be an excellent use of assistance. They may want to spend their time designing the character's behavior and have little reason to investigate a problem in the programming environment.
+There is a terribly simple way for an assistant to make itself useful at this point. Let it fix the program. If we have a short film to finish before tomorrow morning, I would be grateful for a version I could run on both machines. I am unlikely to have chosen this evening to pursue an interest in how the screen is updated.
 
 But if you are learning to animate something, I would like to stop just before we fix the bug. How far do you expect the character to get in one second on each of these machines?
 
@@ -15,6 +15,10 @@ But if you are learning to animate something, I would like to stop just before w
 | 120 | 120 pixels | 60 pixels |
 
 The machine on which I wrote the program is in the middle. I can give you a demonstration of the corrected program on that machine. You could watch the character travel from one end of the screen to the other as many times as you like and never discover whether I had actually fixed anything.
+
+Can the student make the two versions behave differently on the machine in the middle? Give the computer a little more work to do on every frame. Put a second character in the scene, turn on the shadows, or ask it to wait a while before drawing the next image. Can you get the first character to slow down? I am willing to call this a successful exercise if the student can make my program fail on my own computer.
+
+There is a better question about the row at the top. Does a program that moves a character two pixels at a time thirty times a second give the same result as the program in the middle? At the end of a second we agree about the position. At a particular instant in between, one machine may have drawn an image the other will never get to show. A person trying to make a movement look smooth could reasonably remain dissatisfied with the corrected program.
 
 This gives us a reason to distinguish an exercise's apparent difficulty from its educational difficulty. Writing a program can be tedious because the learner has to recall syntax, or demanding because they need to understand how a change in state affects later behavior. Assistance can remove the first burden while preserving an opportunity to investigate the second. The distinction has to be made for a particular learning purpose.
 
@@ -41,6 +45,10 @@ There are also moments when a direct answer is the useful form of help. A studen
 Here I would actually like to give the student the completed table. Write two versions of the program for them, and put a switch on the screen to choose between them. Now let them ask the machine to pause for half a second in the middle of a jump.
 
 At least two of my students might have a perfectly good reason to disagree about what should happen. I want to watch the whole jump, including the part I missed. You want the character to land on the beat of a piece of music that kept playing while the screen was frozen. Which clock should I use?
+
+There is an especially good reason to give the student a working solution here. They can now *see* the moment at which it stops matching what they wanted. It is a little difficult to care about the distinction between catching up to a clock and playing back every frame while the picture on the screen refuses to move at all. Making it easier to get to an answer can make a much more interesting kind of difficulty available to a beginner.
+
+I would try to find out whether the student can recognize the same decision when it is made on somebody else's behalf. A friend is watching the film from a slow connection. Should it occasionally stop and wait, or should they miss a piece of it? The answer might depend on whether the two of them are trying to watch it together. Perhaps I have been talking about the time on the wrong two computers.
 
 ## The future of a difficult exercise
 

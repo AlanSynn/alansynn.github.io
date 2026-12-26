@@ -28,7 +28,7 @@ If the person had originally drawn only the spatial path, there may be little re
 
 There are occasions when I would very much like the software to insist on a particular path. Imagine that a moving figure has to reach through a little opening in the scenery. The maker may be willing to change almost everything about the greeting on the other side. The hand still has to fit through the hole.
 
-How would I tell which part of the path to hold fixed? The shape of the stroke gives me surprisingly little help. A person could draw very carefully in an area where they are uncertain because they want to see a particular possibility. They might make a casual mark at the opening because it is obvious to them that the hand must pass through it. Asking them to distinguish these two places on the sketch might be far more useful than asking them to draw it more accurately.
+How would I tell which part of the path to hold fixed? The shape of the stroke gives me surprisingly little help. A person could draw carefully in an area where they are uncertain because they want to see a particular possibility. They might make a casual mark at the opening because it is obvious to them that the hand must pass through it. Asking them to distinguish these two places on the sketch might be far more useful than asking them to draw it more accurately.
 
 ## When a mechanism changes the idea
 
@@ -42,7 +42,7 @@ For automata making, the physical arrangement can matter as much as the appearan
 
 I keep thinking about a facility that a sketchbook provides almost accidentally. I can turn back a page. The earlier drawing is there even if I cannot explain what I was trying to do when I made it.
 
-Suppose I like the height of a gesture in a rejected linkage and the timing in the one I kept. Let me play the old movement beside the new one and point to the small interval I miss. I may have a very precise opinion about that interval without having a word for it. The rejected candidate has become a second sketch, drawn for me by a machine.
+Suppose I like the height of a gesture in a rejected linkage and the timing in the one I kept. Let me play the old movement beside the new one and point to the small interval I miss. I may have a precise opinion about that interval without having a word for it. The rejected candidate has become a second sketch, drawn for me by a machine.
 
 ## What a change of mind costs
 
@@ -52,7 +52,7 @@ Here is a comparison I would be interested in making. When a person changes a sk
 
 The answer could change again. Working on the second idea might have given the maker a reason to love it, even if they got there through considerable frustration. A later choice cannot tell us exactly how they felt earlier. It can still tell us something about the opportunity we restored.
 
-I expect this question to come up increasingly often in generative design. A person can become very good at describing what a particular model seems able to make. If I look only at their final request and the result, I may come away impressed with how well the model understands them. I would like to see a little of the history through which they learned to understand the model.
+I expect this question to come up increasingly often in generative design. A person can become good at describing what a particular model seems able to make. If I look only at their final request and the result, I may come away impressed with how well the model understands them. I would like to see a little of the history through which they learned to understand the model.
 
 The first sketch deserves some care for this reason too. I want the maker to have the freedom to change their mind, and a way to remember what they were trying to say before they learned what the machine would accept.
 
