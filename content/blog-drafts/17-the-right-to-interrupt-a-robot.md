@@ -2,6 +2,8 @@
 
 If I were making a video to show you how well a robot responds to an interruption, I would start filming when it resumes. Say I interrupt a robot setting the table and move a plate to make room for a drawing. As soon as I say “continue,” the machine puts the plate back. The pause worked perfectly. The robot has treated my contribution to the table as a disturbance to be corrected.
 
+![Make room for the drawing. When the plate returns, it covers the flower.](scenes/017-a.svg)
+
 Here is what I find interesting about this failure. I could give a very good account of it in the language of control. The robot is robust to fairly large changes in its environment. I could make a convincing demonstration for my paper by asking somebody to keep moving the plate.
 
 I can use exactly the same video to demonstrate an interaction I would find intolerable.
@@ -35,6 +37,8 @@ Ask a person to finish setting a table someone else has already started on. It i
 If the machine takes over from me, I want a way to tell it which of the arrangements it has inherited have a reason for being there. If I take over from it, I may want it to tell me the same thing. This is particularly important in a project in which neither of us sees everything that has happened. Perhaps the robot is the only one of us who heard somebody ask for a place near the door.
 
 I have been fairly ambitious in what I have asked of the robot. I would be willing to settle for an extremely modest interface for some of these purposes. Let me put my hand around a place on the table and ask the machine to leave everything inside it to me. Show me what it understands me to have taken over. An outline of the place is a fairly good beginning. I can tell you almost immediately that I meant the chair too.
+
+![The place setting stays inside the marked area. The chair slides out beyond it.](scenes/017-b.svg)
 
 Even that little agreement has a life in time. Does it apply while I am standing there? Until we sit down for dinner? When the machine clears the table afterward? A robot that never again touches the place I pointed at has a good memory for a bad interpretation of my request.
 

@@ -6,6 +6,8 @@ Imagine that one reconstruction contains a real handle on a cup. Another has a c
 
 There is an assumption in my proposed experiment that is easy to miss. I have to be able to move the card *independently* of the handle. Paint the stripes onto the cup along with the opening and I can give you a lovely picture of the background showing through. I want to decide which way to slide the card after you have finished reconstructing the object.
 
+![Watch the two handles while the stripes slide. Only the open handle lets the background move through it.](scenes/047-a.svg)
+
 For the moment I am going to give the person who made the two models quite a bit of help. Let the input picture have a plain white background. Let the camera look exactly through the opening. Fill the hole in the second model with a flat white piece. Arrange the lighting so that I get the same picture. The farther I can get with this very bad model of the cup, the more interested I am in the camera.
 
 ## How far should I move?
@@ -19,6 +21,8 @@ There is a curious way of spending an enormous amount of motion without getting 
 Step to the side. The edge of the handle now covers a different part of the wall. The paint on the white piece is in a bad position to keep up with that change. I could discover something about the depth of the scene in the few frames it took me to find a more comfortable place to stand.
 
 How far I need to go depends partly on the pattern I chose for the wall. I can be spectacularly unlucky with a striped card. Move just far enough for one stripe to replace the next and from a comparison of the first and last frames I may have considerable difficulty discovering that anything happened. I would be inclined to put a little mark on one of the stripes. A fairly substantial part of the method in this example is an instruction to the person making the background.
+
+![One stripe can replace another exactly. Put a mark on a single stripe and follow it through the opening.](scenes/047-b.svg)
 
 For a paper on reconstruction I would be interested in two different experiments. In the first, decide on a set of views before you see any results. This gives me an idea of how frequently the method succeeds on those views. In the second, put two plausible reconstructions next to each other and let me spend my entire camera budget trying to get them to disagree.
 

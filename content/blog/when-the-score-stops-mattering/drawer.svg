@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A cup is put away, then the front of a drawer hides it." stroke-linecap="round" stroke-linejoin="round">
+<title>A cup is put away, then the front of a drawer hides it.</title>
+<style>@keyframes mff0d3246c499{0%{transform:translate(0px,0px)}4%{transform:translate(0px,0px)}34%{transform:translate(0px,143px)}100%{transform:translate(0px,143px)}}
+@keyframes md6a1337ad8bb{0%{transform:translate(0px,0px)}40%{transform:translate(0px,0px)}81%{transform:translate(0px,-167px)}100%{transform:translate(0px,-167px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="138" y="98" width="444" height="203" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="154" y="115" width="412" height="163" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="166" y="134" width="86" height="124" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<rect x="264" y="134" width="86" height="124" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<rect x="362" y="134" width="86" height="124" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<rect x="460" y="134" width="86" height="124" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mff0d3246c499 4s ease-in-out both">
+<g transform="translate(309 56) rotate(0) scale(0.82)">
+<path d="M33 -22C80 -34 80 30 32 29V19C62 20 66 -18 33 -12Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-41 -35Q-40 34 -31 40Q0 52 31 40Q42 30 41 -35Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-35" rx="41" ry="10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-32" rx="30" ry="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-27 -11Q-25 21 -20 25" fill="none" stroke="#ffffff" stroke-width="6"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:md6a1337ad8bb 4s ease-in-out both">
+<rect x="144" y="285" width="434" height="162" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="282" y="323" width="152" height="18" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="365" cy="376" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M360 381L370 371" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+<rect x="90" y="298" width="551" height="62" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="124" y="288" width="472" height="15" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="124" y="303" width="472" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="137" cy="295.5" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M134 298.5L140 292.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="583" cy="295.5" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M580 298.5L586 292.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</svg>

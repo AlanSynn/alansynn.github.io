@@ -12,6 +12,8 @@ For a moment cover up the shadows with your hand. It should be fairly easy to pe
 
 There is something slightly unfair about calling one of these pictures wrong. I could make a little set for a photograph in which the block was hanging from a string and the closest part of its shadow happened to meet it in the image. I could put a block on a table with an overhanging edge and have its shadow fall far below. I have used a particular understanding of the table, the shape of the block and the direction of the light in reading the drawing. I am sufficiently confident in that understanding that I can easily forget I supplied it.
 
+![Watch the gap beneath the vise as its shadow drifts. The feet never move.](scenes/054-a.svg)
+
 The person using my display has a good reason to make assumptions too. In a real workshop it would take a long time to establish by measurement which of the objects I could see were resting on the bench. I would be surprised if someone put all of that experience aside when I gave them a new way of looking at the bench.
 
 ## Where would you stop?
@@ -35,6 +37,8 @@ If viewers learn to compensate after a few attempts, I would keep the first atte
 Why bother drawing a realistic shadow at all? Give me the height of the block in a little box beside the wheel. Better yet, snap the block to the table when I get close. I would happily use either of these when I knew which surface I wanted and trusted the measurement.
 
 Now put a book on the bench and a small tray on the book. I want to show somebody where a part would sit if we took the tray away. The program could know the locations of all three surfaces with great precision and still snap confidently to the wrong one. If the shadow falls on the tray, I can see something about what the program took me to mean before I let go of the wheel.
+
+![Pull the tray out from under the part. Which surface should catch the shadow now?](scenes/054-b.svg)
 
 I might want a perfectly sharp little patch directly below the part even in a room where the lighting would never produce one. I might prefer an outline of the contact area or a thin line showing the distance to the chosen surface. At this point I am designing an instrument for reading a spatial relationship. The obvious disadvantage of borrowing the appearance of a shadow is that a person could reasonably give it the authority of an observation about the room.
 

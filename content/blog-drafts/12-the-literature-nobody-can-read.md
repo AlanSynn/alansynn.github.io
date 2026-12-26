@@ -8,6 +8,8 @@ Consider two papers that report the position error of a moving point in centimet
 
 I can write a perfectly correct review in which both papers are about motion, both quantify accuracy, both measure distance in the plane, and both use the same units. I can even convert the results to millimeters for you. In one paper every point the dot visits is on the desired path. In the other, at every instant, it is an entire chord away from where it should be.
 
+![The two feet follow the same path around the pedals. One is a quarter turn late.](scenes/012-a.svg)
+
 ## A footnote worth a second paper
 
 There is an objection to my footnote which makes the example more interesting. In making the second comparison I have had to decide when the two motions began. Let the person evaluating the program turn the clock forward by a quarter turn before measuring anything. The error disappears again. I can now find a third paper whose method section explicitly says it measures the distance to the target at the same instant, and whose results are indistinguishable from those in the first paper.
@@ -37,6 +39,8 @@ The phrase *bad paper* is doing some unfair work here. I have allowed a judgment
 I expect agents to be much better than I am at keeping up with a literature. It would be a pity to use that ability to produce a shorter literature in which the same things are difficult to find. For any particular summary, I can change my question tomorrow in a way that makes yesterday's most reasonable omission the only part worth reading.
 
 So I want to be able to start my search with these two characters missing each other's hands. Give me a paper whose measure would detect the failure and another whose measure would miss it. Take me to the two definitions, and let me change how the characters move until I understand where the difference matters.
+
+![Watch the hands. Each one reaches the middle, but the handshake never happens.](scenes/012-b.svg)
 
 This seems to me a good use of the ability to write programs. Implement just enough of the two measures to let me try a late dot, a fast dot, and one that turns around. Show me the line in the paper that justified letting the recordings slide. If that line turns out to be ambiguous, give me both programs. I now know what to ask the authors.
 

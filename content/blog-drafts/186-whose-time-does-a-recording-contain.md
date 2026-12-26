@@ -12,6 +12,8 @@ There is a little question mark on the bottom row of the drawing. I could put it
 
 Suppose the teacher took a breath before beginning the hint. The student looked up. Even if I could arrange for the teacher to stop at that instant, the student may already be expecting the teacher to speak.
 
+![The teacher offers a hint. The student answers while both voices are still on the recording.](scenes/186-a.svg)
+
 I find it useful to try the edit in the other direction too. Leave the teacher in the recording. Take the student's voice out. I now have a sequence of hints, explanations and moments of silence that might make little sense as a way of teaching the lesson. If I want to understand why the teacher decided to stop explaining at a particular point, the most useful part of the recording might be the beginning of a word I have just removed.
 
 This is an elementary editing trick and a serious obstacle to the kind of research I like. I can remove a partner from the visible history of an interaction with remarkable precision. The remaining person's actions still belong to the world in which the partner was there.
@@ -37,6 +39,8 @@ I have been generous to the person watching a recording. I can wait as long as I
 Play the recording to me again and stop it just before the teacher begins. Give me another ten questions and do the same thing for each one. On which occasions would I have waited? Which differences in the student's expression, their hands or the way they started a sentence did I use to make that decision?
 
 I could learn something about my own judgment this way. If I am trying to study how a teacher chooses when to help, I would particularly like to try it with someone who knows the student. They may know how the student asks for a little more time. They might also have good reasons to wait in an interaction with this student that have little to do with how soon they expect an answer.
+
+![Mute the recorded hint. The student still answers at exactly the same moment.](scenes/186-b.svg)
 
 That last point makes me hesitant to compare all the questions on which a teacher gave a hint with all the ones on which the teacher waited. The teacher may have saved the hints for precisely the occasions when the student was going to have difficulty responding. Even if I find that the student answered more slowly whenever the teacher helped, I have a poor basis for deciding that the teacher should have kept quiet.
 

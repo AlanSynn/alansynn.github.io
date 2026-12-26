@@ -10,6 +10,8 @@ There is something a little peculiar about the last pair. If two people made the
 
 A drawing can say two things about the shaft. The nominal dimension tells me what to aim for. The tolerance tells me how far the actual piece may depart from it and still be accepted. If the maker sands every joint until it runs freely, the unfinished parts may have a different agreement from the parts that finally go in the box.
 
+![Look for the dark rim around the shaft as it enters the bore. A visible gap in the drawing can disappear in the shop.](scenes/060-a.svg)
+
 ## A second reason to leave a gap
 
 I can make the two bars in the drawing come apart easily. Leave the shaft alone and ask for a hole of 5.4 instead of 5.2. With the same tolerances the smallest hole I can receive is now 5.3 and the largest shaft is 5.1. I have turned the difference I was admiring on the screen into the least I can expect from the two diameters.
@@ -29,6 +31,8 @@ I find it satisfying to discover this on a drawing. Half an hour earlier I was t
 Somebody might reasonably object that the chance of getting exactly those two diameters is small. I agree. If the question is how many joints a maker is likely to have to sand on Saturday afternoon, these ranges alone tell me very little. I would like to see a few of the holes and shafts coming out of that shop. Do they tend to come out large together? Does the process that makes one larger also make the other smaller?
 
 Imagine the shop gives me two shafts, 4.9 and 5.1, and two holes, 5.1 and 5.3. Pair the smaller shaft with the smaller hole and I get a difference of 0.2 in both joints. Exchange the two shafts and I get zero in one and 0.4 in the other. In a box of two I have managed to go from every joint meeting my new requirement to neither joint meeting it, using exactly the same pieces.
+
+![Exchange the two shafts. The left pair has no clearance. A push on the right shaft transfers the entire gap to the opposite side.](scenes/060-b.svg)
 
 If I am assembling a single machine, matching parts looks like an attractive solution. If I am sending somebody a bag of spare shafts, I have a problem. Somebody is going to have to measure the hole, keep the pairs together or agree to do a little fitting. An operation that costs me very little with all four pieces on the bench might cost a person who has one of them and a ruler a trip back to the shop.
 

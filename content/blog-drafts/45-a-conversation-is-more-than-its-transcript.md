@@ -14,6 +14,8 @@ Run the little conversation again. This time let me keep the next ten seconds. T
 
 It seems worth knowing what they do next. They might replace the square with the circle. They might pick up both blue drawings and put them together. They might simply want the pencil underneath. It would be a rather unfortunate place to stop a recording.
 
+![The participant reaches for the blue square. Pull it aside and there is a pencil underneath.](scenes/045-a.svg)
+
 There is an interesting question about where to put the end of a sentence here. If I were transcribing the words I would have very little difficulty putting the period after *fine*. If I were interested in the decision about what to send to the printer, the movement that follows the period might be the first occasion on which either person could have noticed that they disagreed. Until the interviewer did something with the square, neither of them had to show the other what *that one* meant.
 
 I find this a good reason to be interested in a conversation as something that happens between people who are trying to do something together. The person taking notes has a question about the reference of a pronoun. The people at the table have a printer to deal with. The difference between those two concerns can give us a fairly good idea of where to look for evidence.
@@ -31,6 +33,8 @@ This has a mildly inconvenient consequence for someone in charge of making the r
 The interviewer had an extraordinary resource available for a few seconds. They could have taken out another sheet, colored the third design blue and asked, “This one too?” I would much prefer to have a record of what happened in those seconds than a much better camera.
 
 There is something peculiar about my suggestion if you look carefully at the picture. The third drawing, changed to blue, is the second drawing. I could be spending my time making another copy of a design that is already in front of us. In fact we have seen a shape in two colors and a color on two shapes. The drawing I am missing is a *gray circle*.
+
+![Bring in a gray circle. Unlike another blue square, this is a choice nobody has seen yet.](scenes/045-b.svg)
 
 What could I learn by putting that circle down? If the participant approves of everything blue and neither of the gray shapes, I have a reason to pursue the explanation involving color. If they like everything except the gray square, I have a considerably more interesting problem. And if I put the four sheets down in a neat array and invite a choice, I may have given the participant a very good idea of the two properties I am hoping to hear something about. They may have meant the one printed on the back of the sheet with yesterday's notes.
 

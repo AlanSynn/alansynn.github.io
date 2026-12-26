@@ -2,6 +2,8 @@
 
 Consider a teacher who promised a quiet child a turn to lead a group next week. On Monday a new student arrives, the groups change size and the plan becomes inconvenient. An assistant with perfect memory could remind everyone about the promise. I want to know who is expected to rearrange Monday.
 
+![A new child joins the table. There was already a promise about who would lead the group.](scenes/031-a.svg)
+
 I am rather optimistic about what the assistant will be able to do by then. It can see the class list, come up with a better arrangement, notice another child it has overlooked in the process, and explain the whole thing to me with considerably more patience than I deserve.
 
 I still expect that child to have a teacher. I have a harder time explaining why than I do explaining my confidence in the assistant.
@@ -31,6 +33,8 @@ Here are three uses of exactly the same technical improvement. Let a tutor do in
 There are circumstances in which I would be very glad of the third arrangement. I might be a child in the second class.
 
 There are difficult moments as well. A child is excluded from a group. Two students disagree about something they have made together. Someone refuses to participate in an activity the others regard as important. These situations are part of the education of the children, even when they have little to do with the knowledge an examination will ask them to demonstrate.
+
+![Two students built it together. Which one gets to turn the crank?](scenes/031-b.svg)
 
 The teacher's role can involve participating in those situations and deciding how to respond to them. A response can establish what the children are expected to do for one another, how they can express a disagreement, and when the group needs to change its practice. The teacher is also part of a larger arrangement involving families, other teachers, and the school.
 

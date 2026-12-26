@@ -4,6 +4,8 @@ In the sentence “The system preserves the original motion while the maker refi
 
 “Move the pivot to the left. The hand should still arrive at the flower when the head turns.” I have used more words and made a more modest promise. A reader can now draw a machine that breaks it. I would happily trade the generality of my first sentence for the drawing I can get from the second.
 
+![The hand comes up with the flower already in it. Is this the movement you pictured?](scenes/037-a.svg)
+
 Here is the part that worries me as a writer. I am quite capable of reading the first sentence and seeing the entire second one. I put the flower there. How am I supposed to notice that it is missing?
 
 ## Shorter text, longer work for the reader
@@ -57,6 +59,8 @@ I would be reluctant to optimize an essay directly against one of these measures
 We should investigate actual reading experiences when we can. Ask a reader to explain the central claim after a section. Ask where they began to lose track of the argument. Find out whether they can apply a distinction to a new example. These are different questions from whether the sentences look simple.
 
 Here is a reading exercise I could give somebody who has made it this far. Draw the hand, the flower and the head. There is a good chance that even in the longer version I have been careless. Is the character holding the flower already or reaching out to pick it up? Read the first sentence of the example again.
+
+![The flower stays in a vase this time. Follow the hand as the head turns.](scenes/037-b.svg)
 
 I have managed to write both actions into an explanation of a single gesture. To repair it, let the flower sit in a vase. The hand reaches for it just as the head turns. Move the pivot and try to preserve that coincidence.
 

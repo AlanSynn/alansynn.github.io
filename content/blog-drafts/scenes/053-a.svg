@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The lamp moves. The painted stripe stays put as a second stripe slides away from it." stroke-linecap="round" stroke-linejoin="round">
+<title>The lamp moves. The painted stripe stays put as a second stripe slides away from it.</title>
+<style>@keyframes me2ff27d1d993{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(81px,0px)}100%{transform:translate(81px,0px)}}
+@keyframes mdb1917291f79{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-118px,0px)}100%{transform:translate(-118px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 213H565M55 222H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<rect x="99" y="159" width="402" height="53" rx="0" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="285" y="161" width="30" height="49" rx="0" fill="#7d848b" stroke="none" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:me2ff27d1d993 4s ease-in-out both">
+<g opacity="0.48">
+<rect x="285" y="161" width="30" height="49" rx="0" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<path d="M307 109H466V206" fill="none" stroke="#5e646b" stroke-width="4"/>
+<rect x="286" y="102" width="28" height="12" rx="0" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mdb1917291f79 4s ease-in-out both">
+<g transform="translate(300 34) rotate(0) scale(0.88 0.88)">
+<ellipse cx="0" cy="19" rx="17" ry="18" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-44 17Q-42 -22 -9 -23V-33H9V-23Q42 -22 44 17Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-31 7Q-28 -5 -17 -9" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

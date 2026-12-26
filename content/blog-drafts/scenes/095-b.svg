@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The ball moves between the two exposures. The pictures can still arrive together." stroke-linecap="round" stroke-linejoin="round">
+<title>The ball moves between the two exposures. The pictures can still arrive together.</title>
+<style>@keyframes m7389ddb0c085{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}91%{transform:translate(239px,0px)}100%{transform:translate(239px,0px)}}
+@keyframes m05f6fc8777cc{0%{transform:rotate(0deg)}10%{transform:rotate(0deg)}91%{transform:rotate(595deg)}100%{transform:rotate(595deg)}}
+@keyframes mdb603b55b081{0%{opacity:0}23%{opacity:0}28%{opacity:1}100%{opacity:1}}
+@keyframes m8b037fae8bed{0%{opacity:0}61%{opacity:0}66%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(84 193) rotate(0) scale(1 1)">
+<path d="M0 0v16h413v-16M413 16l20 -15v-16l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h413l-20 15z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(95 113) rotate(0) scale(1 1)">
+<rect x="-29" y="-31" width="26" height="11" rx="3" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-42" y="-23" width="84" height="52" rx="7" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-40" y="-9" width="80" height="28" rx="0" fill="#5e646b" stroke="none" stroke-width="3"/>
+<circle cx="4" cy="4" r="25" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="4" cy="4" r="18" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-1" r="7" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="32" cy="-15" r="3" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(499 113) rotate(0) scale(1 1)">
+<rect x="-29" y="-31" width="26" height="11" rx="3" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-42" y="-23" width="84" height="52" rx="7" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-40" y="-9" width="80" height="28" rx="0" fill="#5e646b" stroke="none" stroke-width="3"/>
+<circle cx="4" cy="4" r="25" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="4" cy="4" r="18" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-1" r="7" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="32" cy="-15" r="3" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7389ddb0c085 4s linear both">
+<g class="action" style="transform-origin:181px 168px;animation:m05f6fc8777cc 4s linear both">
+<circle cx="181" cy="168" r="23" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M162 158L200 178" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mdb603b55b081 4s linear both">
+<path d="M150 74l22 -17M176 100l25 -10" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8b037fae8bed 4s linear both">
+<path d="M455 74l-22 -17M429 100l-25 -10" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+</g>
+</svg>

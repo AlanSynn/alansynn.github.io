@@ -12,6 +12,8 @@ Drawing it this way makes me less satisfied with my answer. Who is going to keep
 
 I can think of a good defense of the original invitation. The organization has already decided to close the office. There is money to make the new service easier to use. People have been telling us for months that the process of getting started is difficult. We finally have the people responsible for it in the room and the means to change it. Do I want to spend the afternoon discussing whether we should have a service at all?
 
+![The invitation crosses the table. Has the decision about joining the service crossed it too?](scenes/083-a.svg)
+
 There is something disrespectful about repeatedly inviting people to make the case for an alternative we know we cannot offer. I would rather be told that there are three decisions to make about enrollment, and that if I come to the meeting I can have a substantial say in those decisions. If I have a good reason to spend the afternoon doing something else, I can make a fairly informed choice about where to be.
 
 But I would like to know who decided that closing the office had settled the question of whether the service was optional.
@@ -27,6 +29,8 @@ Participatory design can help make such boundaries visible. One question worth a
 Now I have to go back to the diagram. On which branch should I put the request from the evening shift? It is possible to give every worker an account and still give two people a way to make a change together. It may also be difficult to give one person the means to volunteer another for an extra hour without creating a problem for somebody who has very little freedom to say no.
 
 I can imagine asking the morning shift to join us. I would be particularly interested in hearing from the person who used to find the notes. Did they consider the arrangement a favor they were glad to do, an ordinary part of the job, or something they had been trying to get out of for a long time? If someone says all three, I would be interested in what was different on those mornings.
+
+![A note stays on the closed office door until the morning shift arrives.](scenes/083-b.svg)
 
 This is one of the reasons I have difficulty treating the amount of influence a participant had over a design as a count of their suggestions that made it into the final version. Suppose we decide against keeping the old arrangement, partly because of what we learned from the person on the morning shift. A person who argued hard for keeping it may have changed the project more substantially than the three of us who got our suggestions for the enrollment form accepted.
 

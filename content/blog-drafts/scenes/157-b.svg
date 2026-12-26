@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The rack carries the spacing of the bottling line all the way to the picker." stroke-linecap="round" stroke-linejoin="round">
+<title>The rack carries the spacing of the bottling line all the way to the picker.</title>
+<style>@keyframes mefd8d53a1680{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,12px)}100%{transform:translate(0px,12px)}}
+@keyframes mdfba1c4a8787{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,69px)}100%{transform:translate(0px,69px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g transform="translate(178 271) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(266 271) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(354 271) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(442 271) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(530 271) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mefd8d53a1680 4s ease-in-out both">
+<rect x="123" y="151" width="463" height="28" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="123" y="180" width="24" height="90" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="563" y="180" width="24" height="90" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mdfba1c4a8787 4s ease-in-out both">
+<path d="M331 33V87H344M376 33V87H365" fill="none" stroke="#15171c" stroke-width="11"/>
+</g>
+</svg>

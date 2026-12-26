@@ -6,6 +6,8 @@ Both of the students who took my test twice did worse on Friday. The class avera
 
 I made up a very small class so you can check the arithmetic. Monday's scores were 2 and 6. On Friday the same two students got 1 and 5, and two new students got 8 and 10. I am happy with both averages.
 
+![Keep track of the original pair as two new students join them at the desk.](scenes/041-a.svg)
+
 Now cover the right half of the figure with your hand. I have managed to draw an improvement from Monday to Friday that nobody in the class can remember experiencing.
 
 ## What does the line connect?
@@ -19,6 +21,8 @@ Leave every score in the picture exactly where it is. Decide that the class I ca
 If I am trying to decide how difficult an exercise to bring next week, I may be interested in the people who are now in the room. There is a perfectly good reason to include the two new students. I would be considerably more suspicious of a sentence about how much students learned during the week. Even the decline among the returning students gives me very little reason by itself to blame what I taught on Wednesday.
 
 It is also worth asking how much of the right hand picture I could recover if somebody gave me every grade on both days and left the names off. I could certainly get both averages. I could also draw two lines upward, from two to eight and from six to ten, and have exactly the right collection of dots. This is a more serious problem than picking the wrong type of graph. I have thrown away a piece of the experiment in the course of making up the data file.
+
+![Cover the names. Which of these scores belong to people who were here last time?](scenes/041-b.svg)
 
 I would have good reason to leave the names of the children out of that file. I would want to know before we designed the study whether we were going to need a way to recognize the same student twice, and whether we had a good enough reason for asking to do so. The decision about whether to connect two dots can be one I have to make before I am entitled to observe either one.
 

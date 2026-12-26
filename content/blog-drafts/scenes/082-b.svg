@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="There is a whole page behind the two lines a colleague needs. Which one is the assistant helping you write?" stroke-linecap="round" stroke-linejoin="round">
+<title>There is a whole page behind the two lines a colleague needs. Which one is the assistant helping you write?</title>
+<style>@keyframes m5c48df55666b{0%{opacity:0}23%{opacity:0}48%{opacity:1}100%{opacity:1}}
+@keyframes m053bddcc87ab{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-74px,-18px)}100%{transform:translate(-74px,-18px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 225H565M55 234H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(298 124) rotate(0) scale(1 1)">
+<rect x="-122" y="-82" width="244" height="160" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-113" y="-70" width="226" height="139" rx="2" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-76" r="2" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+<path d="M-92 -51h175" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 -38h175" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 -25h108" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 -12h175" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 1h175" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 14h108" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 27h175" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 40h175" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-92 53h108" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<g class="action" style="transform-origin:0px 0px;animation:m5c48df55666b 4s linear both">
+<rect x="-103" y="-23" width="205" height="37" rx="0" fill="#e5effa" stroke="none" stroke-width="3"/>
+<path d="M-91 -15h172" fill="none" stroke="#1d4e89" stroke-width="4"/>
+<path d="M-91 1h172" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<path d="M-122 78H122L149 95Q150 104 136 104H-136Q-150 104 -149 95Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-112 85H112M-122 91H122" fill="none" stroke="#7d848b" stroke-width="3"/>
+<rect x="-31" y="91" width="62" height="5" rx="0" fill="#f5f6f8" stroke="#d3d7dd" stroke-width="1"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m053bddcc87ab 4s ease-in-out both">
+<g transform="translate(466 158) rotate(0) scale(1 1)">
+<g transform="translate(0 0) rotate(29) scale(0.78 0.78)">
+<path d="M0 0L-10 -28V-148H10V-28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-144" width="20" height="116" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -141V-31" fill="none" stroke="#c8daee" stroke-width="2"/>
+<path d="M-4 -9L0 0L4 -9Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-11" y="-150" width="22" height="12" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

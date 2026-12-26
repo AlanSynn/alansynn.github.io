@@ -10,6 +10,8 @@ I have a reason for finishing the version on the right. I can put the machine aw
 
 Here is the email I hope the person who designed it would consider writing.
 
+![The crank stops at the underside of the shelf. There is still plenty of clearance above the box itself.](scenes/120-a.svg)
+
 > Could we move the shelf up a little? I made the handle shorter and tried turning it. I have to push harder to get it started. The reason we put the handle on in the first place was that some of the children couldn't turn the knob.
 
 ## What did the designer do?
@@ -25,6 +27,8 @@ What I am unlikely to learn from the photograph of a successful machine is which
 I might learn more from this person if I disagreed with them. There could be a good reason why the shelf cannot move. Perhaps we can make the machine easier to turn. Perhaps the children can turn the shorter handle without difficulty and we should find that out before going to the trouble of moving furniture.
 
 There is another decision hidden in the email. I have assumed that moving the shelf up a little is an innocent thing to ask. What is on the shelf above it? Who needs to reach it?
+
+![The long handle clears the raised shelf. The books have moved too. Can the same person still reach them?](scenes/120-b.svg)
 
 I can imagine a reply from someone who spent the previous week arranging all the shelves so that the children could put the toys away themselves. We now have two people who have been working on the same problem of making things easier for the children, one at the scale of a handle and the other at the scale of a room. It would be unfortunate to throw out either person's work without finding out how the two came into conflict.
 

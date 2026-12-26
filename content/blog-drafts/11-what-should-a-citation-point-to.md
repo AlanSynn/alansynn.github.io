@@ -23,6 +23,8 @@ The trouble is that the little phrase *we use* has elided almost every interesti
 
 Give the error a familiar form. Our script reports the average time to complete a task. It reads a file containing the start and end of each trial. When a trial never finishes, there is no end time to read. We have carefully computed an average over the jobs that finished. Someone who thinks they have measured the time it will take to get their entire workload through the system may now have a rather serious problem.
 
+![One job is still running when the stack of completed jobs goes into the average.](scenes/011-a.svg)
+
 Knowing that the second group used our script is a good reason to write to them. It is a very poor reason to demand that they correct their paper. Maybe every one of their jobs finished. Maybe they were explicit about the population they averaged over and reported the fraction that finished in the next column. Maybe somebody who wrote quite different software has made exactly the same mistake about the average. We get two different lists of papers if we follow the code and if we follow the interpretation of what it computes.
 
 ## Sending a correction forward
@@ -48,6 +50,8 @@ The successful version of their career leaves a fascinatingly small trace in the
 A conventional reference is useful precisely because it gives us a reasonably stable way to locate knowledge within a large literature. It need not describe every dependency or computation. But its simplicity becomes a problem when we interpret counts of references as though they were a complete representation of the people whose abilities made the work possible.
 
 There is another reason for keeping these records separate. Suppose the second group first notices the problem because a student looks at two motions with identical scores and insists that one of them is obviously wrong. She convinces the group to spend a week finding out why. Her name can be absent from every file in the dependency chain.
+
+![The same illustrative score accompanies two different reaches. One hand misses the cup.](scenes/011-b.svg)
 
 If I want to give her credit, I have to explain the relationship between those motions and the mistake about time. Perhaps one of the figures never completed a movement. It had an astonishingly good average for the few movements it did complete. Somebody had to notice what was missing. A name on a list of contributors is useful. The part of the story that would make me seek her out to discuss another evaluation is what she knew enough to question.
 

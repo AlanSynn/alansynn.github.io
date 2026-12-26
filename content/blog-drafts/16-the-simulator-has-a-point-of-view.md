@@ -8,6 +8,8 @@ A person working on the vision system and a person working on the controller cou
 
 A paper can make an impressive demonstration of a simulator by putting a photograph and a rendering next to one another. I would be interested in watching the person making that demonstration decide when to take the photograph. A few frames on either side of first contact could change my opinion of the work substantially.
 
+![The cup looks rigid until the jaws touch it. Watch the rim as the gap closes.](scenes/016-a.svg)
+
 One way of making a simulation useful is to make a property we suspect a model is relying on thoroughly unreliable. Give objects of the same shape every imaginable color. If the model has to succeed across all the scenes, the color of the object by itself becomes a poor guide to which shape we put there. For a person investigating the color of ripe fruit I have possibly ruined the experiment.
 
 ## How much variety can buy
@@ -33,6 +35,8 @@ In my little simulator I could make the answer yes or no with a few lines of cod
 I have to be careful about whom to congratulate if this works. It is possible to write a simulator in the morning, train a policy in the afternoon, and spend the evening celebrating the discovery of a feature of the material I put there before lunch.
 
 There is a particular measurement of real cups I have a good reason to make now. Start with an account of what my robot can measure, including the effect of its own fingers on the measurement. Can I find a useful interval of warning at all? If I can't, I want to know that before I make an investment in the visual appearance of my two lines. If I can, I can begin asking which properties of the cup change that interval. I may actually need to know a great deal about the shape of the rim.
+
+![Open the jaws again. Is the dent still there when the fingers have let go?](scenes/016-b.svg)
 
 It is worth thinking about how I could fool myself with that measurement. I could measure the motion of the fingertips with a very good camera in the lab, mark the instant the cup starts to give way, and find a beautiful opportunity to predict the collapse. If the hand I plan to put on a robot can't see its own fingers from that angle, I have found a property of a useful experimental instrument. I have yet to give the robot anything to work with.
 

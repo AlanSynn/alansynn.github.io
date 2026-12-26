@@ -2,6 +2,8 @@
 
 Imagine that the table has to be cleared every evening except while a puzzle is in progress. On Tuesday the puzzle is finished. On Wednesday it is still there. Someone wants to show a visitor on Saturday.
 
+![The last piece fits. The puzzle is finished, and the table is still occupied.](scenes/018-a.svg)
+
 Recognizing the last piece would solve a difficult vision problem. It would also make Wednesday the first day the robot was especially likely to do the wrong thing. A little card that says when the table is available again could be a better household invention. Its author gets to change Saturday to Sunday without retraining anything.
 
 There is, of course, a fairly obvious problem with my invention. I would like to write “Sunday” on the card. You would like to eat dinner.
@@ -32,6 +34,8 @@ There is something I rather like about this outcome as a person who builds syste
 But give the robot one more job. The next time two people want to use the same table, whose project gets moved? If it learns from the last episode, it may continually move the belongings of the person who agreed to accommodate the other one.
 
 Consider two histories that could give the robot identical training data. In one, the child has become fond of using the shelf. There is room to sit with the puzzle without getting in anybody's way. In the other, putting the puzzle there is the only way of keeping it from being taken apart. The child would very much like to be in the middle of the activity at the table. Dinner comes, the puzzle moves, everybody says thank you. By the end of the year we have a consistent account of where the puzzle belongs.
+
+![Move the puzzle to the shelf. There is room for dinner now. Where can the child sit?](scenes/018-b.svg)
 
 I think the second household has given the robot a very good demonstration of how to get through Wednesday. I have serious reservations about letting a hundred Wednesdays determine whose projects deserve a place in the middle of the room. To investigate this distinction, I would be particularly interested in an evening when we could put dinner on another table. Does the puzzle move anyway? Who suggests leaving it? Would the person who gave in on Wednesday still be expected to ask?
 

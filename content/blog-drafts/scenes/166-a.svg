@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Four edits accumulate before the machine will show a single line." stroke-linecap="round" stroke-linejoin="round">
+<title>Four edits accumulate before the machine will show a single line.</title>
+<style>@keyframes m8149bec1339f{0%{opacity:0}78%{opacity:0}82%{opacity:1}100%{opacity:1}}
+@keyframes m207bacd569d7{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(290deg)}100%{transform:rotate(290deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(360 166) rotate(0) scale(1.37)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8149bec1339f 4s linear both">
+<path d="M288 98H431" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8149bec1339f 4s linear both">
+<path d="M431 98V233" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8149bec1339f 4s linear both">
+<path d="M431 233H288" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8149bec1339f 4s linear both">
+<path d="M288 233V98" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g transform="translate(551 249) rotate(0) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(0.6)">
+<circle cx="0" cy="0" r="91" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="80" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(30 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(60 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(120 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(150 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(210 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(240 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(300 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(330 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<path d="M0 0L-7 -41" fill="none" stroke="#15171c" stroke-width="8"/>
+<g class="action" style="transform-origin:0px 0px;animation:m207bacd569d7 4s ease-in-out both">
+<path d="M0 0L0 -55" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-3.5 3.5L3.5 -3.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+</g>
+</svg>

@@ -26,6 +26,8 @@ Skinning, the connection between a character's skeleton and its visible surface,
 
 Consider a robot folding a towel. Once it can produce a stable fold, a user may care whether the result fits a particular shelf, keeps an embroidered side visible, or matches the other towels. None of these requirements is necessarily mysterious or resistant to learning. They are simply not identical to the condition used to label an earlier trial successful. A stronger robot could learn them from examples, instructions, or corrections. But the system needs a way to preserve what is already right while changing the relevant part. Repeating the entire task until the user happens to like the result is a weak form of control.
 
+#scene("when-doing-the-task-is-not-enough/where-the-fold-goes.svg")[Both folds are finished. Try putting each one between the dividers on the shelf.]
+
 This gives me a more specific forecast than a general increase in visual polish. Within task families where basic execution becomes reliable, robots will increasingly be compared on the cost of obtaining a particular acceptable result. Some will be easier to direct. Some will retain corrections more appropriately. Some will make their next action easier to understand. These improvements need not wait until every motor-control problem is solved. They can develop alongside reliability, and sometimes help produce it. A person who can redirect a robot early may prevent a failure that a more isolated controller would encounter later.
 
 == What a number keeps
@@ -71,6 +73,8 @@ Suppose a robot already folds my towels to fit a shelf. I show it how to keep th
 Every gift so far was blue. Every blue towel had embroidery. Every embroidered towel was a gift. An impeccable student of any of these three rules would have passed my lesson.
 
 I want to try a plain blue towel, an embroidered towel I use every day, and a white embroidered gift. Before I show those cases to the robot, I should say which ones I want handled differently. This is harder than it sounds. Perhaps I discover, looking at my everyday towel, that I quite like seeing the embroidery there too. That would be a good reason to change the lesson. It would be a poor reason to report that the robot had misunderstood a distinction I had just made up.
+
+#scene("when-doing-the-task-is-not-enough/a-new-lesson.svg")[Watch the color, the stitching and the ribbon part company. Which towel would you ask the robot to turn over?]
 
 Now imagine that the robot asks me about the everyday towel _first_. Of all the folds I could have demonstrated, it chose one that helped me discover the scope of my own request. That is the kind of intelligence in a teaching interface that excites me. In a comparison of two systems I would count the time I spent resolving the question, then check how many later corrections it spared me, including repairs to folds I had been perfectly happy with.
 

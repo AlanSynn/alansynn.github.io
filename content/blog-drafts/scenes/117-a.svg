@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Four holes get wider from one copy to the next. None of the copies can tell you to move the hole." stroke-linecap="round" stroke-linejoin="round">
+<title>Four holes get wider from one copy to the next. None of the copies can tell you to move the hole.</title>
+<style>@keyframes m5107f05735ed{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(434px,91px)}100%{transform:translate(434px,91px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="293" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 299L680 299" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="313" width="28" height="27" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="313" width="28" height="27" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(132 206) rotate(3) scale(1)">
+<rect x="-56" y="-49" width="112" height="98" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-56 -49) rotate(0) scale(1)">
+<path d="M13 16.333333333333332 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 32.666666666666664 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 49.0 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 65.33333333333333 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 81.66666666666667 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<circle cx="0" cy="0" r="11" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(276 206) rotate(-3) scale(1)">
+<rect x="-56" y="-49" width="112" height="98" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-56 -49) rotate(0) scale(1)">
+<path d="M13 16.333333333333332 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 32.666666666666664 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 49.0 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 65.33333333333333 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 81.66666666666667 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(420 206) rotate(3) scale(1)">
+<rect x="-56" y="-49" width="112" height="98" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-56 -49) rotate(0) scale(1)">
+<path d="M13 16.333333333333332 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 32.666666666666664 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 49.0 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 65.33333333333333 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 81.66666666666667 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<circle cx="0" cy="0" r="22" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(564 206) rotate(-3) scale(1)">
+<rect x="-56" y="-49" width="112" height="98" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-56 -49) rotate(0) scale(1)">
+<path d="M13 16.333333333333332 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 32.666666666666664 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 49.0 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 65.33333333333333 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 81.66666666666667 q28.0 -4 56.0 0t40.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<circle cx="0" cy="0" r="30" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5107f05735ed 4s ease-in-out both">
+<g transform="translate(130 109) rotate(0) scale(1)">
+<path d="M-23 -59H23V13Q0 30 -23 13Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-59" rx="23" ry="8" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

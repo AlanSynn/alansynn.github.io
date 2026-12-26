@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Which cup still needs a turn under the coffee machine? The cups end up where they started." stroke-linecap="round" stroke-linejoin="round">
+<title>Which cup still needs a turn under the coffee machine? The cups end up where they started.</title>
+<style>@keyframes m0c262f348cb0{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}34%{transform:translate(-187px,0px)}61%{transform:translate(-187px,0px)}89%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 320H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 328H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(173 183) rotate(0) scale(1 1)">
+<rect x="-107" y="-117" width="154" height="245" rx="23" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-107" y="-117" width="233" height="66" rx="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="11" y="-51" width="61" height="24" rx="5" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<rect x="34" y="-27" width="17" height="14" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-71" cy="-84" r="17" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="-35" cy="-84" r="7" fill="#c6d3e1" stroke="none" stroke-width="3"/>
+<rect x="-107" y="102" width="241" height="33" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(604 197) rotate(0) scale(1.1 1.1)">
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#15171c" stroke-width="17"/>
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#ffffff" stroke-width="11"/>
+<path d="M-48 -8V49Q-48 75 0 75T48 49V-8Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-8" rx="48" ry="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 15V47" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m0c262f348cb0 4s linear both">
+<g transform="translate(406 197) rotate(0) scale(1.1 1.1)">
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#15171c" stroke-width="17"/>
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#c6d3e1" stroke-width="11"/>
+<path d="M-48 -8V49Q-48 75 0 75T48 49V-8Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-8" rx="48" ry="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 15V47" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Try putting a pin through the two plates. The first fit tells us nothing about what will happen when a hole moves." stroke-linecap="round" stroke-linejoin="round">
+<title>Try putting a pin through the two plates. The first fit tells us nothing about what will happen when a hole moves.</title>
+<style>@keyframes mf7e02e7ca2ed{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,103px)}100%{transform:translate(0px,103px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(143 184) rotate(0) scale(1 1)">
+<path d="M0 0v19h299v-19M299 19l20 -15v-19l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h299l-20 15z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+</g>
+<ellipse cx="282" cy="176" rx="24" ry="6" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(143 111) rotate(0) scale(1 1)">
+<path d="M0 0v19h299v-19M299 19l20 -15v-19l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h299l-20 15z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+</g>
+<ellipse cx="282" cy="103" rx="24" ry="6" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mf7e02e7ca2ed 4s ease-in-out both">
+<rect x="265" y="0" width="34" height="99" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="282" cy="99" rx="17" ry="6" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="282" cy="0" rx="26" ry="10" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

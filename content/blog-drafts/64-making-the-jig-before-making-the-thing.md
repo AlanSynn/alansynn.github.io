@@ -16,6 +16,8 @@ To defend the expense of making the guide for just one piece, I need to know qui
 
 Suppose the holes in a row of wooden figures all need to be the same distance from the base. I know which edge to measure from because I know how the figures will sit on the stage. My colleague has the loose pieces and a drawing of the finished scene. The bodies are different heights and several of them stand on tiptoe.
 
+![The guide seats on the tab below the stage. The three figures differ in height, but the drill opening lands at the same level.](scenes/064-a.svg)
+
 If I cut a guide that locates against the same mounting tab on every figure, I can make a small part of what I know available to my colleague on Monday. If I make a guide that fits beautifully around the outline of the first figure, I will probably get a call on Monday morning.
 
 It is instructive to think about what I could have done for my colleague in those thirty minutes. I could have written the distance from the hole to the base of the figure on each of the drawings. If we both knew which edge to use, this might have been an extremely generous amount of time to spend writing a number.
@@ -35,6 +37,8 @@ At what point will anybody find out?
 If my colleague has to work out where the audience will be before putting a mark on the first piece, I have given them a fairly early opportunity to disagree with me. If they have a box of pieces, a guide and an hour, I may find myself on Tuesday morning with an almost perfect measurement of how repeatable my error was. It is particularly unfortunate if the figures were difficult to cut in the first place.
 
 I think I would make a little piece of the stage too. Put one figure in it. The arm that is supposed to reach through a window can either reach it or it cannot. Let somebody try the operation once while all of the remaining pieces are still intact.
+
+![Try the first figure in a scrap of scenery before drilling the rest. Does the hand reach the window?](scenes/064-b.svg)
 
 This may sound extravagant. The extra piece of stage has just made a bad calculation about the first part even worse. But what I have bought with it is an opportunity to check one decision before it becomes thirty decisions. I could easily imagine spending more time on that check than I spent on the guide.
 

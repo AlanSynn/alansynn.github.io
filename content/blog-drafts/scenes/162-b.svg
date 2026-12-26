@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Match the invitations to the students who need them. Both tutors still have one student each." stroke-linecap="round" stroke-linejoin="round">
+<title>Match the invitations to the students who need them. Both tutors still have one student each.</title>
+<style>@keyframes m4526cfbe0cee{0%{transform:translate(0px,0px)}44%{transform:translate(158px,-85px)}80%{transform:translate(308px,0px)}100%{transform:translate(308px,0px)}}
+@keyframes m5072788b3191{0%{transform:translate(0px,0px)}44%{transform:translate(-158px,103px)}80%{transform:translate(-308px,0px)}100%{transform:translate(-308px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(206 175) rotate(0) scale(1)">
+<rect x="-115" y="-79" width="230" height="158" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-115" y="-79" width="230" height="52" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<text x="0" y="-43" text-anchor="middle" font-size="30" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">Mina</text>
+</g>
+<g transform="translate(514 175) rotate(0) scale(1)">
+<rect x="-115" y="-79" width="230" height="158" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-115" y="-79" width="230" height="52" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<text x="0" y="-43" text-anchor="middle" font-size="30" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">Jo</text>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m4526cfbe0cee 4s linear both">
+<g transform="translate(206 175) rotate(0) scale(1)">
+<g transform="translate(-42 53) rotate(-30) scale(0.66)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5072788b3191 4s linear both">
+<g transform="translate(514 175) rotate(0) scale(1)">
+<g transform="translate(0 21) rotate(0) scale(0.8)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

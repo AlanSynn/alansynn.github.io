@@ -10,6 +10,8 @@ I find it strange how easily the word *evaluation* hides a choice about whether 
 
 Suppose I am comparing two tutors. The first gives a particularly good hint after the first mistake. The second lets the student wrestle with the problem for a while. On a ten-question test, a student working with the first tutor gets the next nine right. A student working with the second gets the last five right.
 
+![Follow the small painted dots. The last wheel turns the same way as the first.](scenes/164-a.svg)
+
 I can write several plausible accounts of those numbers. The first student may have understood gears from the second question onward. They may also have noticed that the little arrow in the hint always points to the correct answer in the next picture. The second student may have discovered a rule on the fifth problem that they can still use a month later. Or the last five problems happened to be easier.
 
 I would like to see the first problem on which the two students have a reason to make different predictions. That problem takes a little work to write.
@@ -37,6 +39,8 @@ A way to keep a little of this order in the result is to ask which drawing the s
 ## An answer in the margin
 
 I can imagine a particularly good tutor picking up on a little mark beside the student's drawing. The student has put a dot on the rim of each of the middle gears where the two would meet if they were touching. The tutor guesses what has happened, takes two disks out of a drawer, slides them onto a pencil, and hands it to the student.
+
+![In this exploded view the middle wheels share a shaft. They turn together, even with four wheels in sight.](scenes/164-b.svg)
 
 How do I give the second tutor a fair chance to do that? I could present both programs with a copy of the same drawing and ask them to suggest the next question. I learn something important about the two suggestions. But it might have taken the first tutor quite a bit of work to get the student to put a dot on the paper. A replay that starts with that dot gives the second tutor the benefit of a conversation it might have had no idea how to conduct.
 

@@ -6,6 +6,8 @@ Give them mirror-image observations, the same internal state and a shared tick o
 
 To be precise about my little puzzle, imagine the two ends of the building look the same and the cameras point forward. Each sees an identical cart facing it, with an identical empty bay behind it. There is no serial number to compare and no shared compass telling one cart that it faces north. The two machines have the same description of the world in their own coordinates.
 
+![Both carts reverse to be polite. They meet again.](scenes/156-a.svg)
+
 After one tick the world may have changed considerably. But if I rotate the aisle half a turn and exchange the names of the carts I have the same picture again. As long as the rules of movement preserve this symmetry, the programs get the same new information. Giving them an exceptionally good memory of all the things they have done together seems unlikely to help.
 
 What is missing from this very cooperative arrangement is a reason for two machines in agreement to do different things.
@@ -37,6 +39,8 @@ Random waiting can also break the symmetry, provided the delays are independentl
 I would have answered the question about randomizing the walls differently before I started thinking about the person with the box. There is a reason to let a person learn how a robot behaves in a particular place. One of the rewards for being a regular visitor is knowing how to get around without having to negotiate every encounter all over again.
 
 If I am carrying something awkward I would like to choose a side of the aisle while I am still several steps away. Knowing that a negotiation between two machines is likely to end quite quickly is of remarkably little use in deciding where to put my foot. A convention I can see from a distance lets me begin to act while both machines are standing still. Part of its value is paid to somebody who took no part in arriving at the agreement.
+
+![From the left cart the striped end is ahead. From the right cart it is behind. One can now yield first.](scenes/156-b.svg)
 
 This is where a little thought experiment about identical programs becomes a problem in interaction design for me. There is a very attractive technical solution in which the machines exchange a number over a private channel. They can agree on an order in less time than it takes me to blink. If I am expected to arrange my work around the result, I would like some of the benefit of that communication. A light on the winning cart might help. A rule I can learn from the building itself can help before the cart has turned the corner.
 

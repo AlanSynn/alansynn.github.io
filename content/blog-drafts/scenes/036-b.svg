@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Open the lab to the new engineer. The machine behind the door is part of the apprenticeship." stroke-linecap="round" stroke-linejoin="round">
+<title>Open the lab to the new engineer. The machine behind the door is part of the apprenticeship.</title>
+<style>@keyframes me1cb01d7435d{0%{transform:scaleX(1)}15%{transform:scaleX(1)}83%{transform:scaleX(.15)}100%{transform:scaleX(.15)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="148" y="27" width="277" height="284" rx="5" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="165" y="40" width="242" height="272" rx="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(225 295) rotate(0) scale(1)">
+<path d="M-11 -30L30 -161L54 -152L19 -25Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M32 -137Q14 -170 49 -170L147 -114L134 -93Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M38 -141L32 -118L16 -63M66 -140L122 -110" fill="none" stroke="#5e646b" stroke-width="5"/>
+<circle cx="42" cy="-150" r="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="42" cy="-150" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M37 -145L47 -155" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="132" y="-118" width="35" height="36" rx="9" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M145 -81H135V-62H140M154 -81H164V-62H159" fill="none" stroke="#15171c" stroke-width="6"/>
+<circle cx="149" cy="-101" r="8" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M145 -97L153 -105" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="2" cy="-36" r="23" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="2" cy="-36" r="12" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-4 -30L8 -42" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="-21" y="-24" width="47" height="20" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-34" y="-10" width="72" height="10" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(549 307) rotate(0) scale(-1.44 1.44)">
+<g transform="translate(0 -101) rotate(0) scale(1 1)">
+<path d="M-14 8V28H12L11 16Q28 19 24 2L31 0 24 -6Q24 -31 2 -31C-26 -31 -33 -3 -14 8Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-28 26Q-48 -19 -15 -35C9 -48 34 -35 25 -23L18 -31Q13 -21 6 -16L6 -4Q-10 -9 -6 3L-10 25Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="16" cy="-7" r="2.5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M18 8q2 1 6 0" fill="none" stroke="#15171c" stroke-width="1.5"/>
+</g>
+<path d="M-58 0V-29Q-56 -72 -14 -78Q4 -66 13 -78Q52 -69 52 -12V0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M-33 -48l4 48M32 -38v38" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:162px 39px;animation:me1cb01d7435d 4s linear both">
+<g transform="translate(162 39) rotate(0) scale(1.39 1.06)">
+<rect x="0" y="0" width="177" height="257" rx="1" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="7" y="7" width="163" height="250" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="23" y="21" width="130" height="87" rx="5" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="23" y="148" width="130" height="97" rx="5" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="23" cy="127" r="10" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<path d="M38 310H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 318H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+</svg>

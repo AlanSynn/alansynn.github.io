@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Set the cup by the spoons while the guest answers. Both drinks are still possible." stroke-linecap="round" stroke-linejoin="round">
+<title>Set the cup by the spoons while the guest answers. Both drinks are still possible.</title>
+<style>@keyframes m2fd1cdccac15{0%{transform:translate(0px,0px)}14%{transform:translate(0px,0px)}76%{transform:translate(504px,21px)}100%{transform:translate(504px,21px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M74 118Q66 32 143 58L169 114M83 99L34 78L66 145H158Q179 97 139 86H100Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="86" y="74" width="53" height="14" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(570 155) rotate(0) scale(1)">
+<path d="M-54 -65Q-74 -26 -46 -9H55L26 -66Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-42" y="-79" width="63" height="14" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M26 -54Q98 -79 47 -25M-36 -43H13M-39 -23H13" fill="none" stroke="#15171c" stroke-width="6"/>
+</g>
+<rect x="220" y="167" width="268" height="146" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="237" y="186" width="233" height="106" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="352" cy="234" r="23" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<circle cx="352" cy="234" r="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M351 185V113Q353 85 378 98Q402 102 401 140" fill="none" stroke="#5e646b" stroke-width="15"/>
+<path d="M516 298L547 213" fill="none" stroke="#5e646b" stroke-width="5"/>
+<ellipse cx="548" cy="204" rx="9" ry="18" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M540 298L571 213" fill="none" stroke="#5e646b" stroke-width="5"/>
+<ellipse cx="572" cy="204" rx="9" ry="18" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M564 298L595 213" fill="none" stroke="#5e646b" stroke-width="5"/>
+<ellipse cx="596" cy="204" rx="9" ry="18" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m2fd1cdccac15 4s ease-in-out both">
+<g transform="translate(118 226) rotate(0) scale(0.82)">
+<path d="M33 -22C80 -34 80 30 32 29V19C62 20 66 -18 33 -12Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-41 -35Q-40 34 -31 40Q0 52 31 40Q42 30 41 -35Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-35" rx="41" ry="10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-32" rx="30" ry="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-27 -11Q-25 21 -20 25" fill="none" stroke="#ffffff" stroke-width="6"/>
+</g>
+</g>
+</svg>

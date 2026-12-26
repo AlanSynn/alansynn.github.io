@@ -10,6 +10,8 @@ A school that used the predictions to reserve an hour with each specialist has d
 
 There is nothing subtle about the arithmetic. That is what makes it useful. Increasing the number of students to a thousand, in five hundred copies of this little arrangement, leaves the problem intact. Reporting the totals by exercise *and* by student gives two independent-looking reasons to believe the assistant. Neither tells us which child goes to which room.
 
+![Two invitations go out. Mina is sent to drawing, Jo to assembly.](scenes/162-a.svg)
+
 ## How much can a school tell from its records?
 
 Imagine the school keeps excellent records. The drawing teacher signs a sheet giving the number of students who needed help. The assembly teacher does the same. The homeroom teacher knows how many sessions each child needed. The developer has the invitations. At the end of the year everybody is willing to sit down together and work out how many invitations were right.
@@ -35,6 +37,8 @@ It is possible that the children went where we sent them. If Mina needed help pu
 I would want to know how the school made the picture on the right. In the story I gave myself the privilege of knowing which exercise each child found difficult before the invitation arrived. In a classroom that question might require looking at the work they were doing just before the invitation. A child can need help on Tuesday, work something out with a friend on Wednesday and look capable by the time an adult arrives on Thursday.
 
 If we asked the two teachers to look at samples of work before they saw the invitations, I might be willing to compare their judgments with the four dots. They could still disagree, and their judgments would be one account of need. But now imagine that Mina has written a question in the margin of her sketch and both teachers missed it. I would like the child to have a chance to show us the margin before three adults and a computer decide they have reached agreement.
+
+![Match the invitations to the students who need them. Both tutors still have one student each.](scenes/162-b.svg)
 
 I began by hoping to correct a bad match in a table. I have ended up with a reason to put the unfinished object on the desk between the child and the teacher. It is capable of giving each of them a reason to change the question they were about to ask the other one.
 

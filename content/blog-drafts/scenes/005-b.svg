@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Keep your eye on the axle. The corner comes closer to the wall without the axle moving at all." stroke-linecap="round" stroke-linejoin="round">
+<title>Keep your eye on the axle. The corner comes closer to the wall without the axle moving at all.</title>
+<style>@keyframes m5be73d3f1e31{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(-43deg)}100%{transform:rotate(-43deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="44" y="35" width="632" height="25" rx="2" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(44 47) rotate(0) scale(1 1)">
+<path d="M0 0 q158 -5 316 0t316 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<path d="M44 65H676" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(354 215) rotate(0) scale(1.28 1.28)">
+<g opacity="0.23">
+<rect x="-110" y="-52" width="220" height="104" rx="3" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-78" y="-47" width="134" height="94" rx="5" fill="#f5f6f8" stroke="#d3d7dd" stroke-width="3"/>
+<rect x="78" y="-46" width="24" height="92" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-64" width="76" height="20" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="44" width="76" height="20" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="19" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="99" cy="-40" r="8" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5be73d3f1e31 4s ease-in-out both">
+<rect x="-110" y="-52" width="220" height="104" rx="3" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-78" y="-47" width="134" height="94" rx="5" fill="#f5f6f8" stroke="#d3d7dd" stroke-width="3"/>
+<rect x="78" y="-46" width="24" height="92" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-64" width="76" height="20" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="44" width="76" height="20" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="19" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="99" cy="-40" r="8" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

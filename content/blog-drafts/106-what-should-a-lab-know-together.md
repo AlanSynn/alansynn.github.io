@@ -6,6 +6,8 @@ Put one bad frame from a robot demonstration on the wall. Ask everybody, includi
 
 A ring of arrows is revealing. The controller student wants the time of the camera exposure. The vision student wants to know which clock the controller logged. There may be two experts in the room and nobody responsible for the relationship between the clocks. I think that relationship belongs on the board where the whole lab can see it.
 
+![The arm lifts from the bench while the last frame still shows it at rest. Did the robot wait, or did the image?](scenes/106-a.svg)
+
 How much more do the rest of us need to know about those clocks? I can imagine an entire lab meeting devoted to how to synchronize two of them. It could be useful to the people writing the software and difficult to follow for the student who wanted to know why a person using the robot kept repeating a gesture.
 
 I would start with that gesture.
@@ -31,6 +33,8 @@ I think that student might have the best suggestion for the first thing to do. S
 ## Why I like the second video
 
 There is something appealing to me about going to the trouble of instrumenting a robot and then learning more about a particular question from a camera on the other side of the room. I can identify an interval between a movement and a visible response on the screen without knowing which components contributed to it. If the interval contains the second gesture, I have a reason to investigate it further.
+
+![The wider shot catches a second lift of the hand before the first response appears on the monitor.](scenes/106-b.svg)
 
 I still can't tell you why the person repeated the gesture. They might be trying to raise the arm higher. They might understand the delay very well and have a reason to send the next command before the first one finishes. A person watching a recording with us might point out that what I have been calling a second gesture was the movement they had to make to get back to a comfortable position.
 

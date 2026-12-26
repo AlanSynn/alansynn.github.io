@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The fingertip can enter the opening. A level plate with a wider diameter cannot follow it out." stroke-linecap="round" stroke-linejoin="round">
+<title>The fingertip can enter the opening. A level plate with a wider diameter cannot follow it out.</title>
+<style>@keyframes me4ee3cfc0ba2{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(71px,0px)}100%{transform:translate(71px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<rect x="63" y="22" width="475" height="194" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(302 148) rotate(0) scale(1.39 1.39)">
+<path d="M-90 0Q-68 25 0 25Q67 25 90 0Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="90" ry="15" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="66" ry="8" fill="#e5effa" stroke="#1d4e89" stroke-width="2"/>
+</g>
+<rect x="409" y="27" width="125" height="184" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<rect x="73" y="26" width="119" height="184" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<rect x="422" y="78" width="12" height="75" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="164" y="78" width="12" height="75" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="52" y="211" width="492" height="13" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4ee3cfc0ba2 4s ease-in-out both">
+<g transform="translate(226 170) rotate(0) scale(0.83 0.83)">
+<path d="M-191 -9C-133 -5 -116 -8 -86 -24Q-67 -32 -46 -27L-10 -23Q2 -21 1 -11Q0 -3 -14 -4L-34 -4Q-23 -2 -28 12Q-16 21 -30 32Q-25 48 -44 50Q-61 54 -90 44L-114 35L-191 37" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-34 -4H-55Q-66 -3 -64 6Q-63 12 -52 13H-27M-30 32H-56Q-68 30 -62 16L-57 13M-54 33Q-68 42 -53 51M-105 9Q-76 -1 -74 15" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M-226 -16L-119 -16L-126 47L-226 47Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-136 -13L-142 44" fill="none" stroke="#c8daee" stroke-width="4"/>
+</g>
+</g>
+</g>
+</svg>

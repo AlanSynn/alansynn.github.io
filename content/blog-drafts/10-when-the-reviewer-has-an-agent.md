@@ -10,6 +10,8 @@ I am very much in favor of giving a reviewer an agent. There is an asymmetry I w
 
 Consider two ways to challenge a method. In the first, a reviewer writes that the method might be sensitive to the initial configuration. In the second, the reviewer provides two configurations that satisfy the stated conditions, describes the experiment, and shows that the result changes substantially between them.
 
+![A reviewer can show the initial pose. Release the same little pendulum from two different heights.](scenes/010-a.svg)
+
 The first criticism can be useful. It suggests a concern that the authors may not have considered. The second provides something with which both parties can work. The authors can inspect the configurations, determine whether they belong to the intended task, and try to explain the difference. The reviewer can reconsider the criticism if there is a mistake in the experiment. Other researchers can eventually learn something from the exchange.
 
 Doing this kind of work has a cost. A reviewer needs to understand the method, find the materials, set up the environment, choose an intervention, and interpret the result. For many submissions, carrying out even a small part of the work would take a considerable amount of time. It is reasonable for a reviewing institution to limit how much it expects from a reviewer.
@@ -39,6 +41,8 @@ Here is how much the wording of one sentence in the submission matters. Assume t
 | Wins on our test set | Check whether this pose was in it |
 
 I would send the authors the other thirty-nine outcomes as well. A single reversal may settle a universal claim. For a claim about typical use, the choice of that particular case is itself an argument the reviewer owes the authors. It seems reasonable to apply the same suspicion of selective reporting on both sides of the review form.
+
+![Pull out the run that changed the ranking. The rest of the pile belongs in the review too.](scenes/010-b.svg)
 
 A reviewer may need the original data, the exact configuration of an experiment, or a record of a particular case. For a graphics contribution, they may need to examine a generated object from a different viewpoint. For a systems contribution, they may need to inspect the distribution of behavior that has been summarized in a table.
 

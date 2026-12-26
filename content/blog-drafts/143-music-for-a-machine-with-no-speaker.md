@@ -8,6 +8,8 @@ In silhouette the walker might look remarkably regular. I wonder whether I would
 
 Try tapping the two feet with your fingers on a table. Put a lighter tap just after every other one. Now move that extra tap slowly toward the following beat. At one end I can think of a good story about something loose on a shoe. At the other I am inclined to look at the foot that is about to land. I have changed very little about what you would see if you watched my two hands.
 
+![Watch the ornament on the right shoe swing down after the sole lands.](scenes/143-a.svg)
+
 What I like about this exercise is how quickly my interest in getting the timing right turns into a question about what there is in the machine.
 
 ## Listening to a drawing
@@ -35,6 +37,8 @@ A good way to get the wrong answer would be to make the right foot hit the stage
 The extra tap from the ornament is precisely what this preview would miss if I had drawn the shoe as a single rigid piece. That failure gives me a reason to keep the score when I record the real mechanism. I can tap along with the events the model expected and mark the sounds that have no place in it. Now I know which detail of an otherwise convincing model deserves a second look.
 
 Some sounds arrive without an impact. Some impacts are inaudible. And the nicest thing about the finished piece might be the unplanned extra tap. If I decide to keep it, I have a new problem. How do I make sure a replacement shoe has it too?
+
+![In a close view the loose end makes its own contact, just after the foot.](scenes/143-b.svg)
 
 Imagine the maker offering me a choice of two replacements. One has a bit of metal that taps the stage at a fixed angle. The other has a little weight free to swing after the foot lands. They have been adjusted to sound almost identical at the speed of the video we sent to the exhibition. It would be quite an achievement to make either one convincing.
 

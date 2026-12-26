@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Two copies take one step per frame. The lower one gets twice as many frames in the same interval." stroke-linecap="round" stroke-linejoin="round">
+<title>Two copies take one step per frame. The lower one gets twice as many frames in the same interval.</title>
+<style>@keyframes m00c5252674ba{0%{transform:translateX(0px)}12%{transform:translateX(0px)}78%{transform:translateX(152px)}100%{transform:translateX(152px)}}
+@keyframes m95375ccafe91{0%{transform:translateX(0px)}12%{transform:translateX(0px)}78%{transform:translateX(304px)}100%{transform:translateX(304px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(359 162) rotate(0) scale(1.1 1.1)">
+<rect x="-23" y="96" width="46" height="37" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-58" y="133" width="116" height="6" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-266" y="-104" width="532" height="215" rx="10" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-255" y="-94" width="510" height="182" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="99" r="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<rect x="-237" y="-83" width="474" height="164" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-210 62H210" fill="none" stroke="#15171c" stroke-width="4"/>
+<g class="action" style="transform-origin:0px 0px;animation:m00c5252674ba 4s steps(8) both">
+<g transform="translate(-178 -41) rotate(0) scale(0.77 0.77)">
+<path d="M0 -38H29V-23H47V-6H27V13H12V29H-28V11H-45V-15H-29V-4H-12V-38Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="-32" width="11" height="11" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-20 29V38H-7M6 29V38H17" fill="none" stroke="#15171c" stroke-width="5"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m95375ccafe91 4s steps(16) both">
+<g transform="translate(-178 29) rotate(0) scale(0.77 0.77)">
+<path d="M0 -38H29V-23H47V-6H27V13H12V29H-28V11H-45V-15H-29V-4H-12V-38Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="-32" width="11" height="11" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-20 29V38H-7M6 29V38H17" fill="none" stroke="#15171c" stroke-width="5"/>
+</g>
+</g>
+</g>
+</svg>

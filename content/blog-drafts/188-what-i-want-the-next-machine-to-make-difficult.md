@@ -10,6 +10,10 @@ For the person with a performance tomorrow morning, I hope the machine is that g
 
 In [MotionSmith](https://alansynn.com/projects/motionsmith), Lu Lyu made a shy elephant that lifts a leg while holding a flower. In [our account of the process](../../public/pdfs/motionsmith-chi-2026.pdf), she began with the rotation of an arm. By the end, some of the shyness was in the rhythm of a leg. Tom Haney's cheering figure called for a different accent at the top of the movement. Marc Horovitz worked out how the limbs of a tin robot could contribute to a larger gesture.
 
+![Lu Lyu’s elephant holds a flower and raises a leg. The performances below are imagined variations.](../../public/images/motionsmith/motionsmith-case-lu.webp)
+
+*Lu Lyu’s elephant holds a flower and raises a leg. The performances below are imagined variations. [MotionSmith](../projects/motionsmith.md).*
+
 I could put those three pieces at the end of a paper as evidence of the range of a tool. I am more interested in putting them at the beginning of a new one. Imagine having a machine good enough to reproduce all three. Which question would I ask it next?
 
 For the elephant I would ask for two performances. In one, the elephant is shy about offering the flower. In the other, the elephant is certain about the offer and slowly realizes that nobody is going to take it.
@@ -17,6 +21,8 @@ For the elephant I would ask for two performances. In one, the elephant is shy a
 ![Two proposed gestures of equal duration. In A the flower waits short of reach. In B it waits within reach. Both take the same time coming back.](figures/188.svg)
 
 I do not know whether I could make that difference legible. I can imagine placing the pause on opposite sides of the moment the flower reaches the other person. I might need the other person. I might discover that an empty place on the stage does more work than a second character. These are my imagined variations. The fact that I can describe them in a sentence is a poor reason to believe I already know how to make them.
+
+![In this imagined performance the flower reaches a waiting hand, then comes home.](scenes/188-a.svg)
 
 There is an inconvenient detail in my drawing. Trace the two lines with your finger. Both offers spend the same amount of time moving forward. But in the upper drawing I get off to a faster start and slow down after the pause. In the lower one the flower advances at a steady pace. Try redrawing the top line so that the two sloping pieces of the approach are parallel. Where does the flower stop now? It would be possible to spend the afternoon discovering that the difference I cared about was in that speed.
 
@@ -53,6 +59,8 @@ Some of the most interesting answers may be local. A gesture that works only wit
 ## A reason to keep working after the demonstration
 
 Suppose the visitor does manage to make the gesture work with another figure. They put a little person in front of the elephant and let the person take the flower. They leave the original movement of the trunk almost exactly as I drew it. For the first time we get to see the elephant come back empty-handed.
+
+![Change a single event. The visitor takes the flower and the elephant returns empty-handed.](scenes/188-b.svg)
 
 I could have asked a very good machine for a hundred versions of the return. Given the file I started with, every one of them might have brought the flower home. It took a change to what I believed would be on stage at the end to give us this particular movement. There is a new mechanical problem too. I would like to know how to build the flower so that a stranger can take it, and how to reset the piece for the next performance. I am quite eager for help with both.
 

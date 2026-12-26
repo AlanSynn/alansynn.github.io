@@ -12,6 +12,8 @@ Now try the two possible orders of the complete actions. Change and then cancel.
 
 There is a considerable amount I have left out of the drawing. I have said nothing about the language I used to write the service, where the records live or how the two pieces of code happened to run at the same time. One person could have pressed Cancel just as somebody at the desk was making the change. I could have made both requests myself from two windows on my laptop.
 
+![The customer has a canceled booking at nine. Watch what the other editor writes back a moment later.](scenes/088-a.svg)
+
 I can still sit down with somebody who has never written a program, go through the two possible orders in which the desk could have done the work, and ask where in either account the new appointment came from. If we cannot put it in either one, we have a good reason to go and look for a problem in the implementation.
 
 This is one of the things I find attractive about a good specification of concurrent behavior. We can allow an extraordinary amount of activity to take place at the same time inside the program while giving the person outside a much simpler account of what they are entitled to see. In this example I want to be able to explain the answers as though each complete operation took effect at some instant between the time it was requested and the time we reported the result.
@@ -31,6 +33,8 @@ I have made the region of the program in which something can go wrong small. If 
 The little example suggests something specific to look for in an implementation. Can I make the write itself conditional on the record I read still being there in the state I expect? If the part of the system responsible for the record can make that decision and perform the update as one indivisible operation, I have taken away the opportunity to put the cancellation in between. If the condition fails I still owe the person editing the appointment an answer. They may have spent quite some time finding a convenient hour for an appointment somebody else has just given up.
 
 There is a small danger even in the phrase *still being there*. Suppose we cancel the appointment and immediately give the nine o'clock slot to somebody else. There is a record at nine again. There may even be the same number on the door and the same length of time set aside for the visit. If I have been using nine o'clock as the name of the appointment, I have just found an interesting test for an editor that checks whether that name is present before it writes.
+
+![Nine o’clock is occupied again. It now belongs to someone else.](scenes/088-b.svg)
 
 I would like a machine looking for mistakes in my program to be good at this sort of thing. Take a test I was proud of, find the distinction it never had to make and give me the smallest change to the story that forces the issue. I could learn something useful even if the current software happened to get the new case right.
 

@@ -6,6 +6,8 @@ The new studio wants to know if the illustrator can do the work they see in the 
 
 The two questions are becoming increasingly difficult to answer independently.
 
+![Look at the cheek below the eye. Matching the face does not necessarily recover the way light falls on it.](scenes/118-a.svg)
+
 Take the apparently simple job of making a second illustration match a first one. Here are three things the studio might get when it hires the illustrator.
 
 | What the illustrator can bring | What the studio gets |
@@ -37,6 +39,8 @@ A service could make a change that helps almost everybody who opens it for the f
 I would like this improvement. I would also like the person responsible for finishing the series of illustrations to have a way of opening the file as it was last week.
 
 Consider what I have to measure to tell whether I have improved the service for this person. I could give them a new subject and ask which version produces a more attractive picture. They might agree that the new version does. Now put the picture on a page next to the other eleven they have already made. I may have just given them a good reason to redo eleven pictures.
+
+![Twelve illustrations on one spread. A different shadow on the final face can send the artist back to eleven others.](scenes/118-b.svg)
 
 This is one reason I expect continuity to become an important part of the value of some AI services. For someone just beginning a project, being able to use the most capable model the provider can offer may justify the subscription. Six months into the project, an important part of what they would be willing to pay for could be the opportunity to use a worse one.
 

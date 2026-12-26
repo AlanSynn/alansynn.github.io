@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Two puppets lift their hands. Slowing the rise on the right has also made it higher. Which change did the animator ask for?" stroke-linecap="round" stroke-linejoin="round">
+<title>Two puppets lift their hands. Slowing the rise on the right has also made it higher. Which change did the animator ask for?</title>
+<style>@keyframes mb15a496fbc20{0%{transform:rotate(22deg)}5%{transform:rotate(22deg)}32%{transform:rotate(-42deg)}52%{transform:rotate(-42deg)}88%{transform:rotate(8deg)}100%{transform:rotate(8deg)}}
+@keyframes m8c7aac34a2f5{0%{transform:rotate(22deg)}5%{transform:rotate(22deg)}61%{transform:rotate(-52deg)}71%{transform:rotate(-52deg)}88%{transform:rotate(-52deg)}100%{transform:rotate(-52deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="300" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 306L680 306" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="320" width="28" height="20" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="320" width="28" height="20" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(153 151) rotate(0) scale(1.3)">
+<path d="M-19 -9 L-44 3L-54 108L52 108L43 4 L18 -10Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-17 -8L0 19L18 -8 M-11 3L-19 29L14 5L21 29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="40" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="64" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="88" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-17 -31L-17 -4Q0 16 17 -4L17 -31Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="38" cy="-56" rx="12" ry="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -66C-45 -130 50 -116 39 -67 L35 -37 Q0 -3 -33 -36Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -47Q-61 -107 0 -109Q40 -115 40 -67Q27 -69 16 -84Q-14 -63 -31 -69Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="22" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-8" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M9 -59l4 10h-5 M-3 -42Q6 -33 18 -42" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(40 11) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:mb15a496fbc20 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1.04)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-17 -2Q-14 -22 16 -17L96 -14L96 15L12 17Q-16 20 -17 -2Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M96 -9Q122 -20 130 -11L136 -4Q140 4 128 9L96 10Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M86 -14L86 15" fill="none" stroke="#ffffff" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.85)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(461 151) rotate(0) scale(1.3)">
+<path d="M-19 -9 L-44 3L-54 108L52 108L43 4 L18 -10Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-17 -8L0 19L18 -8 M-11 3L-19 29L14 5L21 29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="40" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="64" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="88" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-17 -31L-17 -4Q0 16 17 -4L17 -31Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="38" cy="-56" rx="12" ry="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -66C-45 -130 50 -116 39 -67 L35 -37 Q0 -3 -33 -36Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -47Q-61 -107 0 -109Q40 -115 40 -67Q27 -69 16 -84Q-14 -63 -31 -69Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="22" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-8" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M9 -59l4 10h-5 M-3 -42Q6 -33 18 -42" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(40 11) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:m8c7aac34a2f5 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1.04)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-17 -2Q-14 -22 16 -17L96 -14L96 15L12 17Q-16 20 -17 -2Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M96 -9Q122 -20 130 -11L136 -4Q140 4 128 9L96 10Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M86 -14L86 15" fill="none" stroke="#ffffff" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.85)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</svg>

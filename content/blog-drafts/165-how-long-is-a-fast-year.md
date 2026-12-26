@@ -10,6 +10,8 @@ When we describe a research agent by counting completed trials per hour, we take
 
 There are at least three ways I could be very happy about the speed of my new research system. I can finish a project in a week that I thought would take a year. I can finish a year with considerably more confidence in a result because I had time to repeat the experiment. I can also end the year working on a question that would never have occurred to me at the beginning of it.
 
+![The first check that changes the next experiment is the one that moves the plug.](scenes/165-a.svg)
+
 I know something about how to ask a machine for the second of these. I find the third much more difficult even to recognize in a log of what the machine did.
 
 Consider the promise that fifty experiments can now be done at once. For the moment let me put aside the year and see what I should do with Monday morning.
@@ -39,6 +41,8 @@ Now what should I cancel? The other trials could tell me whether it happens in e
 The piece of software I would quite like to have at this point would let me change the *question* I am putting to the remaining jobs. Give me the clips just before the door opens. Sort them by which side of the character the hinge is on. If nobody recorded that information, start saving it now. I might lose the first few examples. The other forty may be worth considerably more to me than the table of fifty numbers I was going to wake up to.
 
 There is a useful distinction here between letting a machine run while I am asleep and giving it the authority to decide which observation I will be allowed to make in the morning. If the images are expensive to keep and the only things I recover from the run are fifty excellent scores for foot contact, the oddest event of the evening may already be gone.
+
+![Follow the actual cable back to the socket before launching the rest of the batch.](scenes/165-b.svg)
 
 The day an agent can recognize the backward walk, I will want to launch all fifty again. That is precisely when I expect to be trying something sufficiently unfamiliar that I have no idea what the next equivalent of walking backward will look like. I find this a more persuasive argument for keeping a person close to a research system than a permanent list of tasks that only a person can do.
 

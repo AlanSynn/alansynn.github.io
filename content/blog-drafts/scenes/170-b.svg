@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A partly printed object is still on the bed when the next person arrives. Three separate bookings may be useless." stroke-linecap="round" stroke-linejoin="round">
+<title>A partly printed object is still on the bed when the next person arrives. Three separate bookings may be useless.</title>
+<style>@keyframes m7c344b87914a{0%{opacity:0}2%{opacity:1}100%{opacity:1}}
+@keyframes m0acccb96c23c{0%{opacity:0}8%{opacity:0}10%{opacity:1}100%{opacity:1}}
+@keyframes meea0685dde8a{0%{opacity:0}16%{opacity:0}18%{opacity:1}100%{opacity:1}}
+@keyframes mee50172e737e{0%{opacity:0}24%{opacity:0}26%{opacity:1}100%{opacity:1}}
+@keyframes ma60f29312f93{0%{opacity:0}32%{opacity:0}34%{opacity:1}100%{opacity:1}}
+@keyframes ma513c3c8eecf{0%{opacity:0}40%{opacity:0}42%{opacity:1}100%{opacity:1}}
+@keyframes m50220b15819f{0%{opacity:0}48%{opacity:0}50%{opacity:1}100%{opacity:1}}
+@keyframes m1538582cc737{0%{transform:translate(0px,0px)}1%{transform:translate(0px,0px)}51%{transform:translate(231px,0px)}100%{transform:translate(231px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="145" y="42" width="420" height="254" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="170" y="68" width="370" height="196" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m7c344b87914a 4s linear both">
+<rect x="211" y="236" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m0acccb96c23c 4s linear both">
+<rect x="211" y="215" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:meea0685dde8a 4s linear both">
+<rect x="211" y="194" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mee50172e737e 4s linear both">
+<rect x="211" y="173" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:ma60f29312f93 4s linear both">
+<rect x="211" y="152" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:ma513c3c8eecf 4s linear both">
+<rect x="211" y="131" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m50220b15819f 4s linear both">
+<rect x="211" y="110" width="264" height="20" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m1538582cc737 4s ease-in-out both">
+<rect x="222" y="57" width="56" height="46" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M228 103L250 126L270 103Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<rect x="145" y="262" width="420" height="37" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</svg>

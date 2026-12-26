@@ -2,6 +2,8 @@
 
 A very revealing privilege is the right to interrupt a run. Suppose the first image in a sequence shows a phenomenon I had never seen. Can I spend my remaining time looking at it from another angle? Or have I purchased a hundred views from positions I had to specify last Tuesday?
 
+![A seam comes into view. Turn the camera toward it while the object is still on the bench.](scenes/009-a.svg)
+
 Those arrangements could give two researchers the same number of images at the same price. One has the freedom to discover a question during the experiment and pursue it before the object is taken away. I would ask about that interval when a facility publishes its access statistics.
 
 I am interested in this because I expect much of what I do as a researcher to become inexpensive. Give an agent the ability to design a controller, implement it, and revise it in response to an observation. How much does my research accelerate? I have a fairly embarrassing answer if I only get to see what my robot did on Tuesday of next week.
@@ -39,6 +41,8 @@ It is worth remembering that if the interesting part of the work occurs during t
 ## Which experiments get cheap?
 
 Imagine a facility for testing robots that is organized around reliably moving objects from one place to another. A researcher interested in that behavior can conduct an impressive range of experiments. Another researcher might want to examine how a person experiences sharing space with a robot. They may need a different environment, different observations, and procedures for involving people in the research.
+
+![The robot has room to move the parcel. Now a person needs the same space.](scenes/009-b.svg)
 
 As research automation improves, those decisions may have greater consequences. An institution can make it inexpensive to investigate a question for which it has prepared an evaluator and an experimental environment. It can leave other questions comparatively expensive to explore. The range of possible inquiries will depend partly on what someone has chosen to make easy.
 

@@ -8,6 +8,8 @@ There are many ways in which the present picture could be wrong. We could have d
 
 Suppose the comparison goes extraordinarily well. On my way out of the room I catch a glimpse of the window and the world outside seems to move a little with me. What did we miss?
 
+![As you move across the window, the narrow post disappears behind the frame and emerges on the other side.](scenes/050-a.svg)
+
 One thing I like about this question is that I can give you an example in which *every* picture on the screen comes from a position I visited. You could find that position on the floor, put the tripod there and obtain an excellent match. The trouble is with which one of us was standing there when the picture appeared.
 
 ## On the way back
@@ -29,6 +31,8 @@ This gives us a useful interpretation of the two marks. Under these pleasant ass
 Now imagine that the display tries to anticipate my movement. At a fixed speed it has a good chance of putting up the right image in time. It could do well on the experiment I just proposed. The most interesting part of the record may be the few steps I asked you to ignore, when I walked farther than I needed to and turned around.
 
 If I am still moving to the right, projecting the same motion a little into the future gives me a position to my right. As I slow down, that position may be farther than I ever intend to go. A display could let me peek around a corner while I am still trying to decide whether to lean any farther. A brief error in a position estimate has done something interesting to the scene. For a moment there is an object in it that neither of my eyes has had an opportunity to see.
+
+![The viewer has stopped leaning. A prediction briefly brings the hidden post into view.](scenes/050-b.svg)
 
 ## A reason to move slowly
 

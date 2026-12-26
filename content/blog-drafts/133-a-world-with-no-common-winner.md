@@ -2,6 +2,8 @@
 
 How much will it cost to build a library? How many people will use it? If we could answer both questions with perfect accuracy for a library, a theater and a workshop, would we know which one our town should build?
 
+![Bookshelves, a little stage and a workbench. The town has enough money to build just one of the three.](scenes/133-a.svg)
+
 Suppose we can afford only one. Let's ask everybody. For simplicity, divide the town into three groups of equal size. The first prefers the library, then the theater, then the workshop. The second prefers the theater, then the workshop, then the library. The third prefers the workshop, then the library, then the theater.
 
 Which of the buildings can we agree is better than either of the other two?
@@ -39,6 +41,8 @@ I expect to be able to do a lot to improve any one of these measures once the to
 There is something unsatisfying about stopping at the circle. I have learned how to arrange a vote to get what I want. I have learned almost nothing about why my neighbors want a workshop.
 
 Perhaps the people in one group want somewhere to borrow tools. Perhaps the theater group wants a place where children can practice after school. The people asking for a library may already have books at home and want a quiet place to read. Once I know that, I have some questions about the building we already have. Which rooms are empty at four in the afternoon? Can we lend out a tool at the same desk at which someone checks out a book? How far does the sound of a rehearsal travel through the wall?
+
+![A hammer crosses the same desk as a book. Lending tools may fit inside a building the town already wants.](scenes/133-b.svg)
 
 This is where I still have a great deal of faith in engineering. We can discover that two activities we thought required separate buildings fit in the same space. We can make a wall that lets a person study on one side while someone rehearses on the other. We might even find out that the people making things at the workshop are interested in building a set for the theater.
 

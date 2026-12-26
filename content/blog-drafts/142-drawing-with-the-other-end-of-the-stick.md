@@ -12,6 +12,8 @@ I have given you a fairly powerful way of keeping a secret. You can spell someth
 
 Usually in my work the person holding the pencil is trying hard to tell me something. They would be delighted to let me know what the rest of the pencil was doing. I have to give them a place to say it.
 
+![Keep the graphite on the dot and swing the other end through the air.](scenes/142-a.svg)
+
 ## Two drawings of a single performance
 
 Now put the point through a little ring on a puppet stage. The ring can slide across the stage. The end of the pencil in your hand has to stay below the scenery. Two paths for the ring may look equally easy on paper. To perform one, you can sit in a comfortable position. The other sends your elbow through the back wall.
@@ -35,6 +37,8 @@ There are circumstances in which this would be the stupidest possible criticism 
 A useful first response from the computer would be an interruption in the drawing of the eye. Start at the left edge and color in as much of the gesture as I can perform from the lower slot. Start at the right edge and come back the other way from the upper one. The piece where the colors overlap looks particularly promising. That is exactly where I have to invent a way of changing hands, opening the board, or handing the performance over to somebody else.
 
 A conventional error message might send me to the first point on the right where I can no longer use the lower slot. By the time I get there I may have passed the best place to make the change.
+
+![The tip slides across its stage while the handle must clear the upright below.](scenes/142-b.svg)
 
 Say the puppet blinks in the middle of the scene. If I can let go of the eye for a fraction of a second while the lid is down, a very crude latch might do the work of another performer. It would be hard to arrive at this idea from an instruction to make the rod longer. I have been thinking about an impossible path for the hand. For an instant I discovered I might have no use for the hand at all.
 

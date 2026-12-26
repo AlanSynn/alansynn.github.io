@@ -26,11 +26,15 @@ Consider the work I do in answering a much smaller question. “Which cups?” t
 
 I would try giving the robot a camera and a modest instruction. If it needs me to choose between two sets, let me see the two sets as it sees them. If it can count four cups on one shelf and it knows there will be six of us, it has a good reason to look at the next shelf before showing me a photograph. If the other shelf belongs to somebody else, it may have a good reason to leave the door shut and ask.
 
+![Four cups on the first shelf. Open the cupboard below and there is a whole set for six.](scenes/072-a.svg)
+
 There is also something a little presumptuous in my opening example. I have assumed that the robot can walk around the corner, that it is allowed in the room and that my guest is willing to wait for it to search every shelf. I might be holding the cupboard open.
 
 ## How long can an answer wait?
 
 Suppose there are six plates to put out, six chairs to arrange and a decision to make about a teacup. The robot could come and find me as soon as it sees the cups. It could also leave a question on the kitchen counter, start carrying the plates and give me a chance to come across it on my way back from the oven.
+
+![The question about the cup can wait on the counter while the robot gets on with the plates.](scenes/072-b.svg)
 
 I would like the second robot to tell me how long I have. If I know that in two minutes the machine will run out of work and stand in the doorway waiting for an answer, I may choose to reply now. If I know it will set out the everyday cups unless I ask for the good ones, I might find it convenient to walk past. I have delegated a small decision by doing absolutely nothing.
 

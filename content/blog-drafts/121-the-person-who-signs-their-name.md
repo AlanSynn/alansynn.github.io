@@ -10,6 +10,8 @@ This is one reason I am somewhat puzzled by the reassurance that a human being w
 
 Imagine that a research group has a limited budget to improve its computing facilities. I have been asked to examine a report about how long people have to wait before they can run their experiments. The report recommends spending the money on a particular kind of machine. I have until Friday to tell the department whether I agree.
 
+![A job leaves the queue before the servers run it. Where will the time its owner spent waiting appear?](scenes/121-a.svg)
+
 I can give you several good reasons to involve me. I know what kinds of experiments people in the group are trying to run. I have some idea of which programs we could move to a different machine. If I see a surprising number in the report, I know whom to ask about it.
 
 I look at the distribution of waiting times. I find an impressive number of jobs that started immediately. This seems a little strange given what the people trying to run them have been telling me. I go looking for the jobs people canceled while they were waiting. There is no column in the data I received that would let me identify one.
@@ -45,6 +47,8 @@ They would like to know which research groups made the least use of the shared m
 What can I do for that person?
 
 A comment at the bottom of a report is going to be of very little use if all that makes it into next year's analysis is a spreadsheet. I might have to go back to the person who produced the data, ask them to distinguish jobs that started from jobs that were submitted and find out who else has a copy of the old file. If a group has already been asked to give up some of its time on the machines, someone needs to be able to reopen that decision.
+
+![A copy travels on with the signature intact. The blue correction remains behind with the original report.](scenes/121-b.svg)
 
 This is where I find the distinction between taking responsibility and being blamed for a mistake particularly important. It would be easy for the department to establish whose name was on the report. It might be difficult for that person to find out who used it. I would like to know why we organized the work in a way that makes the first question so much easier to answer than the second.
 

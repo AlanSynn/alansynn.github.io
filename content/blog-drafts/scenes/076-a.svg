@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Both packages land on the floor. Only the first has already started slipping before the arm sets off." stroke-linecap="round" stroke-linejoin="round">
+<title>Both packages land on the floor. Only the first has already started slipping before the arm sets off.</title>
+<style>@keyframes m83bae5d0cf4f{0%{transform:translate(0px,0px)}25%{transform:translate(0px,0px)}66%{transform:translate(91px,0px)}100%{transform:translate(91px,0px)}}
+@keyframes m5ca34a998d74{0%{transform:translate(0px,32px)}8%{transform:translate(0px,32px)}23%{transform:translate(0px,43px)}52%{transform:translate(0px,113px)}100%{transform:translate(0px,113px)}}
+@keyframes m95a0e4ef2c95{0%{transform:translate(0px,32px)}8%{transform:translate(0px,32px)}51%{transform:translate(0px,43px)}84%{transform:translate(0px,113px)}100%{transform:translate(0px,113px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 220H565M55 229H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(129 101) rotate(0) scale(0.8 0.8)">
+<g class="action" style="transform-origin:0px 0px;animation:m83bae5d0cf4f 4s ease-in-out both">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<rect x="-20" y="-104" width="40" height="78" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-35" y="-48" width="70" height="41" rx="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-19 -7H-31V0H-52V55H-32V39H-39V13H-18ZM18 -7H31V0H52V55H32V39H39V13H18Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-28" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-28" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5ca34a998d74 4s linear both">
+<rect x="-38" y="-32" width="76" height="64" rx="0" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<rect x="-8" y="-32" width="16" height="64" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M12 10h16" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M12 17h16" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+</g>
+</g>
+<g transform="translate(364 101) rotate(0) scale(0.8 0.8)">
+<g class="action" style="transform-origin:0px 0px;animation:m83bae5d0cf4f 4s ease-in-out both">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<rect x="-20" y="-104" width="40" height="78" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-35" y="-48" width="70" height="41" rx="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-19 -7H-31V0H-52V55H-32V39H-39V13H-18ZM18 -7H31V0H52V55H32V39H39V13H18Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-28" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-28" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m95a0e4ef2c95 4s linear both">
+<rect x="-38" y="-32" width="76" height="64" rx="0" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<rect x="-8" y="-32" width="16" height="64" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M12 10h16" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M12 17h16" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

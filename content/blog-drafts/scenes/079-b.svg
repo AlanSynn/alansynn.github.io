@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A description of the cover can spare the assistant a look inside the book." stroke-linecap="round" stroke-linejoin="round">
+<title>A description of the cover can spare the assistant a look inside the book.</title>
+<style>@keyframes m3943491aec6e{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-73px,30px)}100%{transform:translate(-73px,30px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(226 131) rotate(0) scale(1.25 1.25)">
+<rect x="-67" y="-89" width="134" height="178" rx="5" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-68 -94H65V65L58 72L48 71L42 85H-68Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -90V80" fill="none" stroke="#ffffff" stroke-width="3"/>
+<rect x="-24" y="-57" width="69" height="36" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<path d="M-14 -44h52" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+<path d="M-14 -35h52" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3943491aec6e 4s ease-in-out both">
+<g transform="translate(386 183) rotate(177) scale(0.85 0.85)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-191 -9C-133 -5 -116 -8 -86 -24Q-67 -32 -46 -27L-10 -23Q2 -21 1 -11Q0 -3 -14 -4L-34 -4Q-23 -2 -28 12Q-16 21 -30 32Q-25 48 -44 50Q-61 54 -90 44L-114 35L-191 37" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-34 -4H-55Q-66 -3 -64 6Q-63 12 -52 13H-27M-30 32H-56Q-68 30 -62 16L-57 13M-54 33Q-68 42 -53 51M-105 9Q-76 -1 -74 15" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M-226 -16L-119 -16L-126 47L-226 47Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-136 -13L-142 44" fill="none" stroke="#c8daee" stroke-width="4"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

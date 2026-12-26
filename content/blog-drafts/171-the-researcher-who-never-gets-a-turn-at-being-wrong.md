@@ -10,6 +10,8 @@ Adding the second name to the paper would be important. It would leave the distr
 
 Suppose I am choosing between two research opportunities and a professor tells me I will have a great deal of freedom in either position. I ask what the last student worked on. I see a photograph of the apparatus, a video and a paper with the student's name on it. All of this looks very good to me.
 
+![A fixed support gives the arm a narrow clearance at the upright.](scenes/171-a.svg)
+
 There is a question I wish I knew how to ask without sounding ungrateful for the opportunity. Could you tell me about a time when this student was wrong and it cost the rest of you something?
 
 I can learn a little from a wrong answer in a class. I learn something different when I have asked somebody to spend a week building a thing that would only have been worth building if I was right. I have to decide whether my reason is good enough to ask. I have to explain it in enough detail for them to get somewhere with it. They may point out a fairly serious difficulty with the idea on Tuesday, while we can still change it. On Friday I have to decide whether I trust what we saw enough to give up the idea. Asking for the week can be part of learning how to do research.
@@ -38,6 +40,8 @@ This seems to me like a good reason to look at what happens across a succession 
 Here is a small intervention. Before replacing the mount, ask the builder for a competing account of what the experiment will show, and reserve an afternoon when they can change one feature of the experiment to separate the two accounts. Perhaps building the mount has given them a reason to think that the effect will reverse when the point of attachment moves.
 
 There is a way to ruin this idea. Give the builder the extra assignment and leave the original schedule intact. Now they get to stay late on Thursday so the lab can feel generous about Friday. The afternoon has to come out of something the original project wanted.
+
+![Hold the command fixed and let the support tip under load. Watch the gap close.](scenes/171-b.svg)
 
 I want the first student there too, doing some of the work. Suppose the builder wants to know whether an apparent improvement in the motion is really a change in what the camera can see. If the camera is attached to the same flexible support, the figure may have become steadier in the picture while continuing to shake just as much with respect to the floor. The first student knows the tracking code and could have a second view ready by Friday.
 

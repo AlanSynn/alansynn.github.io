@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A paper bird lifts off the source page and settles inside the screen." stroke-linecap="round" stroke-linejoin="round">
+<title>A paper bird lifts off the source page and settles inside the screen.</title>
+<style>@keyframes m46cf2673b42b{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(337px,-5px)}100%{transform:translate(337px,-5px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(145 164) rotate(0) scale(1.25)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+<g transform="translate(492 169) rotate(0) scale(1.25)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m46cf2673b42b 4s ease-in-out both">
+<g transform="translate(146 178) rotate(0) scale(1)">
+<path d="M-98 15L-76 -6L-29 3L-58 -67Q-8 -65 12 -12Q62 -56 69 -21L96 -14L68 -5Q34 52 -20 33Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="53" cy="-22" r="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-51 13Q-18 24 11 14" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -6,6 +6,8 @@ The first thing I want to do with a beautifully generated dining chair is make f
 
 A file that offers a choice between six independent objects and six identical instances can be maddening here. I want to know which relationships between the chairs I can still name after my first exception. That seems to me a more discriminating description of the artifact than the number of parameters in the file.
 
+![One seat goes down. Now change every back. Did the short chair keep both edits?](scenes/025-a.svg)
+
 I am interested in this problem partly because of how uninteresting it is to look at. If I show you the last frame of the figure in a graphics paper, you have very little reason to be impressed. I can draw it with almost anything. The interesting part is what I need to say to get from one row to the next.
 
 ## An image is an observation of something
@@ -23,6 +25,8 @@ I like the question “Can we see the same rose tomorrow?” It has at least two
 ## What should remain the same?
 
 Consider an animator who has designed a character and a small movement. They like the movement but want the character to be a different color. The change sounds simple. To understand what it means, we have to identify the properties that should remain unchanged.
+
+![Change the plumage during a bow. The bird should keep the timing of the movement.](scenes/025-b.svg)
 
 The character should probably retain its shape. Its motion should still have the same timing. The color of another object should perhaps remain the same. The appearance of the scene may need to change in some respects because light interacts with the new material differently. The desired operation involves a collection of relationships among properties.
 

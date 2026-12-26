@@ -4,6 +4,8 @@ Suppose a student who rarely speaks has been quietly resetting everybody's mecha
 
 I like this example because of how easily I could have missed the question. If I were designing a test about mechanisms, I would probably ask what happens when I move a particular part. It might never occur to me to ask which parts I have to leave alone in order to run the same experiment twice.
 
+![One mark stays on the table. The other comes around with the wheel until their tips almost touch.](scenes/112-a.svg)
+
 There is another way to miss it. I could watch the student closely, record everything they do and come away convinced that they understand how the mechanism works.
 
 | What I can see | What I have yet to learn |
@@ -45,6 +47,8 @@ The difficulty is that the second interpretation could easily look like evidence
 I expect that AI will make it possible to examine more of what a student does between tests. As someone interested in educational technology, I am much more enthusiastic about one use of this information than another. I want a teacher to notice an interesting decision a child has been making all morning. I worry about turning my interpretation of that decision into part of the child's permanent record.
 
 Suppose I can give a teacher a short recording from the activity. I could choose the part where the group produced the best movement. I could find the point where the students disagreed most. The one I would choose for this question is the first time the wheel was left in the wrong position. Who noticed? Did anyone go back to a measurement they had already taken? Could the person holding the ruler see what had changed?
+
+![The figure starts low and ends high. Starting the next trial here would change the rise measured from its starting point.](scenes/112-b.svg)
 
 I would also want a recording of what happened just before it. If a voice outside the frame told the student to reset the wheel, that is useful information. It changes the question I will ask. It might also mean that a recording of one student contains an account of several other people's participation. I would want to think carefully about whose permission we needed even for the teacher to have that clip.
 

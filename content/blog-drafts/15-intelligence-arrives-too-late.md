@@ -6,6 +6,8 @@ Suppose a mark travels past a camera at twenty centimeters per second. The expos
 
 I find this arithmetic useful because the decision code is the part I am most likely to benchmark. It has an input, an output, and a clock on the machine I am already using. To time the rest I may have to look at the machine from outside.
 
+![By the time the mechanism responds to the exposure, the blue mark has already left the camera’s view.](scenes/015-a.svg)
+
 Even the word *start* in my measurement of the mechanism requires a little attention. A motor can start turning well before a hand arrives at the mark. If I measure the arrival of the hand, the four centimeters are only the beginning of my problem. The example gives the controller every advantage by asking it to be right at the instant the mechanism starts to move.
 
 If I know how fast the mark is moving, this seems like a rather silly problem. Aim four centimeters ahead. Now I can even afford to spend more time making the decision, provided I know how much more time I am going to take.
@@ -21,6 +23,8 @@ What happens if I turn the belt around?
 The interval I care about has changed. I want to know the last moment at which an observation of the reversal could have affected the motion. A mechanism can be slow to start moving and still accept a correction almost until it moves. Another might commit to the next hundred milliseconds at once. The two systems can give me the same plot above.
 
 Say the belt reverses a hundred milliseconds after the exposure. By the time the mechanism starts to move, the mark has traveled two centimeters to the right and two to the left. My rather clever prediction puts me four centimeters away from the mark. The controller I was about to replace, which aimed for the location in the old photograph, has made an excellent prediction entirely by accident.
+
+![Reverse halfway through the delay. The mark returns to the starting point just as the mechanism moves.](scenes/015-b.svg)
 
 I would like to perform this experiment with a different time of reversal on every trial. Record the first command that differs from the one we sent when the belt kept going. Then record the first difference we can see in the motion. These times can be quite far apart, and they suggest different uses for the next month of engineering effort.
 

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Follow the cup. Which drawer holds it after both handles have stopped moving?" stroke-linecap="round" stroke-linejoin="round">
+<title>Follow the cup. Which drawer holds it after both handles have stopped moving?</title>
+<style>@keyframes m5fc7a892e720{0%{transform:translate(0px,-80px)}7%{transform:translate(0px,-80px)}19%{transform:translate(0px,0px)}31%{transform:translate(0px,0px)}47%{transform:translate(0px,-80px)}100%{transform:translate(0px,-80px)}}
+@keyframes m0c72cc2e9a54{0%{transform:translate(0px,-80px)}53%{transform:translate(0px,-80px)}65%{transform:translate(0px,0px)}77%{transform:translate(0px,0px)}93%{transform:translate(0px,-80px)}100%{transform:translate(0px,-80px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 284H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 292H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(216 191) rotate(0) scale(1 1)">
+<rect x="-124" y="-94" width="248" height="163" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-105" y="-74" width="210" height="57" rx="5" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-13 -42) rotate(0) scale(1 1)">
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#15171c" stroke-width="17"/>
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#c6d3e1" stroke-width="11"/>
+<path d="M-48 -8V49Q-48 75 0 75T48 49V-8Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-8" rx="48" ry="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 15V47" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+</g>
+<rect x="-123" y="-13" width="246" height="82" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m5fc7a892e720 4s linear both">
+<rect x="-123" y="-13" width="246" height="82" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="15" width="76" height="14" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-26" cy="22" r="6" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 25l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="26" cy="22" r="6" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M23 25l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<rect x="-125" y="69" width="250" height="16" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(503 191) rotate(0) scale(1 1)">
+<rect x="-124" y="-94" width="248" height="163" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-105" y="-74" width="210" height="57" rx="5" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<rect x="-123" y="-13" width="246" height="82" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m0c72cc2e9a54 4s linear both">
+<rect x="-123" y="-13" width="246" height="82" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="15" width="76" height="14" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-26" cy="22" r="6" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 25l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="26" cy="22" r="6" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M23 25l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<rect x="-125" y="69" width="250" height="16" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

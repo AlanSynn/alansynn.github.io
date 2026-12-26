@@ -22,6 +22,8 @@ The parts of this arrangement that I can implement in an afternoon are attractiv
 
 Now put yourself in a different classroom. There are six students, they are sitting around a table, and the teacher brings a little pile of cards to every class. On each card there is a drawing to scan with the camera on the laptop. The students can pass the cards around. They can sort them, put two beside one another and take a card home. If the lesson is about how a group of shapes go together, passing the cards around might be exactly what the teacher had in mind.
 
+![A child slides a second shape across the table. Passing the lesson around can be part of the lesson.](scenes/093-a.svg)
+
 I am interested in how quickly my account of the cost of distributing a lesson changed. I have some good reasons to like a system in which a teacher never has to get up from their desk to make sure everybody gets the same piece of information. I can also think of an entire lesson in which I would be disappointed to have achieved that goal.
 
 This is an easy example in which to give a facile answer about designing for different classrooms. I find the question more difficult if I tell you that the teacher is the same person, that it is the same group of students working together in one room in the morning and in small groups in the afternoon, and that they would like a single system they can learn to use once.
@@ -39,6 +41,8 @@ Keep the answers separately. There is a considerable attraction to that solution
 These are good problems. Some of them would make interesting research. I have a particular reason for bringing them up in a discussion of the size of a system. They are problems I acquired the instant I made a decision to let people edit a lesson after it was distributed and to keep the work students had already done in it. I could inherit every one of them in a program that fits in a single file.
 
 For this school I would be tempted to start with something small. Put the same short title and revision number at the top of every lesson. Give the teacher a way to bring a copy to a machine that missed the update. If the revision corrected an error in a diagram, it might be enough to put the corrected diagram on the board. If it changed the questions in an exercise, we may need to wait.
+
+![Both laptops can open the lesson offline. Only the teacher’s copy shows the new circle.](scenes/093-b.svg)
 
 There is a version of this proposal in which the lesson that went home with a student on Monday stays exactly as it was. I can send a correction with a name that refers to that particular lesson. We have a little record of what somebody was actually asked to do and what they did with the question. A student who has done some beautiful reasoning from a mistaken premise in the original question might have an excellent use for such a record.
 

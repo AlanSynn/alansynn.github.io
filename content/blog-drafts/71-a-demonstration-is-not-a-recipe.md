@@ -12,6 +12,8 @@ Take away the box. If the hand now travels almost directly to the glass, I have 
 
 I might be tempted to keep that arc in the behavior I teach the robot. After all, here is a property of the movement that has survived a fairly substantial change to the scene. It could also be the most comfortable way for that particular person to move their arm. Quite a few things have remained constant across my two demonstrations, including the arm.
 
+![The bottom of the cup has to clear the box before its rim can approach the glass.](scenes/071-a.svg)
+
 ## Which cup did I give them?
 
 There is an important detail missing from the drawing. I have given you the outline of a cup and absolutely no way of telling how much water there is in it.
@@ -31,6 +33,8 @@ Look at how much freedom the drawing leaves for a second body. I could put a muc
 I could agree to describe the first part of the movement by the bottom of the cup and the last part by a point on the rim. This has a great deal to recommend it. I can explain to another engineer exactly why I am interested in those two points, and the program can check how close one of them comes to the box. It also creates a new problem. At what moment is the robot free to forget about the bottom of the cup?
 
 It seems like a small question until we put the glass right beside the box. There may be a part of the movement during which I am holding the rim over the glass while the bottom still has a fairly good chance of coming into contact with the box. If the person tilted the cup in the air on the way to the glass, they may have taken care of both relationships with a single movement I was about to divide into two.
+
+![Keep the pouring lip over the glass and watch the base swing left. A box close to the glass still matters.](scenes/071-b.svg)
 
 I would be interested in an algorithm that used the first demonstration to find a second arrangement of the table in which this distinction becomes conspicuous. We can already write two fairly good controllers for the first arrangement. Give me a setting in which they would put the cup in different places and yet both look reasonable enough to try. I would have a good reason to ask the person to show me that particular pour.
 

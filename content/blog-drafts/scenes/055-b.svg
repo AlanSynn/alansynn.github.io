@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The lamp makes the very same turn. This time a second lamp keeps the book lit." stroke-linecap="round" stroke-linejoin="round">
+<title>The lamp makes the very same turn. This time a second lamp keeps the book lit.</title>
+<style>@keyframes m1af75ade96d2{0%{transform:rotate(22deg)}7%{transform:rotate(22deg)}37%{transform:rotate(-41deg)}62%{transform:rotate(-41deg)}92%{transform:rotate(22deg)}100%{transform:rotate(22deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<rect x="37" y="0" width="526" height="231" rx="0" fill="#15171c" stroke="none" stroke-width="3"/>
+<rect x="37" y="166" width="526" height="65" rx="0" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M91 175Q153 166 199 181Q242 166 315 174L343 218Q270 207 207 224Q160 207 68 218Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M199 181L207 224" fill="none" stroke="#15171c" stroke-width="3"/>
+<path d="M103 184q42 -6 82 4M215 188q40 -8 87 -4" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M103 190q42 -6 82 4M215 194q40 -8 87 -4" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M103 196q42 -6 82 4M215 200q40 -8 87 -4" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M103 202q42 -6 82 4M215 206q40 -8 87 -4" fill="none" stroke="#5e646b" stroke-width="2"/>
+<g opacity="0.58">
+<rect x="37" y="160" width="340" height="69" rx="0" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<path d="M440 198L488 85L270 37" fill="none" stroke="#15171c" stroke-width="13"/>
+<path d="M440 198L488 85L270 37" fill="none" stroke="#d3d7dd" stroke-width="7"/>
+<circle cx="488" cy="85" r="13" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M480.2 92.8l15.6 -15.6" fill="none" stroke="#15171c" stroke-width="2"/>
+<rect x="388" y="192" width="113" height="14" rx="7" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(270 37) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m1af75ade96d2 4s linear both">
+<g opacity="0.62">
+<path d="M-39 22L-139 258H138L39 22Z" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<ellipse cx="0" cy="19" rx="17" ry="18" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-44 17Q-42 -22 -9 -23V-33H9V-23Q42 -22 44 17Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-31 7Q-28 -5 -17 -9" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g opacity="0.65">
+<path d="M110 37L49 218H329L184 37Z" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(149 22) rotate(0) scale(1 1)">
+<ellipse cx="0" cy="19" rx="17" ry="18" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-44 17Q-42 -22 -9 -23V-33H9V-23Q42 -22 44 17Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-31 7Q-28 -5 -17 -9" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+</svg>

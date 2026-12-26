@@ -12,6 +12,8 @@ Say I told an assistant I was considering moving to another city. It prepared a 
 
 I am particularly interested in the phone call. I might be willing to let the assistant reverse every decision it made on the basis of my move, right up until I notice it has canceled the one thing I am looking forward to.
 
+![Put the move aside. The reminder to phone a friend stays on the calendar.](scenes/046-a.svg)
+
 ## How much of the past should change?
 
 There is an appealing interpretation of the command which makes a very good problem for a systems researcher. Let me get the recommendations I would have received had I never made the statement. I can imagine a pleasant afternoon figuring out which part of the computation I would have to repeat. Keep a copy of the state from just before I mentioned the move, replay everything I have done since, and leave out the one thing I asked the machine to forget.
@@ -21,6 +23,8 @@ The difficulty becomes apparent as soon as I remember how I spent Tuesday. I saw
 I can give the machine my actual history, without the statement about moving. It might reasonably conclude from the rest of my activity that I am interested in jobs in that city. I can also ask it to remove the entire afternoon, on the grounds that I wouldn't have read the papers if I hadn't seen the job. That seems like a substantial concession to make for the privilege of staying where I am.
 
 At this point I am willing to give up on discovering what I would have liked had I never considered moving. What I want is a way to distinguish two interests I have acquired in the meantime. I am interested in the research and I have lost interest in the city. I can say this very economically. Giving that sentence an effect on the rest of the system is going to require a fairly specific understanding of what the earlier one did.
+
+![Set the housing listings aside without losing the research paper that first caught your eye.](scenes/046-b.svg)
 
 There is an attractive technical response. Record which actions depended on the statement and give me a way to undo them selectively. I would find this a very useful capability. I would also like to know how much about my plan to move the assistant has to retain in order to explain that list to me next month.
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Watch the middle robot on a second pass. What would you want to know before taking it out of service?" stroke-linecap="round" stroke-linejoin="round">
+<title>Watch the middle robot on a second pass. What would you want to know before taking it out of service?</title>
+<style>@keyframes mffd14af2fb4a{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}79%{transform:translate(77px,0px)}100%{transform:translate(77px,0px)}}
+@keyframes mcc769794c2c3{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}79%{transform:translate(45px,0px)}100%{transform:translate(45px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 207H565M55 216H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g class="action" style="transform-origin:0px 0px;animation:mffd14af2fb4a 4s ease-in-out both">
+<g transform="translate(82 166) rotate(0) scale(1.01 1.01)">
+<rect x="-57" y="-15" width="114" height="39" rx="8" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<circle cx="-32" cy="24" r="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="32" cy="24" r="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="-32" cy="24" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="32" cy="24" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="15" y="-2" width="36" height="12" rx="3" fill="#15171c" stroke="#15171c" stroke-width="2"/>
+<circle cx="24" cy="4" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="41" cy="4" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<g transform="translate(0 -50) rotate(0) scale(0.85 0.85)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcc769794c2c3 4s ease-in-out both">
+<g transform="translate(242 166) rotate(0) scale(1.01 1.01)">
+<rect x="-57" y="-15" width="114" height="39" rx="8" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<circle cx="-32" cy="24" r="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="32" cy="24" r="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="-32" cy="24" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="32" cy="24" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="15" y="-2" width="36" height="12" rx="3" fill="#15171c" stroke="#15171c" stroke-width="2"/>
+<circle cx="24" cy="4" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="41" cy="4" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<g transform="translate(0 -50) rotate(0) scale(0.85 0.85)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mffd14af2fb4a 4s ease-in-out both">
+<g transform="translate(402 166) rotate(0) scale(1.01 1.01)">
+<rect x="-57" y="-15" width="114" height="39" rx="8" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<circle cx="-32" cy="24" r="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="32" cy="24" r="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="-32" cy="24" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="32" cy="24" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="15" y="-2" width="36" height="12" rx="3" fill="#15171c" stroke="#15171c" stroke-width="2"/>
+<circle cx="24" cy="4" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="41" cy="4" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<g transform="translate(0 -50) rotate(0) scale(0.85 0.85)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

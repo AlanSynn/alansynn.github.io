@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Watch the stripe on the floor. The dancer’s planted foot slides away from it." stroke-linecap="round" stroke-linejoin="round">
+<title>Watch the stripe on the floor. The dancer’s planted foot slides away from it.</title>
+<style>@keyframes m52a5ff75b0e7{0%{transform:translate(0px,0px)}16%{transform:translate(0px,0px)}90%{transform:translate(194px,0px)}100%{transform:translate(194px,0px)}}
+@keyframes m737317cac17f{0%{transform:rotate(-5deg)}65%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="38" y="276" width="644" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="38" y="298" width="644" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="51" cy="287" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M48 290L54 284" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="669" cy="287" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M666 290L672 284" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<path d="M245 276L245 309" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<g class="action" style="transform-origin:0px 0px;animation:m52a5ff75b0e7 4s ease-in-out both">
+<g transform="translate(245 232) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 42px;animation:m737317cac17f 4s linear both">
+<path d="M-60 -107L-49 9H38L53 -107" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-71 -37L38 -46Q65 -6 104 0Q162 7 147 42H-82Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 27H148M33 -27L57 -35M47 -14L68 -21M61 -1L83 -8M-81 41H148" fill="none" stroke="#15171c" stroke-width="6"/>
+</g>
+</g>
+</g>
+</svg>

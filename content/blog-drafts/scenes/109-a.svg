@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Try waving with the wide brim in place. Watch the sleeve catch its underside." stroke-linecap="round" stroke-linejoin="round">
+<title>Try waving with the wide brim in place. Watch the sleeve catch its underside.</title>
+<style>@keyframes m7d80298f5bd2{0%{transform:rotate(13deg)}4%{transform:rotate(13deg)}42%{transform:rotate(-54deg)}71%{transform:rotate(-54deg)}99%{transform:rotate(-54deg)}100%{transform:rotate(-54deg)}}
+@keyframes m37a0a03ca464{0%{opacity:0}29%{opacity:0}40%{opacity:1}69%{opacity:1}83%{opacity:0}100%{opacity:0}}
+@keyframes mebe314ccf9a3{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-192px,-49px)}100%{transform:translate(-192px,-49px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="314" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 320L680 320" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="334" width="28" height="6" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="334" width="28" height="6" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(302 184) rotate(0) scale(1.19)">
+<path d="M-19 -9 L-44 3L-54 108L52 108L43 4 L18 -10Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-17 -8L0 19L18 -8 M-11 3L-19 29L14 5L21 29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="40" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="64" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="88" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-17 -31L-17 -4Q0 16 17 -4L17 -31Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="38" cy="-56" rx="12" ry="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -66C-45 -130 50 -116 39 -67 L35 -37 Q0 -3 -33 -36Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -47Q-61 -107 0 -109Q40 -115 40 -67Q27 -69 16 -84Q-14 -63 -31 -69Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="22" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-8" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M9 -59l4 10h-5 M-3 -42Q6 -33 18 -42" fill="none" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -85L-33 -132L38 -138L54 -85Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-50 -97H49L54 -86H-54Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-86" y="-88" width="176" height="14" rx="7" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(36 9) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:m7d80298f5bd2 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-17 -2Q-14 -22 16 -17L96 -14L96 15L12 17Q-16 20 -17 -2Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M96 -9Q122 -20 130 -11L136 -4Q140 4 128 9L96 10Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M86 -14L86 15" fill="none" stroke="#ffffff" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.85)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m37a0a03ca464 4s linear both">
+<g transform="translate(417 97) rotate(0) scale(1)">
+<path d="M-8 -16l-14 -20 M6 -17l4 -25 M18 -11l20 -12" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mebe314ccf9a3 4s ease-in-out both">
+<g transform="translate(602 146) rotate(0) scale(-0.76 0.76)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-198 28L-156 23C-137 19 -117 -1 -97 -5Q-83 -8 -19 -8C5 -8 6 9 -11 13L-81 20Q-54 18 -50 28Q-47 37 -56 42Q-40 47 -54 65Q-48 82 -71 86Q-79 104 -110 101Q-126 100 -153 91L-201 91Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-143 84Q-108 73 -111 55L-99 43L-82 46Q-59 52 -64 37L-98 21Q-110 18 -126 30L-147 44" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-56 42L-64 42M-54 65L-82 67Q-98 68 -92 53M-71 86L-91 86Q-105 83 -95 68M-98 43Q-101 60 -92 65M-76 48L-74 54M-158 28L-165 70" fill="none" stroke="#15171c" stroke-width="2.4"/>
+<path d="M-37 -7Q-41 -3 -37 2M-20 -3L-9 -3Q-2 0 -10 5L-20 5Z" fill="none" stroke="#a1aab4" stroke-width="1.7"/>
+<path d="M-206 20L-166 16L-173 101L-208 103Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="-185" cy="88" r="5" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-240 14L-194 13L-201 110H-240" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-235 33L-203 30M-232 85L-216 87" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

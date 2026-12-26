@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The crosses locate the sheet in the cutter. Lift out the ear and a piece of the next page shows through." stroke-linecap="round" stroke-linejoin="round">
+<title>The crosses locate the sheet in the cutter. Lift out the ear and a piece of the next page shows through.</title>
+<style>@keyframes m0022c7e8a8de{0%{opacity:0}40%{opacity:0}68%{opacity:1}100%{opacity:1}}
+@keyframes m7d83b3dad65b{0%{transform:translate(0px,0px)}21%{transform:translate(0px,0px)}62%{transform:translate(69px,-76px)}100%{transform:translate(69px,-76px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(290 129) rotate(0) scale(1.13 1.13)">
+<rect x="-176" y="-97" width="352" height="194" rx="0" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1.35 1.35)">
+<rect x="-94" y="-54" width="188" height="108" rx="0" fill="#e5effa" stroke="#d3d7dd" stroke-width="2"/>
+<circle cx="49" cy="-28" r="15" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-94 34L-20 -36L56 54H-94Z" fill="#c8daee" stroke="none" stroke-width="3"/>
+<path d="M-40 -17L-20 -36L-5 -18L-14 -20L-23 -10L-31 -21Z" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-94 49L-65 10L-23 40L34 -6L94 44V54H-94Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<rect x="-175" y="-96" width="350" height="192" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-144 -69) rotate(0) scale(1 1)">
+<path d="M-13 0H13M0 -13V13" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="8" fill="none" stroke="#1d4e89" stroke-width="1.7"/>
+</g>
+<g transform="translate(145 75) rotate(0) scale(1 1)">
+<path d="M-13 0H13M0 -13V13" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="8" fill="none" stroke="#1d4e89" stroke-width="1.7"/>
+</g>
+<path d="M-86 57V-23Q-70 -89 16 -51Q39 -66 71 -31Q80 -19 76 20Q76 42 99 21Q101 52 79 53Q50 52 51 9H32V59H4V25H-54V59Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="53" cy="-17" r="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-86 -31Q-108 -27 -111 10" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M27 -25C-24 -83 -74 -20 -31 21Q10 45 27 -25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m0022c7e8a8de 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M27 -25C-24 -83 -74 -20 -31 21Q10 45 27 -25Z" fill="#c8daee" stroke="none" stroke-width="3"/>
+<path d="M-45 -1L-26 -16L-10 -10L7 -25L19 -6Q-19 51 -45 -1Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7d83b3dad65b 4s ease-in-out both">
+<path d="M27 -25C-24 -83 -74 -20 -31 21Q10 45 27 -25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Loose bottles leave a fixed pair of fingers searching for a neck." stroke-linecap="round" stroke-linejoin="round">
+<title>Loose bottles leave a fixed pair of fingers searching for a neck.</title>
+<style>@keyframes mb915367b46a2{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,55px)}100%{transform:translate(0px,55px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g transform="translate(204 272) rotate(-32) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(288 272) rotate(-22) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(372 272) rotate(18) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(456 272) rotate(-3) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(540 272) rotate(43) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1.49)">
+<path d="M-18 0V-48Q-17 -64 -8 -67V-97H8V-67Q17 -64 18 -48V0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-101" width="20" height="10" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-20" y="-53" width="40" height="33" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-36" r="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb915367b46a2 4s ease-in-out both">
+<path d="M323 33V100H337M402 33V100H389" fill="none" stroke="#15171c" stroke-width="13"/>
+</g>
+</svg>

@@ -18,6 +18,8 @@ The part that interests me is how little I would learn by measuring the first ob
 
 Let the part in the drawing be a little wooden door. The opening in the first cabinet is half a millimeter narrower than we intended. When the door sticks, somebody takes a plane to it. Now I come along, measure the door and the opening and enter the two new widths into our model.
 
+![A pass with the plane shortens this door. Does the next cabinet need the same repair?](scenes/062-a.svg)
+
 There is a pleasant surprise waiting for me. The relationship between the two dimensions looks perfect. I have a good account of the clearance on each side of the door. I can send you a drawing of this particular cabinet, down to the gap around the door, with considerably more confidence than I could have before.
 
 Suppose our program can also generate a row of cabinets of different widths. I have two fairly natural ways of telling it how to size the doors. In one I tell it how much smaller to make each door than the opening it belongs to. In the other I let it use the old rule and ask it to take an extra half millimeter off every door. If the program is going to work from the *measured* openings, the second instruction pays twice for a problem I have already taken care of.
@@ -25,6 +27,8 @@ Suppose our program can also generate a row of cabinets of different widths. I h
 I find this much easier to see in a piece of wood than in the file. Somebody can give me a door and ask me to make it narrower. My first question will probably be whether they have brought the cabinet. In a program I can select a dimension, type a number and propagate the correction through an entire family of objects before I have had occasion to ask which cabinet we were talking about.
 
 There is an especially confusing repair in the last row of the table. I can take half a millimeter off a door, apply a finish and arrive back at almost the width I started with. If you ask me for a drawing of the finished door, I might send you the first one. If you ask for a drawing to give the person cutting the wood, I hope I remember to send you the second.
+
+![The finish builds the edge back up. The finished width can conceal the earlier cut.](scenes/062-b.svg)
 
 In this case somebody trying to reconcile the file and the finished piece would see them agree and have no reason at all to go looking for the missing instruction. The moment of disagreement was a particularly good time to take a measurement.
 

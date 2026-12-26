@@ -10,6 +10,8 @@ The team gained four days and then lost them without a single change in the tech
 
 There is a good argument for using the time to produce more reports. Suppose the person who reads one on Tuesday morning has until Wednesday afternoon to correct a problem that used to be discovered on Friday. I might be happy to have someone prepare one for me every day.
 
+![A second report lands on the desk while someone is still looking for the source of yesterday’s error.](scenes/122-a.svg)
+
 I would be a little more careful if the person who used to figure out *why* that problem kept appearing was the same person who now has to prepare Wednesday's report.
 
 ## What is a report worth on a Tuesday?
@@ -47,6 +49,8 @@ I expect this part of the change to be particularly important for work whose res
 I would be delighted to finish a week's work on Monday. If the team decides that one of the best uses of the time is to send more reports, I would like to know how they arrived at the decision. I would also like them to be able to change their minds.
 
 Here is a possibility. Give the people who used to investigate the anomalies one day a week without a report. Let the people who depend on the Tuesday correction say what they actually need by Tuesday morning. Perhaps we can send the one number and the information needed to check it every day, and put the rest of the report together on Friday. We may have taken a request for an earlier warning and turned it into a commitment to do five times as much reporting.
+
+![Leave the printer alone for one morning. Which mark on the last page would the team investigate?](scenes/122-b.svg)
 
 Once I know which use of the report matters, I have a new idea about what to automate. I also know whose time I am proposing to spend on it.
 

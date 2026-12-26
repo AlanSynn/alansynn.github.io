@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="When the curtains part, the moon is already up." stroke-linecap="round" stroke-linejoin="round">
+<title>When the curtains part, the moon is already up.</title>
+<style>@keyframes me33ba9276a4e{0%{transform:translate(0px,0px)}8%{transform:translate(0px,0px)}43%{transform:translate(-253px,0px)}100%{transform:translate(-253px,0px)}}
+@keyframes m23b6c818c717{0%{transform:translate(0px,0px)}8%{transform:translate(0px,0px)}43%{transform:translate(253px,0px)}100%{transform:translate(253px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="52" y="28" width="616" height="270" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="80" cy="50" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="108" cy="81" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="136" cy="174" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="164" cy="75" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="192" cy="165" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="220" cy="63" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="248" cy="150" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="276" cy="172" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="304" cy="129" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="332" cy="148" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="360" cy="102" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="388" cy="118" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="416" cy="69" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="444" cy="82" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="472" cy="157" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="500" cy="167" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="528" cy="112" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="556" cy="119" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="584" cy="61" r="1" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="612" cy="65" r="2" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="640" cy="131" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+<g transform="translate(360 145) rotate(0) scale(1)">
+<path d="M22 -62A65 65 0 1 0 61 25A54 54 0 0 1 22 -62" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="-32" cy="8" r="6" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<circle cx="-40" cy="-13" r="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+</g>
+<path d="M55 292V214L168 172L251 214L310 202L466 243L601 185L662 214V293Z" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:me33ba9276a4e 4s ease-in-out both">
+<path d="M55 33H363V286Q270 262 205 290Q137 317 55 288Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M88 33Q68 216 88 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M131 33Q111 216 131 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M174 33Q154 216 174 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M217 33Q197 216 217 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M260 33Q240 216 260 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M303 33Q283 216 303 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M346 33Q326 216 346 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m23b6c818c717 4s ease-in-out both">
+<g transform="translate(720 0) rotate(0) scale(-1 1)">
+<path d="M55 33H363V286Q270 262 205 290Q137 317 55 288Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M88 33Q68 216 88 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M131 33Q111 216 131 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M174 33Q154 216 174 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M217 33Q197 216 217 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M260 33Q240 216 260 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M303 33Q283 216 303 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<path d="M346 33Q326 216 346 274" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+</g>
+</g>
+<rect x="0" y="0" width="52" height="360" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="668" y="0" width="52" height="360" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="0" y="291" width="720" height="69" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="38" y="288" width="644" height="25" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="38" y="313" width="644" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="51" cy="300.5" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M48 303.5L54 297.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="669" cy="300.5" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M666 303.5L672 297.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="38" y="23" width="644" height="16" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="38" y="39" width="644" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="51" cy="31" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M48 34L54 28" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="669" cy="31" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M666 34L672 28" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</svg>

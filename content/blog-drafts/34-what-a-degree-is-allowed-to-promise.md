@@ -18,9 +18,13 @@ In a very good programming course I could meet the first two people. I wonder ho
 
 Let a distributor take orders until midnight, print a list, and give it to the people who will load a truck in the morning. An assistant can write me a perfectly serviceable program that sorts the orders by their destinations. The old program happened to list them in the order in which the customers placed them.
 
+![The truck is ready for tomorrow’s route. The shelf still holds the boxes in yesterday’s order.](scenes/034-a.svg)
+
 Nobody has expressed a preference about the order of the list. The change seems like an obvious improvement to the person planning the route. At six in the morning a warehouse employee takes the first page of the printout and starts pulling boxes from a shelf. The boxes are on the shelf in the order in which the customers placed the orders.
 
 I can include this detail in the description of the programming assignment. Now I have a fairly good problem in designing a system with two views of the same information. I can ask for a test that makes sure the right list goes to the warehouse. I have also relieved the graduate of the entire difficulty that interested me in the first place. Who was going to find out about the shelf?
+
+![One list starts with the first box received. The other starts with the first stop on the route.](scenes/034-b.svg)
 
 The answer could be an agent with permission to follow an order from the previous evening through the building. It could be somebody who knows the warehouse. It could be a student who is sufficiently suspicious of my account of the requirements to ask who gets the printout. I would be willing to take any of these as a beginning. What I am reluctant to do is certify that somebody has learned to take over a working system on the basis of their performance in a world whose entire population consists of the person who wrote the exam.
 

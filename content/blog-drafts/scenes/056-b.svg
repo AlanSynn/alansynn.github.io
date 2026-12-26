@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The fingertip can leave the palm. A repair that closed every small gap could take that movement away." stroke-linecap="round" stroke-linejoin="round">
+<title>The fingertip can leave the palm. A repair that closed every small gap could take that movement away.</title>
+<style>@keyframes mbca292bef449{0%{transform:rotate(0deg)}11%{transform:rotate(0deg)}68%{transform:rotate(152deg)}100%{transform:rotate(152deg)}}
+@keyframes m6b97bc70833d{0%{transform:rotate(0deg)}15%{transform:rotate(0deg)}74%{transform:rotate(140deg)}100%{transform:rotate(140deg)}}
+@keyframes m4253c9d543f8{0%{transform:rotate(0deg)}19%{transform:rotate(0deg)}80%{transform:rotate(128deg)}100%{transform:rotate(128deg)}}
+@keyframes m8cff04a243b3{0%{transform:rotate(0deg)}23%{transform:rotate(0deg)}86%{transform:rotate(116deg)}100%{transform:rotate(116deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M92 96C186 101 227 39 349 77Q402 91 424 156Q408 190 348 196C187 230 174 156 95 171" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<path d="M60 73H175V196H60" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(392 115) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:mbca292bef449 4s ease-in-out both">
+<path d="M-8 17L-94 21C-130 20 -131 -16 -96 -17L-8 -19Q18 -18 20 0Q20 17 -8 17" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-63 -15q-6 12 0 27M-58 -10q-2 6 0 13" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(384 136) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m6b97bc70833d 4s ease-in-out both">
+<path d="M-8 17L-94 21C-130 20 -131 -16 -96 -17L-8 -19Q18 -18 20 0Q20 17 -8 17" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-63 -15q-6 12 0 27M-58 -10q-2 6 0 13" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(376 157) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m4253c9d543f8 4s ease-in-out both">
+<path d="M-8 17L-94 21C-130 20 -131 -16 -96 -17L-8 -19Q18 -18 20 0Q20 17 -8 17" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-63 -15q-6 12 0 27M-58 -10q-2 6 0 13" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(368 178) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m8cff04a243b3 4s ease-in-out both">
+<path d="M-8 17L-94 21C-130 20 -131 -16 -96 -17L-8 -19Q18 -18 20 0Q20 17 -8 17" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-63 -15q-6 12 0 27M-58 -10q-2 6 0 13" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+</g>
+<path d="M226 98Q287 26 343 31Q392 39 332 75L278 125" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

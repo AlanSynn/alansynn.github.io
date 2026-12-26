@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The notch catches a follower for a moment. The maker has kept the hesitation in paper." stroke-linecap="round" stroke-linejoin="round">
+<title>The notch catches a follower for a moment. The maker has kept the hesitation in paper.</title>
+<style>@keyframes m8f180ecf1508{0%{transform:rotate(-30deg)}8%{transform:rotate(-30deg)}83%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@keyframes me0e88c8b352b{0%{transform:translate(0px,0.6px)}38%{transform:translate(0px,0.6px)}45.5%{transform:translate(0px,0.6px)}46%{transform:translate(0px,1.04px)}48%{transform:translate(0px,6.52px)}53%{transform:translate(0px,17.87px)}58%{transform:translate(0px,26.72px)}63%{transform:translate(0px,33.82px)}68%{transform:translate(0px,39.62px)}73%{transform:translate(0px,44.45px)}78%{transform:translate(0px,48.52px)}83%{transform:translate(0px,52.0px)}100%{transform:translate(0px,52.0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(353 222) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m8f180ecf1508 4s linear both">
+<path d="M-26 -98A101.4 101.4 0 1 0 26 -98L0 -50Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="17" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-8 8l17 -17" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="0" cy="57" r="12" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<rect x="214" y="79" width="280" height="21" rx="2" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(214 91) rotate(0) scale(1 1)">
+<path d="M0 0 q70 -5 140 0t140 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me0e88c8b352b 4s linear both">
+<path d="M348 24H358V107L353 120L348 107Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

@@ -6,6 +6,10 @@ The last answer is the one that bothers me.
 
 In the [cheering figure made with MotionSmith](https://alansynn.com/projects/motionsmith), Tom Haney used cams to give the arm motion a particular accent near the top.
 
+[![Tom Haney’s cheering figure. Look below the hands for the two turning cams. MotionSmith, 2:05–2:11.](clips/cam.webp)](clips/cam.mp4)
+
+*Tom Haney’s cheering figure. Look below the hands for the two turning cams. MotionSmith, 2:05–2:11. [MotionSmith film](../../public/videos/motionsmith-demo.mp4).*
+
 A cam is a satisfying way of storing a movement. Turn a disk with a bump on its edge and a little wheel riding against the edge will rise and fall. It is tempting to think that I have drawn the movement into the outline of the disk.
 
 Look at the gap between these two bumps. I am showing a small part of the surface in profile.
@@ -13,6 +17,8 @@ Look at the gap between these two bumps. I am showing a small part of the surfac
 ![Section through the same cam surface. Only the small roller reaches the bottom of the groove.](figures/152.svg)
 
 A small wheel can reach the bottom. A large one can rest on both edges at once. Even if we adjust for the difference in the height of their centers on the flat part, they will give us different amounts of motion in the valley. I could make the valley twice as deep without the larger wheel ever discovering it.
+
+![A small follower drops between the shoulders and touches the floor of the groove.](scenes/152-a.svg)
 
 ## What can the larger wheel feel?
 
@@ -37,6 +43,8 @@ I want to know when a student begins to describe the valley in relation to the w
 Let the two students talk to each other for a few minutes before they start cutting. I wonder how long it would take them to realize they might be able to put *both* movements on a single disk.
 
 For example, take a wide raised portion and put a narrow dip in the middle. A sufficiently small reader can follow two distinct hills. To a large reader the raised portion might be one long event with a barely perceptible interruption. If the output is connected to a switch, place the switching height below the lowest point reached by the large reader during the interruption and above the low point reached by the small one. Now I can get one sustained signal from one reader and two short signals from the other. The word “perceptible” has acquired a precise meaning that I can check at the switch.
+
+![The larger follower bridges the same groove. Deepening the cut would change nothing.](scenes/152-b.svg)
 
 When I describe this to myself as a limitation on the size of a feature I can reproduce, I want to buy a smaller wheel. When I describe it as a way to have two figures on the same stage respond differently to a single piece of wood, I want a box of wheels of several sizes. There is a familiar pleasure in engineering in finding a use for the very thing I was working so hard to eliminate.
 

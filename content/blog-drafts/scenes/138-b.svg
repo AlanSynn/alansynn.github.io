@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Let the first puppet wait. The same bow now acknowledges an outstretched hand." stroke-linecap="round" stroke-linejoin="round">
+<title>Let the first puppet wait. The same bow now acknowledges an outstretched hand.</title>
+<style>@keyframes m2f52ab7de0ea{0%{transform:translate(-108px,0px)}18%{transform:translate(0px,0px)}79%{transform:translate(0px,0px)}97%{transform:translate(-108px,0px)}100%{transform:translate(-108px,0px)}}
+@keyframes m54c9c65ce05a{0%{transform:rotate(0deg)}49%{transform:rotate(0deg)}69%{transform:rotate(38deg)}86%{transform:rotate(38deg)}100%{transform:rotate(28deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M145 25L145 130" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<path d="M538 25L538 135" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<g transform="translate(171 141) rotate(0) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1.16)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<circle cx="-17" cy="106" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-22 111L-12 101" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g class="action" style="transform-origin:0px 0px;animation:m2f52ab7de0ea 4s ease-in-out both">
+<rect x="0" y="67" width="123" height="40" rx="20" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(219 51) rotate(0) scale(0.67)">
+<path d="M-198 28L-156 23C-137 19 -117 -1 -97 -5Q-83 -8 -19 -8C5 -8 6 9 -11 13L-81 20Q-54 18 -50 28Q-47 37 -56 42Q-40 47 -54 65Q-48 82 -71 86Q-79 104 -110 101Q-126 100 -153 91L-201 91Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-143 84Q-108 73 -111 55L-99 43L-82 46Q-59 52 -64 37L-98 21Q-110 18 -126 30L-147 44" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-56 42L-64 42M-54 65L-82 67Q-98 68 -92 53M-71 86L-91 86Q-105 83 -95 68M-98 43Q-101 60 -92 65M-76 48L-74 54M-158 28L-165 70" fill="none" stroke="#15171c" stroke-width="2.4"/>
+<path d="M-37 -7Q-41 -3 -37 2M-20 -3L-9 -3Q-2 0 -10 5L-20 5Z" fill="none" stroke="#a1aab4" stroke-width="1.7"/>
+<path d="M-206 20L-166 16L-173 101L-208 103Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="-185" cy="88" r="5" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-240 14L-194 13L-201 110H-240" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-235 33L-203 30M-232 85L-216 87" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g transform="translate(171 141) rotate(0) scale(1.16)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<g transform="translate(548 141) rotate(0) scale(-1 1)">
+<g class="action" style="transform-origin:0px 157px;animation:m54c9c65ce05a 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1.16)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<path d="M6 79L105 81" fill="none" stroke="#15171c" stroke-width="27"/>
+<circle cx="105" cy="81" r="16" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</svg>

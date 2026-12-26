@@ -2,6 +2,8 @@
 
 Put a strip of paper back in exactly the same place after a robot has folded it. A photograph from above may certify a beautiful reset. The crease can do half the work of the next trial.
 
+![Open the strip after the fold. A crease stays behind even when the sheet is flat again.](scenes/014-a.svg)
+
 That crease makes me uncomfortable about the word *learning*. I could let the controller update after each attempt, plot the success rate, and write a fairly persuasive account of how a robot learns to fold. At least some of what it learned may be stored in the paper.
 
 If I were training the controller in a simulator, I would probably have a fairly economical way of saying what I meant by starting over. Save the initial state, run the experiment, and restore the state. There could be a disagreeable surprise in discovering that a quantity I forgot to save affects the next trial. But I have at least had to tell the computer what quantities there are.
@@ -34,6 +36,8 @@ It is tempting to get rid of this problem by feeding in a fresh sheet on every a
 A study involving people introduces another kind of history. Someone who becomes uncomfortable with a robot may choose to avoid a movement the robot makes. The robot's performance during later trials could improve because the person has learned to accommodate it. We would need to understand that change before attributing the entire improvement to the robot.
 
 Imagine we are carrying a long board through a doorway together. The robot frequently turns too early. After a few attempts I learn to start walking a little more slowly as we approach the door. We make it through very nicely. A film of the successful attempt might suggest that we have made a substantial contribution to cooperative manipulation.
+
+![Look down at the doorway. Turning the board early changes where the second carrier has to stand.](scenes/014-b.svg)
 
 I could take an unusually good record of the forces I exerted on the board, then replay those forces with a machine to see how the controller responds. The engineer in me finds this arrangement very attractive. At last I can test two controllers under identical circumstances. But if the second controller turns at exactly the right time, I have devised an impressively complicated method of making somebody walk too slowly for a robot that doesn't need the help.
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A tentative trip stays in the second planner. The calendar everyone can see stays unchanged." stroke-linecap="round" stroke-linejoin="round">
+<title>A tentative trip stays in the second planner. The calendar everyone can see stays unchanged.</title>
+<style>@keyframes m75ed10d9822c{0%{transform:scaleX(0)}10%{transform:scaleX(0)}74%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(192 188) rotate(-5) scale(1.08 1.08)">
+<rect x="-86" y="-115" width="172" height="230" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-85" y="-115" width="170" height="44" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-54" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-27" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="0" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="27" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="54" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-65 -41H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 -12H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 17H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 46H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 75H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 104H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+</g>
+<g transform="translate(492 182) rotate(6) scale(1 1)">
+<rect x="-86" y="-115" width="172" height="230" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-85" y="-115" width="170" height="44" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-54" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-27" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="0" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="27" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="54" y="-125" width="9" height="22" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-65 -41H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 -12H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 17H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 46H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 75H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-65 104H63" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M-30 41L-13 22L-18 -14L-7 -18L11 8L39 -8L47 -4L21 21L25 48L17 51L6 32L-24 49Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:-86px 0px;animation:m75ed10d9822c 4s linear both">
+<rect x="-86" y="-115" width="172" height="230" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-15 0V-19A15 15 0 0 1 15 -19V0" fill="none" stroke="#15171c" stroke-width="8"/>
+<rect x="-25" y="-5" width="50" height="39" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="10" r="5" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M0 12V21" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</g>
+</g>
+</svg>

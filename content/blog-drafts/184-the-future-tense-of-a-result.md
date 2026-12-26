@@ -18,6 +18,8 @@ Read the middle row with a little care. I have introduced a character in an essa
 
 If their achievement was getting a difficult character to move convincingly for the first time, asking them to do the same thing on mine might be a poor way of finding out what they accomplished. I would first like to know which choice they have given me the freedom to make later.
 
+![Pick any recorded pose. The finished strip already contains every choice.](scenes/184-a.svg)
+
 ## Ten is a surprisingly ambiguous number
 
 Imagine that I make ten little characters and ten movements. I show you a film in which each character does something different. The tallest one reaches for a book. The smallest crawls under a table. They all look comfortable doing what I asked them to do.
@@ -43,6 +45,8 @@ If the next person is expected to do the same thing in my absence, I would try h
 I have a new question about what kind of help to put in the program. I might let the person see where the character can reach without moving a foot. In trying to make my five minutes available to somebody else I have found a research problem that was almost invisible in the demonstration.
 
 I would enjoy seeing a paper show both days. Here is the movement we could make on Tuesday. Here is the first one someone else could make on Wednesday. Here is what we had to learn about our own method in between.
+
+![Bring a new character after the program is finished. Can the author make the elephant perform on demand?](scenes/184-b.svg)
 
 I think I could learn a great deal about a research area by reading only the order in which its experiments permit people to make choices. A field that lets the examiner speak last is making an expensive promise. A field trying to bring one extraordinary object into existence might reasonably let the artist speak last.
 

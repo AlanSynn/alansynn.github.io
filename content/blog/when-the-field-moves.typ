@@ -42,6 +42,8 @@ Before electronic computers, _computer_ was a job. For centuries, human computer
 
 Research has gone through other kinds of shifts too. In 1976, Kenneth Appel and Wolfgang Haken proved the #link("https://las.illinois.edu/news/2017-10-18/celebrating-four-color-theorem")[Four Color Theorem] with extensive computer assistance. It was a famous mathematical problem, open since the nineteenth century. The proof required checking enough cases by computer that a mathematician could not simply sit down and inspect the entire argument in the traditional way. The result did not only answer a question about coloring maps. It disturbed a boundary. What counts as a proof? What does it mean to know that a theorem is true if part of the path to that truth is delegated to a machine? Today, computer-assisted proof is an ordinary part of several areas of mathematics. Formal proof assistants can provide forms of verification that Appel and Haken did not have. But the discomfort was not foolish. The technology had changed, and mathematics had to negotiate what kind of evidence it would accept.
 
+#scene("when-the-field-moves/one-map.svg")[The middle region touches all three neighbors. A pencil can check this map. What would convince me about every map?]
+
 Around the same time, Edsger Dijkstra was thinking about a different problem created by increasingly powerful computers. His 1972 Turing Award lecture, #link("https://www.cs.utexas.edu/~EWD/transcriptions/EWD03xx/EWD340.html")[_The Humble Programmer_], was written during the software crisis, not the age of AI. We should not pretend that Dijkstra was predicting large language models. But the tension he saw feels familiar. Computers were becoming enormously powerful. That did not mean the human mind was expanding at the same rate. More machine power made it possible to build larger and more complicated systems, including systems that became harder for their creators to reason about. Dijkstra ended by asking programmers to respect "the intrinsic limitations of the human mind." That is a useful warning now.
 
 AI can make code cheaper to write. It can make candidate proofs cheaper to generate. It can make hypotheses, designs, experiments, and explanations appear faster than we could have produced them ourselves. But a stronger tool does not automatically make us better at understanding what the tool produces. Sometimes the relationship may go in the other direction.
@@ -85,6 +87,8 @@ There is a strange inversion here. For years, a strong verifier felt like protec
 There is a decision I would want a lab to make _before_ it learns whether a new model beats its student. What result would persuade us to retire our method?
 
 Imagine a dissertation on scheduling. An agent writes a better scheduler overnight. The student notices that it leaves a small group of jobs waiting indefinitely. This is potentially an important discovery. It is also exactly the kind of objection I would be tempted to invent to rescue three years of work.
+
+#scene("when-the-field-moves/one-card.svg")[Imagine jobs as punched cards. Four reach the reader. The blue card has been waiting since before the first one ran.]
 
 I would go back to the workloads and promises we made before the agent arrived. Did we ever check how long those jobs waited under our own method? Would we have rejected our best result for doing this? If we had never asked, I would want to rerun both methods under the new requirement and give the agent a chance to optimize for it too.
 

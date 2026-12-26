@@ -14,6 +14,8 @@ Look at the drawing again. It seems natural to try to complete the curve at the 
 
 The figure that goes with one of them might take its hat off for just an instant. Another could hold it up for quite a while.
 
+![One hat clears the hair. The other barely lifts. A copy of a worn part can preserve a failed greeting.](scenes/058-a.svg)
+
 To see why, imagine that we are looking down on the cam as the rod follows its edge. Assume for simplicity that the rod stays in contact and its line passes through the center of rotation. The height at a given point in the turn depends on the distance from that center to the edge. A long arc with a constant radius near the nose could hold the hat up as the crank turned through the entire arc. A narrower, rounded peak could reach the same height once and immediately begin the descent.
 
 So somebody could bring me a photograph of the figure with its hat raised, I could get the height exactly right, and we might have learned almost nothing about the duration of the greeting. If the hat had to remain off while a second figure went by, I may have repaired one of the characters at the expense of the scene.
@@ -33,6 +35,8 @@ There is an objection to this proposal that I take seriously. For scarcely more 
 If I knew roughly how long I wanted the machine to keep going and how often the part wore out, I could make a fairly sensible decision about how many spares to include. I would probably also give some thought to the fastener. Can the owner get the cam off the axle? Can they get it on in the same orientation? I can give you a whole box of perfectly shaped pieces and leave you with an excellent chance of making the figure tip its hat to an empty street.
 
 This suggests a second pencil mark, across the cam and a collar that stays on the shaft. It would be hard to defend that mark on the basis of a drawing of the part in isolation. It belongs to a relationship I expect to be broken and restored.
+
+![Turn the replacement cam until the pencil line meets the one on the collar. The tracing alone records only the shape.](scenes/058-b.svg)
 
 A person who has the mechanism in pieces can easily spend an afternoon trying to find this angle. The person taking it apart could have supplied it almost for free. I suspect I would make different decisions about where to spend the time I have for documenting a machine if I asked when each piece of information was about to become expensive.
 

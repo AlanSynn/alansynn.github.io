@@ -18,6 +18,8 @@ Let me make the proposal more concrete. I want to build a mechanical toy. You tu
 
 The student points out a problem. We have decided to build a mechanism in which the position of the handle determines the entire pose of the figure. One child can finish a turn before the second is up. Another might stop halfway through. How can I specify where the hand will be after a second when I have no idea where the handle will be?
 
+![One child finishes a turn. The other stops halfway. At the same instant one toy has its hand up and the other has its hand down.](scenes/126-a.svg)
+
 There is an easy demonstration. Give me the toy and a little time to practice turning it for the camera. I can probably show you exactly the movement I had in mind. There is even a legitimate research question here about helping a performer learn to play this particular instrument. But I have changed what I promised the child would be able to do with it.
 
 I can see the appeal of all three rows in the table. How much of a movement can I specify independently of the way the handle is turned? What changes if I am allowed to put a motor in the box? And where on earth did I get the idea that the hand should be at that height after a second?
@@ -25,6 +27,8 @@ I can see the appeal of all three rows in the table. How much of a movement can 
 I find the last possibility particularly interesting. Much of the attraction of moving from systems research into HCI for me is that I can go back and ask a person about a requirement that, as an engineer, I might have spent a year trying to satisfy. I can also be wrong about what I think that person needs. It takes some time to find that out too.
 
 Perhaps the one second came from watching a person wave in a film. I wanted the movement to look like a greeting. The person I am making the toy for might be much more interested in getting the little hand to come up just as someone waves back. Giving them complete control over the timing may have been the most important part of my original idea. I spent the rest of the proposal trying to take it away.
+
+![This time a person waves first. Letting the operator decide when to answer makes a useful greeting possible.](scenes/126-b.svg)
 
 Now I can ask the student to go investigate that possibility. If I have already decided they will be evaluated on how closely they can reproduce the film, I have given them an excellent reason to hope that I am wrong.
 

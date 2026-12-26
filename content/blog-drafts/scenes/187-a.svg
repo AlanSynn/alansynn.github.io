@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The proposed change passes on a laptop. The test that matters still needs someone else’s machine." stroke-linecap="round" stroke-linejoin="round">
+<title>The proposed change passes on a laptop. The test that matters still needs someone else’s machine.</title>
+<style>@keyframes mc88ab32be2a1{0%{opacity:0}7%{opacity:0}16%{opacity:1}100%{opacity:1}}
+@keyframes m7eec726fbed8{0%{transform:translate(0px,0px)}30%{transform:translate(0px,0px)}87%{transform:translate(143px,-44px)}100%{transform:translate(143px,-44px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(178 181) rotate(0) scale(0.84)">
+<rect x="-126" y="-93" width="252" height="164" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-114" y="-80" width="228" height="139" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-126 71L-165 98H165L126 71Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-163" y="98" width="326" height="8" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 88L21 88" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc88ab32be2a1 4s linear both">
+<g transform="translate(178 182) rotate(0) scale(1)">
+<path d="M-34 0L-11 22L39 -33" fill="none" stroke="#1d4e89" stroke-width="10"/>
+</g>
+</g>
+<g transform="translate(572 170) rotate(0) scale(1)">
+<rect x="-80" y="-120" width="160" height="240" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-66" y="-106" width="132" height="41" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="25" cy="-85" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="40" cy="-85" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="55" cy="-85" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -89L-18 -89" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-47 -80L-18 -80" fill="none" stroke="#5e646b" stroke-width="5"/>
+<rect x="-66" y="-51" width="132" height="41" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="25" cy="-30" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="40" cy="-30" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="55" cy="-30" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -34L-18 -34" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-47 -25L-18 -25" fill="none" stroke="#5e646b" stroke-width="5"/>
+<rect x="-66" y="4" width="132" height="41" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="25" cy="25" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="40" cy="25" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="55" cy="25" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 21L-18 21" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-47 30L-18 30" fill="none" stroke="#5e646b" stroke-width="5"/>
+<rect x="-66" y="59" width="132" height="41" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="25" cy="80" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="40" cy="80" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="55" cy="80" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 76L-18 76" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-47 85L-18 85" fill="none" stroke="#5e646b" stroke-width="5"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7eec726fbed8 4s ease-in-out both">
+<g transform="translate(295 202) rotate(0) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(0.43)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+</g>
+</g>
+</svg>

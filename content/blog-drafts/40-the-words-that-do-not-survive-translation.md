@@ -4,6 +4,8 @@
 
 A guest is carrying a stack of plates toward the kitchen. I could be relieving them of an obligation. A mover stands holding a piano in the middle of an empty room. I could be committing myself to a very expensive choice of location. A translator who gets every object and location right can still leave the person with the plates wondering whether I expect them to clear the next table.
 
+![The movers have put the piano down. A word like “there” has just chosen a spot in the room.](scenes/040-a.svg)
+
 Let me stay in English for a moment. I have at least three ways of translating myself.
 
 | What I say | What I might be settling |
@@ -37,6 +39,8 @@ For an author there is an unusually interesting opportunity here. I might give a
 ## How much of my mind should a translator read?
 
 A common proposal for improving a translation system is to give it more context. I am enthusiastic about that proposal. Give it the kitchen, the party, the plates and the entire history of our friendship. It may find out exactly how badly I want you to go sit down. The remaining question is how much of that discovery I would like it to share with you.
+
+![Set the first stack down. Does the guest now go back for the plates still on the other table?](scenes/040-b.svg)
 
 I think of language as a fairly minimal way of allowing another person to participate in my understanding of a situation. If you and I are in the kitchen, I can say *there* and leave the entire kitchen out. If we have known one another for years I can leave out a great deal more. For a translator some of the most difficult judgments may concern which of these omissions you can still afford when the person reading the sentence changes.
 

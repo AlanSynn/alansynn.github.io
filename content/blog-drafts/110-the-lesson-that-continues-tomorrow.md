@@ -12,6 +12,8 @@ What if the student put the pin in the middle because the original movement was 
 
 In that case I have just erased the student's record of the first movement. And if my program helpfully suggests going back to the left hole, the student will have to remember why that did not work either. Perhaps the student wants to try the right hole simply to find out whether moving the pin over one more time will make the movement even bigger.
 
+![The pin moves to the center hole on the bench. The saved copy still has the old setting.](scenes/110-a.svg)
+
 There are at least two things worth saving here. One is the object in front of us. The other is a comparison that nobody has finished making.
 
 ## Let's try saving everything
@@ -33,6 +35,8 @@ There is a useful piece of teaching in deciding what to save. Show me the other 
 ## What will still be on the table?
 
 I would put a little envelope beside the project at the end of class. Into it goes the piece we nearly used. On the front, write what would have made us choose it.
+
+![An almost useful part slips into the envelope. What would have made it the right one?](scenes/110-b.svg)
 
 A photograph with two pencil marks and a question on the back might do just as well. For a digital tool, I would like to try letting a student save two movements side by side with a place for the one they have yet to make.
 

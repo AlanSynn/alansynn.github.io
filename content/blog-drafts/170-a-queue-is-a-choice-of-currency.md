@@ -14,6 +14,8 @@ A lottery among requests collected over a day removes much of that price. Now su
 
 For the moment give one student the extraordinary good fortune of winning exactly three of the seven hours shown in the drawing. Make every set of three equally likely. How often can the student actually do the work?
 
+![The booking link opens at noon. A single click takes the machine for the hour.](scenes/170-a.svg)
+
 There are seven choices for the first hour I draw, six left for the second and five for the third. That gives me 210 orders. Each set of three comes out in six orders, so I have thirty-five possible schedules. Only five let me start the machine and leave it running for three hours. I can start at nine, ten, eleven, twelve or one. I will be able to use the prize one time in seven.
 
 It is tempting to send the student an email congratulating them three times.
@@ -35,6 +37,8 @@ Here is a less flattering possibility. The students have been advising each othe
 I have a particular interest in this possibility as somebody who might like to introduce a new design tool into the room. Imagine a program for breaking a large sculpture into small parts that will fit into the available hours. We give it to the class and a student manages to finish a beautiful figure in the gaps between other people's bookings. I can be very proud of that result. I might even argue on the strength of it that there is little demand for a longer block of time.
 
 I think the lab should keep a list of requests it could not express in its booking system. Someone who cannot ask for a continuous block does not appear among the people denied one. The neatest possible record of equal treatment could contain no trace of the excluded work.
+
+![A partly printed object is still on the bed when the next person arrives. Three separate bookings may be useless.](scenes/170-b.svg)
 
 It is much easier for me to recognize this problem in a machine shop than in a computing cluster. On a cluster I am happy to break a job into smaller pieces and fit them wherever there is room. That freedom took engineering work. Someone had to find a place where the process could stop, preserve its state and let it begin again. It seems odd to assume every student bringing a project into a shop has already done this work for us.
 

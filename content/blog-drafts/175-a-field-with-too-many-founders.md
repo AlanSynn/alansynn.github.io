@@ -6,6 +6,8 @@ This is a little unfair. A new implementation can reveal assumptions the first g
 
 As AI makes a first implementation cheaper, I expect more occasions when it is privately sensible to begin again. A student can describe the experiment they want and get a small program they understand. Learning an existing system costs a week and involves a conversation with a stranger. The choice of the small program may be impeccable. Repeat it across a field and we may accumulate remarkably little experience of taking over one another's ideas.
 
+![A two-footed figure crosses the floor in the first demonstration.](scenes/175-a.svg)
+
 ## The unusually difficult second example
 
 When I write a small program to see whether an idea works, I have a fairly high tolerance for peculiarities. Let the character have exactly two feet. Put the ground at zero. Assume the first frame is a good place to begin a step. I can always come back to those decisions if the idea turns out to be worth pursuing.
@@ -15,6 +17,8 @@ In fact I am inclined to recommend this to somebody starting a research project.
 On the day the first movie looks good, though, there is an awkward change in who has a reason to come back to those decisions. I have a great many things to do to finish the paper. Somebody else is beginning to plan the next one.
 
 Take a tool that animates a walking character. A second lab would like to make a bird walk on the same stage. Before writing any code I can already think of three different things the second lab might have to do.
+
+![Give the new team a bird. Its feet slide if all they do is move the body across the stage.](scenes/175-b.svg)
 
 | Second team tries a new figure | What the attempt reveals |
 | --- | --- |

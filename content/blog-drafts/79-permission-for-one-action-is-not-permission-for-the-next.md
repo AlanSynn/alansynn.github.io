@@ -20,6 +20,8 @@ The second row makes me less comfortable. If the notebook was mine and I asked s
 
 I could have been more specific. Mine has a blue cover and a small tear on the bottom right. If that is sufficient to distinguish the two books, I have given the assistant a way of doing the job without opening either of them. In a physical office I might arrive at this description naturally. Somebody leans out of the doorway with a book in each hand and asks me which one I meant.
 
+![Two closed notebooks in a drawer. A torn lower corner is enough to identify one of them.](scenes/079-a.svg)
+
 It is easy to leave that little negotiation out of the design of an agent. I ask it to find a notebook. It is good at finding notebooks. It reads the first page of every one it can reach, finds my name and brings back an excellent answer in a fraction of the time it would have taken to show me the covers.
 
 A person could give that agent a good evaluation. Ask how many notebooks it found correctly and how often it bothered the user for information that was already available to it. I might even be a little impatient with the system that asked about the tear. I knew perfectly well my name was on the first page. I had no occasion to find out how many other names it saw on the way.
@@ -35,6 +37,8 @@ The fact that the two services have the same name and speak to me in the same vo
 Requiring confirmation for every small operation would make delegation exhausting. We need ways to express permissions that travel with a purpose, expire when that purpose is fulfilled, and can be changed when a new situation arises. How these arrangements work in practice is an HCI problem as well as a security problem.
 
 There is a version of the question that I would be willing to answer. “I can tell the notebooks apart if you describe the cover. Otherwise I will have to look inside.” It tells me which bit of information I can supply and what I can spare somebody else by supplying it.
+
+![A description of the cover can spare the assistant a look inside the book.](scenes/079-b.svg)
 
 Compare that with a question about whether I will allow the assistant to read files in a particular folder. As an engineer I may need to ask the latter too. It names something the computer has a means of enforcing. As the owner of a folder that has acquired a few years of documents from several projects, I find it hard to answer on the basis of what I know at the moment the question appears. I might be able to name every notebook I want the assistant to bring me and have a poor recollection of what else went into the drawer.
 

@@ -16,6 +16,8 @@ Here is the calculation I would do before quitting my job. Assume that everyone 
 
 Now suppose I really do know something about drawing that is useful to exactly a hundred people. The second row is a strange ambition for me to have. I have to become useful to another four thousand nine hundred people who draw differently. A successful business could come out of this effort with little time left to spend on what made the tool unusual.
 
+![Open the paper jaw. The triangle under the lip needs a surface of its own.](scenes/119-a.svg)
+
 ## What would I have to know about drawing?
 
 To make this a little more concrete, imagine the hundred people make paper figures for a theater. A person draws a face and then cuts the lower jaw out as a separate piece so it can move. As the mouth opens, a part of the drawing that was hidden becomes visible. My program can show the artist the largest area they will have to fill in before they cut the paper.
@@ -39,6 +41,8 @@ There are other things a group might pay for besides saving an hour. Perhaps the
 There is a complication in my forecast that I think is easy to miss if I put myself in the position of the software developer. The person who explained the problem to me may also have access to the agent.
 
 If it takes a year to learn enough about geometry and programming to show someone a working version, it makes sense for me to visit the theater. If it takes an afternoon, the artist might spend the afternoon making the program. They already know how much of a jaw they want to draw. They may be in a better position to notice where the first version gets the movement wrong.
+
+![The theater artist can try a pivot on a sketch and trace the exposed wedge before cutting the jaw.](scenes/119-b.svg)
 
 I would be very excited to see what they make. It is also possible that none of the twenty dollars in the first row of the table will ever come my way.
 

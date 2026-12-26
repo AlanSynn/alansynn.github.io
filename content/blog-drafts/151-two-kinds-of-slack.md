@@ -16,6 +16,8 @@ For the drawing I am assuming that the door moves as soon as I pull and that a s
 
 Put a pencil mark on the string where it disappears behind the scenery. In one performance I pull until the mark travels four centimeters and hear the bell. In another I pull three centimeters, change my mind, and let go. So far nothing very interesting has happened. Our audience has learned that sometimes the door begins to open and the visitor goes away.
 
+![The door starts opening while the loop of thread is still loose. The bell follows.](scenes/151-a.svg)
+
 As somebody trying to understand this machine, I would pay quite a lot of attention to the next visitor. Can I now pull the string three centimeters without ringing the bell?
 
 If I cannot, I have a way of remembering a visit that the audience might have thought had no consequences. I could tell a story with that. The first visitor almost gets caught. The second moves the door the same small distance, trusting the experience of the first, and wakes up the whole house. I can imagine spending a fair amount of time trying to build a mechanism with exactly this property.
@@ -35,6 +37,8 @@ The time between the door moving and the sound also depends on how fast I pull. 
 Try a performance in which I open the door just short of that face and wait. I can keep you there for as long as you are willing to watch. This is one of the wonderful things about playing a machine by hand. Somebody in the audience starts to laugh. I can stay just short of the next piece of the story until they are ready for it.
 
 Now put a microphone beside the bell. Record a particularly good performance. If I supply an automatic controller with the time of every movement of the door and the sound of the bell, I can give a second audience a good reproduction of the first evening, including an inexplicable stretch of silence for a laugh that never came.
+
+![Catch the slack on a peg. The clapper now swings earlier in the same pull.](scenes/151-b.svg)
 
 I suspect this is part of what attracts me to working on these little mechanisms after working on computer systems. It makes a question about the cost of a delay look suddenly incomplete. I would like the connection between the handle and the door to be as responsive as I can afford to make it. I would like a considerable amount of travel between the first movement of the door and the bell. The first improvement lets me do something quite subtle with the second. A number for the total time between pulling and hearing gives me very little help deciding what to improve.
 

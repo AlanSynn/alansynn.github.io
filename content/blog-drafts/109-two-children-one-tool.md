@@ -15,6 +15,8 @@ I have put two things in each column that can be decided independently until som
 
 I can imagine two versions of the afternoon in which the time is divided exactly as I suggested. In the first the artist spends half an hour drawing a hat. When the builder sits down at the computer and discovers the problem, they delete the hat. The arm moves beautifully. The artist comes back and puts the hat on again.
 
+![Try waving with the wide brim in place. Watch the sleeve catch its underside.](scenes/109-a.svg)
+
 In the second version they do exactly the same thing. This time the builder removes the hat to show the artist how high the arm could go. The artist puts it back to show the builder how much of the hat they would like to keep. There is a good reason to look at the two versions again. How much would either of them have to give up to keep the part the other cares about?
 
 A log of who had the mouse and what they did with it might be identical in these two cases. Even the finished figure could be the same. If I want to learn something about the way the children worked together, I have to know who could see the changes, who had a chance to respond and what was still possible by the time they did.
@@ -36,6 +38,8 @@ There is also a version of the lesson in which I want the two children to be abl
 ## A third place to work
 
 There is an interesting design problem here. Can I give someone holding a pencil a way to see what would happen to the hat if their friend moved the joint? One solution is to print the character in several positions on a single piece of paper. A child could draw a hat around all of them. The next time the builder changes the movement, the artist might be the first person to object.
+
+![The artist traces a narrower brim on a print of the whole wave. All three sleeve positions stay in view.](scenes/109-b.svg)
 
 There is an advantage to printing the paper that has little to do with drawing on paper being easier. The child who printed it can still be looking at the old version while the person at the computer is changing the new one.
 

@@ -15,6 +15,8 @@ But I just gave up an inexpensive opportunity to learn something. What would hav
 
 Suppose both cameras work in my workshop and both fail in yours. I am now tempted to tell you to buy a cheaper light. You might reasonably point out that I have yet to try moving a light. Your table might be almost exactly the color of the paper.
 
+![Moving the camera to another workbench also changes what surrounds the paper, including the light from a window.](scenes/105-a.svg)
+
 ## Changing one thing at a time
 
 I have been a little dishonest in the way I drew the table. The labels on the left say *my light* and *your light*. What I actually varied was the workshop. Look at the four photographs without the labels. Would I have thought to blame the light?
@@ -22,6 +24,8 @@ I have been a little dishonest in the way I drew the table. The labels on the le
 I could make an almost identical table with a different choice of rows. White table and dark table. Sun coming through the window and the blinds closed. Your hand holding the paper down and mine. I might have a good reason to suspect one of these explanations. The two observations that made it into the table have not done very much to distinguish them.
 
 Let's take the inconvenience of moving a light seriously and change something easier. Leave the paper, light and camera where they are and slide a dark sheet underneath the paper. Half of it is now on the dark sheet and half is on your table. My program finds the edges where they pass over the dark sheet and loses them at about the place where they cross back onto the table.
+
+![Slide a dark sheet under the left half of the paper. In this imagined camera view, only that half gets a blue outline.](scenes/105-b.svg)
 
 I can give you the rest of the sheet. For my own work I now have a single photograph in which I can see both the success and the failure. It becomes harder to explain the difference by saying the entire camera was out of focus. I can look at the actual values on either side of the edge.
 

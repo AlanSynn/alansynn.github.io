@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Essay library | Alan Synn</title>
+<style>
+/*TOKENS*/
+video{display:block;width:100%;aspect-ratio:16/9;background:var(--paper-sunken)}
+article{overflow-wrap:anywhere}
+article.visuals > :not(h1,.by,figure[data-scene],figure[data-film],figure[data-photo],aside,.reading){display:none}
+.reading{display:flex;justify-content:space-between;gap:16px;border-block:1px solid var(--hairline);align-items:center}
+.reading small{font-size:14px}
+#starts a{align-items:center}
+#starts img{width:clamp(92px,22vw,148px);margin:0}
+@media(max-width:500px){#starts .indexnum{display:none}}
+pre,math[display=block]{max-width:100%;overflow:auto}
+blockquote{margin-inline:1.25rem}
+article figcaption{max-width:100%}
+html{scroll-padding-top:12px}
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);margin:0;font:17px/1.62 var(--font-body);font-variant-numeric:tabular-nums}
+main{width:min(100% - 40px,41rem);margin:0 auto;padding:24px 0 84px}
+a,button{color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1px}
+nav,.links{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:16px}
+nav{border-bottom:1px solid var(--hairline-strong);padding-bottom:12px}
+nav a,.links a,button,summary{display:inline-flex;align-items:center;min-height:44px}
+button,input{font:inherit;accent-color:var(--accent);background:var(--paper);padding:0;cursor:pointer}
+button{border:0;text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--font-display);font-weight:500;line-height:1.12;letter-spacing:-.022em;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5vw,3.25rem);margin:12px 0 32px}
+h2{font-size:var(--step-2);margin:2.1em 0 .8em}
+h3{font-size:var(--step-1)}
+p{margin:1.25em 0;text-wrap:pretty}
+.by,small,figcaption,.indexnum{font-size:15px;line-height:1.45;color:var(--muted)}
+.by{margin-top:36px;margin-bottom:0}
+ol{padding-left:24px}
+li{padding:4px 0;overflow-wrap:anywhere}
+.list a{display:flex;gap:12px;align-items:baseline;border-bottom:1px solid var(--hairline);color:var(--ink);text-decoration:none;padding:12px 0;font-size:18px}
+.list a:hover{text-decoration:underline;color:var(--accent)}
+.indexnum{min-width:36px;font-family:var(--font-mono);font-size:14px}
+input[type=search]{width:100%;min-height:48px;border:1px solid var(--hairline-strong);padding:10px 12px;color:var(--ink);cursor:text;margin:0 0 10px;border-radius:2px}
+figure,.table,p:has(>img){margin:2rem auto;width:100%}
+img,svg{display:block;max-width:100%;height:auto;margin:auto}
+img{width:min(100%,460px)}
+img[src^="data:image/webp"]{width:100%}
+figcaption{max-width:30rem;margin:12px auto}
+.table{overflow:auto}
+table{border-collapse:collapse;width:100%;font-size:16px;line-height:1.42;text-align:left}
+th,td{border-bottom:1px solid var(--hairline);padding:12px 10px;vertical-align:top;text-wrap:pretty;overflow-wrap:break-word;hyphens:auto}
+th{font-weight:600;border-bottom-color:var(--hairline-strong)}
+th:first-child,td:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+details{margin:3rem 0 0;color:var(--ink-soft);font-size:15px;overflow-wrap:anywhere;border-top:1px solid var(--hairline)}
+summary{cursor:pointer;color:var(--accent);gap:12px}
+summary::before{content:'+'}details[open] summary::before{content:'−'}
+aside{border-block:1px solid var(--hairline-strong);padding:18px 0;margin:32px auto;max-width:30rem}
+label,output{font-size:16px}
+output{color:var(--ink-soft);float:right}
+input[type=range]{width:100%;height:44px;margin:0}
+.links{margin:20px 0}
+nav a,.links a{white-space:nowrap}nav .links{margin:0}
+@media(max-width:500px){main{padding-top:12px}table{font-size:15px}th,td{padding:9px 5px}.by{margin-top:26px}.links{gap:8px}nav{padding-bottom:6px}.links,nav{font-size:15px}}
+@media print{.links,nav,details,aside{display:none}img,table,figure{break-inside:avoid}}
+/*PLAYER_CSS*/
+</style>
+<script type="application/json" id="entries">/*DATA*/</script>
+<main id="page"></main>
+<template id="demo">
+<aside aria-label="An imagined offering gesture">
+<svg viewBox="0 0 400 180" width="440" role="img" aria-label="The flower moves along a horizontal line. A chart below shows how far it reaches in six seconds.">
+<g stroke="#15171c" stroke-width="1.6" fill="none">
+<path d="M22 64H378M22 86H378M22 152H378" stroke="#d3d7dd"/>
+<path d="M378 10V65" stroke-dasharray="3 5"/>
+<g id="flower"><path d="M0 62Q-12 54 0 32 M-4 51Q-12 38 -20 43Q-13 53 -4 51M-4 56Q1 44 14 43Q8 54 -4 56"/>
+<path d="M0 19C-12 1 12 1 0 19C18 4 23 24 0 19C24 25 7 40 0 19C-1 43 -21 30 0 19C-23 26 -17 5 0 19Z" fill="#1d4e89" stroke="#1d4e89"/><circle cy="19" r="4" fill="white"/></g>
+<path id="curve" stroke-width="2"/>
+<path id="flat" stroke="#1d4e89" stroke-width="5"/>
+<circle id="cursor" r="5" fill="white" stroke-width="2"/>
+</g>
+<g fill="#5e646b" font-size="15"><text x="22" y="174">0 s</text><text x="378" y="174" text-anchor="end">6 s</text><text x="364" y="49" text-anchor="end">Within reach</text></g>
+</svg>
+<label for="position">Pause at <output id="progress"></output></label>
+<input id="position" type="range" min="0" max="100" step="1" value="55">
+<label for="duration">Hold for <output id="seconds"></output></label>
+<input id="duration" type="range" min="0" max="22" step="1" value="12">
+<label for="split">Take time from <output id="share"></output></label>
+<input id="split" type="range" min="0" max="100" step="1" value="50">
+<div class="links"><button id="play">Play six seconds</button><button id="reset">Reset</button></div>
+<small>The whole gesture takes six seconds. Try holding the flower at full reach, then halfway there.</small>
+</aside>
+</template>
+<script>
+/*PLAYER_JS*/
+const all=JSON.parse(document.getElementById("entries").textContent)
+const $=s=>document.getElementById(s)
+let lastQuery='',run=0,unmount,visuals=false
+function featured(id){
+ const item=all.find(e=>e.id===id)
+ const pic=item.html.match(/<svg [^>]*class="motion"[\s\S]*?<\/svg>/)[0].replace('</style>','svg.motion .action{animation-duration:0s!important}</style>')
+ return link(item).replace('><span class="indexnum"', '><img alt="" src="data:image/svg+xml,'+encodeURIComponent(pic)+'"><span class="indexnum"')
+}
+function link(x){return '<a href="#'+x.id+'"><span class="indexnum">'+(typeof x.id==='string'?'—':String(x.id).padStart(2,'0'))+'</span><span>'+x.title+'</span></a>'}
+function render(){
+ if(location.hash && document.getElementById(location.hash.slice(1))) return
+ unmount?.()
+ cancelAnimationFrame(run)
+ const at=all.findIndex(e=>String(e.id)===location.hash.slice(1))
+ const e=all[at]
+ if(!e){
+ document.title='Essay library | Alan Synn'
+ $('page').innerHTML='<nav>Alan Synn <small>Local reading copy</small></nav><p class="by">188 drafts, 8 published essays, 1 unlisted essay and a guide</p><h1>Essay library</h1><input id="query" type="search" aria-label="Search manuscripts" placeholder="Search by number, topic or phrase"><section id="starts"><h2>Three places to start</h2><div class="list">'+[137,155,38].map(featured).join('')+'</div></section><h2 id="count" aria-live="polite"></h2><div class="list" id="results"></div>'
+ function list(){
+ lastQuery=$('query').value
+ const q=lastQuery.toLowerCase().trim(), hits=all.filter(e=>!q||(/^\d+$/.test(q)?Number(q)===e.id:e.key.includes(q)))
+ $('starts').hidden=!!q
+ $('count').textContent=q?hits.length+' '+(hits.length===1?'match':'matches'):'Complete collection'
+ $('results').innerHTML=hits.map(link).join('')||'<p>Try an essay number or a shorter phrase.</p>'
+ }
+ $('query').value=lastQuery;$('query').oninput=list;list()
+ }else{
+ document.title=e.title+' | Alan Synn'
+ const nav='<a href="#library">All essays</a>'
+ const pager='<div class="links">'+(at?'<a href="#'+all[at-1].id+'">← Previous</a>':'<span></span>')+(at<all.length-1?'<a href="#'+all[at+1].id+'">Next →</a>':'<span></span>')+'</div>'
+ $('page').innerHTML='<nav>'+nav+pager+'</nav><article><p class="by">'+(typeof e.id==='string'?'':String(e.id).padStart(2,'0')+' · ')+e.group+' · '+e.words.toLocaleString('en-US')+' words</p><h1>'+e.title+'</h1>'+e.html+'</article>'+pager
+ const article=document.querySelector('article')
+ const toggle=document.createElement('button')
+ const row=document.createElement('div')
+ row.className='reading'
+ const count=document.createElement('small')
+ count.textContent=article.querySelectorAll('figure[data-scene]').length+' animations'+(article.querySelector('video')?' and film':article.querySelector('figure[data-photo]')?' and photo':'')
+ row.append(toggle,count)
+ article.querySelector('h1').after(row)
+ function mode(){
+   article.classList.toggle('visuals',visuals)
+   toggle.textContent=visuals?'Read full essay':'Visuals only'
+ }
+ toggle.onclick=()=>{visuals=!visuals;mode()}
+ mode()
+ if(e.id===188)mount()
+ unmount=mountScenes(article)
+ }
+ window.scrollTo(0,0)
+}
+function mount(){
+ const p=[...document.querySelectorAll('article p')].find(p=>p.textContent.startsWith('Give me a control'))
+ p.after($('demo').content.cloneNode(true))
+ let start=0
+ function draw(t){
+ let f=$('position').value/100,wait=$('duration').value/10,part=$('split').value/100,approach=3.6-part*wait,back=2.4-wait*(1-part)
+ let reach=approach+wait,a=f*approach,b=a+wait
+ let dist=t<a?t/approach:t<=b?f:t<reach?(t-wait)/approach:Math.max(0,1-(t-reach)/back)
+ let X=v=>22+356*v/6,Y=v=>152-66*v
+ $('progress').textContent=Math.round(f*100)+'% of the reach'
+ $('seconds').textContent=wait.toFixed(1)+' s'
+ $('share').textContent='Approach '+Math.round(100*part)+'% · Return '+Math.round(100*(1-part))+'%'
+ $('curve').setAttribute('d','M22 152L'+X(a)+' '+Y(f)+'H'+X(b)+'L'+X(reach)+' 86L378 152')
+ $('flat').setAttribute('d','M'+X(a)+' '+Y(f)+'H'+X(b))
+ $('flower').setAttribute('transform','translate('+(22+356*dist)+',0)')
+ $('cursor').setAttribute('cx',X(t));$('cursor').setAttribute('cy',Y(dist))
+ }
+ function update(){cancelAnimationFrame(run);$('play').textContent='Play six seconds';draw(0)}
+ function frame(ms){let t=Math.min(6,(ms-start)/1000);draw(t);if(t<6)run=requestAnimationFrame(frame);else $('play').textContent='Play six seconds'}
+ for(let id of ['position','duration','split'])$(id).oninput=update
+ $('play').onclick=()=>{if($('play').textContent==='Stop'){update();return}start=performance.now();$('play').textContent='Stop';run=requestAnimationFrame(frame)}
+ $('reset').onclick=()=>{$('position').value=55;$('duration').value=12;$('split').value=50;update()}
+ update()
+}
+window.addEventListener('hashchange',render)
+render()
+</script>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Leave the middle link open, thread it through both outer rings, then close it." stroke-linecap="round" stroke-linejoin="round">
+<title>Leave the middle link open, thread it through both outer rings, then close it.</title>
+<style>@keyframes mbcc1ddc87734{0%{transform:translate(0px,0px)}6%{transform:translate(0px,0px)}57%{transform:translate(0px,78px)}100%{transform:translate(0px,78px)}}
+@keyframes mdbd94b557f31{0%{opacity:0}65%{opacity:0}85%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<ellipse cx="360" cy="282" rx="290" ry="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<path d="M300 183a105 86 0 1 1 0 -1ZM620 183a105 86 0 1 1 0 -1Z" fill="none" stroke="#15171c" stroke-width="23"/>
+<path d="M300 183a105 86 0 1 1 0 -1ZM620 183a105 86 0 1 1 0 -1Z" fill="none" stroke="#5e646b" stroke-width="17"/>
+<path d="M300 183a105 86 0 1 1 0 -1ZM620 183a105 86 0 1 1 0 -1Z" fill="none" stroke="#ffffff" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mbcc1ddc87734 4s ease-in-out both">
+<path d="M259 51Q175 99 255 136H465Q545 99 461 51" fill="none" stroke="#15171c" stroke-width="23"/>
+<path d="M259 51Q175 99 255 136H465Q545 99 461 51" fill="none" stroke="#1d4e89" stroke-width="17"/>
+<path d="M259 51Q175 99 255 136H465Q545 99 461 51" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mdbd94b557f31 4s linear both">
+<path d="M259 129H461" fill="none" stroke="#15171c" stroke-width="23"/>
+<path d="M259 129H461" fill="none" stroke="#1d4e89" stroke-width="17"/>
+<path d="M259 129H461" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<path d="M288 143Q300 160 300 183M422 143Q406 165 410 183" fill="none" stroke="#15171c" stroke-width="23"/>
+<path d="M288 143Q300 160 300 183M422 143Q406 165 410 183" fill="none" stroke="#5e646b" stroke-width="17"/>
+<path d="M288 143Q300 160 300 183M422 143Q406 165 410 183" fill="none" stroke="#ffffff" stroke-width="3"/>
+</svg>

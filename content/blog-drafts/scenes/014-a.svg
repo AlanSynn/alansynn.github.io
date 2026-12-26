@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Open the strip after the fold. A crease stays behind even when the sheet is flat again." stroke-linecap="round" stroke-linejoin="round">
+<title>Open the strip after the fold. A crease stays behind even when the sheet is flat again.</title>
+<style>@keyframes m58d753c272b3{0%{transform:scaleX(1)}10%{transform:scaleX(1)}39%{transform:scaleX(-.96)}51%{transform:scaleX(-.96)}82%{transform:scaleX(1)}100%{transform:scaleX(1)}}
+@keyframes m2e76dc9ea8d0{0%{opacity:0}48%{opacity:0}60%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(355 177) rotate(-9) scale(1.17 1.17)">
+<path d="M-192 -90L0 -100L0 100L-192 112Z" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-190 -74L0 -84" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m58d753c272b3 4s linear both">
+<path d="M0 -100L192 -112V90L0 100Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m2e76dc9ea8d0 4s linear both">
+<path d="M0 -100V100" fill="none" stroke="#1d4e89" stroke-width="7"/>
+</g>
+</g>
+</svg>

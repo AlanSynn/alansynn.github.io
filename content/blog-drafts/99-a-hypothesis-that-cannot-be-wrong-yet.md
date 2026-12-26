@@ -10,6 +10,8 @@ I can also use the sentence to make sense of almost anything that happens.
 
 A person starts out knowing exactly what they want and produces it. My tool made the expression possible. A person starts with no clear idea, plays with my tool and makes something unexpected. My tool helped them discover what they had in mind. A person leaves with nothing they like but a much clearer sense of what they dislike. I could argue that I helped them develop their intention.
 
+![A hand slows short of the doorknob. Watch where it waits before crossing the final gap.](scenes/099-a.svg)
+
 I believe all three are possible. My problem begins when I take the fact that I have a good explanation for each outcome as evidence that I was right.
 
 ## What had the maker already figured out?
@@ -41,6 +43,8 @@ To investigate the first row I would like a record of what the maker was thinkin
 There is an alternative if I am willing to change the claim. I could take the act of asking seriously as a design idea. What happens if, before asking the person to specify any times, the program simply plays the arm moving at a constant speed and asks them where it looks wrong?
 
 In the best case for this little intervention the person immediately points to the door, stops the animation and tells me where the pause belongs. A week of work on performing the timing might have been unnecessary for this person. It might be exactly what a second person needs once they know where to put the pause.
+
+![The viewer stops the first playback with a finger just short of the door, before entering a single duration.](scenes/099-b.svg)
 
 This has a practical consequence for the next version. I can offer the first interaction before asking someone to learn how to use the second. It also changes what I want to investigate. I would like to know how a person who can recognize the wrong timing comes to be able to specify a better one. That transition can happen several times in the course of making a single gesture.
 

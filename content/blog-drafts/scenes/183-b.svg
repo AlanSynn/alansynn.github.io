@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A passerby covers the middle of the rope. Do the two visible ends still suggest tension?" stroke-linecap="round" stroke-linejoin="round">
+<title>A passerby covers the middle of the rope. Do the two visible ends still suggest tension?</title>
+<style>@keyframes md386f9fe6269{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(316px,0px)}100%{transform:translate(316px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(128 158) rotate(0) scale(1)">
+<g transform="rotate(-16 0 0)">
+<g transform="translate(0 0) rotate(0) scale(1.14)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<rect x="-20" y="66" width="138" height="31" rx="12" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="122" cy="81" r="18" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(592 158) rotate(0) scale(-1 1)">
+<g transform="rotate(-16 0 0)">
+<g transform="translate(0 0) rotate(0) scale(1.14)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<rect x="-20" y="66" width="138" height="31" rx="12" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="122" cy="81" r="18" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<path d="M265 202L455 202" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<g class="action" style="transform-origin:0px 0px;animation:md386f9fe6269 4s ease-in-out both">
+<g transform="translate(43 125) rotate(0) scale(1.74)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+</g>
+</svg>

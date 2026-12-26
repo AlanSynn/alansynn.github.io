@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Try the old mechanism in a larger lion. There is room behind this body to hide the entire part." stroke-linecap="round" stroke-linejoin="round">
+<title>Try the old mechanism in a larger lion. There is room behind this body to hide the entire part.</title>
+<style>@keyframes mc1f6fa2e1696{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(-7deg)}100%{transform:rotate(-7deg)}}
+@keyframes m2c711ca2617b{0%{opacity:0}60%{opacity:0}89%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="301" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 307L680 307" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="321" width="28" height="19" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="321" width="28" height="19" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(161 181) rotate(-8) scale(1)">
+<rect x="-88" y="-96" width="188" height="206" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-94" y="-103" width="188" height="206" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(0 -6) rotate(0) scale(0.97)">
+<path d="M0 -75L19 -58L41 -66L51 -38L70 -30L59 -8L74 13L50 27L48 52L20 54L0 76L-17 55L-47 57L-51 32L-74 13L-60 -8L-71 -32L-43 -35L-42 -63L-21 -57Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-4" rx="44" ry="49" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="19" cy="-12" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-18" cy="-12" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-8 -4h16L0 7Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M0 7Q-4 21 -15 11 M0 7Q5 24 18 11 M-18 2l-36 -4M-18 8l-40 6M18 2l36 -4M18 8l36 7" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<path d="M-61 79L38 79" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g transform="translate(457 130) rotate(0) scale(1.12)">
+<rect x="-166" y="0" width="332" height="151" rx="37" fill="#ffffff" stroke="#15171c" stroke-width="4"/>
+<path d="M-153 145V100l24 22M-121 144V111" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M122 145V100l24 22M154 144V111" fill="none" stroke="#5e646b" stroke-width="2"/>
+<g class="action" style="transform-origin:0px 0px;animation:mc1f6fa2e1696 4s ease-in-out both">
+<rect x="-18" y="-14" width="36" height="129" rx="4" fill="#d8e6f6" stroke="#1d4e89" stroke-width="3"/>
+<rect x="-136" y="79" width="272" height="28" rx="12" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-120" cy="93" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<circle cx="-72" cy="93" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<circle cx="-24" cy="93" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<circle cx="24" cy="93" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<circle cx="72" cy="93" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<circle cx="120" cy="93" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc1f6fa2e1696 4s ease-in-out both">
+<path d="M0 -75L19 -58L41 -66L51 -38L70 -30L59 -8L74 13L50 27L48 52L20 54L0 76L-17 55L-47 57L-51 32L-74 13L-60 -8L-71 -32L-43 -35L-42 -63L-21 -57Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-4" rx="44" ry="49" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="19" cy="-12" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-18" cy="-12" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-8 -4h16L0 7Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M0 7Q-4 21 -15 11 M0 7Q5 24 18 11 M-18 2l-36 -4M-18 8l-40 6M18 2l36 -4M18 8l36 7" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m2c711ca2617b 4s linear both">
+<g transform="translate(457 130) rotate(0) scale(1.12)">
+<g opacity="0.9">
+<rect x="-166" y="0" width="332" height="151" rx="37" fill="#ffffff" stroke="#15171c" stroke-width="4"/>
+<path d="M-153 145V100l24 22M-121 144V111" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M122 145V100l24 22M154 144V111" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(-7) scale(1)">
+<path d="M0 -75L19 -58L41 -66L51 -38L70 -30L59 -8L74 13L50 27L48 52L20 54L0 76L-17 55L-47 57L-51 32L-74 13L-60 -8L-71 -32L-43 -35L-42 -63L-21 -57Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-4" rx="44" ry="49" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="19" cy="-12" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-18" cy="-12" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-8 -4h16L0 7Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M0 7Q-4 21 -15 11 M0 7Q5 24 18 11 M-18 2l-36 -4M-18 8l-40 6M18 2l36 -4M18 8l36 7" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

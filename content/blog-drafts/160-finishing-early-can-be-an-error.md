@@ -12,6 +12,8 @@ A robot that understands both instructions will have to distinguish a state that
 
 Suppose I give a robot a video of the whole performance, including the five minutes before the curtain opens. I have marked the position of the moon in every frame. I am going to reward the robot for being close to those positions. It looks as though I have taken exceptionally good care of the timing.
 
+![When the curtains part, the moon is already up.](scenes/160-a.svg)
+
 Now imagine that one of the pulleys is a little slow. For the first instruction, the stagehand could start raising the moon a few seconds earlier and do a beautiful job. My evaluator would see a departure from the demonstration. For the second instruction, the same adjustment could put a piece of the moon in view before anybody has said the line that is supposed to bring it up. My evaluator might record an equally small departure. I can increase the number of frames and the accuracy with which I locate the moon for as long as you like. I still have to find out which five minutes belong to the play.
 
 There is a more interesting possibility. Put the curtain and the moon under the control of the same person. A stagehand who is a little late with the moon might be able to wait a moment before opening the curtain. The discrepancy from the recorded performance has now spread to a second object. From my seat I may have seen the entrance exactly as the director intended.
@@ -33,6 +35,8 @@ A small change in how we collect demonstrations could expose some of them. Show 
 I like this question because it gives somebody a direct way of telling me which operation they would like an assistant to leave alone. I can ask it without the person knowing anything about how the assistant was trained. It also gives me a way of being surprised.
 
 For example, imagine a teacher who is happy to have the eggs cracked before the students come in, provided the empty shells are still on the table. They want to spend a few minutes looking at the pieces and talking about where the cracks went. Now the assistant can do all the work. The part of its behavior I have to change is cleaning up.
+
+![The curtains open on an empty sky. Now the audience gets to see the moon rise.](scenes/160-b.svg)
 
 A second teacher asks for one unbroken egg and the rest in the bowl. If I recorded ten lessons and counted how many eggs the teacher cracked, I might come to the very reasonable conclusion that the first thing I should automate is the one operation that survives in almost every lesson. I would be automating the demonstration. The quiet work behind the scenes, which the teacher would have been delighted to give me, is scarcely represented in my recordings.
 

@@ -2,6 +2,8 @@
 
 Looking at a drawer can tell me where its handle is. A cautious pull can reveal whether it moves freely or offers resistance. The movement changes the information available to me. For a robot, deciding which action to take can be part of the process of finding out what is happening.
 
+![Pull out just the top drawer. Keep an eye on the second handle.](scenes/067-a.svg)
+
 What interests me is what the robot learns when the drawer stays exactly where it was.
 
 I can imagine recording the image before the pull and the image after it, comparing the two and assigning a reward of zero. That seems reasonable to me if I have asked how far the drawer opened. I am less sure what I would want to do with that experience if I were teaching the robot how furniture works.
@@ -31,6 +33,8 @@ This changes my reading of a demonstration in which a robot opens an unfamiliar 
 At the handle I am looking for a small sideways movement in the presence of a relatively large movement toward me. At the other end of the front, close to the possible hinge, I can ask a different question. Did that corner come toward me at all?
 
 For the ideal drawer, the whole front traveled a centimeter. For a door with a vertical hinge at the very edge, the edge stayed where it was. I have found a difference of a centimeter between the predictions without moving the hand any farther. I could give myself a nice view of the handle with a camera on the wrist and leave the most informative part of the performance out of the picture.
+
+![The gap on the right grows while the left edge stays on its hinges. Both handles move together.](scenes/067-b.svg)
 
 Reality will be a little less generous. The front may flex, the drawer may twist, and an interesting hinge can move the whole door as it opens. The point of the calculation is to tell me which corner I would like in the picture, given a particular disagreement about what the robot is holding.
 

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Pull the tray out from under the part. Which surface should catch the shadow now?" stroke-linecap="round" stroke-linejoin="round">
+<title>Pull the tray out from under the part. Which surface should catch the shadow now?</title>
+<style>@keyframes m26ffb618b458{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}52%{transform:translate(187px,0px)}100%{transform:translate(187px,0px)}}
+@keyframes m4b307e171ebc{0%{transform:translate(0px,0px)}32%{transform:translate(0px,0px)}60%{transform:translate(0px,18px)}100%{transform:translate(0px,18px)}}
+@keyframes m3f758e10afa8{0%{transform:translate(0px,0px)}52%{transform:translate(0px,0px)}82%{transform:translate(0px,36px)}100%{transform:translate(0px,36px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(54 212) rotate(0) scale(1 1)">
+<path d="M0 0v18h475v-18M475 18l20 -15v-18l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h475l-20 15z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(302 210) rotate(0) scale(1.5 1.5)">
+<path d="M-93 -16L80 -16L102 -26L102 0H-90Q-103 0 -103 -8Q-103 -16 -93 -16" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-93 -16L-71 -32H102V-24L80 -10H-93Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M-93 -5H80L100 -17" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m26ffb618b458 4s ease-in-out both">
+<path d="M208 144H386L376 166H218Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m4b307e171ebc 4s ease-in-out both">
+<ellipse cx="301" cy="145" rx="58" ry="6" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f758e10afa8 4s linear both">
+<g transform="translate(301 80) rotate(0) scale(1.14 1.14)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

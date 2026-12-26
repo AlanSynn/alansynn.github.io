@@ -14,6 +14,8 @@ It becomes considerably more difficult to write the next feature.
 
 I want an animation tool in which I can select the greeting. What should it highlight?
 
+![The wrist waves three times before the guest turns to look.](scenes/141-a.svg)
+
 With a recording already in hand I can mark a span and call it a greeting. The trouble begins when I ask the computer to make the puppet greet one more guest. Duplicating the marked span gives me three waves. Duplicating the reason for the span gives me a puppet that keeps waving until the new guest responds. The guest might already be looking.
 
 ## What do I get when I copy something?
@@ -37,6 +39,8 @@ My first inclination would be to give the animator a little program with a stopp
 As an engineer I am tempted to go to considerable trouble to improve my estimate of where the guest is looking. As an animator I might want to keep the misunderstanding. It could be the whole joke. The audience knows about the clock. The puppet is delighted that at last somebody has noticed it. What I need to be able to edit is the point at which the puppet is satisfied. Giving every character access to my best estimate of what happened in the scene has taken away my ability to tell an ordinary story.
 
 For a film I can draw that point myself. For an interactive piece I have a harder problem. A visitor may do something remarkably considerate, like wave back while looking down at a child. The child may be the one the puppet was greeting. Which of them gets to bring the movement to an end? I have gone from wanting a shortcut for repeating a curve to making a decision about how a family may play with a machine.
+
+![A second guest looks up later. Which swing belongs to which greeting?](scenes/141-b.svg)
 
 Consider a tiny experiment in authoring. Give an animator a response track for the guest and allow them to slide the moment of acknowledgment backward and forward. Ask which frames of the puppet they want the editor to regenerate. If the greeting ends earlier, does the puppet regain time for another action? Or should it fill the silence with a little embarrassment? Both are defensible. The answer tells the editor which event owns the time that has been freed.
 

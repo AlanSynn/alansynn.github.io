@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The first order already reached the workshop. Sending a fresh order can leave two copies on the bench." stroke-linecap="round" stroke-linejoin="round">
+<title>The first order already reached the workshop. Sending a fresh order can leave two copies on the bench.</title>
+<style>@keyframes me55e56d7b07f{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(178px,36px)}100%{transform:translate(178px,36px)}}
+@keyframes m367a37bc2019{0%{opacity:0}58%{opacity:0}81%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(198 113) rotate(0) scale(1.15 1.15)">
+<rect x="-86" y="-66" width="172" height="132" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 -59q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -50q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -41q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -32q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -23q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -14q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -5q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 4q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 13q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 22q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 31q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 40q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 49q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 58q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-51 36L-15 -32L18 10L32 -13L61 36Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me55e56d7b07f 4s ease-in-out both">
+<g transform="translate(197 111) rotate(0) scale(1 1)">
+<g transform="translate(0 0) rotate(0) scale(1.15 1.15)">
+<rect x="-86" y="-66" width="172" height="132" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 -59q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -50q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -41q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -32q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -23q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -14q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 -5q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 4q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 13q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 22q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 31q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 40q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 49q86 -5 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-80 58q86 3 160 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M-51 36L-15 -32L18 10L32 -13L61 36Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m367a37bc2019 4s linear both">
+<rect x="298" y="162" width="95" height="40" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="2"/>
+<text x="345" y="190" text-anchor="middle" fill="#1d4e89" stroke="none" font-family="Hanken Grotesk,Arial,sans-serif" font-size="24" font-weight="600">#2</text>
+</g>
+</g>
+</svg>

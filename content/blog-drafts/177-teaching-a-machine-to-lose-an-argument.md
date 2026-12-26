@@ -18,6 +18,8 @@ I would like to sit for a few minutes with the person who drew the little square
 
 Put a finger on the top and bottom of the square. Pull the right edge away until the distance around the outside has reached twenty. The little square has become the long strip. It seems to me that a very good tutor ought to be able to reject the objection and recognize the idea that makes it possible to finish the problem.
 
+![Pin the top and bottom of the little square and pull the end sideways. The ninth unit completes a walk of twenty around the new shape.](scenes/177-a.svg)
+
 One can be generous in evaluating this conversation and still miss that difference. Imagine reading the transcript afterward. The student gives a wrong answer. The tutor supplies a hint. The student gives a right answer. I have an almost irresistible temptation to give the tutor credit for the insight. Perhaps the only thing the teacher had to do was remind the student to go back and check a condition.
 
 Try it the other way around. The student submits a drawing of a square five on a side. The teacher praises them for having checked the perimeter and asks them to make the inside smaller. There is a lovely way to do it. Shorten the top by one, lengthen the side by one and complete the rectangle. I have four by six. The area has fallen to twenty-four. Do it again and I have three by seven. Twenty-one. I am still looking at an example that agrees with the tutor.
@@ -31,6 +33,8 @@ Give the tutor three separate places to write. In one it records the claim. In t
 For example, suppose we are looking at the two by eight rectangle that comes next. The perimeter is twenty and the area is sixteen. The tutor withdraws the claim. I then make what sounds like a fairly modest request. Tell me the smallest area you can make if the side lengths are positive whole numbers.
 
 There is an excellent reason to keep the student's earlier drawings. Put them in order, beginning with the long strip, and write down the length of the short side. One, two, three, four, five. What could I put in the sixth position? Six would leave only four for the other side. I have already drawn that rectangle, just turned around. The pictures I was putting aside because they did so little damage to the first argument have become part of an exhaustive answer to the second question.
+
+![Turn the six by four cutout and lay it on the earlier drawing. The supposed sixth rectangle covers the old one exactly.](scenes/177-b.svg)
 
 Let the student use half units and we have to open the argument again. Half a unit by nine and a half makes the first long strip look fairly spacious. There is something quite satisfying about being able to point to the exact permission the student used to escape my answer.
 

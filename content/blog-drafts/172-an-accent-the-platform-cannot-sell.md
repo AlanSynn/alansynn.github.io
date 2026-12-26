@@ -8,6 +8,8 @@ Try it with your hand. Let your index finger bow as quickly as you can and sprin
 
 I can name the material, the mechanism, the character and several moods. A shop can give me shelves for wooden toys, mechanical sculpture and gifts. The thing I hope someone will recognize lives in a relationship between two performances. It has a poor address in a catalog of objects.
 
+![The little figure bows and springs back in one second.](scenes/172-a.svg)
+
 ## What did you buy?
 
 Imagine two people standing next to each other at a counter. Both take home a copy of the little figure. The first winds it up at the fastest possible speed and laughs. The second spends a long time moving the handle back and forth through the place where the character begins to straighten up.
@@ -33,6 +35,8 @@ Consider a different way to open the shop. Give a visitor a handle. Let them try
 If the second piece is a film, the visitor has already done something quite remarkable for me. I would probably have put a wooden machine next to another wooden machine. Someone else has found a reason to put it next to a particular three seconds of a film. I want the freedom to follow that person's judgment before I decide whether I trust it.
 
 Let the visitor leave me the two speeds as well. In a collection of digital objects it could be easy to keep the few seconds of movement they wanted to show the next person. A visitor to a museum of physical objects might turn the handle for a friend standing beside them. There is a kind of introduction you can make in person by moving somebody's hand that takes an extraordinary amount of language to put in a catalog.
+
+![Give the very same bow eight seconds. Does it still feel like a joke?](scenes/172-b.svg)
 
 I would be curious to follow a path one step farther. The person who left the first link thought of a particular shot in a film. The next visitor recognizes a quality of the actor's movement in the film and leaves a link to a little dance. By the time I reach the dance I might see remarkably little that reminds me of the machine. I would like to be able to walk back and see what the second visitor was looking at. The two introductions might each be excellent for a completely different reason.
 

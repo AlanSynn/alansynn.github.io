@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Exchange the two shafts. The left pair has no clearance. A push on the right shaft transfers the entire gap to the opposite side." stroke-linecap="round" stroke-linejoin="round">
+<title>Exchange the two shafts. The left pair has no clearance. A push on the right shaft transfers the entire gap to the opposite side.</title>
+<style>@keyframes m8b1ab205bfa1{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,0px)}100%{transform:translate(0px,0px)}}
+@keyframes m3225dc0eba69{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(12px,0px)}100%{transform:translate(12px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(165 122) rotate(0) scale(1 1)">
+<circle cx="0" cy="0" r="103" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="92" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="76.5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m8b1ab205bfa1 4s ease-in-out both">
+<circle cx="0" cy="0" r="76.5" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="65.5" fill="#e5effa" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="0" r="8" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4.8 4.8l9.6 -9.6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(429 122) rotate(0) scale(1 1)">
+<circle cx="0" cy="0" r="103" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="92" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<circle cx="0" cy="87" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-3 90l6 -6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="79.5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m3225dc0eba69 4s ease-in-out both">
+<circle cx="-6" cy="0" r="73.5" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="-6" cy="0" r="62.5" fill="#e5effa" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="-6" cy="0" r="8" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-10.8 4.8l9.6 -9.6" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

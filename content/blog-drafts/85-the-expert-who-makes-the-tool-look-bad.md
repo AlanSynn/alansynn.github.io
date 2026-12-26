@@ -16,6 +16,8 @@ There is a way for all of this to work extremely well the first time.
 
 Suppose we are making a little book of animals. We print a picture of an elephant on a sheet of heavy paper. We put the paper in the second machine, line up the two crosses and ask it to cut a window in the shape of the elephant's ear. Close the page over the next one and a little of the picture behind it will show through. Our first elephant looks wonderful.
 
+![The crosses locate the sheet in the cutter. Lift out the ear and a piece of the next page shows through.](scenes/085-a.svg)
+
 On the next page there is a mouse. I make a copy of the first page, replace the elephant, select everything and move the drawing down a little. I would like the mouse to be standing on the same ground as the elephant.
 
 What did I just move?
@@ -37,6 +39,8 @@ I think each of the three questions on the right is a reasonable one to ask afte
 For the third test I would let the novice try too. It is possible that the person who looked wonderfully successful in my original study has produced a page the shop cannot use. The expert made the difficulty visible by leaving early. The novice may have had no way of discovering it.
 
 Let us give the expert another chance with the program. They move the mouse by selecting the picture and the window individually. When they want to move everything else on the page they carefully draw a rectangle just inside the two crosses. At the end of the study I have a second sheet that lines up beautifully.
+
+![Select everything to move the mouse. The registration marks on the sheet and the ones in the drawing separate.](scenes/085-b.svg)
 
 It would be easy to describe this as a feature that takes a little experience to use. The person who knew what they were doing had no difficulty. A short tutorial, perhaps a picture of what can go wrong at the cutter, and a little practice should bring the beginner up to speed.
 

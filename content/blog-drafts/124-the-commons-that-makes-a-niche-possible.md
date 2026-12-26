@@ -10,6 +10,8 @@ A reasonable improvement to a file reader would be to join adjacent straight seg
 
 I have just lost a joint.
 
+![One long stroke on the paper fox includes a joint at the base of its tail. Try lifting the tip before saving the file.](scenes/124-a.svg)
+
 If you make illustrations and I make little moving figures we could have used the same reader happily for years before either of us realized that we disagreed about what it means for a drawing to survive a trip between two programs.
 
 ## Can we agree on what to save?
@@ -27,6 +29,8 @@ So we have a reason to agree on something. It could be much smaller than a descr
 There is a technical solution. Preserve the pieces and let the person making the illustration decide whether to join them. But someone has to discover that this matters, persuade the people who maintain the reader to do the extra work and keep an example around to check that the joint survives the next improvement.
 
 This still leaves me with an uncomfortable problem. We have several years of drawings in which nobody thought to put that information. The old program preserved the pieces by accident. If the new one joins them by default, the people who made those drawings will discover what their files have been depending on the first time they save one.
+
+![The reopened copies look identical at rest. With the same point held still, only one tail can still bend independently.](scenes/124-b.svg)
 
 I could keep the old program around to open them. I could ask an artist to look through every drawing and identify the pieces. We might be able to write a conversion that preserves every old division, including thousands I don't want. The different answers have a lot to do with how many people made the old drawings, who can afford their time and who has the ability to change the reader.
 

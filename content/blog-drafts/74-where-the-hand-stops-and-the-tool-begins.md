@@ -10,6 +10,8 @@ Take the two instants in the drawing. The extra length is five centimeters. At t
 
 There is a lovely special case in which I would throw almost everything away except the direction of the pointer. Hold the wrist still, put one end of the pointer there and turn the other end in a plane. The tip describes a circle whose radius is the length of the pointer.
 
+![The wrist centers stay fixed. Follow the two tips through a complete turn.](scenes/074-a.svg)
+
 Give me a movie of the *position* of the wrist and there is almost nothing to see. Give me the angle as a function of time and the length of the pointer and I can tell you where the drawing is going at every instant. Double the length, as in the figure, and you have doubled the radius of a drawing made by a hand that stayed in the same place.
 
 Now ask the longer pointer to make the smaller circle while keeping it in the plane. If I keep it pointing away from the center, the wrist has to go around a circle of its own on the opposite side. When the tip is at the top of the drawing the wrist is at the bottom. A robot that was doing a good job of this might look as though it had completely misunderstood which side of the page I asked it to reach for.
@@ -29,6 +31,8 @@ I would compare this with the performance of a robot that had spent the same amo
 A rigid extension can let the robot reach farther. It can also make a small error in the angle of the hand expensive at the tip. Give the robot a flexible brush and the location of the tip may depend on how hard it is pressing and which way it traveled across the surface. The wrist alone has become a poor place to look for an account of the stroke.
 
 Here is a comparison I would particularly like to see. Leave the brush in the same place on the page for a moment, with the handle inclined to the right. Lift the brush and come back to that spot from the other side of the page. Stop with the handle in the same position and at the same angle. The directions in which the bristles were dragged are different. Are the marks in the same place?
+
+![The handles stop at the same angle. Look at the two points where the bristles meet the paper.](scenes/074-b.svg)
 
 At the instant we take the two pictures of the handle we have been careful to give the machine the same problem. Somebody who has seen the few seconds leading up to those pictures might insist we have given it two. I would like to see how far an estimate of the tool based on the last movement can take us, and at what point the robot benefits from looking at the bristles or measuring the contact itself.
 

@@ -2,6 +2,8 @@
 
 Imagine a person who keeps a second calendar because they do not want coworkers to know how uncertain a plan still is. I can turn that observation into a requirement for a tentative status and add it by Friday.
 
+![A tentative trip stays in the second planner. The calendar everyone can see stays unchanged.](scenes/024-a.svg)
+
 The person might have wanted the freedom to think about a trip without having to announce that they were thinking about one. “Tentative” is an excellent description of the plan and quite a consequential disclosure. What I learned about the calendar might be a reason to leave one part of their working life entirely outside my product.
 
 I find this mistake particularly easy to imagine making myself. Being able to build a system gives me a fairly strong incentive to understand a person's behavior as an account of the system I ought to build. I can even describe that as listening to the person.
@@ -17,6 +19,8 @@ The difficulty lies in treating that connection as the main evidence that the in
 ## The person who didn't get an hour
 
 Imagine a shared workshop with a schedule for using its equipment. Members often exchange reserved periods. One gives up time to help a beginner, another accommodates a member who needs to finish a project. An efficient scheduling tool might make those exchanges easier. Before building it, I would like to understand what the existing exchanges do for the people involved. They may be occasions through which members recognize one another's circumstances and maintain a relationship. A system that changes the exchanges could change more of the practice than the schedule.
+
+![A slot on Thursday changes hands. The person giving it away stays to help at the bench.](scenes/024-b.svg)
 
 Here are some entries missing from my hypothetical workshop's scheduling database. All three yield the same record. A member with a reservation for Thursday gives it to another member.
 

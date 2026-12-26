@@ -12,6 +12,8 @@ From the warehouse door inward, manipulation has become cheaper. Go one door far
 
 Suppose a student sends me a movie of a robot lifting a bottle out of a bin. I would like to be able to drag the little handle at the bottom of the movie to the left, past the first frame, far enough to see the bottle go in.
 
+![Loose bottles leave a fixed pair of fingers searching for a neck.](scenes/157-a.svg)
+
 There is one version of the film that would make me very glad to be working on a robot with a good hand. The bottles have arrived one at a time from a hundred kitchens. They are being collected for reuse. The person emptying the bin has no relationship with the person in the kitchen and very little prospect of reaching an agreement with them about the orientation of a bottle.
 
 In another version the person who tipped the bottles into the bin is standing a few meters to the left, working for the same company. I might be able to walk over and talk to them before the end of the movie.
@@ -33,6 +35,8 @@ I keep thinking about the purchase order. If it says a thousand bottles of the s
 The most interesting case for me is the next order. The first supplier has worked out the spacing my machine needs, we have a way of getting the racks back, and the robot is now wonderfully economical. A second supplier can make me a bottle I like a little better. They can deliver it tomorrow, loose. How much did I pay for the ability to change my mind?
 
 I have a new reason to be interested in the robot with the good hand. It may spend almost all of its working life picking from racks. Every time we sit down to negotiate next year's price, I would like to know how quickly it could go back to picking from a bin. I would have considerable trouble estimating the value of that ability from the fraction of working hours in which it was exercised.
+
+![The rack carries the spacing of the bottling line all the way to the picker.](scenes/157-b.svg)
 
 It is possible to ask about that cost without waiting for a negotiation. Send the buyer three quotations for the same bottle. On the first include the rack, on the second offer a discount for a different spacing, and on the third guarantee an earlier delivery with no rack at all. Which two are close enough in price for the buyer to ask an engineer how long the change would take? That is where I would look for the value of a more capable hand.
 

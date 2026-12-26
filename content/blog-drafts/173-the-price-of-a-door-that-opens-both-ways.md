@@ -8,6 +8,8 @@ I have given a fairly optimistic account of changing fields [in an earlier essay
 
 But there is a slightly dishonest way for me to tell this story. I put everything I learned in a bag and take it along on the trip. Every time I arrive somewhere, I acquire a few more things to put in the bag. By the time I have worked in five fields, I have the benefit of having worked in all five. What, exactly, could I have lost?
 
+![A strange report arrives at the desk of the person who knows how to read it.](scenes/173-a.svg)
+
 ## The other half of a skill
 
 Suppose a systems researcher spends a year learning animation. The old papers will still be there. The researcher may remember how to read a performance trace. But the graduate student who used to bring them the strangest traces has graduated. A colleague has taken over the difficult part of the code. A seminar has found another organizer. All of those people did exactly what the year away required them to do.
@@ -41,6 +43,8 @@ If the problem were the rate at which my knowledge went out of date, I would hav
 There is a difference between my being able to keep up with a group of people and their being able to count on me. A student who needs an answer before tomorrow morning has a good reason to take the question to somebody who was at the last four meetings, even if I am considerably better at answering it. I doubt I could correct that by reading more on Friday.
 
 I would negotiate one small thing before a temporary move. Find a recurring piece of work in the first field for which an occasional contribution remains useful. A real code review every few weeks might do more for the possibility of return than access to every paper published that year. The reviewer sees new problems. The team has a reason to keep asking.
+
+![The original researcher is back at the bench. New questions still go to the colleague who took over.](scenes/173-b.svg)
 
 Here is the more difficult part of the arrangement. If the review turns up a serious error, I have to be prepared to lose a little of the time I was going to spend learning animation. Otherwise I have asked a group of people to continue preparing interesting problems for my education while reserving the right to leave the moment the work becomes inconvenient.
 

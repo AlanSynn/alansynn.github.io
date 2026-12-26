@@ -26,6 +26,8 @@ I find this a particularly appealing example of a difficulty in designing a kit.
 
 Suppose the first group starts drawing a little star at one end of every strip they make. “Third hole from the star” works well. A week later the teacher is preparing some materials for another class and has to decide whether the star belongs in the file sent to the cutter. Is it a decoration one child liked? Does it mean that a piece belongs to a particular group? Could the next class do without it?
 
+![A mark like this star gives both makers an end to count from. Find the third hole again after adding two more.](scenes/066-a.svg)
+
 I would like to see a teacher make that decision with the children who put it there. I suspect the conversation about why a mark on one end of a strip matters might be as interesting as the structure they built with it.
 
 In a classroom or shared workshop, a kit can organize this kind of activity. A student who has learned how one connector works can help a peer use the same connector. A teacher can prepare materials for several different projects without knowing exactly what each student will make. The shared inventory becomes part of the educational arrangement.
@@ -47,6 +49,8 @@ I would like to try putting a drawing of the joint on the outside of the bin and
 There is a danger in this way of thinking about kits. Each time somebody solves a difficult problem I want to put a little of the answer in the box. At some point the next group of children may have to spend the morning learning our names for things before they can clear enough space on the table to make something of their own.
 
 The long piece may be a good example. Discovering that two short links can be joined, deciding how much of each to overlap and finding out why one fastener lets the joint turn are all interesting things to do. I might be happy to give somebody a whole afternoon with the short pieces. If we have ten minutes before the curtain goes up on the house, I would be grateful to the child who brought the long link.
+
+![Two short pieces can span the gap. A single fastener has also given the joint a way to bend.](scenes/066-b.svg)
 
 I am particularly interested in who gets to decide when to bring it out. A child who sees a friend struggling with a drooping beam can offer them a piece, show them a joint or wait to see what they try next. Those are subtle decisions about teaching. If we evaluate the kit by inspecting the two completed buildings, we may come away with a detailed record of where the pieces went and very little idea of how the children learned when to offer one another help.
 

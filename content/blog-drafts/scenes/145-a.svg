@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The two closed rings come to rest against each other. Neither can pass through the other." stroke-linecap="round" stroke-linejoin="round">
+<title>The two closed rings come to rest against each other. Neither can pass through the other.</title>
+<style>@keyframes maba5002d717b{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-5px,0px)}100%{transform:translate(-5px,0px)}}
+@keyframes m22824be5f704{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-155px,0px)}100%{transform:translate(-155px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<ellipse cx="360" cy="296" rx="241" ry="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:maba5002d717b 4s ease-in-out both">
+<path d="M253 175a98 88 0 1 1 0 -1Z" fill="none" stroke="#15171c" stroke-width="23"/>
+<path d="M253 175a98 88 0 1 1 0 -1Z" fill="none" stroke="#5e646b" stroke-width="17"/>
+<path d="M253 175a98 88 0 1 1 0 -1Z" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m22824be5f704 4s ease-in-out both">
+<path d="M631 175a98 88 0 1 1 0 -1Z" fill="none" stroke="#15171c" stroke-width="23"/>
+<path d="M631 175a98 88 0 1 1 0 -1Z" fill="none" stroke="#1d4e89" stroke-width="17"/>
+<path d="M631 175a98 88 0 1 1 0 -1Z" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+</svg>

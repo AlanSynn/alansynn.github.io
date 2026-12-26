@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Flattening the arc asks for a longer arm. The pivot now sits outside the case." stroke-linecap="round" stroke-linejoin="round">
+<title>Flattening the arc asks for a longer arm. The pivot now sits outside the case.</title>
+<style>@keyframes mc90c88a2c022{0%{transform:rotate(-25deg)}8%{transform:rotate(-25deg)}85%{transform:rotate(25deg)}100%{transform:rotate(25deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="157" y="59" width="406" height="191" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="149" y="35" width="422" height="26" rx="2" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(149 47) rotate(0) scale(1 1)">
+<path d="M0 0 q105 -5 211 0t211 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<circle cx="174" cy="228" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M171 231l7 -7" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="546" cy="228" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M543 231l7 -7" fill="none" stroke="#15171c" stroke-width="2"/>
+<g transform="translate(355 313) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:mc90c88a2c022 4s linear both">
+<rect x="-20" y="-242" width="40" height="262" rx="19" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-224" r="13" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 6l12 -12" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

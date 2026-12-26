@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Move the window. Which side of the candle should be in shadow now?" stroke-linecap="round" stroke-linejoin="round">
+<title>Move the window. Which side of the candle should be in shadow now?</title>
+<style>@keyframes m572c37a7dd30{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(440px,0px)}100%{transform:translate(440px,0px)}}
+@keyframes m68d45c5aec2f{0%{transform:scaleX(1)}15%{transform:scaleX(1)}85%{transform:scaleX(-1)}100%{transform:scaleX(-1)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g class="action" style="transform-origin:0px 0px;animation:m572c37a7dd30 4s ease-in-out both">
+<g transform="translate(140 139) rotate(0) scale(1 1)">
+<rect x="-94" y="-88" width="188" height="176" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-80" y="-74" width="160" height="148" rx="5" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M-81 0H81M0 -77V77" fill="none" stroke="#ffffff" stroke-width="9"/>
+</g>
+</g>
+<path d="M38 290H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 298H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g class="action" style="transform-origin:360px 280px;animation:m68d45c5aec2f 4s linear both">
+<ellipse cx="455" cy="280" rx="104" ry="8" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(360 277) rotate(0) scale(1 1)">
+<path d="M-53 -134H53V0H-53Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-134" rx="53" ry="12" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -132Q-54 -73 -39 -93T-21 -70C0 -51 -19 -114 6 -110Q44 -107 51 -131" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<path d="M0 -132l-3 -18" fill="none" stroke="#15171c" stroke-width="6"/>
+<path d="M0 -147Q-29 -158 4 -206Q23 -162 0 -147Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-1 -152Q-2 -164 3 -176" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+</svg>

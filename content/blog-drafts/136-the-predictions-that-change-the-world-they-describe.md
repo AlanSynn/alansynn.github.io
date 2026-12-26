@@ -4,6 +4,8 @@ If I tell a student that the profession they would like to enter will disappear 
 
 Suppose an employer believes me too.
 
+![The beginner’s chair goes away. The work slides to the desk next door. Who will do it until the software is ready?](scenes/136-a.svg)
+
 Here is the pair of dates I would put beside a forecast about the end of a profession. When did employers stop offering the first job? When did the machine first do the work of the person who used to get it?
 
 ![An employer stops hiring three years before software can do the work. Who did the work in between?](figures/136.svg)
@@ -31,6 +33,8 @@ If they did, a student could be receiving two apparently contradictory pieces of
 ## What would count as getting the forecast right?
 
 There is an equally interesting way for me to be wrong. Suppose I predict that a particular skill will be in very short supply. A university expands a program, a company starts paying people to learn it, and five years later there are enough people who know how to do the work. I would be reluctant to count that as a success of my forecast without finding out whether anyone had actually acted on it.
+
+![Two more places fill in the training room. A forecast of too few programmers can give a school a reason to teach more of them.](scenes/136-b.svg)
 
 There is a temptation when making predictions to let myself win either way. If there is a shortage, I was right. If there is no shortage, people listened to me. I would be very suspicious of this argument from someone who had no idea whether the people running the university had ever heard of them.
 

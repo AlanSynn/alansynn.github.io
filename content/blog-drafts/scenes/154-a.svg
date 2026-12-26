@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A robot points left, then right. Its final choice hides the first interruption." stroke-linecap="round" stroke-linejoin="round">
+<title>A robot points left, then right. Its final choice hides the first interruption.</title>
+<style>@keyframes m6c380c31e5e0{0%{transform:translate(0px,0px)}42%{transform:translate(0px,0px)}55%{transform:translate(30px,0px)}100%{transform:translate(30px,0px)}}
+@keyframes m0b0e926c94d0{0%{opacity:1}43%{opacity:1}52%{opacity:0}100%{opacity:0}}
+@keyframes m6a27bbc7adf8{0%{opacity:0}45%{opacity:0}55%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="255" y="271" width="210" height="35" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="255" y="306" width="210" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="268" cy="288.5" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M265 291.5L271 285.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="452" cy="288.5" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M449 291.5L455 285.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="335" y="130" width="50" height="142" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<rect x="284" y="57" width="152" height="105" rx="21" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="296" y="73" width="128" height="60" rx="12" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m6c380c31e5e0 4s ease-in-out both">
+<circle cx="323" cy="101" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="365" cy="101" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m0b0e926c94d0 4s linear both">
+<g transform="translate(107 171) rotate(0) scale(-1 1)">
+<g transform="translate(0 0) rotate(0) scale(0.88)">
+<path d="M-198 28L-156 23C-137 19 -117 -1 -97 -5Q-83 -8 -19 -8C5 -8 6 9 -11 13L-81 20Q-54 18 -50 28Q-47 37 -56 42Q-40 47 -54 65Q-48 82 -71 86Q-79 104 -110 101Q-126 100 -153 91L-201 91Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-143 84Q-108 73 -111 55L-99 43L-82 46Q-59 52 -64 37L-98 21Q-110 18 -126 30L-147 44" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-56 42L-64 42M-54 65L-82 67Q-98 68 -92 53M-71 86L-91 86Q-105 83 -95 68M-98 43Q-101 60 -92 65M-76 48L-74 54M-158 28L-165 70" fill="none" stroke="#15171c" stroke-width="2.4"/>
+<path d="M-37 -7Q-41 -3 -37 2M-20 -3L-9 -3Q-2 0 -10 5L-20 5Z" fill="none" stroke="#a1aab4" stroke-width="1.7"/>
+<path d="M-206 20L-166 16L-173 101L-208 103Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="-185" cy="88" r="5" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-240 14L-194 13L-201 110H-240" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-235 33L-203 30M-232 85L-216 87" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m6a27bbc7adf8 4s linear both">
+<g transform="translate(615 171) rotate(0) scale(0.88)">
+<path d="M-198 28L-156 23C-137 19 -117 -1 -97 -5Q-83 -8 -19 -8C5 -8 6 9 -11 13L-81 20Q-54 18 -50 28Q-47 37 -56 42Q-40 47 -54 65Q-48 82 -71 86Q-79 104 -110 101Q-126 100 -153 91L-201 91Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-143 84Q-108 73 -111 55L-99 43L-82 46Q-59 52 -64 37L-98 21Q-110 18 -126 30L-147 44" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-56 42L-64 42M-54 65L-82 67Q-98 68 -92 53M-71 86L-91 86Q-105 83 -95 68M-98 43Q-101 60 -92 65M-76 48L-74 54M-158 28L-165 70" fill="none" stroke="#15171c" stroke-width="2.4"/>
+<path d="M-37 -7Q-41 -3 -37 2M-20 -3L-9 -3Q-2 0 -10 5L-20 5Z" fill="none" stroke="#a1aab4" stroke-width="1.7"/>
+<path d="M-206 20L-166 16L-173 101L-208 103Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="-185" cy="88" r="5" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-240 14L-194 13L-201 110H-240" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-235 33L-203 30M-232 85L-216 87" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Both laptops can open the lesson offline. Only the teacher’s copy shows the new circle." stroke-linecap="round" stroke-linejoin="round">
+<title>Both laptops can open the lesson offline. Only the teacher’s copy shows the new circle.</title>
+<style>@keyframes m2e76dc9ea8d0{0%{opacity:0}48%{opacity:0}60%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(164 120) rotate(0) scale(0.87 0.87)">
+<rect x="-122" y="-82" width="244" height="160" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-113" y="-70" width="226" height="139" rx="2" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-76" r="2" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+<path d="M-51 35L0 -45L51 35Z" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m2e76dc9ea8d0 4s linear both">
+<circle cx="0" cy="8" r="22" fill="#ffffff" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<path d="M-122 78H122L149 95Q150 104 136 104H-136Q-150 104 -149 95Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-112 85H112M-122 91H122" fill="none" stroke="#7d848b" stroke-width="3"/>
+<rect x="-31" y="91" width="62" height="5" rx="0" fill="#f5f6f8" stroke="#d3d7dd" stroke-width="1"/>
+</g>
+<g transform="translate(436 120) rotate(0) scale(0.87 0.87)">
+<rect x="-122" y="-82" width="244" height="160" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-113" y="-70" width="226" height="139" rx="2" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-76" r="2" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+<path d="M-51 35L0 -45L51 35Z" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-122 78H122L149 95Q150 104 136 104H-136Q-150 104 -149 95Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-112 85H112M-122 91H122" fill="none" stroke="#7d848b" stroke-width="3"/>
+<rect x="-31" y="91" width="62" height="5" rx="0" fill="#f5f6f8" stroke="#d3d7dd" stroke-width="1"/>
+</g>
+<path d="M35 210H565M55 219H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+</svg>

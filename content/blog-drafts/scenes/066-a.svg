@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A mark like this star gives both makers an end to count from. Find the third hole again after adding two more." stroke-linecap="round" stroke-linejoin="round">
+<title>A mark like this star gives both makers an end to count from. Find the third hole again after adding two more.</title>
+<style>@keyframes mf7e02e7ca2ed{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,103px)}100%{transform:translate(0px,103px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(155 74) rotate(0) scale(1.15 1.15)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<rect x="-16" y="-16" width="246" height="32" rx="16" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="54" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="107" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="160" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="214" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(-30 0) rotate(0) scale(0.7 0.7)">
+<path d="M0 -15L4 -4L15 -4L6 3L9 14L0 7L-9 14L-6 3L-15 -4L-4 -4Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(155 177) rotate(0) scale(1.15 1.15)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<rect x="-16" y="-16" width="353" height="32" rx="16" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="54" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="107" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="160" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="214" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="268" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="321" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(-30 0) rotate(0) scale(0.7 0.7)">
+<path d="M0 -15L4 -4L15 -4L6 3L9 14L0 7L-9 14L-6 3L-15 -4L-4 -4Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mf7e02e7ca2ed 4s ease-in-out both">
+<g transform="translate(278 49) rotate(51) scale(0.74 0.74)">
+<path d="M0 0L-10 -28V-148H10V-28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-144" width="20" height="116" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -141V-31" fill="none" stroke="#c8daee" stroke-width="2"/>
+<path d="M-4 -9L0 0L4 -9Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-11" y="-150" width="22" height="12" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

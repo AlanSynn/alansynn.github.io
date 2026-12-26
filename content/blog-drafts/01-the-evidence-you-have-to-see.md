@@ -12,6 +12,8 @@ RoSE4D addresses the generation of evolving object geometry and material propert
 
 It is worth taking the time to understand what kind of asset this is before looking at the comparison table. Suppose I am making a scene in which a candle melts beside a window. A video generator could provide a convincing clip of a melting candle. The clip might be entirely sufficient for my purpose. But if I need to move the window, change the position of the candle, or coordinate its melting with another event, I would benefit from having an object whose shape and appearance I can render under those new conditions.
 
+![Move the window. Which side of the candle should be in shadow now?](scenes/001-a.svg)
+
 The authors do report quantitative results. In Section 6.2 of the [paper](https://arxiv.org/html/2412.05278v2), they compare rendered results with competing dynamic generation methods. They report a study with 95 participants who chose preferred results according to three criteria, and they include CLIP scores. Because the dynamic comparison methods do not supply the complete set of evolving intrinsics, comparison on common renderings addresses only part of the new task.
 
 That last detail interests me. A common evaluation requires the methods to share something that can be compared. A new representation may make something available that the previous methods did not provide. The common part of the evaluation can tell us whether the results have become more convincing on familiar terms. Another part of the contribution concerns what we can now do with the result.
@@ -48,6 +50,8 @@ An interactive demonstration can provide another kind of evidence. A viewer can 
 We should also distinguish the evidence a viewer obtains by examining a video from the evidence obtained through a study of people using a system. A study can investigate how people interpret a movement, how they develop a design, or how their activities change over time. These questions require observations of people in an appropriate setting. A rendered result cannot stand in for such a study.
 
 Imagine sending the authors a peculiar request for a supplementary video. Start with the wilted flower, hold the camera still, and wind the flower back to the bud. Now move the camera to the other side and wind it forward. Stop at the same intermediate instant in both films. Pick one bent petal and ask a colleague to find it again.
+
+![Hold the camera in place. The outer petals turn away from the bud as it opens.](scenes/001-b.svg)
 
 If the same petal appears attached to a different part of the stem when I change the view, I have something quite specific to show the authors. If its attachment and its neighbors agree across views, I have learned a little about the consistency of this representation. I still know almost nothing about whether a living rose could have grown that way. I like this request because it gives the skeptical reader a job a more beautiful trailer cannot do for them.
 

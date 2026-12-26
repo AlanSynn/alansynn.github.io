@@ -10,6 +10,8 @@ There is a small trap in my example. Here are two wheels with exactly six holes.
 
 If what I care about is how far the pin travels from left to right in a full revolution, the first wheel offers exactly one choice. All six pins would trace the same circle. They differ in when they get there. The second wheel gives me six different diameters and only one starting angle.
 
+![One turn of each shaft. A pin near the hub travels less distance than a pin near the rim.](scenes/030-a.svg)
+
 There is even an experimental choice hiding in the word *starting*. If I am allowed to pick the wheel up and turn it any amount before I begin, I can put any one of the six pins on the left at precisely the position of any other one. Fix a mark on the shaft and give the person turning it a reason to start at that mark. I have changed the usefulness of five holes without changing the wheel.
 
 I have to know something about the movement you are trying to make before I can tell you which is the small design space. Attach a second wheel to the same shaft and ask two characters to take turns bowing. All of a sudden I have a use for the five redundant holes.
@@ -21,6 +23,8 @@ There is another small trap. Give each of my characters the wheel on the left. I
 Start the film after the shaft has made a few turns, let me see only the characters, and stop it whenever you like. Turn the shaft at a constant speed and assume each revolution gives me one bow from each character. If I move both pins one hole in the same direction, I can make the same movie by starting the camera a little earlier or later. As long as I care only about how the bows relate to one another, I have six choices again. Pick any hole for the first character. Move the second pin around the wheel.
 
 The moment I give you a prominent event outside the movement of the two characters, I am in trouble. Suppose the curtain goes up at a particular position of the shaft. Which part of the bow do you want the audience to see first? Perhaps you would find it funny for the curtain to go up on two characters bent all the way over, with no evidence of whom they were bowing to. I can give you that choice back by returning to some of the arrangements I had spent the previous paragraph persuading you to throw away.
+
+![Now raise the curtain halfway through the first bow. Who appears to be answering whom?](scenes/030-b.svg)
 
 I find this a design problem for somebody building software. We could give the maker six buttons for the first wheel and six for the second. We could also give them one way to shift the two bows together and another to change how far apart they are. The second representation gives me a place in the interface to express the idea that I have the relationship between the characters exactly right and would like to think about the curtain for a while. I can get to the same thirty-six arrangements. I have quite a different account of what is left to explore.
 

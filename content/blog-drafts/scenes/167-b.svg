@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Ask the actor to point before moving anything. Their left is on our right." stroke-linecap="round" stroke-linejoin="round">
+<title>Ask the actor to point before moving anything. Their left is on our right.</title>
+<style>@keyframes mb5b4ad5e4f0f{0%{transform:translate(0px,0px)}54%{transform:translate(0px,0px)}87%{transform:translate(77px,0px)}100%{transform:translate(77px,0px)}}
+@keyframes me9e24553e6fe{0%{transform:rotate(72deg)}24%{transform:rotate(-15deg)}100%{transform:rotate(-15deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g transform="translate(177 196) rotate(0) scale(1)">
+<rect x="-55" y="-89" width="110" height="71" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-55 -27V96M55 -27V96M-38 51V96M38 51V96" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-55 12H55L71 48H-71Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-71" y="47" width="142" height="12" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb5b4ad5e4f0f 4s ease-in-out both">
+<g transform="translate(543 196) rotate(0) scale(1)">
+<rect x="-55" y="-89" width="110" height="71" rx="4" fill="#b42318" stroke="#15171c" stroke-width="3"/>
+<path d="M-55 -27V96M55 -27V96M-38 51V96M38 51V96" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-55 12H55L71 48H-71Z" fill="#b42318" stroke="#15171c" stroke-width="3"/>
+<rect x="-71" y="47" width="142" height="12" rx="4" fill="#b42318" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(360 154) rotate(0) scale(1)">
+<path d="M-46 111V30Q0 -13 46 30V111" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-14" y="0" width="28" height="27" rx="10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-28" rx="36" ry="43" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-34 -15Q-58 -63 -26 -71C22 -89 50 -65 33 -23L16 -55Q8 -40 -25 -38Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="-13" cy="-26" r="3" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="13" cy="-26" r="3" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-9 -10Q0 -4 10 -10M-29 56V109M29 56V109" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<path d="M322 265L314 296" fill="none" stroke="#15171c" stroke-width="17"/>
+<path d="M398 265L406 296" fill="none" stroke="#15171c" stroke-width="17"/>
+<g class="action" style="transform-origin:394px 193px;animation:me9e24553e6fe 4s linear both">
+<rect x="394" y="182" width="115" height="22" rx="10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="512" cy="193" r="15" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

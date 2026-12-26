@@ -14,6 +14,8 @@ Suppose the stripe in the original photograph sends us a quarter of the light th
 
 I could take a paint that reflects a quarter as much light as the paper. I could leave the paper white and arrange for only a quarter of the illumination to reach it. Or I could pick a paint that reflects half as much and a shadow that leaves half the illumination. The last multiplication gives us the bottom row of the drawing. When I move the shadow onto white paper, I will have two bands, each of which gives me half of what I receive from an unmarked, fully lit part of the sheet.
 
+![The lamp moves. The painted stripe stays put as a second stripe slides away from it.](scenes/053-a.svg)
+
 A common response to this little exercise is that we could tell a great deal from the shape of the stripe. One edge of a shadow might be softer than an edge of the paint. The stripe might turn a corner and follow something printed elsewhere on the paper. We could look for the piece of paper that cast it. I agree. I have gone to some trouble to keep the useful evidence out of the example. I am interested in which part of the answer came from the value I measured and which part had to come from somewhere else.
 
 One of the easiest ways to get into difficulty here is to judge the answer by multiplying the two estimates back together. Give the paint twice as much credit for returning light and cut the estimated illumination in half. Within the range for which both of these quantities make sense, the photograph may be indifferent to my mistake.
@@ -29,6 +31,8 @@ There are occasions when I would actually ask for this. Suppose I am making a li
 This is one of the reasons I am interested in the task in [Birth and Death of a Rose](https://arxiv.org/html/2412.05278v2). The authors want to give us a changing object whose material and illumination we can work with separately. As the flower changes, we might like to walk around it, change the lighting, and look again. The usefulness of an account of the surface becomes much easier to appreciate as soon as we ask for a picture we have never seen.
 
 A flower introduces a particularly beautiful complication. Imagine that I put a small dot on a petal and follow it as the flower opens. A fold that was almost closed is gradually exposed. The dot gets brighter. Did something happen to its color?
+
+![Find the marked spot as the flower opens. The lamp has stayed still.](scenes/053-b.svg)
 
 There are several reasons to hesitate. The patch may have turned toward the source. Another petal may have moved out of the way. Even if my lamp stayed perfectly still, I have performed a small lighting experiment simply by waiting. If the color of the petal can also change while I wait, the convenience of following the same point comes with an additional unknown.
 

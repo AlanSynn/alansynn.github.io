@@ -14,6 +14,8 @@ As the departing engineer I could make a thorough recording of how to do each of
 
 Take the old controller. Perhaps it is there because we promised another group we would reproduce a result using exactly the same setup. A record of the promise would be helpful. It would be even more helpful to know who could tell us whether the other group still needed it.
 
+![A replacement controller is ready to install. The student may still need the one the robot ran yesterday.](scenes/080-a.svg)
+
 An agent could assemble an excellent history of every use of that controller in the lab, even collect the code I need to run the comparison again. I suspect the most useful thing it could find me would be the name of a graduate student at another university.
 
 ## The experiment nobody wants to interrupt
@@ -35,6 +37,8 @@ What I would have a difficult time doing is reconstructing this particular oblig
 I am also interested in what happens on the student's side of this handoff. For a long time I have been the person they would tell about a new experiment. I leave on Friday. On Monday a person they may have met once has the ability to interrupt it.
 
 Suppose the student has noticed that one of the robots behaves a little differently from the others. It is an uncertain observation, something they might have mentioned to me over lunch to see whether I had noticed anything similar. I have a nice form on which to report a problem with a machine. It asks for instructions for reproducing the behavior and the number of a robot that can be taken out of service for inspection.
+
+![Watch the middle robot on a second pass. What would you want to know before taking it out of service?](scenes/080-b.svg)
 
 I would have some sympathy for the student who decides to wait a few days before filling in that form. I would also understand my successor looking at an empty list of problems and deciding this was a good week to install a new controller.
 

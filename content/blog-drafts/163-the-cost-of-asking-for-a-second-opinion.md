@@ -30,11 +30,15 @@ At the other extreme the assistants return identical answers, including the same
 
 This is one of the difficulties I have with the word “independent” when I use it to describe two calls to a model. I can arrange for neither assistant to read what the other one wrote. I can give them different instructions. If I left a unit off the drawing I handed to both, I have given them an excellent opportunity to be wrong in precisely the same way.
 
+![Both assistants pick the same dimension on the drawing. What unit is it in?](scenes/163-a.svg)
+
 Try making one more pair from the little rectangles in the drawing. This time let five of the ten mistakes occur on the same questions. Give both assistants the same wrong answers on those five. Let the other ten mistakes, five apiece, fall on different questions. Now I have only ten disputes and a very comforting pile of ninety agreements.
 
 If I can settle all ten disputes, my score goes up to ninety-five. Another week of work on my ability to judge disputes will do absolutely nothing about the other five. Even a perfect judge who only sees the hard cases we send them may never learn what the hardest cases were.
 
 I think this is a serious problem with the way I might evaluate the human contribution to a system of agents. Imagine bringing in an expert, asking them to adjudicate every disagreement, and concluding that an expert can add at most five points. I chose which questions the expert was allowed to see. If the expert would have looked at the drawing and asked about the unit before either program ran, I have measured almost exactly the wrong part of their contribution.
+
+![The same number can commission very different parts. Sizes here are illustrative.](scenes/163-b.svg)
 
 ## A different job for the second assistant
 

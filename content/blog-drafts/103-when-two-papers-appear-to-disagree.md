@@ -6,6 +6,8 @@ Suppose I read that a new interface makes people faster. Later, I read that it m
 
 There is one small problem. I have yet to learn how fast any of the beginners were.
 
+![An illustrator searches the menus for a mirror operation. How much can the time spent here tell us about their experience drawing?](scenes/103-a.svg)
+
 Here is a possible set of results. Each entry is the time saved on the same task with the new interface. A negative number means the task took longer. In this example three quarters of the first group and one quarter of the second are beginners.
 
 | Time saved | Study A | Study B |
@@ -35,6 +37,8 @@ In a study of a drawing program, I might call you experienced if you make a livi
 For these two people I would probably write different explanations of the same command. One person might like to know where to find a familiar operation. The other might benefit from seeing why someone would want to do it at all.
 
 Here is a way to start separating those possibilities. Find some experienced illustrators who have never used either interface. Let them try the task. If the explanations help them on their first attempt, what happens on their fifth? I am particularly interested in the moment at which a person can find an operation without opening the menu. Do they still open it to see what the operation will do to their drawing?
+
+![A familiar tree and a new editor. The open menu previews the reflection before the second tree is added.](scenes/103-b.svg)
 
 I have taken a difference I originally attributed to two kinds of people and turned it into a question about the same person on two occasions. If the explanation is useful for the first ten minutes, a program that asks whether you are a beginner when you install it may be a poor way to make the distinction.
 

@@ -12,6 +12,8 @@ That is an excellent requirement for a machine in a train station. If the machin
 
 Imagine a person and a robot laying out pieces of scenery. At first the person tells the robot which flat to bring over and waits for it to stop. Later a small turn of the shoulders is enough to get the next movement started. The two finish sooner. The video is lovely. Who learned?
 
+![Two teams rehearse moving a piece of scenery. Watch the arm cue and the wait that follows.](scenes/153-a.svg)
+
 For the moment assume the robot's software has been frozen since the day we unpacked it. Even under this severe restriction, I would expect an observant person to find something they could do to help. Walk up on the side where the camera can see the shoulder. Hold the turn a little longer. Stop leaving the next flat in the place the robot is about to drive through. A person can do a great deal of engineering on a robot without ever being allowed to open it.
 
 What I find particularly difficult about evaluating an adaptive machine is that I can also tell this story backward. Perhaps the first time the person turned, the robot noticed a gesture the person had no idea they were making. The robot started to move a fraction of a second earlier. The person liked that and began to exaggerate the turn. I can draw a beautifully smooth improvement curve for the person and a second one for the machine. In the middle of the week, whose idea was the turn?
@@ -34,6 +36,8 @@ Call the two people Ana and Bo and their original controllers A and B. Write dow
 | Bo | 27 | **31** |
 
 I made up these four times because Bo has a very reasonable complaint about the result. The original pairs took 55 seconds in all, the swapped pairs 59. Bo would nevertheless like to keep Ana's robot. If Bo and I were writing the paper together I suspect we would have a long discussion about the word “better.”
+
+![Exchange the controllers. Does the same cue still get the same response?](scenes/153-b.svg)
 
 It is tempting to name that remainder “what we learned together.” I would wait before giving it that name. The people and controllers might have suited each other on the first day. Record the same comparison before the week begins. Balance the order, since doing a scene twice is a good way to rehearse it. Keep the four individual times. A splendid total might hide one partner struggling more than ever.
 

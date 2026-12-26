@@ -6,6 +6,8 @@ A pendulum makes a very good argument for bringing a class back together after a
 
 At first I was tempted to stop the example here. A personalized tutor could explain the difference to each student very well. It could even predict which counting convention each was going to use and save everybody a little time by settling the matter before we began.
 
+![Watch the center post. Count the crossings while the bob completes two round trips.](scenes/035-a.svg)
+
 What I want to preserve is the rather unusual situation in which I disagree with you, I know you watched exactly what I watched, and I need your notes.
 
 Give the class two pendulums of different lengths, one to each group. One group recorded center crossings. The other recorded round trips. I can tell my group all about the relationship between those numbers and we still need to find out when your group started its stopwatch. Did you count the crossing at which you started? May we take a look at the recording together?
@@ -31,6 +33,8 @@ I think there is an argument for taking this idea considerably further as indivi
 There is an equally good reason to be careful here. I can give one child the job of doing all the mathematics because they are very good at it. Another child takes an excellent recording, and a third writes a lovely report. The teacher and the children might be very proud of the result. I have a harder time deciding what opportunity I gave the child with the camera to discover an interest in mathematics. A tutor that knows what each child already likes could be very helpful in organizing one particularly efficient division of labor for the rest of their education.
 
 I would be willing to give up some of that efficiency. Ask the child with the camera to decide whether we should spend our money on a camera that takes twice as many pictures a second or on a battery that lets the same one run twice as long. I can imagine somebody becoming quite interested in where the uncertainty in the measurement came from before knowing that there was a branch of mathematics concerned with questions like that.
+
+![Move the camera into place. Should it capture more moments per swing or keep recording for more swings?](scenes/035-b.svg)
 
 Here is one small respect in which I think we can do better than a class in which everybody studies the same thing. Teach some students to think about the pendulum in terms of the sound it makes passing a mark. Let others write a little program to follow its position in a video. I would like the two groups to have a chance to surprise one another with how much they can recover from each other's work.
 

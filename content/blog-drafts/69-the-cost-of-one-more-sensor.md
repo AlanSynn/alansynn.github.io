@@ -20,6 +20,8 @@ I have put a great deal into the phrase *the screw*. Suppose the bench is covere
 
 Now move one camera. The screw on the bench stays put. The two images may be as useful to somebody looking at them as they ever were. The part of my program that knew where to look for the second screw has a problem. A little displacement may even bring a different screw into the place where the program is pleased to find one.
 
+![The second camera rides on the door. It can take a sharp picture from the wrong position.](scenes/069-a.svg)
+
 I could let the program check its estimate of the camera positions each morning. Put a familiar pattern on the bench, have it look at several fixed points in the room, or let it watch the robot put its hand in a few places it knows how to reach. There are some lovely problems here about how much of this can happen in the ordinary course of doing useful work. If I have to set aside ten minutes each morning, I have also acquired a manageable appointment to put on somebody's calendar.
 
 What worries me more is a routine that works perfectly on Monday morning and will work again on Tuesday morning, with a little uncertainty about the afternoon in between.
@@ -39,6 +41,8 @@ There is an appealing answer to this problem. Keep only the small region of the 
 Think about the first bad afternoon. I arrive on Tuesday morning to investigate an inexplicable change in the behavior of the robot. If I could look at a little more of Monday's picture, I could recognize the change in the position of the camera by the edge of a window or a corner of the table. There is a real attraction to keeping the very information I was so willing to give up when the robot was working well.
 
 I can imagine leaving a small mark on the bench that lets the program check for movement, keeping a record of what happened to that mark and accepting that certain problems will take me longer to diagnose. I can also imagine a workplace in which the people involved have an excellent reason to keep a wider view. I find the choice considerably harder to make once I have a particular afternoon in mind. I would like the people whose afternoon it is to have some say in it.
+
+![The screws look much alike. A fixed mark on the bench makes it easier to catch a shift in the camera.](scenes/069-b.svg)
 
 ## A place to stand
 

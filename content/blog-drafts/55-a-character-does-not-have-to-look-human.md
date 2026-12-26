@@ -4,6 +4,8 @@ I am interested in how little of a human body a character needs before I begin t
 
 There is another way of approaching the question that appeals to me as somebody who works on mechanical figures. Begin with an object that already has a good reason to move. What can it do to the world around it that my body cannot?
 
+![Watch the book when the reading lamp turns away and comes back.](scenes/055-a.svg)
+
 Let a lamp turn toward a sound. Halfway there it turns back toward the book it was illuminating. I can try to give it a face, or I can spend the next hour adjusting how long it seems willing to leave the reader in the dark.
 
 ![A reading lamp lights a book, turns away, then returns. The same turn leaves the page bright if a second light is on.](figures/055.svg)
@@ -17,6 +19,8 @@ I do not know. A viewer might have read the turn as curiosity in both cases. The
 I can imagine a reasonable objection to the second light. If I can see that the book is bright enough without the lamp, I have little reason to suppose that the reader needs it in the first place. I have changed the part the lamp plays in the story before it has had a chance to turn.
 
 This is particularly interesting to me because I could avoid telling the viewer about the second light until the first one moved. Put the book on a windowsill just before sunrise. The reader has been working all night, and the lamp has been on all night. When the lamp turns away we discover that there is quite enough daylight to read by.
+
+![The lamp makes the very same turn. This time a second lamp keeps the book lit.](scenes/055-b.svg)
 
 I would find it rather touching if the lamp came back a second time to check.
 

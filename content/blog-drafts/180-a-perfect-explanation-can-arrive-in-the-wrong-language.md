@@ -6,6 +6,8 @@ Imagine a student who can draw the curve beautifully and still has trouble makin
 
 Imagine that the student's drawing has a horizontal piece one second long at the very top. I can lay it over the graph I prepared for the lesson, and the two match. I ask the student to make the same drawing on a piece of cardboard that is going to turn under a little wheel.
 
+![Watch the narrow slit above each hub. The same painted quarter of a turn passes twice as quickly on the right.](scenes/180-a.svg)
+
 I have been slightly unfair in using the words *same drawing*. On the first page, two points an inch apart in the horizontal direction stand for a certain amount of time. I have a reason to look for two points on the cardboard a quarter of a turn apart only after you tell me something about the hand that is going to turn it. If I were that student I might have a few questions for the teacher.
 
 Here is a small diagnostic I like. Keep the handle turning at a steady pace. Ask the student to mark, on the rim of the wheel, the interval during which the figure should stay near the top. Now ask them to draw the same interval on the time axis. Watch what happens when the teacher doubles the speed.
@@ -27,6 +29,8 @@ Now ask the student to keep the one-second pause at the higher speed. Half of a 
 That last sentence hides an assumption. I have made the student keep turning steadily. What if they are allowed to play the machine?
 
 Spend one second getting past the original quarter turn and use the next second to get around the other three quarters. The old marks work well. The hand has to move three times as fast through the second part of the turn. If I were trying to make the little character look as though it was gathering the courage to jump, I might spend considerably more time on the way the hand speeds up than on the shape of the wheel.
+
+![Spend one second on the painted quarter and one on the rest of the turn. The finger has to hurry as the paint leaves the slit.](scenes/180-b.svg)
 
 For the first few minutes I was certain what the student was supposed to learn. Now I have to decide which of two good answers I want. Are we designing a machine that will sit in a window with a motor or one a friend will operate while I tell a story? The child who proposes to slow down at the mark has pointed out an omission in my assignment.
 

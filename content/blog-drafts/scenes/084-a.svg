@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Follow the cursor on its way to Send. First it selects the full paragraph." stroke-linecap="round" stroke-linejoin="round">
+<title>Follow the cursor on its way to Send. First it selects the full paragraph.</title>
+<style>@keyframes mba63acf42d26{0%{transform:scale(.03,1)}12%{transform:scale(.03,1)}55%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes mbb300aae0a41{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}55%{transform:translate(152px,38px)}88%{transform:translate(145px,79px)}100%{transform:translate(145px,79px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(305 115) rotate(0) scale(1.17 1.17)">
+<rect x="-122" y="-82" width="244" height="160" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-113" y="-70" width="226" height="139" rx="2" fill="#ffffff" stroke="none" stroke-width="0"/>
+<circle cx="0" cy="-76" r="2" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+<rect x="-104" y="-54" width="209" height="80" rx="0" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g class="action" style="transform-origin:-97px -45px;animation:mba63acf42d26 4s linear both">
+<rect x="-97" y="-45" width="184" height="59" rx="0" fill="#c8daee" stroke="none" stroke-width="3"/>
+</g>
+<path d="M-91 -37h166" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M-91 -25h166" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M-91 -13h102" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M-91 -1h166" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M-91 11h166" fill="none" stroke="#5e646b" stroke-width="4"/>
+<rect x="10" y="31" width="93" height="32" rx="5" fill="#1d4e89" stroke="none" stroke-width="0"/>
+<text x="57" y="55" text-anchor="middle" fill="#ffffff" stroke="none" font-family="Hanken Grotesk,Arial,sans-serif" font-size="24" font-weight="600">Send</text>
+<g class="action" style="transform-origin:0px 0px;animation:mbb300aae0a41 4s linear both">
+<g transform="translate(-89 -35) rotate(0) scale(1 1)">
+<path d="M0 0V36L8 28L15 42L23 38L16 25H30Z" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+<path d="M-122 78H122L149 95Q150 104 136 104H-136Q-150 104 -149 95Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-112 85H112M-122 91H122" fill="none" stroke="#7d848b" stroke-width="3"/>
+<rect x="-31" y="91" width="62" height="5" rx="0" fill="#f5f6f8" stroke="#d3d7dd" stroke-width="1"/>
+</g>
+</g>
+</svg>

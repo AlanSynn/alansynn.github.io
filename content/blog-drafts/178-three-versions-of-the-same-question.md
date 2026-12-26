@@ -8,6 +8,8 @@ Which of these is the more advanced exercise?
 
 The first takes a division. The second invites the same division and withholds a piece of information. We need to know how many times the cat blinks per turn. A wheel with two bumps changes the answer.
 
+![One steady turn. Watch both blue bumps pass the fixed tip and count how often the cat closes its eyes.](scenes/178-a.svg)
+
 ## Two bumps on a wheel
 
 The second exercise would bother me a little if I found it in a book. Did the author leave something out? Is the student supposed to make a reasonable assumption? I would be happy to put it in front of a class with a wheel, some cardboard and enough time to build an answer.
@@ -37,6 +39,8 @@ It is possible to have a useful disagreement about this in a room full of people
 What I like about this sequence is how cheaply a teacher can move the question. The arithmetic stays small. The student first has to supply a number, then a missing property of the machine, then a reason to measure something else entirely.
 
 There is a danger in telling the class beforehand that the third exercise is about timing. A crooked face or an eyelid that never quite closes could also give someone the impression of a wink. A student who proposes to hold one lid still and adjust the other has a reasonable claim on the next five minutes of the lesson.
+
+![Three closures per eye on each cat. The face on the right winks by changing only when the second lid comes down.](scenes/178-b.svg)
 
 ## What the teacher has to give up
 

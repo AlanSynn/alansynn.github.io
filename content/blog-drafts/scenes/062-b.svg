@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The finish builds the edge back up. The finished width can conceal the earlier cut." stroke-linecap="round" stroke-linejoin="round">
+<title>The finish builds the edge back up. The finished width can conceal the earlier cut.</title>
+<style>@keyframes mabdbab66312e{0%{transform:scale(.05,1)}12%{transform:scale(.05,1)}80%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes md41949665a5a{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}80%{transform:translate(394px,0px)}100%{transform:translate(394px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<rect x="82" y="155" width="444" height="62" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M88 162q222 -5 432 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M88 171q222 3 432 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M88 180q222 -5 432 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M88 189q222 3 432 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M88 198q222 -5 432 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M88 207q222 3 432 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<g class="action" style="transform-origin:82px 142px;animation:mabdbab66312e 4s ease-in-out both">
+<rect x="82" y="142" width="444" height="13" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:md41949665a5a 4s ease-in-out both">
+<g transform="translate(108 147) rotate(16) scale(1.32 1.32)">
+<path d="M-23 0L-18 -35H18L23 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-18" y="-56" width="36" height="23" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-11 -56L-15 -99Q0 -124 15 -99L11 -56Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-94" r="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

@@ -6,6 +6,8 @@ I find this a particularly irritating explanation to receive from an intelligent
 
 Let the program have a hundred photographs to process. Several workers can pick up different photographs at the same time, and I would be pleased if giving the program a second worker let me go home considerably earlier. Instead, each spends an impressive amount of time waiting to acquire a lock. Think of the lock as permission to enter a part of the program one worker at a time. I need an account of why the work inside that part takes so long and what would happen if fewer of us had to go there.
 
+![The next photo is ready. The shared lock lets only one worker advance the count.](scenes/043-a.svg)
+
 The first account I am offered is very precise. A record of the movements of the workers contains a line number, the name of a lock, and a particularly alarming number of seconds. I can put my finger exactly where the workers spend the afternoon. The question I was trying to ask the assistant was where I should spend mine.
 
 ## Two accounts of a very slow program
@@ -30,6 +32,8 @@ So try both changes together too. Keep an eye on the time spent waiting at each 
 ## Where the time went
 
 Here is a more serious objection to the diagnosis. Let the worker holding the lock on the count go on to write the number of the completed job in the file before releasing that lock. Now the next worker cannot even get to the file before the first one is done. I could make the file system as slow as I please, and the extra waiting time of the second worker would be attributed to the line where it asked for permission to update the count.
+
+![Keep the lock until the entry is written. The next hand stays put for the entire stroke.](scenes/043-b.svg)
 
 In the extreme case, I can get a beautiful account of the cost of my file system by studying a line of code that adds one to an integer.
 

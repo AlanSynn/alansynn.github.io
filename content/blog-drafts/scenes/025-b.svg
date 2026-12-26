@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Change the plumage during a bow. The bird should keep the timing of the movement." stroke-linecap="round" stroke-linejoin="round">
+<title>Change the plumage during a bow. The bird should keep the timing of the movement.</title>
+<style>@keyframes m6d05f3062615{0%{transform:rotate(0deg)}9%{transform:rotate(0deg)}38%{transform:rotate(23deg)}59%{transform:rotate(23deg)}83%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@keyframes m6abb4d046969{0%{opacity:0}39%{opacity:0}59%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 280H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 288H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(344 174) rotate(0) scale(1.45 1.45)">
+<path d="M-2 27V72H18M24 25V72H43" fill="none" stroke="#15171c" stroke-width="5"/>
+<g class="action" style="transform-origin:0px 32px;animation:m6d05f3062615 4s linear both">
+<path d="M-83 -10Q-16 -34 12 -29C20 -98 96 -80 83 -18Q54 87 -25 28Z" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M83 -43L113 -28L80 -24Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="-47" r="8" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+<path d="M-53 -35C-24 -56 43 -12 8 16C-26 25 -27 -13 -53 -35Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="35" r="6" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m6abb4d046969 4s linear both">
+<path d="M-83 -10Q-16 -34 12 -29C20 -98 96 -80 83 -18Q54 87 -25 28Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M83 -43L113 -28L80 -24Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="-47" r="8" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+<path d="M-53 -35C-24 -56 43 -12 8 16C-26 25 -27 -13 -53 -35Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="35" r="6" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

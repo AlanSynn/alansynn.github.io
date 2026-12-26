@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The crank stops at the underside of the shelf. There is still plenty of clearance above the box itself." stroke-linecap="round" stroke-linejoin="round">
+<title>The crank stops at the underside of the shelf. There is still plenty of clearance above the box itself.</title>
+<style>@keyframes m63d472027fd8{0%{transform:rotate(69deg)}7%{transform:rotate(69deg)}50%{transform:rotate(58deg)}96%{transform:rotate(58deg)}100%{transform:rotate(58deg)}}
+@keyframes mbcab9015f712{0%{opacity:0}37%{opacity:0}65%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="306" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 312L680 312" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="326" width="28" height="14" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="326" width="28" height="14" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="80" y="94" width="555" height="28" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(80 94) rotate(0) scale(1)">
+<path d="M13 4.666666666666667 q138.75 -4 277.5 0t261.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 9.333333333333334 q138.75 -4 277.5 0t261.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 14.0 q138.75 -4 277.5 0t261.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 18.666666666666668 q138.75 -4 277.5 0t261.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 23.333333333333332 q138.75 -4 277.5 0t261.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<g transform="translate(358 214) rotate(0) scale(1.17)">
+<rect x="-132" y="-62" width="264" height="140" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-50" width="238" height="114" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-104 -35) rotate(0) scale(0.69)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(-104 47) rotate(0) scale(0.69)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(104 -35) rotate(0) scale(0.69)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(104 47) rotate(0) scale(0.69)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(0) scale(0.891)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m63d472027fd8 4s linear both">
+<rect x="-16" y="-121" width="32" height="138" rx="16" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="-111" r="20" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-111" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mbcab9015f712 4s linear both">
+<g transform="translate(470 121) rotate(0) scale(1)">
+<path d="M-8 -16l-14 -20 M6 -17l4 -25 M18 -11l20 -12" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+</g>
+</svg>

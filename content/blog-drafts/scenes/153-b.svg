@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Exchange the controllers. Does the same cue still get the same response?" stroke-linecap="round" stroke-linejoin="round">
+<title>Exchange the controllers. Does the same cue still get the same response?</title>
+<style>@keyframes m746dc5831cf8{0%{transform:rotate(36deg)}40%{transform:rotate(-16deg)}100%{transform:rotate(-16deg)}}
+@keyframes mfb5b69f65a5f{0%{transform:translate(0px,0px)}60%{transform:translate(0px,0px)}92%{transform:translate(-28px,0px)}100%{transform:translate(-28px,0px)}}
+@keyframes m6e60a0a80a86{0%{transform:translate(0px,0px)}34%{transform:translate(0px,0px)}65%{transform:translate(-28px,0px)}100%{transform:translate(-28px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g transform="translate(76 167) rotate(0) scale(1)">
+<g transform="translate(34 0) rotate(0) scale(0.89)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<g transform="translate(260 118) rotate(0) scale(-1 1)">
+<g transform="translate(0 0) rotate(0) scale(0.78)">
+<path d="M-11 -30L30 -161L54 -152L19 -25Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M32 -137Q14 -170 49 -170L147 -114L134 -93Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M38 -141L32 -118L16 -63M66 -140L122 -110" fill="none" stroke="#5e646b" stroke-width="5"/>
+<circle cx="42" cy="-150" r="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="42" cy="-150" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M37 -145L47 -155" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="132" y="-118" width="35" height="36" rx="9" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M145 -81H135V-62H140M154 -81H164V-62H159" fill="none" stroke="#15171c" stroke-width="6"/>
+<circle cx="149" cy="-101" r="8" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M145 -97L153 -105" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="2" cy="-36" r="23" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="2" cy="-36" r="12" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-4 -30L8 -42" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="-21" y="-24" width="47" height="20" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-34" y="-10" width="72" height="10" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<circle cx="32" cy="75" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M27 80L37 70" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g class="action" style="transform-origin:0px 62px;animation:m746dc5831cf8 4s linear both">
+<rect x="-18" y="50" width="112" height="24" rx="12" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="102" cy="62" r="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mfb5b69f65a5f 4s ease-in-out both">
+<path d="M119 119L150 -22L192 119Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(392 167) rotate(0) scale(1)">
+<g transform="translate(34 0) rotate(0) scale(0.89)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#5e646b" stroke-width="2.6"/>
+</g>
+<g transform="translate(260 118) rotate(0) scale(-1 1)">
+<g transform="translate(0 0) rotate(0) scale(0.78)">
+<path d="M-11 -30L30 -161L54 -152L19 -25Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M32 -137Q14 -170 49 -170L147 -114L134 -93Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M38 -141L32 -118L16 -63M66 -140L122 -110" fill="none" stroke="#5e646b" stroke-width="5"/>
+<circle cx="42" cy="-150" r="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="42" cy="-150" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M37 -145L47 -155" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="132" y="-118" width="35" height="36" rx="9" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M145 -81H135V-62H140M154 -81H164V-62H159" fill="none" stroke="#15171c" stroke-width="6"/>
+<circle cx="149" cy="-101" r="8" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M145 -97L153 -105" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="2" cy="-36" r="23" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="2" cy="-36" r="12" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-4 -30L8 -42" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="-21" y="-24" width="47" height="20" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-34" y="-10" width="72" height="10" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<circle cx="32" cy="75" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M27 80L37 70" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g class="action" style="transform-origin:0px 62px;animation:m746dc5831cf8 4s linear both">
+<rect x="-18" y="50" width="112" height="24" rx="12" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<circle cx="102" cy="62" r="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m6e60a0a80a86 4s ease-in-out both">
+<path d="M119 119L150 -22L192 119Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

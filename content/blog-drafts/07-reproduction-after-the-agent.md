@@ -10,6 +10,8 @@ Consider a point at the right edge of a wheel. Turn it a quarter turn counterclo
 
 The numbers in the two files can both say that the final vertical coordinate is positive one. In a drawing program where the vertical coordinate increases as I go down the screen, that instruction will give me a different picture from the one I get on graph paper with the positive axis pointing up.
 
+![Stand in front of the wheel and turn the marked spoke counterclockwise by a quarter turn.](scenes/007-a.svg)
+
 Now consider how I am likely to evaluate the accuracy of my reproduction. I have a file of target positions and a file containing the positions of the point on my wheel. I measure the distances between corresponding pairs of points. My agent reports that it obtained exactly the error in the paper, over the entire motion. Could the wheel be turning the wrong way?
 
 It could. Reflect both sets of points about the horizontal axis. The vertical difference changes sign. By the time I square it to compute a distance, I have disposed of the only information in the calculation that could have told me something was wrong. Even if I am careful about comparing all the errors, frame by frame, I can reproduce a beautiful plot that would be equally good evidence for the wheel on the right.
@@ -25,6 +27,8 @@ An agent can make both activities easier. It may infer details from software lib
 I could be unfair to the second group here. Suppose they never saw my program and wrote their own conversion, which gets the direction right. The error plot still agrees. They have acquired the independence I was asking for, and I have given them an agreement test incapable of taking advantage of it.
 
 Give them a different question. Put a little flag on the wheel and a horizontal bar just above it, adjusted so that the flag will strike it at the top of its travel. Does it ring the bell before the first quarter of the motion is over? A single yes or no can contain a piece of information missing from a very large floating point array of distances. If the experiment is in hardware, I can ask someone to listen without showing them a coordinate system at all.
+
+![Only one flag catches the bar. No coordinate convention can make the other flag touch it.](scenes/007-b.svg)
 
 This also explains why withholding my source code from people attempting to reproduce the work strikes me as a fairly blunt instrument. Let them read the whole thing, including the part where I made the mistake. I care about whether they can arrive at a prediction about the bell by a route that would survive that mistake. Often the easiest way to design such a test is to know a great deal about the first experiment.
 

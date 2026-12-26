@@ -2,6 +2,8 @@
 
 Suppose the request is to move every red block except the one holding the bridge up. A plan listing the blocks to move may look satisfyingly explicit. I want a place in the plan for the word *except*. Otherwise, when a second camera reveals a red block that the first one missed, the system has to recover a constraint it once had in plain English.
 
+![Take the two loose red blocks away. A third red block still supports the bridge.](scenes/094-a.svg)
+
 I find a small example from compilers helpful here. Imagine a program that computes the price of a ticket in two ways. In one branch it applies a discount. In the other it uses the full price. After the branches meet, the program prints the price.
 
 I can give each of the two prices its own name and put an instruction at the join that selects the value from the branch we took. In a compiler this is the idea behind a *phi* instruction in static single assignment form. A later pass can look in one place to find both possible sources of the number that gets printed. Even if today's passengers all paid full fare, the other possibility is still there.
@@ -31,6 +33,8 @@ There is a little trap in the drawing. A program that never looks at the second 
 This gives me two fairly good tests of an intermediate representation. Can I make the distinction between C and the fourth block in the representation itself? If I change my mind and ask for all the *blue* blocks, can I make that change without having to say anything about the bridge a second time?
 
 I would also ask the person who gave the instruction what they meant by “the one holding the bridge up.” If I put in a second support and take the load off C, may I move C? There is a reading in which they asked me to leave that particular piece of wood alone. There is another in which I am welcome to move it as long as the bridge stays up. These are two different ways of obeying the word *except*. I can make either one quite explicit and quite wrong.
+
+![A new support goes under the bridge. Is it now all right to take the red one?](scenes/094-b.svg)
 
 The analogy breaks down in an important place. A compiler can be given precise rules for which incoming value to use. Deciding whether a block supports a bridge may itself be a difficult research problem. I would be pleased if the checker could point to a block and say that it had insufficient evidence to apply the rule.
 

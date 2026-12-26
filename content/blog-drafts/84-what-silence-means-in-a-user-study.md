@@ -18,6 +18,8 @@ That would give me a useful second account. It would also tell me something abou
 
 There is a little experiment a researcher could do without asking anything else of the participant. Take the account of the session I wrote immediately afterward. Take the recording, assuming the participant agreed to that use. Look for the earliest moment at which somebody reading my account would have a reason to predict that the participant was going to copy the text.
 
+![Follow the cursor on its way to Send. First it selects the full paragraph.](scenes/084-a.svg)
+
 If I wrote, “The participant entered a response, submitted it and received confirmation,” I have a remarkably accurate account of what my program did. Somebody could reproduce the sequence on another computer. In fact I might have a convenient log with almost exactly those three entries. There is no particular reason the text editor or the operating system should have told my program about a copy.
 
 A person watching the hand might have a different account. The participant finished typing, read for a little while, went back to the beginning of the paragraph and selected the whole thing. Perhaps the selection was visible for only an instant. Somebody who knows that keyboard shortcut is likely to have a much better idea than I do of what happened in between.
@@ -33,6 +35,8 @@ Suppose I am about to remove the option of taking a copy in order to simplify th
 ## Three ways to ask about a copy
 
 I could stop the recording at the second frame and ask what they were doing there. I could wait until the end and ask whether there was anything they would do differently at home. Or I could ask them to imagine showing the form to a friend.
+
+![A keyboard camera would catch two keys moving together. The final form need contain no trace of the copy.](scenes/084-b.svg)
 
 I can see a good reason to ask each of those questions. The first lets us attend to a particular moment together. The second gives them some freedom to decide which parts of the study depended on my being there. The last invites them to do something that can be generous and enjoyable, passing along a little of what they know to somebody who is about to try the same thing.
 

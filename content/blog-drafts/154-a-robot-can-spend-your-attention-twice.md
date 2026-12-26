@@ -12,6 +12,8 @@ In the picture I have let a mark stand for five parts. It looks like an exceedin
 
 Suppose it takes me a second per part and I quite reliably lose my place if I look up. The last part in a row of ten is a terrible time to ask for my attention. A moment later, once I have written down the ten, I will be happy to look. Now let me put a mark after every five. There is another good time to ask in the middle of the row. Ask me at the sixth part and I am one second away from getting back to where I was.
 
+![A robot points left, then right. Its final choice hides the first interruption.](scenes/154-a.svg)
+
 I can make the average time it takes me to answer the robot look very good by asking me to turn the moment I see it move. If I agree to do that, I can become a particularly fast collaborator at the expense of getting any counting done.
 
 ## An answer I would like to see early
@@ -33,6 +35,8 @@ I have made the cost of a wrong choice small and quite reversible on purpose. I 
 ## The collaboration we stopped filming
 
 It is easy to see the waste in the movie where the robot carries a part to the wrong bin. I find it much harder to see the waste in a movie where a person quietly counts to six twice. There may be no change in posture at all. A camera pointed at the robot would make a very convincing case for the wrong design.
+
+![The mark saves a count of five. On returning to the sixth nut I can start there.](scenes/154-b.svg)
 
 Try the same collaboration with two small changes. In one version I can see which bin the robot is considering as soon as it starts looking. In the other I see only the choice it commits to. Give me a way to disagree in both. Alongside the robot's errors, record which stretches of my own work I repeat and which bad choices I prevent. Repeat with a task that leaves a mark after each completed step.
 

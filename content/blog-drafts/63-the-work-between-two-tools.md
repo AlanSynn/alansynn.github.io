@@ -10,6 +10,8 @@ I would be a little more careful about sending it to a colleague.
 
 Imagine two plates on top of each other, with a pin through them. My colleague needs to move the pin a little to the right. In my drawing the holes share a center. Move one and the other follows. I have sent over a file that describes two circles, each with a very precisely specified center.
 
+![Try putting a pin through the two plates. The first fit tells us nothing about what will happen when a hole moves.](scenes/063-a.svg)
+
 It would be reasonable to suggest that the second program look for concentric circles and restore the relationship. Now imagine that one plate is a drilling template. I have lined up a guide hole with an existing hole in the plate to show my colleague their relative sizes. The entire purpose of the next edit is to position the guide where we want to drill the second hole. An overly helpful inference could move a feature in the drawing of a plate we already own.
 
 ## A small loss I would welcome
@@ -31,6 +33,8 @@ Now imagine my colleague and I have found an excellent way to exchange the locat
 By evening I have changed the thickness of the plate and my colleague has replaced the pin with a screw. There is a version of this exchange in which our software can give us reassuring news. Nobody changed the same dimension. Every edit has been brought back into my program and the centers of the holes agree perfectly.
 
 The screw is too short.
+
+![Both holes line up. The screw bottoms out at its head before its threads can reach the nut below the thicker plate.](scenes/063-b.svg)
 
 I could certainly add a check for that particular relationship. I would have to decide how far the screw needed to go into the other part, what lay under its head, and what thicknesses my colleague had assumed when choosing it. If my colleague had chosen the screw by holding it against the old plate, it is possible that neither of our programs ever had that information to send.
 

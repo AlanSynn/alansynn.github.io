@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Smooth away the little loop. The pencil still points to the same sculpture." stroke-linecap="round" stroke-linejoin="round">
+<title>Smooth away the little loop. The pencil still points to the same sculpture.</title>
+<style>@keyframes m293d7531f77e{0%{opacity:1}30%{opacity:1}55%{opacity:0}100%{opacity:0}}
+@keyframes mdc8f11cc80cb{0%{opacity:0}35%{opacity:0}60%{opacity:1}100%{opacity:1}}
+@keyframes m8652a33a372d{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}25%{transform:translate(16px,-132px)}34%{transform:translate(66px,-190px)}43%{transform:translate(119px,-206px)}53%{transform:translate(160px,-195px)}65%{transform:translate(195px,-150px)}76%{transform:translate(211px,-93px)}87%{transform:translate(208px,2px)}100%{transform:translate(208px,2px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(329 180) rotate(0) scale(1.45 1.45)">
+<path d="M-85 68C-95 -84 83 -146 65 -47C57 4 -49 73 -45 -9C-42 -76 90 -36 60 68" fill="none" stroke="#15171c" stroke-width="7"/>
+<rect x="-104" y="68" width="179" height="16" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-87 78l-22 31h178l-12 -24" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m293d7531f77e 4s linear both">
+<g transform="translate(329 180) rotate(0) scale(1.45 1.45)">
+<path d="M-85 68C-95 -84 83 -146 65 -47C57 4 -49 73 -45 -9C-42 -76 90 -36 60 68" fill="none" stroke="#1d4e89" stroke-width="8"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mdc8f11cc80cb 4s linear both">
+<path d="M206 278C179 43 448 0 416 278" fill="none" stroke="#1d4e89" stroke-width="9"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8652a33a372d 4s linear both">
+<g transform="translate(208 276) rotate(-11) scale(1.08 1.08)">
+<path d="M0 0L29 -12H173Q180 -11 180 -5V5Q180 11 173 12H29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M29 -12H158V12H29V4L35 0L29 -4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M157 -11V11H173Q180 11 180 2V-2Q180 -11 173 -11Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M40 0H150" fill="none" stroke="#c6d3e1" stroke-width="2"/>
+</g>
+</g>
+</svg>

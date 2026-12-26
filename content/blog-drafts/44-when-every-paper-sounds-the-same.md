@@ -2,6 +2,8 @@
 
 Take the sentence “We returned to the workshop after the owner objected to our description.” It would be easy to turn this into “We conducted two rounds of validation.” We still seem to have been there twice. The power of a person in the workshop to send the authors back to work has disappeared.
 
+![The owner pushes a description back across the workbench. Why did the researchers have to return?](scenes/044-a.svg)
+
 What's particularly unfortunate about this edit is that the sentence I started with is a little embarrassing for the authors. Apparently we misunderstood somebody's work badly enough to be sent back. A considerable amount of the value of the paper to me might reside in finding out how that happened.
 
 I should already quarrel with my own reading of the first sentence. The owner objected. Did we misunderstand the work? Possibly the owner objected to a very accurate description of what was happening. Possibly we disagree about something worth arguing about. The most useful part of the paper might be an account of why we stand by our first description after going back. I have managed to do something fairly consequential to a piece of writing merely by deciding which version of the next sentence sounds natural to me.
@@ -44,6 +46,8 @@ There is something particularly frustrating about this prospect. A machine that 
 ## The edit I would ask for twice
 
 I would take the two groups of researchers seriously as audiences. Give each of them a version of the paper in the language they are most comfortable reading. Ask a systems researcher what they would have to see in the workshop to reconsider their view of the result. Ask somebody familiar with the activity in the workshop what they would want the system to do differently. Now exchange the two versions. Is there something a reader could reasonably ask of one paper and have no reason to expect of the other?
+
+![Pass each reader the other version. Which question disappears with the edit?](scenes/044-b.svg)
 
 This exercise has the agreeable property that it might uncover a problem in the original paper. I could discover that I have been asking the reader to accept a general statement on the strength of one visit, then retreating to the very particular circumstances of that visit when somebody asks how I know. I would much prefer to have to think about that at my desk than to have somebody explain it to me after I have given a talk.
 

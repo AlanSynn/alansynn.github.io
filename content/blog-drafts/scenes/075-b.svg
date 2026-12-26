@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="From above, the long package has to turn before it fits. The doorway looks empty while the courier lines up." stroke-linecap="round" stroke-linejoin="round">
+<title>From above, the long package has to turn before it fits. The doorway looks empty while the courier lines up.</title>
+<style>@keyframes mdbe5bc1554be{0%{transform:translate(0px,0px)}60%{transform:translate(0px,0px)}96%{transform:translate(6px,-23px)}100%{transform:translate(6px,-23px)}}
+@keyframes m61b7f8436007{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}66%{transform:rotate(90deg)}100%{transform:rotate(90deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M43 112H232V0M371 0V112H563M43 129H249V0M353 0V129H563" fill="none" stroke="#7d848b" stroke-width="4"/>
+<rect x="250" y="-5" width="101" height="116" rx="0" fill="#e5effa" stroke="none" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mdbe5bc1554be 4s ease-in-out both">
+<g class="action" style="transform-origin:293px 201px;animation:m61b7f8436007 4s ease-in-out both">
+<g transform="translate(293 201) rotate(0) scale(0.82 0.82)">
+<rect x="-36" y="-48" width="72" height="96" rx="9" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-80" y="-29" width="160" height="58" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<rect x="-12" y="-29" width="24" height="58" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-68" y="-7" width="136" height="14" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

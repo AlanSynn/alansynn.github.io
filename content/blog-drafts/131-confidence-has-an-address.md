@@ -8,6 +8,8 @@ Take the example of making a program faster. If I can cheaply generate a candida
 
 Imagine I can show you a program I have spent a week making faster. You give an agent the same starting point and the same test. By the time we finish lunch the agent has a faster version. We run both versions on another set of inputs, check the results and find the same advantage.
 
+![One program finishes while the other is still running. In this imagined test both outputs pass the same check.](scenes/131-a.svg)
+
 You have learned something about a particular program, a particular agent and my ability to make that program faster. What have you learned about the next problem?
 
 There are some questions I would ask about the next one that have very little to do with what the program is for. Can we tell whether a change is an improvement? How expensive is it to make another attempt? If I have one successful version, can I use parts of it to try to make a better one? A problem on which I can do these things a million times before I go home has a property I care about much more than whether the code looks like the example I showed you.
@@ -47,6 +49,8 @@ Suppose I predict that agents will write most of a company's code and that the c
 I owe the reader two accounts. How much work did the company decide to undertake? What new obligations came with the generated software? If I cannot say what assumptions I made about demand and upkeep, I have very little right to treat the first half of my forecast as evidence of how close I came on the second.
 
 A useful comparison is a company that writes one piece of software for its own use and a company whose customers have a long list of things they would be willing to pay for at a lower price. If maintaining the first program gets cheaper, I can tell a plausible story about why the first company would hire fewer people for the job. I can tell an equally plausible story about why the second company would need help keeping up with requests for programs it used to turn down.
+
+![The cheaper software brings in orders the company used to turn down. Who will keep all of these programs running?](scenes/131-b.svg)
 
 I can also be wrong about both for exactly the same reason. The first company may have a hundred small problems that nobody had ever bothered to describe to a programmer. The second may find out that the customers who said they would buy a cheaper program can now make one themselves.
 

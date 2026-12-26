@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A familiar tree and a new editor. The open menu previews the reflection before the second tree is added." stroke-linecap="round" stroke-linejoin="round">
+<title>A familiar tree and a new editor. The open menu previews the reflection before the second tree is added.</title>
+<style>@keyframes mca9de053f44a{0%{opacity:0}5%{opacity:0}15%{opacity:1}70%{opacity:1}81%{opacity:0}100%{opacity:0}}
+@keyframes mdd0749c8695d{0%{opacity:0}70%{opacity:0}81%{opacity:1}100%{opacity:1}}
+@keyframes m044216b31c82{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}49%{transform:translate(-49px,2px)}100%{transform:translate(-49px,2px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(444 146) rotate(0) scale(1.6)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(42 -1) rotate(0) scale(0.75)">
+<path d="M-19 54 L-3 6L-18 -23L2 -8L21 -38L11 8L21 54Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -7C-80 -40 -31 -40 -28 -52Q22 -101 39 -38Q78 -4 49 8Q33 31 3 12Q-21 30 -52 -7Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-49 -8Q-22 -14 -25 -31 M40 -29Q25 -21 24 -3 M4 21L7 37" fill="none" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mca9de053f44a 4s linear both">
+<rect x="-94" y="-51" width="87" height="103" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-92" y="-21" width="84" height="31" rx="4" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<text x="-52" y="1" text-anchor="middle" font-size="24" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#ffffff">Flip</text>
+<path d="M-80 -37L-38 -37" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M-80 31L-31 31" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mdd0749c8695d 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(-1 1)">
+<g transform="translate(44 1) rotate(0) scale(0.75)">
+<path d="M-19 54 L-3 6L-18 -23L2 -8L21 -38L11 8L21 54Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -7C-80 -40 -31 -40 -28 -52Q22 -101 39 -38Q78 -4 49 8Q33 31 3 12Q-21 30 -52 -7Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-49 -8Q-22 -14 -25 -31 M40 -29Q25 -21 24 -3 M4 21L7 37" fill="none" stroke="#1d4e89" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m044216b31c82 4s ease-in-out both">
+<path d="M0 0L7 34L13 24L25 39L32 34L20 19L32 17Z" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(182 181) rotate(-13) scale(1)">
+<rect x="-85.5" y="-104" width="183" height="222" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-91.5" y="-111" width="183" height="222" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(17 15) rotate(0) scale(1.13)">
+<path d="M-19 54 L-3 6L-18 -23L2 -8L21 -38L11 8L21 54Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -7C-80 -40 -31 -40 -28 -52Q22 -101 39 -38Q78 -4 49 8Q33 31 3 12Q-21 30 -52 -7Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-49 -8Q-22 -14 -25 -31 M40 -29Q25 -21 24 -3 M4 21L7 37" fill="none" stroke="#1d4e89" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(119 239) rotate(-30) scale(1)">
+<path d="M0 0L12 -9L117 -9L132 -5L128 6L16 8Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L25 -8L25 7Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M30 0L115 0" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M110 -8L110 6" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

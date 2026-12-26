@@ -10,6 +10,8 @@ Consider these two wheels. The small circle is where I put the axle.
 
 If a bicycle has the wheel on the right, the axle will go up and down even on a perfectly flat road. Perhaps you knew that before I told you. How far up and down will it go? Would it go up and down twice as far if I made the wheel twice as big?
 
+![The tire stays on a level surface. Watch the axle climb as the offset wheel rolls.](scenes/111-a.svg)
+
 I told you the answer to the first question because I wanted to ask you the second one.
 
 Now imagine that you were watching a little bicycle move across a table and trying to figure out why it was bobbing up and down. You might suspect the wheel was oval. Hold it up to the other wheel. The outlines match. What else could be different? This time I may have spoiled an investigation by showing you my picture.
@@ -33,6 +35,8 @@ I think it would be a mistake to try to solve this problem by finding the optima
 I like that request because it is a demanding one for the assistant. It has to find an object that allows me to make a comparison. If I get a much larger wheel, there are many things I could notice about how the bicycle moves differently. It might be difficult for me to tell which of them has to do with the outline. If I get the drawing at the beginning of this essay, somebody has already made the comparison for me.
 
 In a program for making moving objects, I would try letting the learner pick two parts and put one on top of the other. I would let them choose a point to line up on the two pieces. Put the axles together and one circle sticks out past the other on one side. Line up the outlines and the axles are in different places. Which parts of the two wheels are the same depends in an interesting way on where you put your finger.
+
+![Line up the circular rims, then the axles. For the second alignment the blue rim has to slide sideways.](scenes/111-b.svg)
 
 Now imagine trying to discover this with the two wheels already on the bicycle. I might spend a long time looking at a moving object and never think of taking it apart. Here is a place where I would appreciate a very direct suggestion from the tutor. Try looking at the wheels without the bicycle.
 

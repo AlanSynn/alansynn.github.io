@@ -10,6 +10,8 @@ A colleague opens this conversation to study how an assistant understands direct
 
 I can feel my own reading of the picture change as soon as I know which chair has to move. The actor becomes the obvious center of the scene. Had I told you that I was adjusting the composition of a photograph for a poster, I suspect you might have had a little more sympathy for the assistant.
 
+![First the blue chair moves. The correction sends the red chair away instead.](scenes/167-a.svg)
+
 ## Two perfectly good training examples
 
 Here is a convenient way of making a very unfair test. Take two copies of the first frame. Give the same first instruction in both. In one conversation have me explain that I am looking through the camera. In the other have me explain that I am asking on behalf of the actor. Save the final arrangement of the chairs, throw away the explanations, and put both examples in a file.
@@ -35,6 +37,8 @@ If we are looking at a drawing together, move one. Leave a faint outline where i
 There is an intermediate case I like a great deal. Have the assistant put a hand on the back of the chair and look at me. It is already most of the way through beginning an action. I still have an excellent opportunity to disagree with it. In a record made up of sentences this may look like a collaboration in which nobody ever asked a clarifying question.
 
 I have a reason to care about this as somebody interested in motion. A robot can use the first part of an action to make its reading of a sentence visible. To do it well it has to leave enough of the action undone that my objection is worth making. A good measure of how much it helped me might be how far I had to let it carry the chair before I could tell which stairs it intended to use.
+
+![Ask the actor to point before moving anything. Their left is on our right.](scenes/167-b.svg)
 
 There is an easy way of making this mistake with my own conversations. I edit the first prompt until the assistant does what I had in mind. I save the successful prompt and the beautiful result. The part I am most likely to throw away is the exchange that taught me how to ask. That is exactly the part I need if I want to understand what it takes for the next person to use the system.
 

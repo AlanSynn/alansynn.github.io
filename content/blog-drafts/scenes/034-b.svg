@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="One list starts with the first box received. The other starts with the first stop on the route." stroke-linecap="round" stroke-linejoin="round">
+<title>One list starts with the first box received. The other starts with the first stop on the route.</title>
+<style>@keyframes m69d1a0240631{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(181px,-6px)}100%{transform:translate(181px,-6px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 314H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 322H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(162 303) rotate(0) scale(1.15 1.15)">
+<rect x="-60.0" y="-90" width="120" height="90" rx="1" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-60.0 -90l24 -20h120l-24 20z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M60.0 -90l24 -20v90l-24 20z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 -68v-22l24 -20h23l-24 20v22l-7 -6l-6 6l-5 -6Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<rect x="-47.0" y="-26" width="30" height="13" rx="0" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(543 271) rotate(0) scale(1.02 1.02)">
+<rect x="-138" y="-121" width="185" height="114" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M47 -91H108L141 -40V-7H47Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M59 -78H98L122 -46H59Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="-83" cy="0" r="27" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="94" cy="0" r="27" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="-83" cy="0" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-89 6l12 -12" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="94" cy="0" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M88 6l12 -12" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(259 138) rotate(-8) scale(1 1)">
+<path d="M-78 -102H78V96L50 87L25 96L0 87L-27 96L-54 87L-78 96Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<text x="-47" y="-59" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">1</text>
+<path d="M-11 -68h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+<text x="-47" y="-22" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">2</text>
+<path d="M-11 -31h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+<text x="-47" y="15" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">3</text>
+<path d="M-11 6h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+<text x="-47" y="52" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">4</text>
+<path d="M-11 43h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m69d1a0240631 4s ease-in-out both">
+<g transform="translate(268 141) rotate(7) scale(1 1)">
+<path d="M-78 -102H78V96L50 87L25 96L0 87L-27 96L-54 87L-78 96Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<text x="-47" y="-59" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">3</text>
+<path d="M-11 -68h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+<text x="-47" y="-22" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">1</text>
+<path d="M-11 -31h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+<text x="-47" y="15" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">4</text>
+<path d="M-11 6h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+<text x="-47" y="52" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">2</text>
+<path d="M-11 43h65" fill="none" stroke="#d3d7dd" stroke-width="6"/>
+</g>
+</g>
+</svg>

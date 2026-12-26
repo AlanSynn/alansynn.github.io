@@ -10,6 +10,8 @@ One way to find out what I miss about the box is to try to give it back to me on
 
 The new one has the same dimensions. Everything I kept in the old one fits. The lid makes the same sound when it closes. There was a scratch on the first one from the day I moved. Let me give my friend an extraordinarily good set of photographs. I can have the scratch back too.
 
+![The same small possessions fit. When both lids close, one still has the scratch from moving day.](scenes/128-a.svg)
+
 There is something a little ridiculous about asking someone to reproduce a scratch for me. There is nothing ridiculous about being happy to find the scratch on an old box in the back of a closet. It might be the thing that lets me recognize the box as mine.
 
 The more successful my friend is at reproducing it, the less useful it becomes for that purpose.
@@ -25,6 +27,8 @@ Let me make the question a little more difficult. My friend has kept one other c
 | Replacement | Left | Made again |
 
 Perhaps I am left-handed. My friend tried opening the first box the way I would open it, and decided to make me another one. There is some chance that after losing my present, the file I would most like to have is the one on the first line of the table.
+
+![The first hinge stays on the right, the birthday present opens from the other side. A saved attempt shows what the maker reconsidered.](scenes/128-b.svg)
 
 What I am interested in has moved a long way from the box. If you asked me where I wanted the hinge, I might have a slight preference. I could have opened either version easily. I might even decide, after using the box for a while, that I would have preferred the other one. It still matters to me that somebody tried opening it the way I would.
 

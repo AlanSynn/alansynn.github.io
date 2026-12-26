@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The flower is part of the drawing and part of a lever. Swing the lever to see the movement the linkage allows." stroke-linecap="round" stroke-linejoin="round">
+<title>The flower is part of the drawing and part of a lever. Swing the lever to see the movement the linkage allows.</title>
+<style>@keyframes m3afa9b429641{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(-38deg)}100%{transform:rotate(-38deg)}}
+@keyframes m187eee396b78{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-107px,-118px)}100%{transform:translate(-107px,-118px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="165" y="268" width="363" height="37" rx="2" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(165 280) rotate(0) scale(1 1)">
+<path d="M0 0 q90 -5 181 0t181 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<g transform="translate(165 290) rotate(0) scale(1 1)">
+<path d="M0 0 q90 -5 181 0t181 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<g transform="translate(165 300) rotate(0) scale(1 1)">
+<path d="M0 0 q90 -5 181 0t181 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<rect x="265" y="154" width="62" height="127" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(296 141) rotate(0) scale(1.07 1.07)">
+<g class="action" style="transform-origin:0px 45px;animation:m3afa9b429641 4s ease-in-out both">
+<g transform="translate(119 -17) rotate(0) scale(0.73 0.73)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(45) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(90) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(135) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(225) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(270) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(315) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="17" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-4" cy="-4" r="5" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<path d="M112 12L100 47" fill="none" stroke="#15171c" stroke-width="7"/>
+<rect x="-14.0" y="31.0" width="129" height="28" rx="14.0" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="45" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 49l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="101" cy="45" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M97 49l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m187eee396b78 4s ease-in-out both">
+<g transform="translate(520 248) rotate(-41) scale(0.82 0.82)">
+<path d="M0 0L29 -12H173Q180 -11 180 -5V5Q180 11 173 12H29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M29 -12H158V12H29V4L35 0L29 -4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M157 -11V11H173Q180 11 180 2V-2Q180 -11 173 -11Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M40 0H150" fill="none" stroke="#c6d3e1" stroke-width="2"/>
+</g>
+</g>
+</svg>

@@ -12,6 +12,8 @@ In the drawing, the distance between the holes is the same in all four plates. W
 
 Take your finger off the outside edge for a moment. Slide the top plate a little to the right. In my drawing the two holes now agree again. Did I just invent a problem by insisting that the edges be flush?
 
+![The holes are off center by the same amount on both plates. Two pins still fit.](scenes/148-a.svg)
+
 I might have. If the plates are two pieces of scrap wood I want to fasten together to make something heavier, there is a good chance that nobody cares about the edge. Suppose instead that the plates are two sides of a little box. I am going to put a door across the front. Now one corner of the box sticks out and the door will no longer close. The person making the door has a good reason to care which surface I used as a reference when I drilled the holes.
 
 One more change. Let the holes in the second stack be a little farther apart. I can still have two functioning stacks. I can still line up the first pin after exchanging the plates. No amount of sliding will get the other one in if I have made the fit close enough. I have moved the difficulty from a relationship with something outside the pair to one I can demonstrate with the pair alone.
@@ -33,6 +35,8 @@ Perhaps that would be a ridiculous requirement. The whole point of calibration m
 ## Sending the wrong half of a result
 
 Consider a tracker that tells a robot where to put the tip of a pen. The camera reports the tip a little to the left of where it is. The robot has a correction that moves its hand a little to the right. On my desk the end of the pen lands on the cross. One could spend quite a long time testing this by drawing more crosses.
+
+![Align the first hole on a plate with different spacing. The second pin stops on solid material.](scenes/148-b.svg)
 
 You would like to use the tracker to tell you where the pen is while you are holding it yourself. There is no robot in your application. You have taken what seems to be the relevant half of my experiment. I very much hope that somewhere in the paper I remembered to tell you how I estimated the correction.
 

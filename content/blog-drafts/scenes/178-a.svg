@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="One steady turn. Watch both blue bumps pass the fixed tip and count how often the cat closes its eyes." stroke-linecap="round" stroke-linejoin="round">
+<title>One steady turn. Watch both blue bumps pass the fixed tip and count how often the cat closes its eyes.</title>
+<style>@keyframes m8a2853c90f2b{0%{transform:scale(1,1)}16%{transform:scale(1,1)}20%{transform:scale(1,0.02)}24%{transform:scale(1,0.02)}28%{transform:scale(1,1)}66%{transform:scale(1,1)}70%{transform:scale(1,0.02)}74%{transform:scale(1,0.02)}78%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes m6cd724c4bc41{0%{transform:rotate(-72deg)}100%{transform:rotate(288deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="302" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 308L680 308" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="322" width="28" height="18" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="322" width="28" height="18" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(215 184) rotate(0) scale(1.08)">
+<path d="M-111 -55L-114 -126L-43 -83Q3 -99 44 -83L112 -128L108 -43Q171 86 2 105Q-165 86 -111 -55Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-97 -98L-65 -78L-91 -61Z M97 -98L65 -78L91 -61Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 17H12L0 29Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M0 29Q-10 53 -27 39 M0 29Q10 53 27 39 M-36 18L-142 5 M-37 29L-147 35 M-38 38L-128 62 M36 18L142 5M37 29L147 35 M38 38L128 62" fill="none" stroke="#5e646b" stroke-width="3"/>
+<g transform="translate(-52 -17) rotate(0) scale(1)">
+<path d="M-23 0Q0 8 23 0" fill="none" stroke="#15171c" stroke-width="5"/>
+<g class="action" style="transform-origin:0px 0px;animation:m8a2853c90f2b 4s linear both">
+<ellipse cx="0" cy="0" rx="22" ry="25" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="9" ry="20" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-3" cy="-5" r="5" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(52 -17) rotate(0) scale(1)">
+<path d="M-23 0Q0 8 23 0" fill="none" stroke="#15171c" stroke-width="5"/>
+<g class="action" style="transform-origin:0px 0px;animation:m8a2853c90f2b 4s linear both">
+<ellipse cx="0" cy="0" rx="22" ry="25" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="0" rx="9" ry="20" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-3" cy="-5" r="5" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(529 192) rotate(0) scale(1.07)">
+<g class="action" style="transform-origin:0px 0px;animation:m6cd724c4bc41 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="98" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="90" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-9 -81h18l-4 64h-10Z" fill="#d8e6f6" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="-73" r="4" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="rotate(60 0 0)">
+<path d="M-9 -81h18l-4 64h-10Z" fill="#d8e6f6" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="-73" r="4" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="rotate(120 0 0)">
+<path d="M-9 -81h18l-4 64h-10Z" fill="#d8e6f6" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="-73" r="4" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-9 -81h18l-4 64h-10Z" fill="#d8e6f6" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="-73" r="4" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="rotate(240 0 0)">
+<path d="M-9 -81h18l-4 64h-10Z" fill="#d8e6f6" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="-73" r="4" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="rotate(300 0 0)">
+<path d="M-9 -81h18l-4 64h-10Z" fill="#d8e6f6" stroke="#1d4e89" stroke-width="2"/>
+<circle cx="0" cy="-73" r="4" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="16" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-5 0L6 0" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="-93" r="16" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="93" r="16" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<path d="M-12 -138H12L0 -111Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

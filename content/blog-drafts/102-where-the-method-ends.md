@@ -12,6 +12,8 @@ An arm extends from a shoulder. If the arm is a separate piece of paper, try rot
 
 Now suppose the program can take any number of pieces, determine where to put the joints and find a mechanism that produces the movement I want. I have a reason to hope I can use this research immediately. If I am working on the problem of turning a single illustration into those pieces, I might be particularly happy to read this paper. I have just found someone whose program could use the results of mine.
 
+![The paper arm rises. The unpainted patch under the shoulder becomes part of the picture.](scenes/102-a.svg)
+
 ## Two programs that should work together
 
 As a person writing the first program I might go home thinking the rest is straightforward. My program produces two pieces. The next one accepts two pieces. We can connect the programs to make something neither of us could do alone.
@@ -31,6 +33,8 @@ If it only has to go up a few degrees, a small amount of overlap may be enough t
 ## What happens if we let the artist see the problem?
 
 As an HCI researcher I see another possibility. Perhaps the artist sees the hole appear, moves the curve a little, and immediately sees what happens when the arm moves again. We could count the number of times the artist intervenes and conclude that the program still needs help.
+
+![A revised shoulder overlaps the torso. Test the repair by raising the new arm alongside the first cutout.](scenes/102-b.svg)
 
 But think about what we enabled the artist to do. A person who has never built a moving figure can now decide where to draw a line by moving an arm that does not yet exist. I think I could write a paper about that interaction alone.
 

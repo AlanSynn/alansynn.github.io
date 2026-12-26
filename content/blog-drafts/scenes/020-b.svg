@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Take the suggested compositions away. Where will the pencil go on a blank page?" stroke-linecap="round" stroke-linejoin="round">
+<title>Take the suggested compositions away. Where will the pencil go on a blank page?</title>
+<style>@keyframes mca90d80436a2{0%{opacity:1}20%{opacity:1}48%{opacity:0}100%{opacity:0}}
+@keyframes mcb05d8b73b9c{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-237px,46px)}100%{transform:translate(-237px,46px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g class="action" style="transform-origin:0px 0px;animation:mca90d80436a2 4s linear both">
+<g transform="translate(93 60) rotate(-7) scale(0.96 0.96)">
+<rect x="0" y="0" width="140" height="120" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="9" width="122" height="86" rx="0" fill="#c6d3e1" stroke="#5e646b" stroke-width="1"/>
+<circle cx="100" cy="35" r="13" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M9 71L44 41L91 95H9Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<path d="M44 95L88 63L131 83V95Z" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(284 60) rotate(2) scale(0.96 0.96)">
+<rect x="0" y="0" width="140" height="120" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="9" width="122" height="86" rx="0" fill="#c6d3e1" stroke="#5e646b" stroke-width="1"/>
+<circle cx="100" cy="35" r="13" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M9 71L44 41L91 95H9Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<path d="M44 95L88 63L131 83V95Z" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(482 60) rotate(8) scale(0.96 0.96)">
+<rect x="0" y="0" width="140" height="120" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="9" width="122" height="86" rx="0" fill="#c6d3e1" stroke="#5e646b" stroke-width="1"/>
+<circle cx="100" cy="35" r="13" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M9 71L44 41L91 95H9Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<path d="M44 95L88 63L131 83V95Z" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<rect x="218" y="187" width="278" height="154" rx="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mcb05d8b73b9c 4s ease-in-out both">
+<g transform="translate(573 210) rotate(-56) scale(1 1)">
+<path d="M0 0L29 -12H173Q180 -11 180 -5V5Q180 11 173 12H29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M29 -12H158V12H29V4L35 0L29 -4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M157 -11V11H173Q180 11 180 2V-2Q180 -11 173 -11Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M40 0H150" fill="none" stroke="#c6d3e1" stroke-width="2"/>
+</g>
+</g>
+</svg>

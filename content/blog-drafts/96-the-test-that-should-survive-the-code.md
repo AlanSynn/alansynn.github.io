@@ -2,6 +2,8 @@
 
 Imagine a test that insists a program read a file exactly once. The next implementation reads it twice and finishes sooner. Before deleting the test, I want to know what a second read used to cost.
 
+![Watch what happens if a ticket machine checks the price twice. The buyer accepts 20 and the second read returns 25.](scenes/096-a.svg)
+
 Here is one reason I might have cared. In a ticket machine, the program reads a price, shows it to me and waits while I decide. After I accept, it reads the file again to decide what to charge me. I can run this test a thousand times against a file that never changes and come away convinced that the second read is harmless.
 
 | What happens while I decide | Price I accept | Second read |
@@ -27,6 +29,8 @@ What I had trouble carrying across the rewrite was the little argument that conn
 ## An experiment with two customers
 
 There is a very small experiment I would now like to write. Alice is looking at an offer for a seat. We stop the program with the offer on the screen. Bob buys the seat. Alice accepts. What can I say about the two pieces of paper that come out of the machine?
+
+![Try seating both customers. Two confirmed tickets for 12A cannot turn one seat into two.](scenes/096-b.svg)
 
 I would be reluctant to give both customers a confirmed ticket for the same seat on the same trip. That is a useful property of the two pieces of paper. If I keep the test this small, I could get a good score by declining to sell a ticket to either person. There is an interesting amount of work left in saying when a customer should be able to buy one.
 

@@ -12,6 +12,8 @@ I left out something important. In the process drawn here, at the time you need 
 
 The usual drawing of the assembly is quite honest. The two finished parts can occupy the positions I have assigned them. What I have done is to give you the right geometry at the wrong time.
 
+![The two closed rings come to rest against each other. Neither can pass through the other.](scenes/145-a.svg)
+
 Suppose I know enough about you to send a piece of wire along with one finished ring. I should probably also tell you how wide an opening I have in mind. The gap I can barely see in a picture of the finished joint might be much smaller than the thickness of the other ring. You need a state of the second link that I would never accept in the finished chain.
 
 I find this particularly amusing when I think about how I would implement a design program. I would be quite pleased with myself if I could ensure that a ring stayed closed while the designer dragged any part of it around. I would have preserved an important property of a ring. In order to explain how I made the thing on the screen I may now need to turn off a feature of my own program.
@@ -27,6 +29,8 @@ Even here I have been a little too generous to myself. Select the two ends of th
 ## A chain of three
 
 Add a link. Lay out three rings in a row, with the first and third quite separate and each passing through the middle one. I can begin with two finished rings, pass the open middle piece through both and close it. Or I can begin with a finished middle ring and close each of the outside pieces around it.
+
+![Leave the middle link open, thread it through both outer rings, then close it.](scenes/145-b.svg)
 
 This gives me a small optimization problem. If opening and closing links is expensive, I have a reason to do it once in the middle. If the two outer links are attached to the ends of heavy objects that I cannot bring together at my bench, I have a reason to value a different order. Even the choice of which parts arrive finished has become part of the design.
 

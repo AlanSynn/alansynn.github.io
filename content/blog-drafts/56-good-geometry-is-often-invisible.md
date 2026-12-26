@@ -10,6 +10,8 @@ I find it helpful to imagine receiving both files from a good generator. It has 
 
 If I am making a single sheet of cloth, I would like to pull on one corner without having to find the other copy of that corner and pull on it too. An automatic repair that joins coincident vertices could save me considerable trouble. Now suppose the square is a pair of shutters that meet along a diagonal. The repair has sewn my window shut.
 
+![These shutters close to make a square. Welding the diagonal would seal the window.](scenes/056-a.svg)
+
 ## How many points are there?
 
 Take one end of the diagonal. In a simple file I could give you a list of the four corners of the square, number them, and describe each triangle by three of those numbers. Two numbers will appear in both triangles. If you change the height stored beside one of those numbers, both triangles will be drawn using the new height.
@@ -33,6 +35,8 @@ The last request makes the problem more interesting. I may want the edges to mov
 ## What a repair should preserve
 
 Consider a less tidy example. Someone gives me a model of a hand. The fingertips are resting against the palm. I find two tiny gaps where consecutive pieces of the skin ought to meet. I also find a small distance between the tip of one finger and the surface below it. A procedure that joins everything within a chosen distance could repair the skin beautifully and make it extremely difficult to open the hand.
+
+![The fingertip can leave the palm. A repair that closed every small gap could take that movement away.](scenes/056-b.svg)
 
 The natural response is to choose a smaller distance or to learn from examples of hands. I would welcome the latter in particular. There is a great deal about a model of a hand that I should be able to infer without asking the artist. But suppose this one is a cast of a hand that will be made in porcelain. The connection between a fingertip and the palm might be precisely what allows a delicate part to survive being picked up. It is possible to understand the anatomy extremely well and still need to ask what is going to happen to the object.
 

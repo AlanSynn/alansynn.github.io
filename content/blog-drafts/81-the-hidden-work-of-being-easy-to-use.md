@@ -18,6 +18,8 @@ What was the clerk asking on the telephone? If the question was where to send th
 
 Put the teacher in a room with the two versions of the program. In one the teacher needs to fill out a form, find a room number, look up an item in a catalog and enter a quantity. In the other the program knows which classroom the teacher usually works in and has the last few orders ready to use again. Measure the time to order a box of pencils.
 
+![Two taps create two orders. Was the second tap a request for another box or a question about the first?](scenes/081-a.svg)
+
 I think I would be fairly confident about the direction of the result. I would want to report it. A teacher getting ready for the next class has a good reason to care about what they can get done in the interval between two bells.
 
 The difficulty begins if I decide to call the experiment a study of how quickly a school can get a box of pencils to a classroom. We stopped the clock well before the first difficulty in the table became apparent. In fact, I could run a study from Monday through Thursday, make real orders, talk to quite a few teachers and have an excellent collection of evidence about the ease of ordering supplies. It might take no particular ingenuity on my part to miss Friday.
@@ -45,6 +47,8 @@ But where does that expected date come from? If I ask the clerk to estimate one 
 ## Which box are we talking about?
 
 Let us follow the first box all the way into the classroom. The clerk marks it as sent. The package lands on the desk of a teacher who is working in a different room this afternoon. Somebody picks it up on the way to class and leaves it on a shelf. On the screen of the person looking at a room full of children without pencils the order is complete.
+
+![The box arrives at the school. Follow it from a desk to a high shelf before calling the order complete.](scenes/081-b.svg)
 
 It is tempting to give ourselves one more button. Let the teacher confirm that the box has arrived. Who is going to press it in this story? If I forget to press it until I sit down to do some work on Friday, will somebody come looking for the box I have been using since Wednesday?
 

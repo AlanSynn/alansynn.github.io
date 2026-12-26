@@ -10,6 +10,8 @@ Try to put the screwdriver back in after taking it out of the drawing. To get th
 
 I could have put the shelf in last. This seems like a perfectly satisfactory answer until I ask why I used a screw. I may have wanted the owner to be able to take the part out again.
 
+![With the tip already seated, the screwdriver clears the shelf.](scenes/149-a.svg)
+
 ## How high should I put the shelf?
 
 I could put dimensions on this drawing and make a very persuasive case for raising the shelf. Say the straight tool is twelve centimeters long. The screw head is six centimeters below the opening. The thin part of the tool is long enough to reach it. With the tip on the screw I need a little more than six centimeters above the opening. To lower the tool straight in from above, I need room for all twelve above it at some point. Nine looks wonderfully generous in one of these drawings and wonderfully stupid in the other.
@@ -35,6 +37,8 @@ There is an operation I would like to be able to perform on this kind of drawing
 Suppose the second screwdriver has to pass through the first part. Either part by itself is easy to put in. Finish either job and I can no longer do the other. A picture of two beautifully separated screws gives me almost no intuition about the problem. Two long translucent shapes passing through the wrong pieces of wood would make a remarkably good argument for turning one screw around.
 
 Even this little exercise makes an assumption that I might be happy to give up. Why do I have to finish either job? I could start both screws, leave the parts loose, swing them into place and reach the handles for the last quarter turn. Now the parts themselves occupy space they will eventually vacate. The more I think about a useful assembly drawing, the closer I get to wanting a movie that I can stop and edit.
+
+![Outside the well the same driver has nowhere to rise. Its shaft meets the wall.](scenes/149-b.svg)
 
 ## What did the smaller design cost?
 

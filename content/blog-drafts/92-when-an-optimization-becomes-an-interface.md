@@ -14,6 +14,8 @@ Suppose the repaired joint happens to be the smaller file. I have introduced a s
 
 It would be easy for me, as the person responsible for the service, to point out that the client was wrong all along. I might even be able to find the paragraph in the documentation that says so. As the person responsible for the article, I would still like to know how many of my illustrations I need to check.
 
+![The repaired joint arrives first. Reading from left to right makes the repair look like damage.](scenes/092-a.svg)
+
 ## How to discover what I promised without knowing it
 
 There is a version of this story in which the author of the client has made a perfectly reasonable engineering decision. They wrote the client and the service together. The code that hands out the pictures is thirty lines long. You can see the loop that goes through the original list and puts the results back in order. Whenever somebody has asked how to use the service, the author has sent them the client.
@@ -51,6 +53,8 @@ I do think the trade becomes easier to understand if I can identify exactly what
 I would look for the first version of the client that attached a caption *before* it had reason to know which picture it was looking at. That is where I would like to try my small experiment in reversing the order. If the client can preserve the association when either picture arrives first, I can begin to imagine retiring the old implementation.
 
 There is a less expensive promise the service could make. Give each request a number and return that number with the picture. The page can put the first result on the right while it waits for the one on the left. Once the client knows how to do that, I finally get to show the reader a picture sooner.
+
+![Give each picture a number and the repaired joint can appear on the right while the left side is still blank.](scenes/092-b.svg)
 
 <details>
 <summary>Editorial source notes</summary>

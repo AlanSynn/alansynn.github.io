@@ -4,6 +4,8 @@ Put a large, comfortable handle on a shared machine. Let a person who previously
 
 If the answer is always the person we meant to help, we may have traded a request for assistance during the activity for a standing appointment before it. The coupling that lets two handles use the same shaft deserves as much design attention as either grip.
 
+![Change the handle before the next person starts. Watch how much of the machine stays put.](scenes/027-a.svg)
+
 Consider two versions of the same workshop. Both have the same excellent pair of handles. In one, the old handle goes back on after every session. In the other, whoever needs a change makes it at the beginning of their session. Assume the change is equally easy for either person.
 
 | Three consecutive users | Restore A each time | Leave it attached |
@@ -33,6 +35,8 @@ The easiest part of a demonstration of personal fabrication to appreciate is the
 Now ask which part of those objects I would go to considerable trouble to make identical.
 
 For a shared machine it may be a very good idea to spend most of the engineering effort on the small surface nobody touches while the machine is being used. A common attachment can give a workshop a way of accepting a new handle from somebody who was never in the room when the equipment was designed. A common means of checking that it is properly seated can give the next person a reason to trust an object whose shape they don't recognize. I would be much more interested in the tenth handle a visitor brings in than in the two we knew we could attach.
+
+![The two grips feel different. Lift them off and compare the ends that meet the machine.](scenes/027-b.svg)
 
 There is also an interesting opportunity to get the standard wrong. If I design the attachment around a particular direction of approach, I may have made it cheap to produce new grips for a wide range of hands and very difficult to produce one that can be fitted by someone seated on the other side of the machine. I could make a long catalog of variations before encountering the person who would have liked me to move the part of the design I was proudest of having made common.
 

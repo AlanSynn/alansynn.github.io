@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Move the foreground tree. The cloud still has its small projecting nose, even where the leaves hid it." stroke-linecap="round" stroke-linejoin="round">
+<title>Move the foreground tree. The cloud still has its small projecting nose, even where the leaves hid it.</title>
+<style>@keyframes m6262cd24fbe7{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(159px,0px)}100%{transform:translate(159px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="55" y="32" width="610" height="262" rx="4" fill="#d8e6f6" stroke="none" stroke-width="3"/>
+<g transform="translate(267 158) rotate(0) scale(1.16)">
+<path d="M-72 27Q-113 21 -87 -10Q-87 -38 -60 -31C-50 -92 33 -82 39 -39Q73 -50 79 -21Q110 -22 106 1L81 3Q74 29 53 27Z" fill="#ffffff" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m6262cd24fbe7 4s ease-in-out both">
+<g transform="translate(359 177) rotate(0) scale(1.78)">
+<path d="M-19 54 L-3 6L-18 -23L2 -8L21 -38L11 8L21 54Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -7C-80 -40 -31 -40 -28 -52Q22 -101 39 -38Q78 -4 49 8Q33 31 3 12Q-21 30 -52 -7Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-49 -8Q-22 -14 -25 -31 M40 -29Q25 -21 24 -3 M4 21L7 37" fill="none" stroke="#1d4e89" stroke-width="3"/>
+</g>
+</g>
+<path d="M55 295L665 295" fill="none" stroke="#15171c" stroke-width="3"/>
+</svg>

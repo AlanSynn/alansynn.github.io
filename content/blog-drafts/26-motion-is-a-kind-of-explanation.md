@@ -14,11 +14,15 @@ Now think about what we mean by slowing it down. Play the whole film at half spe
 
 Take a small automaton with a person knocking on a door and somebody opening it from the other side. I can imagine spending a very pleasant afternoon trying to get one relationship right. How long should the person inside wait before opening the door? I might want the person knocking to begin to raise their hand a second time, then think better of it when the door starts to move.
 
+![A second knock is on its way when the door starts to open.](scenes/026-a.svg)
+
 If you ask me how the door opens, I can give you an explanation involving the person inside. I can also turn the box around.
 
 Inside the box I could have two cams on the same shaft. Think of a cam as a disk whose distance from the center to the edge varies as I go around it. As I turn the shaft, a piece resting on that edge goes up and down. I can use one such piece to move the arm and a second to operate the door. Adjust the orientation of one disk on the shaft and I can change the time between knocking and opening. Take away the first figure and its mechanism altogether and the door opens to nobody.
 
 There is another machine I could build. Let the hand actually release a catch holding the door closed. It might take quite a bit of work to get the effect I want, particularly if I want to suggest that somebody on the other side is reluctant to open the door. But I can now do something in the second machine I couldn't do in the first. Stop the hand just short of the door. There is a satisfying explanation for why the door stays shut.
+
+![Stop the hand a finger’s width short of the catch. This door stays shut.](scenes/026-b.svg)
 
 From the front I might prefer the first machine. It lets me arrange a wonderful sequence of events with a degree of control over the timing I would have trouble obtaining with the catch. The second machine has a claim on my attention the moment somebody is allowed to reach into the scene and stop the hand. What I want to be true about the relationship between the movements depends on what I am inviting you to do with them.
 

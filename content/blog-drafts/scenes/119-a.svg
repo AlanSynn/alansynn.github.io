@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Open the paper jaw. The triangle under the lip needs a surface of its own." stroke-linecap="round" stroke-linejoin="round">
+<title>Open the paper jaw. The triangle under the lip needs a surface of its own.</title>
+<style>@keyframes m7e7bd98f02db{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(31deg)}100%{transform:rotate(31deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M33 18Q141 123 45 315L120 317Q176 198 124 150Q215 38 201 18Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M82 37Q202 90 110 141 M90 158L64 291" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<g transform="translate(720 0) rotate(0) scale(-1 1)">
+<path d="M33 18Q141 123 45 315L120 317Q176 198 124 150Q215 38 201 18Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M82 37Q202 90 110 141 M90 158L64 291" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+<g transform="translate(313 225) rotate(0) scale(1.1)">
+<path d="M0 0L91 -17L74 66Z" fill="#153962" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 1Q-87 -149 26 -161Q84 -163 89 -100L114 -64L92 -60L102 -7Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-32 -34Q-96 -161 18 -180Q91 -186 92 -129Q14 -149 4 -81Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="69" cy="-93" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="72" cy="-94" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M44 -115L79 -121" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:m7e7bd98f02db 4s ease-in-out both">
+<path d="M0 -25L76 -15L101 3Q93 44 33 42Q-6 40 -5 0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M47 4H101Q70 18 47 4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

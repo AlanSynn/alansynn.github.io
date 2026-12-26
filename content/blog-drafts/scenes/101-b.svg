@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A pencil marks a possible new joint in the wood halfway between two of the five holes the search was allowed to use." stroke-linecap="round" stroke-linejoin="round">
+<title>A pencil marks a possible new joint in the wood halfway between two of the five holes the search was allowed to use.</title>
+<style>@keyframes mb6eecf4c44fe{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-4px,-45px)}100%{transform:translate(-4px,-45px)}}
+@keyframes m1351052a177e{0%{opacity:0}65%{opacity:0}80%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<ellipse cx="324" cy="277" rx="249" ry="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="104" y="122" width="496" height="95" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(104 122) rotate(0) scale(1)">
+<path d="M13 15.833333333333334 q124.0 -4 248.0 0t232.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 31.666666666666668 q124.0 -4 248.0 0t232.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 47.5 q124.0 -4 248.0 0t232.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 63.333333333333336 q124.0 -4 248.0 0t232.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 79.16666666666667 q124.0 -4 248.0 0t232.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<circle cx="154" cy="170" r="23" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="253" cy="170" r="23" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="352" cy="170" r="23" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="451" cy="170" r="23" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="550" cy="170" r="23" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mb6eecf4c44fe 4s ease-in-out both">
+<g transform="translate(307 219) rotate(-32) scale(1.68)">
+<path d="M0 0L12 -9L117 -9L132 -5L128 6L16 8Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L25 -8L25 7Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M30 0L115 0" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M110 -8L110 6" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m1351052a177e 4s linear both">
+<path d="M294 170h18M303 161v18" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+</svg>

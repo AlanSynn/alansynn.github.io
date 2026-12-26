@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The cord is thin enough for the opening. Try getting the molded plug through it." stroke-linecap="round" stroke-linejoin="round">
+<title>The cord is thin enough for the opening. Try getting the molded plug through it.</title>
+<style>@keyframes m0f4eb58a47fb{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-59px,0px)}100%{transform:translate(-59px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 215H565M55 224H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(178 10) rotate(0) scale(1.36 1.36)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<rect x="0" y="0" width="180" height="148" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M6 7q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 16q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 25q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 34q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 43q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 52q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 61q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 70q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 79q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 88q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 97q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 106q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 115q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 124q90 3 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 133q90 -5 168 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<circle cx="9" cy="10" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M4.8 14.2l8.4 -8.4" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="172" cy="10" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M167.8 14.2l8.4 -8.4" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="9" cy="137" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M4.8 141.2l8.4 -8.4" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="172" cy="137" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M167.8 141.2l8.4 -8.4" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="143" cy="111" r="15" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m0f4eb58a47fb 4s ease-in-out both">
+<g transform="translate(480 161) rotate(0) scale(-1 1)">
+<path d="M-93 77C-71 77 -115 0 -76 0H-48" fill="none" stroke="#1d4e89" stroke-width="8"/>
+<rect x="-55" y="-10" width="22" height="20" rx="0" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-37" y="-28" width="60" height="56" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="23" y="-15" width="23" height="6" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="23" y="9" width="23" height="6" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -19v38M-16 -19v38" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

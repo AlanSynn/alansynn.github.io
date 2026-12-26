@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Fasten the face to the box. The bar now turns behind it without moving a single feature." stroke-linecap="round" stroke-linejoin="round">
+<title>Fasten the face to the box. The bar now turns behind it without moving a single feature.</title>
+<style>@keyframes ma2eca8615fd3{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(180deg)}100%{transform:rotate(180deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(360 180) rotate(0) scale(1 1)">
+<rect x="-162" y="-159" width="324" height="318" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<circle cx="-144" cy="-141" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-148 -137l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="144" cy="-141" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M140 -137l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="-144" cy="141" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-148 145l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="144" cy="141" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M140 145l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<g class="action" style="transform-origin:0px 0px;animation:ma2eca8615fd3 4s ease-in-out both">
+<rect x="-148" y="-14" width="296" height="28" rx="14" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="-132" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-136 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="132" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M128 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="65" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -27Q-33 -82 33 -45L21 -39L28 -31Q-2 -44 -52 -27Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="-22" cy="-13" r="7" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="22" cy="-13" r="7" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 25Q0 48 29 25" fill="none" stroke="#15171c" stroke-width="5"/>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</svg>

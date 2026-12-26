@@ -2,6 +2,8 @@
 
 Put a cup in a drawer. Close the drawer. Come back a month later and ask the robot where the cup is.
 
+![Follow the cup. Which drawer holds it after both handles have stopped moving?](scenes/013-a.svg)
+
 How impressed should I be if it remembers? A policy that remembers the last drawer to close can pass this test without attending to the cup at all.
 
 I am interested in how little we can change in this demonstration to make the result interesting again.
@@ -23,6 +25,8 @@ Here we can make a stronger statement. Give me a perfect visual model, allow it 
 ## The cup that is no longer in the image
 
 Suppose a robot is placing several cups beneath a coffee machine. Each cup needs to be placed there once, then returned to another position on a table. After the second cup is returned, the scene can look much like an earlier scene in the task. A policy that only receives the current image may have difficulty deciding which cup still needs to be moved.
+
+![Which cup still needs a turn under the coffee machine? The cups end up where they started.](scenes/013-b.svg)
 
 The necessary information belongs to the history of the task. The robot must maintain some account of which object it has acted upon. It may need to recognize that object after its location changes. A description such as there are three cups on the table is accurate in both situations and insufficient for choosing the next action.
 

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="One seat goes down. Now change every back. Did the short chair keep both edits?" stroke-linecap="round" stroke-linejoin="round">
+<title>One seat goes down. Now change every back. Did the short chair keep both edits?</title>
+<style>@keyframes me4a92df19fda{0%{opacity:1}55%{opacity:1}67%{opacity:0}100%{opacity:0}}
+@keyframes m3f833bdbe595{0%{opacity:0}55%{opacity:0}67%{opacity:1}100%{opacity:1}}
+@keyframes mb5c17ead320c{0%{transform:scaleY(1)}11%{transform:scaleY(1)}41%{transform:scaleY(.67)}100%{transform:scaleY(.67)}}
+@keyframes m169ea724c0c1{0%{transform:translate(0px,0px)}11%{transform:translate(0px,0px)}41%{transform:translate(0px,28px)}100%{transform:translate(0px,28px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 270H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 278H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(85 190) rotate(0) scale(0.94 0.94)">
+<path d="M-46 4L-55 85M46 4L55 85M-30 -6L-39 70M30 -6L39 70" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-54 0L-40 -30H40L54 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-2" width="110" height="13" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-39 -27V-112M39 -27V-112" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4a92df19fda 4s linear both">
+<rect x="-46" y="-129" width="92" height="51" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f833bdbe595 4s linear both">
+<path d="M-46 -75V-101C-46 -153 46 -153 46 -101V-75Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(195 190) rotate(0) scale(0.94 0.94)">
+<path d="M-46 4L-55 85M46 4L55 85M-30 -6L-39 70M30 -6L39 70" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-54 0L-40 -30H40L54 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-2" width="110" height="13" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-39 -27V-112M39 -27V-112" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4a92df19fda 4s linear both">
+<rect x="-46" y="-129" width="92" height="51" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f833bdbe595 4s linear both">
+<path d="M-46 -75V-101C-46 -153 46 -153 46 -101V-75Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(305 190) rotate(0) scale(0.94 0.94)">
+<g class="action" style="transform-origin:0px 85px;animation:mb5c17ead320c 4s linear both">
+<path d="M-46 4L-55 85M46 4L55 85M-30 -6L-39 70M30 -6L39 70" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m169ea724c0c1 4s ease-in-out both">
+<path d="M-54 0L-40 -30H40L54 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-2" width="110" height="13" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-39 -27V-112M39 -27V-112" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4a92df19fda 4s linear both">
+<rect x="-46" y="-129" width="92" height="51" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f833bdbe595 4s linear both">
+<path d="M-46 -75V-101C-46 -153 46 -153 46 -101V-75Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(415 190) rotate(0) scale(0.94 0.94)">
+<path d="M-46 4L-55 85M46 4L55 85M-30 -6L-39 70M30 -6L39 70" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-54 0L-40 -30H40L54 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-2" width="110" height="13" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-39 -27V-112M39 -27V-112" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4a92df19fda 4s linear both">
+<rect x="-46" y="-129" width="92" height="51" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f833bdbe595 4s linear both">
+<path d="M-46 -75V-101C-46 -153 46 -153 46 -101V-75Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(525 190) rotate(0) scale(0.94 0.94)">
+<path d="M-46 4L-55 85M46 4L55 85M-30 -6L-39 70M30 -6L39 70" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-54 0L-40 -30H40L54 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-2" width="110" height="13" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-39 -27V-112M39 -27V-112" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4a92df19fda 4s linear both">
+<rect x="-46" y="-129" width="92" height="51" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f833bdbe595 4s linear both">
+<path d="M-46 -75V-101C-46 -153 46 -153 46 -101V-75Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(635 190) rotate(0) scale(0.94 0.94)">
+<path d="M-46 4L-55 85M46 4L55 85M-30 -6L-39 70M30 -6L39 70" fill="none" stroke="#15171c" stroke-width="7"/>
+<path d="M-54 0L-40 -30H40L54 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-2" width="110" height="13" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-39 -27V-112M39 -27V-112" fill="none" stroke="#15171c" stroke-width="6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me4a92df19fda 4s linear both">
+<rect x="-46" y="-129" width="92" height="51" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3f833bdbe595 4s linear both">
+<path d="M-46 -75V-101C-46 -153 46 -153 46 -101V-75Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

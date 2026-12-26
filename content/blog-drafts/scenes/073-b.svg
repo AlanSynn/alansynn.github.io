@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Glue the card in place and move the puzzle instead. Watch the same free end lift the tab." stroke-linecap="round" stroke-linejoin="round">
+<title>Glue the card in place and move the puzzle instead. Watch the same free end lift the tab.</title>
+<style>@keyframes m1c9aacbc0a4c{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}67%{transform:translate(-121px,0px)}100%{transform:translate(-121px,0px)}}
+@keyframes m915dfc1bb4a1{0%{transform:rotate(0deg)}13%{transform:rotate(0deg)}40%{transform:rotate(0deg)}70%{transform:rotate(6deg)}100%{transform:rotate(6deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 207H565M55 216H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<rect x="51" y="136" width="179" height="68" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M57 143q89 -5 167 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M57 152q89 3 167 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M57 161q89 -5 167 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M57 170q89 3 167 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M57 179q89 -5 167 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M57 188q89 3 167 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<g transform="translate(300 135) rotate(0) scale(1 1)">
+<path d="M-159 0H0L-8 -7H-160Z" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<rect x="142" y="112" width="84" height="15" rx="0" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m1c9aacbc0a4c 4s ease-in-out both">
+<g transform="translate(368 142) rotate(0) scale(1 1)">
+<rect x="0" y="0" width="219" height="64" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M6 7q109 -5 207 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 16q109 3 207 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 25q109 -5 207 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 34q109 3 207 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 43q109 -5 207 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M6 52q109 3 207 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<rect x="137" y="5" width="61" height="54" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="167" cy="29" r="16" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="28" cy="36" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M23.8 40.2l8.4 -8.4" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<rect x="442" y="121" width="13" height="21" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:449px 117px;animation:m915dfc1bb4a1 4s linear both">
+<g transform="translate(449 117) rotate(0) scale(1 1)">
+<path d="M0 0H-71L-92 9H0Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<circle cx="449" cy="120" r="7" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M444.8 124.2l8.4 -8.4" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

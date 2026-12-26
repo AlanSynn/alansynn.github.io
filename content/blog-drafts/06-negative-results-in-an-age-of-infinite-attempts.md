@@ -6,6 +6,8 @@ I am afraid one reasonable answer is almost none. I can imagine reading a very c
 
 Suppose an agent evaluates a large family of mechanism designs. Most cannot realize the desired motion. Some fail because two parts intersect. Others fail because the search did not find a suitable configuration within the time budget. A third group may belong to a mechanism family that cannot produce a required property under the specified geometric constraints. A log containing the score of every attempt would make all three look like unsuccessful candidates.
 
+![Two promising parts can run into each other before completing their strokes.](scenes/006-a.svg)
+
 ## How much does a failed design rule out?
 
 Take the simplest version of the last case. I have a rigid arm rotating in a plane about a fixed pivot. I want the tip to visit three different marks along a straight line. I can put the pivot anywhere I like before the movement begins.
@@ -35,6 +37,8 @@ I have taken the error here to mean the shortest distance from a mark to a point
 ## What I want from a failed search
 
 An agent asked to fit every arm in a box half a meter across may come back with several quite different accounts of its failure. Perhaps it spent all afternoon insisting on the first and last marks because its author made the same choice I did. Perhaps it got the right answer for all three marks and ran out of room for the pivot. Perhaps it did allow some error at the ends, but tried arm lengths only at intervals of ten millimeters. I have very different ideas about what to try next in each case.
+
+![Flattening the arc asks for a longer arm. The pivot now sits outside the case.](scenes/006-b.svg)
 
 There is no reason to expect an elementary geometric argument to be available for every problem. I would settle for a much more modest result. Tell me which designs the program could express, which parts of that space it actually investigated, and how close it came under the conditions I have a reason to care about. A plot of the best error it achieved at different arm lengths could have suggested most of the questions that led me through the calculation. For each dot on that plot I can ask to see a machine. I should be considerably more reluctant to tell you that nothing better exists in the empty space below the dots.
 

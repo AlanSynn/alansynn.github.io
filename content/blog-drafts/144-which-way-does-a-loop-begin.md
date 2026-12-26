@@ -14,6 +14,8 @@ On the second trip around, the two films contain precisely the same material in 
 
 Suppose you ask me to write some code for comparing the motion of two automata. One machine is supposed to be a copy of the other. I put a mark on each crank, turn them at the same speed, and record the height of the eyes as a function of the angle of the mark. The two curves disagree beautifully.
 
+![First an empty sill. The eyes rise, look around and disappear.](scenes/144-a.svg)
+
 Before I go looking for a problem with the copy, I want to know who put the marks on the wheels. If I did it in the course of making the measurement and nobody particularly cared where I put them, one of the first things I should do is find the rotation that brings the two curves into agreement. Otherwise I can spend a week improving the precision of my measurement of a difference I made up myself.
 
 Now give me the same two machines in a little clock. At the hour a door opens for a moment. The eyes are supposed to be looking out at us when it does. I have an excellent place to put the marks. I can choose any zero I like for the whole clock. I cannot choose one independently for the eyes and another for the door. A comparison I would have been proud of in the first experiment can give an excellent score to a clock that opens on an empty stage.
@@ -35,6 +37,8 @@ I made up the two seconds. I would be surprised to find a room full of people wi
 But people may walk over precisely because they noticed the eyes. Extending the hidden interval can reduce the number of people who come close enough to experience it. A design that improves the opening for an imaginary random visitor may be selecting a different actual audience.
 
 Suppose I can see the window from the entrance but it takes me four seconds to get across the room. I start walking the moment the eyes go up. With my original four-second loop I arrive just as they go up again. With the eight-second loop I arrive two seconds into a six-second wait. I have another four seconds to look at the sill.
+
+![Start later in the cycle and the face is already looking at you.](scenes/144-b.svg)
 
 ## A way of making an entrance
 

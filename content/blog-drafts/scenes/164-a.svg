@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Follow the small painted dots. The last wheel turns the same way as the first." stroke-linecap="round" stroke-linejoin="round">
+<title>Follow the small painted dots. The last wheel turns the same way as the first.</title>
+<style>@keyframes m7828b6b584d8{0%{transform:rotate(0deg)}100%{transform:rotate(248deg)}}
+@keyframes mf0481fb18b6e{0%{transform:rotate(0deg)}100%{transform:rotate(-248deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(178 177) rotate(0) scale(1.8)">
+<g class="action" style="transform-origin:0px 0px;animation:m7828b6b584d8 4s linear both">
+<g transform="rotate(0 0 0)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="-40" r="5" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g transform="translate(360 177) rotate(0) scale(1.8)">
+<g class="action" style="transform-origin:0px 0px;animation:mf0481fb18b6e 4s linear both">
+<g transform="rotate(15 0 0)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="-40" r="5" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g transform="translate(542 177) rotate(0) scale(1.8)">
+<g class="action" style="transform-origin:0px 0px;animation:m7828b6b584d8 4s linear both">
+<g transform="rotate(0 0 0)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="-40" r="5" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

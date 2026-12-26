@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A cabinet that can travel today would fit in the space left on the truck." stroke-linecap="round" stroke-linejoin="round">
+<title>A cabinet that can travel today would fit in the space left on the truck.</title>
+<style>@keyframes m9cf67b0dcb01{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(139px,0px)}100%{transform:translate(139px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 220H565M55 229H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(188 184) rotate(0) scale(1.35 1.35)">
+<path d="M0 0H231V-42L203 -83H148V-114H0Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<rect x="0" y="-114" width="148" height="100" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M161 -72H196L218 -42H161Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="51" cy="0" r="23" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="51" cy="0" r="11" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="181" cy="0" r="23" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="181" cy="0" r="11" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-9 1H15M220 1H237" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(345 130) rotate(0) scale(0.78 0.78)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9cf67b0dcb01 4s ease-in-out both">
+<g transform="translate(64 146) rotate(0) scale(0.59 0.59)">
+<path d="M0 0v22h18V0M152 0v22h18V0M0 18h170" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-6" y="-152" width="182" height="152" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -145q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -136q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -127q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -118q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -109q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -100q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -91q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -82q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -73q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -64q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -55q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -46q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -37q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -28q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -19q91 -5 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M0 -10q91 3 170 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<rect x="3" y="-142" width="82" height="132" rx="0" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="85" y="-142" width="82" height="132" rx="0" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="12" y="-133" width="64" height="114" rx="0" fill="#ffffff" stroke="#d3d7dd" stroke-width="2"/>
+<rect x="94" y="-133" width="64" height="114" rx="0" fill="#ffffff" stroke="#d3d7dd" stroke-width="2"/>
+<circle cx="71" cy="-78" r="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="99" cy="-78" r="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-12" y="-162" width="194" height="12" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

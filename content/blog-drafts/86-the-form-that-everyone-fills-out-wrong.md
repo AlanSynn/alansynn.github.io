@@ -4,6 +4,8 @@ How do I enter “Call me before you send this” on a calendar?
 
 In the little shop I have in mind, a dash in the delivery-date field has always done the job. A programmer replaces the free-text box with a calendar. In the first week every order has a valid date. In the second a customer receives a cabinet while their doorway is still being rebuilt.
 
+![The cabinet is ready. The doorway is still braced shut.](scenes/086-a.svg)
+
 I would be sympathetic to the programmer. If somebody orders a truck for Friday, I would like Friday to have a meaning that survives a change of staff. A new person in the shop is in a rather difficult position if the only way to find out about the telephone call is to miss one.
 
 Follow the dash to the person who used to make the call. A checkbox would let the buyer request one. It would take a further decision to say who has to place it and whether the truck waits for an answer. A tiny mark on a form had been doing the work of an agreement between departments.
@@ -48,6 +50,8 @@ A dash is wonderfully economical in a shop in which the same person looks down t
 I would like to try giving the people who load the truck two lists. Here are the cabinets somebody hopes to deliver tomorrow. Here are the ones we can put on the truck. Choose something from the first list that has yet to make it onto the second. Whose answer are we waiting for?
 
 I am particularly interested in where the two lists disagree in the other direction. Is there a cabinet we have permission to deliver for which nobody has arranged a trip? If I have a customer who will happily take the furniture whenever we happen to be in the neighborhood, I may have an excellent use for a little space on the truck on Friday. My new form may have given me an opportunity to do useful work that was difficult to see even when the dash worked perfectly.
+
+![A cabinet that can travel today would fit in the space left on the truck.](scenes/086-b.svg)
 
 I would be reluctant to implement the two lists before watching somebody load a real truck. A driver might have an excellent reason to put the cabinet on in the morning while the shop waits to hear from the customer, if the alternative is an extra trip across town. Now I need a way to distinguish putting the cabinet on the truck from leaving it at the house. We have found another occasion on which two things we were happy to call *delivery* can happen separately.
 

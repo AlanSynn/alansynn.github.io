@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Pull out just the top drawer. Keep an eye on the second handle." stroke-linecap="round" stroke-linejoin="round">
+<title>Pull out just the top drawer. Keep an eye on the second handle.</title>
+<style>@keyframes m0df6b78ffb5d{0%{transform:scale(.001,1)}12%{transform:scale(.001,1)}67%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes mfbe2374feb92{0%{transform:scale(1,.001)}12%{transform:scale(1,.001)}67%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes mcc5a82f966d2{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}67%{transform:translate(77px,25px)}100%{transform:translate(77px,25px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<rect x="142" y="27" width="315" height="184" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M148 34q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 43q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 52q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 61q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 70q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 79q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 88q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 97q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 106q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 115q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 124q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 133q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 142q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 151q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 160q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 169q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 178q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 187q157 3 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M148 196q157 -5 303 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<rect x="156" y="41" width="287" height="155" rx="0" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<rect x="128" y="12" width="342" height="16" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="160" y="211" width="29" height="14" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="411" y="211" width="29" height="14" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(158 43) rotate(0) scale(1 1)">
+<rect x="0" y="0" width="282" height="74" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="6" y="6" width="270" height="62" rx="0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<rect x="112" y="29" width="58" height="14" rx="7" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="121" cy="36" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M118.6 38.4l4.8 -4.8" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="161" cy="36" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M158.6 38.4l4.8 -4.8" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(158 120) rotate(0) scale(1 1)">
+<rect x="0" y="0" width="282" height="74" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="6" y="6" width="270" height="62" rx="0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<rect x="112" y="29" width="58" height="14" rx="7" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="121" cy="36" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M118.6 38.4l4.8 -4.8" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="161" cy="36" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M158.6 38.4l4.8 -4.8" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(440 43) rotate(0) scale(1 1)">
+<g transform="skewY(17.99)">
+<g class="action" style="transform-origin:0px 0px;animation:m0df6b78ffb5d 4s ease-in-out both">
+<rect x="0" y="0" width="77" height="74" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(158 43) rotate(0) scale(1 1)">
+<g transform="skewX(72.01)">
+<g class="action" style="transform-origin:0px 0px;animation:mfbe2374feb92 4s ease-in-out both">
+<rect x="0" y="0" width="282" height="25" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcc5a82f966d2 4s ease-in-out both">
+<g transform="translate(158 43) rotate(0) scale(1 1)">
+<rect x="0" y="0" width="282" height="74" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<rect x="6" y="6" width="270" height="62" rx="0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<rect x="112" y="29" width="58" height="14" rx="7" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="121" cy="36" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M118.6 38.4l4.8 -4.8" fill="none" stroke="#15171c" stroke-width="2"/>
+<circle cx="161" cy="36" r="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M158.6 38.4l4.8 -4.8" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Give the new team a bird. Its feet slide if all they do is move the body across the stage." stroke-linecap="round" stroke-linejoin="round">
+<title>Give the new team a bird. Its feet slide if all they do is move the body across the stage.</title>
+<style>@keyframes m9ea08714dc35{0%{transform:translate(0px,0px)}100%{transform:translate(317px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g class="action" style="transform-origin:0px 0px;animation:m9ea08714dc35 4s ease-in-out both">
+<g transform="translate(181 199) rotate(0) scale(1.45)">
+<path d="M-54 -6L-104 -29L-83 9L-113 17L-50 31Q-10 70 42 24Q82 -22 50 -45Q22 -61 5 -25Q-20 -12 -54 -6Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="40" cy="-27" r="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M59 -29L93 -17L60 -10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 38L-24 64H-9M7 40L15 64H30" fill="none" stroke="#15171c" stroke-width="5"/>
+<path d="M18 -4Q-17 -48 -85 -13Q-46 52 18 -4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

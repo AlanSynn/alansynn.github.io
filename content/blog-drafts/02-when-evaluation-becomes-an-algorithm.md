@@ -18,6 +18,8 @@ Take a researcher trying to make a program faster. She changes a part of the imp
 
 I find the last step much more consequential than the first impressive program a model writes. Think about how often the first explanation of a performance problem is wrong. A good systems researcher can be wrong many times precisely because the system gives them a way to find out. We have given the agent access to one of the conditions under which we became good at the work ourselves.
 
+![Run the program, watch the clock, change a line. Now who gets to make the next edit?](scenes/002-a.svg)
+
 [AlphaEvolve](https://arxiv.org/html/2506.13131v1) gives a concrete example. Language models propose programs. Evaluators assess them. The search uses information from earlier attempts to develop later ones. The authors describe applications ranging from mathematical problems to the optimization of computing infrastructure. One particularly interesting example concerns a scheduling heuristic used in Google's data centers. They report that the new heuristic recovers about 0.7 percent of fleet-wide computational resources on average after deployment. A small change can matter a great deal at that scale.
 
 An evaluation does not automatically make the underlying problem tractable. It can be expensive to carry out a test, and a particular evaluator can be a poor measure of the intended behavior. There may be few useful solutions and an enormous space of possibilities. In physical systems, a failed attempt may change the conditions for the next one. The speed with which different activities enter the loop will depend on such conditions.
@@ -59,6 +61,8 @@ In [Understanding Expectations for a Robotic Guide Dog for Visually Impaired Peo
 The study used a Wizard-of-Oz arrangement. People supplied some of the behavior a participant experienced as the robot's. This matters if I want to know what the robot could do autonomously. Here I am interested in something I could easily have overlooked even with a fully autonomous robot.
 
 One part of the study compared two styles of walking. Most participants wanted a quieter robot. Some wanted to hear it, because the sound could help them locate the robot or recognize what it was doing. The desirable level of noise could also change with the surrounding environment. Participants differed in their preferences concerning resistance to their movements.
+
+![Watch the foot nearest the handle. Each step could also give a listener a clue to the robot’s position.](scenes/002-b.svg)
 
 It is easy to imagine how a single preference score could be used to improve the robot. It is also easy to imagine a quieter robot becoming less useful to someone who was using sound as information. The difference belongs to the way that person experiences and interacts with the robot. A larger sample may help estimate how common the preference is. That estimate will not make the preference disappear.
 

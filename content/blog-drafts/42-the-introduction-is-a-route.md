@@ -4,11 +4,17 @@ Try stopping the introduction a sentence before the name of the system appears. 
 
 For a motion sketch the pencil does a very good job of showing me where a flower should go. Turn the sheet over. Where should I put the pivot? At this point I have a reason to read about mechanism synthesis that I did not have when I first picked up the pencil.
 
+![A pencil can show the whole trip of the flower without telling us where to put a pivot.](scenes/042-a.svg)
+
 I like this exercise because a reader can have a better solution than mine before I have had a chance to bias them toward it. That would be an excellent reason to discover that my introduction was missing something. It could also be a fairly serious problem with the rest of the paper.
 
 ## Beginning with the activity
 
 In [MotionSmith](https://doi.org/10.1145/3772318.3791545), the activity we were investigating was automata making. An automaton is a mechanical object whose parts move in a coordinated way. A maker might turn a crank and produce a sequence of movements in a figure.
+
+![Marc Horovitz’s tin robot, from the paths of its limbs to the crank behind the figure.](../../public/images/motionsmith/motionsmith-case-marc.webp)
+
+*Marc Horovitz’s tin robot, from the paths of its limbs to the crank behind the figure. [MotionSmith](../projects/motionsmith.md).*
 
 There is a problem involved in making such objects that is easy to understand without knowing much about mechanical engineering. A person wants to create a particular movement. They need to find a physical mechanism capable of producing it. They have to make and assemble parts that will operate together. Each of those activities can affect what they eventually want the figure to do.
 
@@ -39,6 +45,8 @@ A broad motivation should not silently turn into a broad claim. A paper about on
 ## The technical explanation comes at a useful moment
 
 When I explain a system to somebody, there is often a moment when the person becomes interested in a detail of the implementation. They may ask how the tool ensures that the pieces can move without interfering, or how a change to a joint affects the proposed mechanism. That question is valuable because the technical detail has acquired a purpose.
+
+![The fixed piece is in the way. How far can the maker actually swing this arm?](scenes/042-b.svg)
 
 I would like a research paper to create some of these moments deliberately. If a reader understands that a maker needs to explore several mechanisms while preserving feasibility, they have a reason to learn how the system organizes those alternatives. A description of the solver now answers a question rather than simply introducing another component.
 

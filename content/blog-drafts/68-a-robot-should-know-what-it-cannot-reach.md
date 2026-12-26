@@ -14,6 +14,8 @@ How did the hand get there? Can it leave by the way it came, now that it has acq
 
 Put the plate on a shelf in a cupboard with a sliding door. There is an opening twenty centimeters wide. The plate is twenty-four centimeters across. A slim hand has no difficulty getting in.
 
+![The fingertip can enter the opening. A level plate with a wider diameter cannot follow it out.](scenes/068-a.svg)
+
 If we agree on a rigid circular plate, a level trip out of the cupboard and no other exit, I can give you a strong answer about the second picture. There has to be an instant at which the center of the plate passes through the plane of the opening. At that instant, the section across the plate is a diameter. It will have to fit between the two edges of the door. I have a reason to leave the entire second picture blank, and I have yet to ask how long the arm is.
 
 I like this explanation because a person getting the answer can do quite a lot with it. They might slide the door farther open. They might suggest tipping the plate, or tell me that it has soup in it and we had better keep it level. They might take a look at the plate and discover that the robot has included the rim of the plate behind it in its measurement.
@@ -43,6 +45,8 @@ I think I would like a robot to be able to show me the closest it has come. In o
 I do not need a movie of every failed attempt while I am cooking. There is a little piece of each of these movies I would like to have available when I decide what, if anything, to change in the kitchen. It is expensive to buy a longer arm to solve a problem with the width of a door.
 
 And there is a nice fourth movie. The plate has come through the opening, the hand has kept it level and the robot has brought it right up to me. The only place it can find to put the plate is occupied by a second plate it took down at my request a minute ago. I am becoming increasingly interested in seeing the part of a robot demonstration immediately before the beginning and immediately after the end.
+
+![The first plate occupies the only landing spot. Where should the robot set the one it is carrying?](scenes/068-b.svg)
 
 I would put all three maps beside the robot's answer to “Can you get that for me?” The answer I am hoping for may be as modest as “If you take the top one.” That sentence describes a way for two limited bodies to finish a job together.
 

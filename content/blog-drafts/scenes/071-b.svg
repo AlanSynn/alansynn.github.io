@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Keep the pouring lip over the glass and watch the base swing left. A box close to the glass still matters." stroke-linecap="round" stroke-linejoin="round">
+<title>Keep the pouring lip over the glass and watch the base swing left. A box close to the glass still matters.</title>
+<style>@keyframes m7e148e42cd80{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(49deg)}100%{transform:rotate(49deg)}}
+@keyframes m96a5feffb111{0%{opacity:0}52%{opacity:0}57%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 217H565M55 226H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(232 171) rotate(0) scale(1.17 1.17)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+<g transform="translate(387 215) rotate(0) scale(1 1)">
+<path d="M-41 -83L-33 0H33L41 -83Z" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 -39H36L31 -4H-30Z" fill="#c8daee" stroke="none" stroke-width="3"/>
+<path d="M-28 -70L-23 -18" fill="none" stroke="#ffffff" stroke-width="5"/>
+</g>
+<g class="action" style="transform-origin:375px 55px;animation:m7e148e42cd80 4s ease-in-out both">
+<g transform="translate(339 55) rotate(0) scale(0.78 0.78)">
+<path d="M-41 11C-88 -9 -94 67 -41 56V46C-76 49 -76 9 -41 22Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M-46 0H46L39 89H-38Z" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 24L-26 66" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m96a5feffb111 4s linear both">
+<path d="M375 55v124" fill="none" stroke="#257de0" stroke-width="5"/>
+</g>
+</g>
+</svg>

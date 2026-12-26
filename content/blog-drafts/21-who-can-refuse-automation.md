@@ -14,6 +14,8 @@ There is a small change to this appointment system that would tell me a great de
 
 I have done nothing to improve either service. I have made the organization live with a little more of the consequence of its own waiting list.
 
+![Stamp the application when it arrives. The appointment can come later without changing the filing date.](scenes/021-a.svg)
+
 Of course, if the reason I need the appointment is that I am leaving town on Friday, this clever change does me very little good. Even the question of whether I had a choice requires knowing something about my life outside the system.
 
 I have made this an especially easy problem for the designer to recognize by giving everybody a deadline on the same day. Now remove the deadline and let people decide how much a week of their own time is worth. The person with the most accommodating schedule gets a conversation. Somebody who has to ask a colleague to cover a shift gets an automated service in the middle of the night. Both might tell me honestly that they chose the service they preferred.
@@ -27,6 +29,8 @@ Imagine an organization introducing an assistant that completes a routine task. 
 There may be excellent reasons for the organization to adopt the new arrangement. The assistant may make the service more accessible and reduce substantial amounts of unnecessary work. The interesting question is what happened to the possibility of choosing another way to participate.
 
 To see why this can happen even in an organization full of exceptionally considerate people, give an office ten hours in which to deal with ten requests. One request takes an hour. An assistant can finish it in a quarter of an hour. If eight people take the assistant, I now have two hours of automated work and two hours of conversation. There are six hours left. This is a good time to be one of the people asking for a conversation.
+
+![This is the alternative an office has to keep available. Someone must still be there to take the paper.](scenes/021-b.svg)
 
 Now let the office serve more people. There is a long list of fairly urgent requests from people it never had time to attend to before. With the same eight automated requests and two conversations I have room for twenty-four more automated requests. I can now serve thirty-four people on a schedule I used to reserve for ten. I can also have a serious problem the moment a third person wants to talk to me.
 

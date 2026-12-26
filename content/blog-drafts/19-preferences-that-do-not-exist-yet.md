@@ -4,6 +4,8 @@ If I ask you what kind of chair you would like, there is a question about the ch
 
 Consider someone who needs a chair. An assistant can ask about the room, the person's taste, and the amount they want to spend. Now give the person a tool with which they can change the chair's shape and examine how it could be built. They may discover that making the chair is the activity they want to pursue. The earlier conversation was concerned with choosing an object. The new experience has given the person another reason to be interested in it.
 
+![Try the same chair lower. Is the seat height what you meant when you said “low”?](scenes/019-a.svg)
+
 ## Three different things we learn from a choice
 
 | I choose the same chair | Something I might say afterward |
@@ -26,6 +28,10 @@ A prototype changes the conversation. Someone can try an operation and discover 
 
 In our published work on [MotionSmith](https://doi.org/10.1145/3772318.3791545), an automata design system, the participating artists often revised their motion ideas while examining simulated movements. This is an example of how an authored representation and the alternatives produced by a system can participate in developing an intention. It does not establish that every preference involved in making a design is newly formed.
 
+[![Moving a joint changes the path at the ankle. MotionSmith, 1:00–1:09.](clips/joint.webp)](clips/joint.mp4)
+
+*Moving a joint changes the path at the ankle. MotionSmith, 1:00–1:09. [MotionSmith film](../../public/videos/motionsmith-demo.mp4).*
+
 For my purposes this is a very modest observation and a very significant one. In building a system for realizing an intended motion I have to decide what to do when the person decides that a different motion would be more interesting. In evaluating the system, which motion should I compare the outcome with?
 
 This is one of the attractions of research through design. [William Gaver's 2012 essay](https://researchportal.northumbria.ac.uk/en/publications/what-should-we-expect-from-research-through-design/) takes the production of diverse, conceptually interesting artifacts seriously as a source of design knowledge. A useful artifact can give people a way to encounter a particular possibility, and an account of that encounter can make the possibility more intelligible to others.
@@ -43,6 +49,8 @@ An excellent preference predictor can help with that exploration. It may have le
 But the system needs to encounter a distinction that is easy to overlook. Predicting a choice someone would make under familiar conditions is different from arranging an experience through which they may come to value something else. If we use the same evaluation for both, we may reward the system for preserving a preference at the moment when changing it would have been valuable.
 
 I would like to see what remains when the prototype is taken away. Suppose a person discovers the pleasure of making a little machine hesitate. A month later they cut a notch in a paper disk to get that hesitation back, using none of the software we gave them. I have a better reason now to think the experience mattered to them. They have gone to some trouble to find it in another material.
+
+![The notch catches a follower for a moment. The maker has kept the hesitation in paper.](scenes/019-b.svg)
 
 It still matters how they came to do that. Perhaps we paid them to teach the next workshop. Perhaps the hesitation had been part of their work for years and our vocabulary finally gave us a way to notice it. A history of the person's earlier pieces could change what I was entitled to call a discovery.
 

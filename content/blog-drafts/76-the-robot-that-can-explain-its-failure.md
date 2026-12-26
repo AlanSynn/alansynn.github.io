@@ -10,6 +10,8 @@ Suppose a robot tells me that it dropped the object because it took the turn too
 
 There is a version of the first film in which this works too. The object begins to move in a poorly placed grasp. The fingers catch it in a slightly different position and hold it well enough to get through a gentle turn. By slowing down I may have found a good way to finish the job. I may also have given the robot an excellent reason to keep using a bad grasp.
 
+![Both packages land on the floor. Only the first has already started slipping before the arm sets off.](scenes/076-a.svg)
+
 ## A repair can make a poor explanation look very good
 
 Give me a robot that produces three candidate explanations and a way to try each repair. Take the turn more slowly. Choose a different place to grasp the object. Move the shelf a little farther away. Suppose each one makes the problem go away.
@@ -33,6 +35,8 @@ There is a third request I might make while we are standing beside the machine. 
 For a researcher working on retrieving similar experiences, that is a lovely problem in itself. Similar at which instant? If I ask for an object the same color and roughly the same shape, I may get a movie of a nearly empty box. If I ask for the same turn, I may see it performed with a much more secure grasp. Both could be worth looking at. I would be interested in a robot that could tell me which of its ideas made it want to show me a particular success.
 
 Suppose the proposed explanation concerns the turn. Find me a success with a similar movement of the arm, a similar load and a slightly different position of the fingers. Now put the two movies together, aligned at the instant the hand closes. What was the first thing we could have seen that distinguished the two attempts? If the successes and failures have already begun to look different before the arm starts moving, I have a good reason to ask why the original explanation began so late.
+
+![Use the tape on the box as a witness mark. Does it move relative to the jaws on both attempts?](scenes/076-b.svg)
 
 I would also like to be able to move the point of alignment. If I put the two films together at the instant the arm begins to turn, I might see the fingers closing considerably earlier in one of them. Go back and align the fingers instead. One robot took the time to settle the object before it left the shelf. The other was already on its way.
 

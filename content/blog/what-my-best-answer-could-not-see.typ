@@ -32,6 +32,8 @@ Here is an imaginary design problem that explains why this stayed with me. Two p
 
 It takes a second to press. At first I would probably have worried about the person making the visit. Would they remember? Could I spare them even that second by detecting their arrival?
 
+#scene("what-my-best-answer-could-not-see/check-in.svg")[Here is the whole interaction I thought I was designing.]
+
 Now try being the person at the other end of the message. It is nine in the evening. You have received a message every day for two weeks. Tonight there is nothing. How late can you go to bed without calling?
 
 I have given someone an evening shift. I could do it without writing a single line of code about shifts and without asking that person to take one. All I had to do was make a message regular enough for its absence to mean something.
@@ -97,6 +99,8 @@ For me, PD is not a method for making everyone happy. It is a practice of trying
 = The first evening without a message
 
 There is one small change I would make to the way I present this prototype. I would bring two phones. On the first I would show the button. On the second I would show an empty screen and ask the people in the room to play out the rest of the evening.
+
+#scene("what-my-best-answer-could-not-see/waiting.svg")[On this phone, what time does the absence of a message begin to mean something?]
 
 Suppose everyone agrees on a schedule. A month later the same person has covered every evening, including the ones they had reserved for themselves. Perhaps they chose to. Perhaps the person who was supposed to replace them never learned how. Perhaps they discovered that saying no once had a cost that agreeing to the schedule never did.
 

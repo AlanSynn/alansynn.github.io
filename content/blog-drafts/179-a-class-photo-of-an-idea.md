@@ -4,6 +4,8 @@ A student discovers that a folded strip of paper makes a better hinge than a fla
 
 In an individual portfolio we might see six similar decisions. In a classroom video we might see a child stand up, walk around a table and fold a scrap for somebody else. If the scrap goes in the trash, the most consequential object the child made that afternoon may never appear in a photograph of the finished work.
 
+![The fold is easy to miss inside a puppet. A second student can pick up the loose scrap and try it the other way around.](scenes/179-a.svg)
+
 ## Five reasonably good copies
 
 Suppose I am trying to decide what to do about this as a teacher. I gave each child a difficult problem because I wanted them to have the experience of working out a solution. By the time I get to the second table somebody is demonstrating a solution. By the end of the afternoon almost everybody can make a hinge that works. Should I be pleased about the efficiency of the lesson or concerned that five people have missed it?
@@ -25,6 +27,8 @@ I would like to try a small addition to the end of a workshop. Put the work on a
 There is a reason to put the scrap next to the work while the class is still in the room. It may take someone from a different table to recognize that the fold was used backward. With the two children there, we can unfold a piece of paper and find out whether the difference was deliberate. A week later I have two photographs and a good opportunity to invent an explanation.
 
 There is a small change in what I am asking a child to make here that interests me. A hinge that works inside a puppet can be difficult to see. A hinge made to show another person how it works can be much larger. I can use two pieces of paper of different colors. I can turn one around and show you exactly what happens if you put the fold on the wrong side.
+
+![Enlarge the hinge for a classmate. The striped flap can fold back across the plain one while the little bird stays on the desk.](scenes/179-b.svg)
 
 If a student took the trouble to make such an object, I would be quite sorry to call it a sample of the thing they had already made. They have worked out what somebody else needs to be able to see. An education in making things could reasonably include the ability to make an explanation somebody can take apart.
 

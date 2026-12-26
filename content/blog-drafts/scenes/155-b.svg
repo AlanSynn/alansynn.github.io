@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Line up the cup for a refill. Its new position is near the edge of the tray." stroke-linecap="round" stroke-linejoin="round">
+<title>Line up the cup for a refill. Its new position is near the edge of the tray.</title>
+<style>@keyframes mb40f903e9fa0{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(118px,0px)}100%{transform:translate(118px,0px)}}
+@keyframes m59001ff78487{0%{opacity:0}80%{opacity:0}88%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<path d="M558 291V73Q558 48 522 48H316V103H490V291" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="337" y="103" width="44" height="28" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="344" y="125" width="30" height="14" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<circle cx="522" cy="77" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M517 82L527 72" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g transform="translate(242 258) rotate(0) scale(1)">
+<path d="M-177 0H177L166 24H-166Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-189" y="-10" width="378" height="11" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-9 5L0 15L9 5" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb40f903e9fa0 4s ease-in-out both">
+<g transform="translate(242 201) rotate(0) scale(1)">
+<path d="M33 -22C80 -34 80 30 32 29V19C62 20 66 -18 33 -12Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-41 -35Q-40 34 -31 40Q0 52 31 40Q42 30 41 -35Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-35" rx="41" ry="10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-32" rx="30" ry="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-27 -11Q-25 21 -20 25" fill="none" stroke="#ffffff" stroke-width="6"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m59001ff78487 4s linear both">
+<path d="M359 138V173" fill="none" stroke="#1d4e89" stroke-width="7"/>
+</g>
+</svg>

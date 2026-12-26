@@ -18,6 +18,8 @@ The experiment concerns a particular short-story task and a particular kind of a
 
 Imagine a tool for generating an animation. It produces a character making a particular kind of gesture. Most people find the result satisfactory. The gesture becomes common among the animations created with the tool.
 
+![Both figures can greet you. Start one with a wave and let the other nod instead.](scenes/020-a.svg)
+
 Let the gesture be a wave. Here are two imaginary logs for the same number of sessions. In each, nine people in ten keep the wave when they see it first.
 
 | Starting gesture | One possible outcome | Another |
@@ -44,6 +46,8 @@ Each arrangement has a cost. Offering many alternatives may make a straightforwa
 An alternative I particularly like is to experiment with what happens *after* somebody has finished.
 
 Imagine two identical editions of a drawing program. The first starts everyone with a beautifully balanced page. The second starts each person with one of several equally finished compositions. After a week, let everyone start from an empty page. I am much more interested in that empty page than in the first week's gallery.
+
+![Take the suggested compositions away. Where will the pencil go on a blank page?](scenes/020-b.svg)
 
 If the two groups keep composing differently, the effect has traveled beyond the default file. It might have traveled as a motor habit, a belief about the assignment, or a change in taste. Let people draw on paper and tell us which of their own pages they would take home. I would be wary of choosing among those explanations from the gallery alone.
 

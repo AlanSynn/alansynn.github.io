@@ -18,6 +18,8 @@ There is a wonderful little failure I can arrange here. I will be extremely care
 
 If you were counting the number of people who went through a door during the afternoon, this might be satisfactory. If you were trying to drive a small robot through the door, you would probably have been happier if I had lost a few pictures.
 
+![A robot waiting for the latest camera view needs to know whether the door is open now.](scenes/095-a.svg)
+
 I can make the second person happy by keeping only the most recent frame. I could even implement the whole thing in a way that makes the two programs nearly indistinguishable to somebody using the library. Ask for the next picture. A valid picture arrives. Its time is later than the time of the last one I gave you. Almost every test I can think of writing for a small video player would give me very little reason to care which of these two implementations I had installed.
 
 The example makes me a little nervous about how readily I describe two applications as sharing a need. They both want a sequence of pictures. One has a good reason to throw away precisely the thing the other has a good reason to keep. The minute you went away is the first time I had to explain what a sequence meant.
@@ -35,6 +37,8 @@ The little timestamp I introduced to explain the first three rows has become con
 ## The pair that arrives together
 
 Put one camera at each end of a table and roll a ball across it. Picture A arrives first. Ten milliseconds later I receive a picture from B. I have a good measurement of something. How much did the ball move between the two exposures?
+
+![The ball moves between the two exposures. The pictures can still arrive together.](scenes/095-b.svg)
 
 If the first picture spent a little longer getting here than the second, the exposures can be farther apart than the arrivals. If the second picture spent enough additional time on the way, the order in which I saw the pictures may even be the reverse of the order in which the ball was photographed. I can get an excellent reading of the clock on my machine without settling the question I wanted to ask of the ball.
 

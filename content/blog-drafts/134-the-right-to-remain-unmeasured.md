@@ -2,6 +2,8 @@
 
 I am very much in favor of giving a person practicing the piano a way to find out exactly how unsteadily they play. I would also like them to be able to play as badly as they like on Wednesday afternoon without anyone, including their piano teacher, finding out.
 
+![Switch off the recorder. The keys still work, including the ones the pianist would rather nobody heard.](scenes/134-a.svg)
+
 It seems easy to satisfy both of my requests. Put a switch on the piano. Let me turn the measurement off.
 
 Now suppose I turn it off on Wednesday. Here are two different things my teacher might see at the end of the week.
@@ -45,6 +47,8 @@ It is possible to get surprisingly far in assessing someone's diligence without 
 ## An experiment without a future audience
 
 There is something I value about an activity in which I can try something without having to explain the result to anybody. I can make a poor design, abandon it, and make another one. I can spend some time developing a skill without deciding whether the skill will become part of my professional identity.
+
+![A practice sketch wanders away from its model. Does a taller, thinner cup count as a worse drawing?](scenes/134-b.svg)
 
 Many creative activities contain such moments. An unfinished object can serve its purpose by helping someone notice a possibility. The person may not want the object to remain available for later inspection. The value of the attempt may belong to the activity through which it was made.
 

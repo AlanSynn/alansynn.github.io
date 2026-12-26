@@ -4,6 +4,8 @@ A thousand successful trials and one failure can have very different meanings de
 
 Consider a hypothetical robot controller with a guarantee that it will keep a specified distance from a wall whenever its sensors and initial state satisfy stated assumptions. A reproducible trial in which those assumptions hold and the robot crosses the boundary would be a serious counterexample. We would need to examine the measurement and the implementation before deciding exactly what failed. But another thousand successful trials would not repair the universal claim.
 
+![A box on wheels runs parallel to the wall. The gap is easy to judge on a straight run.](scenes/005-a.svg)
+
 One way I can imagine having a somewhat unpleasant conversation at a conference is to show the authors the following record. The dots describe an imaginary test in which all the assumptions hold.
 
 ![Five readings. The fourth falls inside the minimum distance to the wall.](figures/005.svg)
@@ -29,6 +31,8 @@ I expect a great deal of automated evaluation to acquire this character. It woul
 There is a second unpleasant conversation I might have with the authors. They look at my recording of the fourth trial and ask me to show them where the robot is. I point to the corner of the box that came too close to the wall. They point to the center of the axle.
 
 Suppose their argument concerns a point moving in the plane. They have proved the point will keep its distance. To use that argument for a box, they left extra space equal to half the width of the box. This seems sensible when the robot is driving parallel to the wall. As it turns, the front corner can extend farther toward the wall. I could have made a perfectly good observation, and they could have written a perfectly good proof about the point.
+
+![Keep your eye on the axle. The corner comes closer to the wall without the axle moving at all.](scenes/005-b.svg)
 
 It matters a great deal where they stopped writing. If the paper ends with a result about the motion of a point, I have a useful warning for somebody interested in using it on a robot. If the rest of the paper tells me how the extra space extends the result to the box, I have found the step in the reasoning I would like them to revisit. If the paper already accounts for the full extent of the box, I have a considerably harder problem. Perhaps I have measured the wrong corner or misread the conditions on the turn. Perhaps we have actually found a mistake in the proof.
 

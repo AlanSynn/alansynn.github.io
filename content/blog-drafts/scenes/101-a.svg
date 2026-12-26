@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Looking along the table edge reveals a guide built into the bench. Only the blue slider travels." stroke-linecap="round" stroke-linejoin="round">
+<title>Looking along the table edge reveals a guide built into the bench. Only the blue slider travels.</title>
+<style>@keyframes m73cbbf5b7581{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(297px,0px)}100%{transform:translate(297px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M56 212L202 108H677L531 212Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M56 212H531V261H56Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M531 212L677 108V157L531 261Z" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<path d="M127 162L168 132H643V161Z" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<path d="M127 162V177H620L643 162Z" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<path d="M68 222L518 222" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M68 232L518 232" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M68 245L518 245" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<g class="action" style="transform-origin:0px 0px;animation:m73cbbf5b7581 4s ease-in-out both">
+<g transform="translate(192 123) rotate(0) scale(1)">
+<path d="M-37 0L-3 -25H73L37 0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-37 0H37V51H-37Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M37 0L73 -25V23L37 51Z" fill="#153962" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 24) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<path d="M56 212L105 177H600L531 212Z" fill="#e8eaee" stroke="#5e646b" stroke-width="1"/>
+<path d="M103 178H600" fill="none" stroke="#15171c" stroke-width="3"/>
+</svg>

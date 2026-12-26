@@ -2,6 +2,8 @@
 
 It would be rather unfortunate if the first thing a student heard upon discovering how to add up a long series of numbers was the name of the person who had discovered it before them.
 
+![Push the second wooden staircase into the first. Each course of blocks ends up five cubes wide.](scenes/129-a.svg)
+
 Try adding the numbers from one to four. One way of doing this is to put the first and the last together, and then the second and the third. Both pairs add up to five. I have two fives.
 
 Here is another way of doing it. Draw a staircase and make a second copy. The number at the edge of each row of either color tells you how many squares of that color are in the row.
@@ -33,6 +35,8 @@ I think we have good reasons for asking a researcher to find out what other peop
 Try putting one square in the first row, three in the second, five in the third and seven in the fourth. You can make another copy, turn it around and fill in a rectangle eight squares wide. Half of the thirty-two squares are yours.
 
 There is a way of finding the same sixteen squares without borrowing any. Start with one. Add one on the right, one below and one in the corner. You have a square with sides of length two. Put another border along two adjacent sides. This time you need five new squares. The next border takes seven.
+
+![Build from one corner. Each new wooden border needs two more cubes than the last. Count the last seven before they slide in.](scenes/129-b.svg)
 
 I can tell you the answer to this problem by adding the numbers in my head. What I like about the second drawing is that I have an answer to a question I didn't know enough to ask at the beginning. What do the odd numbers have to do with the area of a square? I would expect to use that observation again long after I have forgotten the particular numbers I added.
 

@@ -12,6 +12,8 @@ The left side of the drawing is a history of how far a tool went into the materi
 
 If I move the scanner a step back in the process, I have a different experiment. Take one scan between the two pushes. Now I can put a lower bound on how many times somebody changed the surface, provided I also know what it looked like at the beginning. Even that middle picture leaves room for a lifetime of practice before the first mark I managed to see.
 
+![A shallow impression stays after the tool lifts. The next push erases its outline.](scenes/147-a.svg)
+
 There is something a little disturbing about how much of a history I can put into the blank space in that drawing. Choose any time before the last push. I can add a very delicate impression there. I can put in ten of them. I can spend most of the afternoon practicing on precisely the place where I know the deep mark is going to go. In the simple material I have invented for this exercise, there is no upper bound on the number of trials I can hide this way.
 
 ## Looking for a trace
@@ -31,6 +33,8 @@ If my goal is to reproduce the strip, that is wonderful news. I can throw out wo
 Suppose you ask me to make a tutorial from a scan. I fit a set of movements to the surface and charge a small amount for every movement I use. I have a sensible reason for doing this. I would prefer to avoid the infinitely many stories about an afternoon of practice, and I would like the student to be able to finish the project in an afternoon of their own.
 
 Here is what happens to the first mark. My program is prepared to keep it exactly to the extent that it does something the next mark leaves visible. Imagine a wonderful teacher who can arrange each exercise so the student gets to try it on the work itself, in a place they will later be able to cover up. I have designed an algorithm that is exceptionally good at removing this teacher's contribution.
+
+![Skip the first push entirely. The final impression is identical.](scenes/147-b.svg)
 
 I might be able to make a good tutorial by running part of that algorithm backward. Start with the deep mark. Find a set of shallow pushes that will fit entirely inside it. Let a student try one, look at the mark from the side, and decide whether the next one should go deeper. If the student is worried about ruining the piece, I have a geometric reason to recommend this particular place to start. I would have to go back to the real material and find out how far that reassurance can be trusted.
 

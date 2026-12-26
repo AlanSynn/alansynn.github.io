@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Try the same chair lower. Is the seat height what you meant when you said “low”?" stroke-linecap="round" stroke-linejoin="round">
+<title>Try the same chair lower. Is the seat height what you meant when you said “low”?</title>
+<style>@keyframes mbef11cc0eecf{0%{transform:scaleY(1)}15%{transform:scaleY(1)}80%{transform:scaleY(.7)}100%{transform:scaleY(.7)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 293H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 301H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(191 192) rotate(0) scale(1 1)">
+<path d="M-65 -6L-85 100M55 -6L74 100M-21 -12L-32 88M98 -12L110 88" fill="none" stroke="#15171c" stroke-width="10"/>
+<path d="M-72 -10L-78 -135Q-54 -167 -14 -140L-9 -32" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-72 -10L-8 -42L103 -32L57 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M-72 -10L57 0L103 -32V-20L57 12L-72 1Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:490px 292px;animation:mbef11cc0eecf 4s linear both">
+<g transform="translate(490 192) rotate(0) scale(1 1)">
+<path d="M-65 -6L-85 100M55 -6L74 100M-21 -12L-32 88M98 -12L110 88" fill="none" stroke="#15171c" stroke-width="10"/>
+<path d="M-72 -10L-78 -135Q-54 -167 -14 -140L-9 -32" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-72 -10L-8 -42L103 -32L57 0Z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M-72 -10L57 0L103 -32V-20L57 12L-72 1Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

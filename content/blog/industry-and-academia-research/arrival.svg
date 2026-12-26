@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The first two jobs complete. This time the third client stays in line." stroke-linecap="round" stroke-linejoin="round">
+<title>The first two jobs complete. This time the third client stays in line.</title>
+<style>@keyframes mb9f28b3658f5{0%{transform:translate(0px,0px)}23%{transform:translate(0px,0px)}42%{transform:translate(0px,0px)}49%{transform:translate(0px,94px)}100%{transform:translate(0px,94px)}}
+@keyframes med082e16b44a{0%{transform:translate(0px,0px)}48%{transform:translate(0px,0px)}67%{transform:translate(-112px,0px)}74%{transform:translate(-112px,94px)}100%{transform:translate(-112px,94px)}}
+@keyframes me8b7a29abce5{0%{transform:translate(0px,0px)}40%{transform:translate(0px,0px)}73%{transform:translate(-275px,0px)}99%{transform:translate(-275px,113px)}100%{transform:translate(-275px,113px)}}
+@keyframes m56d4e8c42de8{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(260deg)}100%{transform:rotate(260deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="104" y="211" width="177" height="105" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mb9f28b3658f5 4s linear both">
+<g transform="translate(195 134) rotate(0) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(0.53)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:med082e16b44a 4s linear both">
+<g transform="translate(307 134) rotate(0) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(0.53)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me8b7a29abce5 4s linear both">
+<g transform="translate(468 117) rotate(0) scale(0.8)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+<path d="M439 66L509 134" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+<rect x="104" y="213" width="177" height="113" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="119" y="229" width="147" height="59" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="254" cy="305" r="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(586 221) rotate(0) scale(0.7)">
+<circle cx="0" cy="0" r="91" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="80" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(30 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(60 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(120 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(150 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(210 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(240 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(300 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(330 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<path d="M0 0L-7 -41" fill="none" stroke="#15171c" stroke-width="8"/>
+<g class="action" style="transform-origin:0px 0px;animation:m56d4e8c42de8 4s ease-in-out both">
+<path d="M0 0L0 -55" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-3.5 3.5L3.5 -3.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+</svg>

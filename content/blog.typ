@@ -59,6 +59,14 @@
   )
 }
 
+// TypstProse inlines the original SVG so that readers can pause or scrub it.
+// A path starts at content/blog/ and includes the post's directory.
+#let scene(src, caption) = html.elem(
+  "figure",
+  attrs: ("data-scene": src),
+  html.elem("figcaption", caption),
+)
+
 #let main(
   title: none,
   desc: none,

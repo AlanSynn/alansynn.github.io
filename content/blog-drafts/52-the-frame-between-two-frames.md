@@ -8,6 +8,8 @@ When I say the wheel could be doing several things, I mean that even a perfectly
 
 The center column is the photograph I would ask for. A little care with the timing matters here. Imagine that the camera is improved so that it now takes two pictures per second. Halfway through a revolution the mark is at the bottom in both directions. I can tell that something has happened and still be unable to tell which way the wheel turned. At a quarter second I can.
 
+![At each flash the blue notch is back at twelve. Follow it between the photographs.](scenes/052-a.svg)
+
 Of course, I have given myself an unusually convenient set of alternatives. A wheel making five steady turns per second in the same direction also makes a quarter turn, plus a whole turn, by the time of the new photograph. I would need a reason to rule out that speed. A motor specification, a longer exposure that records a streak, or another measurement could give me one. Each would be doing some of the work I might otherwise attribute to the interpolation algorithm.
 
 ## The photograph I am missing
@@ -27,6 +29,8 @@ I like this example because the mistake is so easy to locate. It happened when I
 ## What if I know something about the machine?
 
 Move the camera back a little. The wheel is on one end of an axle. At the other end there is a spool, and I can see the free end of a string gradually being wound onto it. Two successive pictures show the end of the string in different places.
+
+![A wider view includes the spool and the rising knot. Cropping to the wheel would hide that evidence.](scenes/052-b.svg)
 
 If I know how the string runs and which parts are fixed to the axle, the direction is now a fairly interesting question about geometry. If I know the circumference at which the string is being wound and how much was taken up in a second, I may be able to say something about the number of turns as well. I could get a much better account of the rotation by accepting *fewer* pixels on the wheel in order to fit the string in the picture.
 

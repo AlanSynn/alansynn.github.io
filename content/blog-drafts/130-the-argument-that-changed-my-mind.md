@@ -4,6 +4,8 @@ If you gave me a program for making an animation and I could change the timing o
 
 I am less enthusiastic about my freedom.
 
+![The child slips a drawing behind their back. The parent comes through the doorway an instant later.](scenes/130-a.svg)
+
 Here is a disagreement I can imagine having with another researcher. I would like the artist to have control over timing. My colleague thinks we are asking a beginner to make a number of decisions they are in a poor position to make. Which one of us would like to remove the timing controls?
 
 | What the program asks | Can I see it first? | Can I revise it? |
@@ -37,6 +39,8 @@ If I were making a clip three seconds long, I would probably want to watch the e
 I like the possibility of trading sides on this question. I can defend my original belief that an artist should be able to change the timing and discover that I was wrong about what I had to build to give them that ability. There is an operation in the third row that I took completely for granted.
 
 I have to be able to tell what changed. If I have a week left to work on the program, I might spend it on being able to play yesterday's animation alongside today's.
+
+![Yesterday’s take and the retimed one. Stop as the parent steps in. Which drawing can they see?](scenes/130-b.svg)
 
 ## Did I change my mind?
 

@@ -14,6 +14,8 @@ Another copy of the picture seems unnecessarily optimistic. I have already given
 
 I could give you control of the square on the right. Change it until you are willing to say the two look alike in lightness. Send me the three numbers you ended up with. Now I have something I can put in a table beside the result of doing the exercise myself. I would be curious to find out how well I could predict your adjustment on a third background from the answer you gave me on the second.
 
+![Slide the two painted samples together. The two painted squares have the same gray despite their different surrounds.](scenes/048-a.svg)
+
 I have no objection at all to the possibility that a model could do this much better than I can. Give it enough examples of the adjustments people make under particular conditions. Find out what else it needs to know about the person and the display. There is a very good research problem here, with considerable room for quantitative improvement.
 
 I could even ask you to repeat the exercise on the same display on several different days. Perhaps I will discover that it is easier for yesterday's version of me to predict your answer than to predict the answer I am about to give. I find it worth remembering this possibility when I am tempted to divide up the world into properties on which everybody can agree and private experiences on which we are supposed to disagree. There is no obligation to be consistently unusual in order to have an experience of one's own.
@@ -25,6 +27,8 @@ This is part of what I mean when I talk about objectivity as something we constr
 ## Where to put the color of an apple
 
 Put a painted wooden apple beside a real one in a scene. A maker asks me to keep them the same color when I move the lamp. I could give the two apples the same value in the file. I could let the maker adjust one until they look alike in the new picture. I could save a different adjustment for every lighting cue in a performance.
+
+![Move the lamp across a wooden apple and a real one. Would you match the paint or the highlight?](scenes/048-b.svg)
 
 The last solution sounds like cheating until I remember what the maker actually asked me to do. For a stage designer those cues may be the work. For someone choosing paint to be shipped across the country, I would have to start the experiment again.
 

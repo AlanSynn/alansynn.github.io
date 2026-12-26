@@ -12,6 +12,8 @@ At the very least the piece of paper had to contain the bird. With a ruler and s
 
 This is an odd situation to be in if I am trying to understand the work of another researcher. I may be able to reconstruct a remarkably good way of making their example, down to the fraction of a sheet I will need. I could do all of that work and learn practically nothing about how much paper they used.
 
+![Lift the bird out of the sheet. The marked corner stays with the scrap.](scenes/150-a.svg)
+
 I find it interesting that if I were writing a paper about a better way to make the bird, I would probably take a great deal of care photographing the object on the right. Almost everything I need to know to challenge a claim about the use of material is on the left.
 
 ## Saving something for the next person
@@ -33,6 +35,8 @@ The order of those jobs matters enough that I would keep the dates. A piece big 
 In an ideal cut with no lost material the outline is shared. Make the cut wide and the edges part company. Now the hole is a little larger than the bird. If we can put the two pieces back in their original relationship, the gap gives us information that neither edge alone supplies. We still need the intended line to decide whether the tool strayed or was deliberately offset.
 
 I can even get two different stories out of a ruler. Take a circular disk that was supposed to be twenty millimeters across. The one in the envelope measures nineteen. In one story I drew a circle twenty millimeters across and ran a tool that removes a strip one millimeter wide with its center on the line. The hole should measure twenty-one. In a second story I drew the circle a little too small and cut with a much narrower tool. Now I expect to be able to put the disk back with very little daylight around it.
+
+![The offcut preserves a rotation that the loose bird cannot tell us.](scenes/150-b.svg)
 
 In this deliberately tidy example the paper leaves the table perfectly flat, the tool cuts symmetrically and the edges keep their shape. Anybody who can show me a way for the paper to stretch during the cut has given me an excellent reason to be more careful with my explanation. I might want two pencil marks a known distance apart on the original, just to see whether they are still that far apart on the scrap.
 

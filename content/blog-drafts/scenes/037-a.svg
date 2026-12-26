@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The hand comes up with the flower already in it. Is this the movement you pictured?" stroke-linecap="round" stroke-linejoin="round">
+<title>The hand comes up with the flower already in it. Is this the movement you pictured?</title>
+<style>@keyframes me1d7cd94aa3c{0%{transform:rotate(0deg)}36%{transform:rotate(0deg)}56%{transform:rotate(-16deg)}100%{transform:rotate(-16deg)}}
+@keyframes ma956fb695e01{0%{transform:rotate(19deg)}13%{transform:rotate(19deg)}52%{transform:rotate(-9deg)}75%{transform:rotate(-9deg)}91%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 263H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 271H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(173 260) rotate(0) scale(1.57 1.57)">
+<g transform="translate(0 -101) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 12px;animation:me1d7cd94aa3c 4s ease-in-out both">
+<path d="M-14 8V28H12L11 16Q28 19 24 2L31 0 24 -6Q24 -31 2 -31C-26 -31 -33 -3 -14 8Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-28 26Q-48 -19 -15 -35C9 -48 34 -35 25 -23L18 -31Q13 -21 6 -16L6 -4Q-10 -9 -6 3L-10 25Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="16" cy="-7" r="2.5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M18 8q2 1 6 0" fill="none" stroke="#15171c" stroke-width="1.5"/>
+</g>
+</g>
+<path d="M-58 0V-29Q-56 -72 -14 -78Q4 -66 13 -78Q52 -69 52 -12V0Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-33 -48l4 48M32 -38v38" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+<g transform="translate(184 156) rotate(0) scale(1.18 1.18)">
+<g class="action" style="transform-origin:0px 0px;animation:ma956fb695e01 4s linear both">
+<path d="M0 0L74 19L188 0" fill="none" stroke="#1d4e89" stroke-width="28"/>
+<circle cx="190" cy="0" r="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="13" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 6l13 -13" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M190 26V-63" fill="none" stroke="#15171c" stroke-width="5"/>
+<g transform="translate(190 -63) rotate(0) scale(0.72 0.72)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(45) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(90) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(135) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(225) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(270) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<g transform="translate(0 0) rotate(315) scale(1 1)">
+<path d="M0 -1C-45 -75 48 -72 0 -1Z" fill="#c6d3e1" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="17" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-4" cy="-4" r="5" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

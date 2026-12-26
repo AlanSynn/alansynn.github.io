@@ -12,6 +12,10 @@ MotionSmith lets a maker sketch a motion path for part of a character and see th
 
 In our final design sessions, Lu Lyu and Marc Horovitz used smoothing to reduce jitter in hand-drawn paths. Tom Haney tried the control and preferred to keep some of the playful roughness in his movement. All three worked on the pacing of their figures. Haney, for example, adjusted the timing as he developed the humor of the gesture. We describe these decisions in Section 5.2.1 of the paper.
 
+[![Watch the hands and feet of Marc Horovitz’s finished tin robot. MotionSmith, 2:22–2:31.](clips/tin.webp)](clips/tin.mp4)
+
+*Watch the hands and feet of Marc Horovitz’s finished tin robot. MotionSmith, 2:22–2:31. [MotionSmith film](../../public/videos/motionsmith-demo.mp4).*
+
 It would have been easy to report how many of the three used smoothing and move on. We would have lost the observation I find most useful for designing the next version. A person can try an operation, inspect its consequences, and have a good reason to put the drawing back the way it was.
 
 Suppose we are deciding whether to apply smoothing automatically. If the variation was accidental when it entered the drawing, is it still accidental after the artist has watched the figure move both ways and chosen to keep it?
@@ -27,6 +31,8 @@ Consider a much simpler movement. A hand goes straight from one position to anot
 There is no corner to remove in either drawing. In the second movement much of the action happens near the end. I can make a considerable difference to how urgently the hand reaches its destination without changing the line at all. Even these five positions leave me considerable freedom in how to accelerate between them.
 
 There is a small experiment I would like to try with the bottom row. Put a second hand just beyond the end of the line. Let it begin to close three quarters of a second into the movement. In one version our first hand is already close when the fingers start to close. In the other it has half the distance left to travel. Now give the first hand a flower.
+
+![Watch the empty hand start to close while the flower still has half the distance to travel.](scenes/051-a.svg)
 
 In deciding whether the second hand is accepting the flower or trying to take it away, I might find myself looking carefully at a distance I had barely noticed in the first drawing. I find it difficult to specify the ideal speed of a hand by itself. I can be quite particular about how close I want it to have come by the time somebody else makes a decision.
 
@@ -47,6 +53,8 @@ The experiment gets more interesting if the artist can indicate the parts they w
 Suppose I can spend a fixed amount of time on a movement. Smoothing a sharp reversal by beginning the turn earlier can take time from a perfectly good approach. Finishing later takes time from the next gesture. I would like to feel those two prices separately.
 
 Give the maker a way to pin the instant of arrival, then a way to pin the instant of departure. Show the two results side by side at their intended speed. If the maker will tolerate a surprisingly abrupt turn to keep the departure on time, that is a clue to what the sharp corner was doing for the piece. A still image of the curve made it look unattractive.
+
+![Two imagined cheers end in the same pose. One pair of arms catches twice on the way up.](scenes/051-b.svg)
 
 There is a risk in my interpretation. An artist could keep the original simply because the alternative is difficult to adjust. I would want to see what happens if the part they dislike can be changed independently. Can they reproduce the effect in another gesture? Can they point to an edit that takes it away? The difference between keeping a movement for a reason and settling for it can be hard to see in the final file.
 

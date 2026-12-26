@@ -16,6 +16,8 @@ There is a fairly simple way to give an artist this freedom. Let them draw the l
 
 Consider how I might decide on the depth of the groove. If I want to fill it with paint I can try a sample, see how much color stays in the cut after I wipe the surface and make a fairly sensible choice. If I want to catch the light for an instant as the head turns, I am interested in the orientation of a little patch of wood on the side of the groove. A narrow cut and a wide cut to exactly the same depth might give me different patches.
 
+![The cutter leaves a groove below the eye. The path of the tool has become part of the face.](scenes/061-a.svg)
+
 Now imagine making the whole cheek by moving the end of a round cutter across it many times, leaving a little ridge between one pass and the next. I can try to make the ridges inconspicuous by putting the passes very close together. Or I can decide that I like them. In the latter case I have found a way to make a large number of small grooves without ever specifying the depth of a single one.
 
 There is something appealing to me about the second possibility as a computer scientist. I might have spent a considerable amount of effort finding a way to reproduce the cheek with as few passes as possible while keeping the ridges below some height. I now have a customer who is specific about the side of the ridge they hope to see. It would take a fairly substantial change in my understanding of their problem to recognize that some of the work I did to estimate the error could become useful in designing the surface.
@@ -33,6 +35,8 @@ It makes a difference to me whether the artist has to know in advance what a cut
 That uncertainty is part of what I find interesting about developing software for making physical things. If I leave the choice of finishing passes to the machine, I can give it a fairly well defined problem. How quickly can it cover the surface at a given spacing? In returning just the best answer, I may have made it difficult for the artist to discover that there was a choice here worth making.
 
 I would like to be able to select the cheek and ask for three small samples on an offcut from the same board. Keep the grain in the same direction in all three. Let me turn the pieces in my hand. On the inside, where the face fits against a moving part, I am content to let the program choose a finish that meets the needs of the joint.
+
+![Three offcuts from one board. The curved passes get closer together as you move to the right.](scenes/061-b.svg)
 
 ## Which sample did I choose?
 

@@ -12,6 +12,8 @@ In the wheel on the right I made the inner hole too small for the pin. It is a f
 
 What you have lost is the opportunity to find out why. Turning the wheel with the pin closer to the center would carry the end of the rod around a smaller circle. If you are wondering why the figure at the other end barely lifts its arm, the comparison might be exactly what you need.
 
+![The same peg can seat in either hole on the wheel.](scenes/146-a.svg)
+
 ## What does the wheel tell you?
 
 Try reading the right-hand drawing without the first few paragraphs of this essay. The small hole is a strange thing for me to have put there. If I were certain I would never want you to use that position, why did I bother to drill it?
@@ -37,6 +39,8 @@ The attractive feature of the second design is that it allows a whole room to pu
 ## A change I can make on Tuesday
 
 I could fit a removable plug over the inner hole. Pull it out on the second morning. At first this sounds like a very nice compromise. Everybody gets to make the first machine. Everybody gets the comparison later.
+
+![The inner socket has shrunk. The peg will no longer go in.](scenes/146-b.svg)
 
 Now suppose somebody wants a little movement on Monday. They have drawn a sleepy figure at the back of the stage. A large vigorous wave is spoiling it. Does the child know there is a second hole? Who is allowed to take the plug out?
 

@@ -22,9 +22,13 @@ A particularly nasty version of the second row occurs when the first replacement
 
 Let the device be a little fixture for holding a piece of wood while somebody marks out holes. One side slides to accommodate different widths. When it broke during the study, a student printed a new piece to the dimensions in the file. It was a little loose. They adjusted the dimensions, printed another one and put it on the device. The organization gets the corrected file, the machine, and a spare copy of the part. I am pleased with this arrangement.
 
+![Slide the stop back and forth. A replacement can fit the rail and still wobble as you mark a hole.](scenes/028-a.svg)
+
 Months later the organization orders a replacement from a different shop. It doesn't fit. Someone opens the file and finds a dimension that seems almost inexplicably peculiar. Was the fixture itself too narrow? Was there something about the way our machine made the part? Do we need that extra space for the wood to move? There is a small research project waiting for somebody who thought they had ordered a spare.
 
 I could solve much of this particular problem with a drawing of the two pieces together, the range of movement I wanted, and a little block we can put between them to tell whether the fit is right. I am fond of this example because we are occasionally in a position to give somebody a better way of checking the result than the one we used in the research. The student may have spent an afternoon discovering by trial and error what it meant for the fixture to work. Much of what they learned could go into the design of that little block.
+
+![Slip a test block between the stops. Would the next shop know how much room to leave?](scenes/028-b.svg)
 
 I can get some of the right column into the left in an afternoon. For some of it the organization might reasonably prefer to have a person around. If the device saves two hours a week but requires the only person who knows how to fix it to be available every morning, somebody has a decision to make about the value of those two hours.
 

@@ -8,6 +8,8 @@ This is an old difficulty for anyone paid to teach. A student who can work alone
 
 The difficulty gets more interesting when a person can leave parts of a tool behind. Suppose an artist uses software to get through the first linkage, prints a template and starts making variations by hand. The artist has left the website. A particular way of drawing and checking a mechanism may be alive in every piece that follows.
 
+![The exported figure lifts its arm to an oddly specific height.](scenes/169-a.svg)
+
 ## The day after the account expires
 
 Imagine that we are designing the last screen a person will see before leaving my program. On it I put a generous button. Download everything.
@@ -15,6 +17,8 @@ Imagine that we are designing the last screen a person will see before leaving m
 There are small and large versions of *everything*. A drawing of a part will let me cut it again. If I have the dimensions I used to make the drawing I can change the distance between two holes. If I also know why I put the holes there, I have a chance of deciding whether I should move them when I make a bigger figure. I can put the first two in a folder with very little trouble.
 
 Consider what it would take to put the third in the folder. I might have tried three positions and chosen the one that let the figure just touch the brim of a hat. There may be no hat in the file. It was a piece of felt I held up to the screen. There could be a good animation of the figure raising an arm to an apparently arbitrary height.
+
+![Put the felt hat back. The end of the arm was meant to meet the brim.](scenes/169-b.svg)
 
 If I were trying to make leaving easier I might spend a little time on the ten seconds *before* the person agrees to a design. Let them take a picture of the hat. Let them keep a copy of the attempt in which the arm knocked it off. A note on a rejected drawing can tell me a surprising amount about what I should do when I want to make the next one.
 

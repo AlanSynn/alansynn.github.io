@@ -14,6 +14,8 @@ I can imagine being both people.
 
 Once the fix goes in, the queue will change. Clients who used to give up may wait for their results. Some will stop submitting the same job twice. If I save a trace of everything that arrived yesterday, I can replay yesterday's requests against the new scheduler. I cannot replay the requests people would have made yesterday had the scheduler already been faster.
 
+#scene("industry-and-academia-research/exit.svg")[Count the completions. Now watch the sheet that never made it into the machine.]
+
 The same intervention that makes the research useful can destroy the easiest way to answer the question it raised.
 
 I used to describe the difference between academic and industrial research in terms of freedom, resources, speed, or distance from an application. Then I would think of Bell Labs, Xerox PARC, or an academic lab so closely involved with a single community that none of these descriptions seemed to work very well. I find a different question more revealing.
@@ -119,6 +121,8 @@ The point is not that situated knowledge is better than general knowledge. Eithe
 Go back to the queue. A month after the fix, the team finds that the average wait has gone _up_. Is the original analysis wrong?
 
 Suppose two short jobs used to wait ten seconds each. A third client abandoned a long job before it could be served and the report counted only completions. Now the short jobs each wait two seconds and the long job completes after waiting forty. The reported mean rises from ten seconds to almost fifteen. The most interesting improvement may belong to the person who just made the graph look worse.
+
+#scene("industry-and-academia-research/arrival.svg")[The third customer stays. The long wait now has a place in the average.]
 
 The first thing I would like to have saved is the record of clients who left. If all I kept was yesterday's average, I may never discover that a missing observation became an unusually large one. If I kept the attempts, I can ask how many finished within a given time, counting from the first submission and including the people who gave up.
 

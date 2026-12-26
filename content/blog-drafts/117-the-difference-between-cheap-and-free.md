@@ -4,6 +4,8 @@ A useful test for the claim that a tool is free is to pick a date six months aft
 
 Suppose nobody presents a bill. The student has a computer, the software is free, the file opens and the part they want to change is still editable. I think we have accomplished something substantial here. As a researcher who builds tools for making things, I have one more question.
 
+![Four holes get wider from one copy to the next. None of the copies can tell you to move the hole.](scenes/117-a.svg)
+
 How many times can the student be wrong?
 
 | A part that doesn't fit | At school | At home |
@@ -41,6 +43,8 @@ I expect that AI will make it inexpensive to produce a plausible design for many
 A good simulator is one answer. There are many mistakes it would be nice to find on the screen. In the example of the hole I could put the whole assembly together in the program and see whether a screwdriver would fit. I could do this for every version without using any more material. My friend who has to hold the thing in one hand and turn it with the other might still have a surprise for me on Saturday.
 
 Another possibility I like is to give the student a way to make a part of the machine with something they do have at home. Suppose the only thing they want to know is whether the two figures get in each other's way. Can I give them an outline of each figure and the positions of the joints so they can move two pieces of paper across each other? That may be a poor way of finding out whether the motor is strong enough. For the question in front of them it might save a week.
+
+![With two outlines and two pins the student can rehearse the collision before another trip to school.](scenes/117-b.svg)
 
 I would enjoy working on a design program that could help a person decide which of these questions they can answer cheaply before asking for the machine. It would have to know something about what they are trying to find out, as well as what they are trying to make.
 

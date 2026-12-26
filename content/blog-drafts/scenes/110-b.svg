@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="An almost useful part slips into the envelope. What would have made it the right one?" stroke-linecap="round" stroke-linejoin="round">
+<title>An almost useful part slips into the envelope. What would have made it the right one?</title>
+<style>@keyframes m773da267d272{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,80px)}100%{transform:translate(0px,80px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(330 186) rotate(3) scale(1)">
+<path d="M-202 -27L-10 -158Q3 -167 16 -155L203 -27V124H-202Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m773da267d272 4s ease-in-out both">
+<g transform="translate(0 -110) rotate(4) scale(1.15)">
+<rect x="-131" y="-32" width="262" height="64" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-131 -32) rotate(0) scale(1)">
+<path d="M13 10.666666666666666 q65.5 -4 131.0 0t115.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 21.333333333333332 q65.5 -4 131.0 0t115.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 32.0 q65.5 -4 131.0 0t115.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 42.666666666666664 q65.5 -4 131.0 0t115.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 53.333333333333336 q65.5 -4 131.0 0t115.0 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<circle cx="-87" cy="0" r="17" fill="#153962" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="17" fill="#153962" stroke="#15171c" stroke-width="3"/>
+<circle cx="87" cy="0" r="17" fill="#153962" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<path d="M-202 -27L9 73L203 -27V124H-202Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-202 124L-16 26Q0 16 18 26L203 124Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<text x="0" y="99" text-anchor="middle" font-size="47" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#1d4e89">?</text>
+</g>
+<g transform="translate(468 272) rotate(-41) scale(1.22)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</svg>

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The child slips a drawing behind their back. The parent comes through the doorway an instant later." stroke-linecap="round" stroke-linejoin="round">
+<title>The child slips a drawing behind their back. The parent comes through the doorway an instant later.</title>
+<style>@keyframes m67ff16fa94bc{0%{transform:translate(125px,0px)}39%{transform:translate(125px,0px)}63%{transform:translate(-15px,0px)}100%{transform:translate(-15px,0px)}}
+@keyframes mfe125b24bf07{0%{transform:rotate(42deg)}12%{transform:rotate(42deg)}36%{transform:rotate(146deg)}100%{transform:rotate(146deg)}}
+@keyframes m8135f23bed53{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}36%{transform:translate(-104px,0px)}100%{transform:translate(-104px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(314 138) rotate(0) scale(1.18)">
+<g transform="translate(0 -37) rotate(0) scale(1)">
+<rect x="96" y="-71" width="190" height="248" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m67ff16fa94bc 4s linear both">
+<g transform="translate(193 18) rotate(0) scale(-1 1)">
+<g transform="translate(0 0) rotate(0) scale(1.17)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#5e646b" stroke-width="2.6"/>
+</g>
+</g>
+</g>
+<rect x="266" y="-91" width="146" height="275" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M266 -74L266 180" fill="none" stroke="#15171c" stroke-width="4"/>
+<g transform="translate(-92 104) rotate(0) scale(0.32)">
+<g class="action" style="transform-origin:0px 0px;animation:mfe125b24bf07 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-17 -2Q-14 -22 16 -17L96 -14L96 15L12 17Q-16 20 -17 -2Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M96 -9Q122 -20 130 -11L136 -4Q140 4 128 9L96 10Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M86 -14L86 15" fill="none" stroke="#ffffff" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(0.85)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8135f23bed53 4s ease-in-out both">
+<g transform="translate(-18 112) rotate(6) scale(1)">
+<rect x="-46.5" y="-43.5" width="105" height="101" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-52.5" y="-50.5" width="105" height="101" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(-7 -1) rotate(0) scale(0.89)">
+<path d="M27 -8 L69 1 L25 9Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 -2C-38 -35 9 -49 28 -17 Q42 17 7 28 Q-29 40 -29 -2Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-26 -16Q-9 -37 24 -19Q-9 -50 -26 -16Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="12" cy="-10" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="15" cy="-11" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<path d="M-63 25Q-44 4 -39 19L-38 35L-53 38Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(-117 87) rotate(0) scale(0.86)">
+<path d="M-19 -9 L-44 3L-54 108L52 108L43 4 L18 -10Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-17 -8L0 19L18 -8 M-11 3L-19 29L14 5L21 29Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="40" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="64" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="88" r="3.4" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-17 -31L-17 -4Q0 16 17 -4L17 -31Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="38" cy="-56" rx="12" ry="14" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -66C-45 -130 50 -116 39 -67 L35 -37 Q0 -3 -33 -36Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 -47Q-61 -107 0 -109Q40 -115 40 -67Q27 -69 16 -84Q-14 -63 -31 -69Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="22" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="-8" cy="-58" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M9 -59l4 10h-5 M-3 -42Q6 -33 18 -42" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<rect x="-229" y="179" width="529" height="4" rx="4" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

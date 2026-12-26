@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The same number can commission very different parts. Sizes here are illustrative." stroke-linecap="round" stroke-linejoin="round">
+<title>The same number can commission very different parts. Sizes here are illustrative.</title>
+<style>@keyframes m63fc4fbb9a23{0%{opacity:0}42%{opacity:0}52%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(198 169) rotate(0) scale(0.72)">
+<rect x="-94" y="-42" width="188" height="84" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="-50" cy="0" r="21" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="50" cy="0" r="21" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(476 169) rotate(0) scale(1.55)">
+<rect x="-94" y="-42" width="188" height="84" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="-50" cy="0" r="21" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="50" cy="0" r="21" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m63fc4fbb9a23 4s linear both">
+<text x="198" y="279" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">30 mm</text>
+<text x="476" y="279" text-anchor="middle" font-size="28" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">30 cm</text>
+</g>
+</svg>

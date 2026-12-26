@@ -8,6 +8,8 @@ My favorite objection to this example is that the person may have been holding t
 
 This objection is a considerable improvement over a disagreement about whether a robot is autonomous. We have managed to arrive at three claims about a particular trip.
 
+![The parcel is gone. The robot still has to get through the door to make it home.](scenes/039-a.svg)
+
 The robot delivered a package without anybody operating it. It made the round trip without anybody doing anything to help it. It would have made the round trip if the door had stayed shut. I can imagine the first and third being true and the second being false. I can also imagine an entirely accidental favor making the third false while the first two remain true.
 
 ## Three kinds of trouble for the authors
@@ -27,6 +29,8 @@ I think of the work of arriving at a good definition as part of the work of desi
 Examples and consequences can help establish these boundaries. A definition of a design space becomes clearer when we can see a design that belongs to it and one that does not. A definition of a usable mechanism becomes clearer when we know which changes would make the mechanism unusable. The boundary gives the term a purpose.
 
 I can do something rather clever with the boundary. Define an autonomous journey as movement between two points inside a connected area with a clear path. Put a station on each side of every door. When somebody carries the package through, count the next piece of movement as a new journey. I may now be able to demonstrate many more autonomous journeys per package in the building in which the robot is least capable of getting around.
+
+![Two machines can each complete a journey on their own. A person still carries the parcel between them.](scenes/039-b.svg)
 
 This may sound like an exceptionally uncharitable example to give a researcher. I could have good reason to divide up the work precisely that way. Maybe I have developed a method of avoiding people in a crowded corridor, and the problem of manipulating a door has very little to do with the contribution. I would be willing to spend a paper investigating the movement inside that corridor. I would have a hard time explaining why the number of segments into which I divided a delivery should entitle me to claim a more autonomous service.
 

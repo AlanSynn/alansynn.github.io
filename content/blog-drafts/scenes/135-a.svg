@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A joint that looked straightforward on film splits in the chair the beginner is making. Where would the maker look next?" stroke-linecap="round" stroke-linejoin="round">
+<title>A joint that looked straightforward on film splits in the chair the beginner is making. Where would the maker look next?</title>
+<style>@keyframes m9dd208075fe9{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(46px,0px)}100%{transform:translate(46px,0px)}}
+@keyframes m77da4e38842f{0%{opacity:0}60%{opacity:0}79%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(559 187) rotate(0) scale(1.04)">
+<path d="M-51 -135V-23 M-51 -103H64 M-51 -125H64 M64 -135V24" fill="none" stroke="#15171c" stroke-width="13"/>
+<path d="M-80 28V104M21 28V104M68 0V73M-46 -3V71" fill="none" stroke="#5e646b" stroke-width="12"/>
+<path d="M-88 17L-50 -14H78L29 17V32H-88Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M29 17L78 -14V1L29 32Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(261 167) rotate(0) scale(1)">
+<rect x="34" y="-115" width="83" height="230" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(34 -115) rotate(0) scale(1)">
+<path d="M13 38.333333333333336 q20.75 -4 41.5 0t25.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 76.66666666666667 q20.75 -4 41.5 0t25.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 115.0 q20.75 -4 41.5 0t25.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 153.33333333333334 q20.75 -4 41.5 0t25.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 191.66666666666666 q20.75 -4 41.5 0t25.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<rect x="35" y="-19" width="44" height="38" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m9dd208075fe9 4s ease-in-out both">
+<rect x="-178" y="-37" width="151" height="74" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-178 -37) rotate(0) scale(1)">
+<path d="M13 12.333333333333334 q37.75 -4 75.5 0t59.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 24.666666666666668 q37.75 -4 75.5 0t59.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 37.0 q37.75 -4 75.5 0t59.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 49.333333333333336 q37.75 -4 75.5 0t59.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 61.666666666666664 q37.75 -4 75.5 0t59.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+<rect x="-28" y="-17" width="59" height="34" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-28 -17) rotate(0) scale(1)">
+<path d="M13 5.666666666666667 q14.75 -4 29.5 0t13.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 11.333333333333334 q14.75 -4 29.5 0t13.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 17.0 q14.75 -4 29.5 0t13.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M3 22.666666666666668 q14.75 -4 29.5 0t13.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+<path d="M13 28.333333333333332 q14.75 -4 29.5 0t13.5 0" fill="none" stroke="#a1aab4" stroke-width="1.5"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m77da4e38842f 4s linear both">
+<path d="M80 17l11 20 -18 22 15 29 -12 24" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+</g>
+</svg>

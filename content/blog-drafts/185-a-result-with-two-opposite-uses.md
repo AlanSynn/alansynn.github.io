@@ -10,6 +10,8 @@ Here are two gifts we could send the illustrator. One is a perfect tracing of a 
 
 Look at the bottom row alone. I can adjust the radius in the last column until it looks as close to the first as I please. Now look up. I have made the slow stroke wrong. The missing feature is easiest to see in a pair of drawings, one of which the illustrator may never have intended to keep.
 
+![The pen begins turning before the intended corner. Its ink never reaches the intersection.](scenes/185-a.svg)
+
 ## A third stroke
 
 The illustrator could make my job much easier by putting a third stroke between the two rows. Go around the corner a little faster than in the first drawing and a little slower than in the second. Before I let the new machine draw the line, I would ask the illustrator to show me roughly where they expect it to go.
@@ -31,6 +33,8 @@ This is something I find especially exciting about working with a computer. In a
 I have separated two properties of the original activity. There are good practical reasons to do so. If the artist has to produce a hundred copies of the same picture, we could take the time to decide on each corner once and then make the copies as quickly as we can reproduce the line.
 
 There is also a good reason why the illustrator might tell me the result feels wrong. The speed at which the pen goes around a corner may be the reason they know how to choose the next speed. I have let them specify an input that used to be something they could watch. A pair of drawings that makes my new machine look successful might come from a process the illustrator no longer knows how to use.
+
+![On the corrected machine the pen reaches the corner before changing direction.](scenes/185-b.svg)
 
 I would try one more comparison before accepting the replacement. Give the illustrator a drawing they haven't made before and a reason to adjust the corner while the machine is working. Can they begin a line, see what happens and decide what to do at the next turn? When they stop, I would like to know which of their decisions had to be made earlier than they expected.
 

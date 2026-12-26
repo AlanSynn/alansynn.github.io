@@ -22,11 +22,15 @@ There is something a little embarrassing in the middle row for those of us inter
 
 There are circumstances in which I would positively prefer to be simulated. Let me choose a few facts about the way I work and allow an agent to answer questions about them. The first hundred people who want to know whether I can reach a particular control can discuss the matter with the agent. If I have a reasonably accurate model of the length of my arm and the position of my chair, I might even get a better answer than I would give you in an interview. I suspect I would get tired of measuring the distance from my desk to my elbow considerably sooner than a program would.
 
+![The simulated hand can reach the switch from the chair. What else was that arm doing?](scenes/022-a.svg)
+
 That arrangement has an immediate consequence for research on accessibility. The cost of my time matters. If every team beginning to work on a problem asks the same few people to spend the first meeting establishing that the problem exists, the most considerate way of getting started may be to use what somebody has already learned, under conditions the people involved have agreed to. A simulator could make a substantial amount of that knowledge usable while a project is still easy to change.
 
 There is a further advantage to having a model of my arm. You can build a fairly inexpensive prototype and bring me a question about it that neither of us would have thought worth discussing in an interview. The control is well within reach. Why am I still asking for it to be moved?
 
 Perhaps I use that arm to keep myself in position while I work. Perhaps the person next to me has to reach the same control. Discovering the inadequacy of the simulation would be a perfectly good reason to spend an afternoon with me. Let us be extremely optimistic and give the simulator those answers too.
+
+![Put the switch in reach of the second person too. Two seats change a one-arm problem.](scenes/022-b.svg)
 
 This does not imply that a conventional user study automatically provides meaningful participation. Real people can be recruited through narrow samples and invited to make choices whose consequences are already decided. A carefully used simulation could help researchers recognize some of those limitations and prepare a broader inquiry.
 

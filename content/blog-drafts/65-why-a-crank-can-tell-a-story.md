@@ -2,6 +2,8 @@
 
 Here is a story I could write very badly on a single crank. The figure reaches the door, listens, and opens it only if somebody knocks. I can make a lovely sequence in which the knock always arrives on cue. Leave out the knock and the door opens anyway.
 
+![The hand knocks and the door opens. Nothing here requires the host to have heard the knock.](scenes/065-a.svg)
+
 It is an unfair criticism of a crank. If the story I had in mind was of someone who has waited so long for a visitor that they open the door at the slightest sound, I could do a lot with one.
 
 Imagine dividing a turn of the handle into twelve equal parts. At the sixth mark a little hammer strikes the door. At the seventh the door begins to open. Move the second event back a few marks and something different happens to the person behind the door.
@@ -17,6 +19,8 @@ Suppose the maker has arranged for the hammer to strike in either direction. Tur
 ## What I can leave to the audience
 
 I have changed my impression of the character without changing the distance the door travels. I could try to explain to somebody building the mechanism how long the character should hesitate. I would also have to tell them how fast I intend to turn the handle. A quarter turn can last a very long time if I stop in the middle of it.
+
+![Use the same turn of the crank but open the door a little earlier. The visitor knocks on empty air.](scenes/065-b.svg)
 
 Let us take the bottom row. There are four intervals between six and ten. If I take twelve seconds to turn the crank at a steady speed, I have given the host four seconds to make up their mind. Turn it in three seconds and they have one. I have very little confidence that four seconds of waiting feels like four times as much hesitation.
 

@@ -6,6 +6,8 @@ Take a program proposed by an agent. It passes every test on my laptop. To find 
 
 People can disagree about how capable the agent is while agreeing completely about what happens next. I will choose which candidates deserve an afternoon. As long as that choice matters, there is a living to be made by someone who can make it well.
 
+![The proposed change passes on a laptop. The test that matters still needs someone else’s machine.](scenes/187-a.svg)
+
 ## When the test becomes part of the invention
 
 There is an interesting way for that person to put themselves out of business. Find the smallest program that makes the mistake happen reliably. Perhaps a few hundred requests in just the right order are enough. Ask the other team whether I can take that little program home. Run it on a machine that I can afford to keep next to me. Give a copy to the agent.
@@ -37,6 +39,8 @@ I can imagine using two different rules to spend a spare afternoon. Draw a progr
 I would reserve an occasional afternoon for a program my filter disliked. If I spend every available hour celebrating the improved success rate among the survivors, I can keep the rest of the lab permanently ignorant of the one result that would make us reconsider the filter.
 
 So even my favorite number needs a small instruction attached. Tell me what kind of mistake we are paying to discover. A method that rapidly rejects familiar failures can change the economics of a field while leaving the cost of recognizing its most interesting new idea nearly untouched.
+
+![Screen the stack before sending work to the scarce machine. A good proposal can be left on the desk.](scenes/187-b.svg)
 
 ## A prediction about my own field
 

@@ -133,6 +133,10 @@ Do not replace a difficult sentence with a vague easy sentence. Establish the re
 
 ### Seeing the argument
 
+Give each essay two or three scenes a reader can understand quickly, in addition to any charts or tables. Show the object in use. If a change of timing matters, let the reader stop and replay it. If a maker chose a particular joint or material, a credited close view of the actual piece may answer the question in a glance. Keep imagined demonstrations visibly distinct from recordings of the work.
+
+Place motion drawings in `scenes/` with the manuscript number and a letter, as in `137-a.svg`. Give each a short, specific text alternative that also works as a caption. For a film in `clips/`, link the poster to its local video and credit the source and time span underneath. Read with the prose hidden once. Check that the two scenes actually show what changes.
+
 Give the reader something they can judge before the writer explains the consequence. In [38](38-a-diagram-can-change-the-question.md) they can trace a midpoint. In [153](153-the-robot-should-miss-me-when-i-leave.md) they can choose a controller for one person and check whether the group result agrees. In [57](57-what-the-sketch-was-trying-to-say.md) the published photograph makes it possible to inspect the artist’s choice directly. The right visual depends on the question.
 
 Show what stays fixed and what the reader can vary. Keep units close to values, distinguish a sketch from a measurement, and name any condition the drawing quietly assumes. If a figure admits a second interpretation, consider what would change for the author if that reading were right. Let the next paragraph take up that difficulty.

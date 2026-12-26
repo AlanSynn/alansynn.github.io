@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="One program finishes while the other is still running. In this imagined test both outputs pass the same check." stroke-linecap="round" stroke-linejoin="round">
+<title>One program finishes while the other is still running. In this imagined test both outputs pass the same check.</title>
+<style>@keyframes m7b1c82a30b85{0%{opacity:0}71%{opacity:0}82%{opacity:1}100%{opacity:1}}
+@keyframes m521080065299{0%{opacity:0}28%{opacity:0}37%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="307" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 313L680 313" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="327" width="28" height="13" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="327" width="28" height="13" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(185 148) rotate(0) scale(1.4)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<path d="M-85 -44L11 -44" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M-70 -31L40 -31" fill="none" stroke="#15171c" stroke-width="5"/>
+<path d="M-55 -18L69 -18" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-40 -5L11 -5" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M-85 8L40 8" fill="none" stroke="#15171c" stroke-width="5"/>
+<path d="M-70 21L69 21" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-55 34L11 34" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M-40 47L40 47" fill="none" stroke="#15171c" stroke-width="5"/>
+<g class="action" style="transform-origin:0px 0px;animation:m7b1c82a30b85 4s linear both">
+<circle cx="0" cy="0" r="30" fill="#ffffff" stroke="#1d4e89" stroke-width="4"/>
+<path d="M-16 0l11 11L18 -15" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+</g>
+<g transform="translate(536 148) rotate(0) scale(1.4)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<path d="M-85 -44L11 -44" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M-70 -31L40 -31" fill="none" stroke="#15171c" stroke-width="5"/>
+<path d="M-55 -18L69 -18" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-40 -5L11 -5" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M-85 8L40 8" fill="none" stroke="#15171c" stroke-width="5"/>
+<path d="M-70 21L69 21" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M-55 34L11 34" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M-40 47L40 47" fill="none" stroke="#15171c" stroke-width="5"/>
+<g class="action" style="transform-origin:0px 0px;animation:m521080065299 4s linear both">
+<circle cx="0" cy="0" r="30" fill="#ffffff" stroke="#1d4e89" stroke-width="4"/>
+<path d="M-16 0l11 11L18 -15" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+</g>
+<g transform="translate(356 268) rotate(0) scale(0.77)">
+<path d="M33 -22C80 -34 80 30 32 29V19C62 20 66 -18 33 -12Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-41 -35Q-40 34 -31 40Q0 52 31 40Q42 30 41 -35Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-35" rx="41" ry="10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-32" rx="30" ry="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-27 -11Q-25 21 -20 25" fill="none" stroke="#ffffff" stroke-width="6"/>
+</g>
+</svg>

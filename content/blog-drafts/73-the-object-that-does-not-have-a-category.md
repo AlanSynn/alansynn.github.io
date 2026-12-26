@@ -18,6 +18,8 @@ Otherwise I have devised a rather odd test. In the second round I am going to re
 
 I am sympathetic to a person who looks at the table and tells me I have merely changed the categories. I used to ask whether a thing was a card. I am now asking whether it is thin, stiff and free to move. The new questions are at least as amenable to classification as the old one. With enough examples we could build a useful system to answer them.
 
+![A loose card can reach under the tab. A thicker tool would meet the edge.](scenes/073-a.svg)
+
 To see why I would hesitate to stop there, take the loose card and fold it in half. One way of folding it makes a good little wedge. Pinch it near the crease and leave just enough material sticking out to work under the tab. If the paper was too thin to do much work before, I may have a respectable tool in my hand now.
 
 How stiff was the original piece of paper?
@@ -35,6 +37,8 @@ There is another way to get a short, stiff working edge. We could leave the hand
 There is a version of this problem I would enjoy working on. Put the card close to the tab, fasten it to the table and allow the little paper puzzle to move. Can the robot bring the puzzle to the card? An object we had just eliminated for being immovable might make an excellent fixture. I can think of very few things I would learn about that possibility by giving the card a better name.
 
 Let a short edge of the card project beyond the bit that is stuck down. Push the puzzle toward it, slip the exposed edge under the tab and lower the other end of the puzzle. Somebody watching only the robot's hand will see a movement unlike the one they would have seen with the loose card. Somebody looking closely at the tab might have a hard time distinguishing the two performances.
+
+![Glue the card in place and move the puzzle instead. Watch the same free end lift the tab.](scenes/073-b.svg)
 
 In drawing my table I put the ability to pick up the tool in a column beside its ability to fit under the tab. I might have been a little less confident in the arrangement of the columns had I first drawn a picture of the relative movement of the two edges.
 

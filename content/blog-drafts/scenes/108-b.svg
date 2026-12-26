@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A second bird shares the food. Watch whose head comes up just before the other one pecks." stroke-linecap="round" stroke-linejoin="round">
+<title>A second bird shares the food. Watch whose head comes up just before the other one pecks.</title>
+<style>@keyframes m002be277b634{0%{transform:rotate(0.0deg)}2%{transform:rotate(0.0deg)}16%{transform:rotate(30.38deg)}22%{transform:rotate(0.0deg)}41%{transform:rotate(30.38deg)}47%{transform:rotate(0.0deg)}80%{transform:rotate(0.0deg)}94%{transform:rotate(-5.88deg)}100%{transform:rotate(-5.88deg)}}
+@keyframes m6059b744536e{0%{transform:rotate(0deg)}2%{transform:rotate(0deg)}16%{transform:rotate(62deg)}22%{transform:rotate(0deg)}41%{transform:rotate(62deg)}47%{transform:rotate(0deg)}80%{transform:rotate(0deg)}94%{transform:rotate(-12deg)}100%{transform:rotate(-12deg)}}
+@keyframes mef17c8b83f54{0%{transform:rotate(-6.859999999999999deg)}49%{transform:rotate(0.0deg)}61%{transform:rotate(30.38deg)}67%{transform:rotate(0.49deg)}82%{transform:rotate(30.38deg)}91%{transform:rotate(-4.41deg)}100%{transform:rotate(-4.41deg)}}
+@keyframes m77926b94aa64{0%{transform:rotate(-14deg)}49%{transform:rotate(0deg)}61%{transform:rotate(62deg)}67%{transform:rotate(1deg)}82%{transform:rotate(62deg)}91%{transform:rotate(-9deg)}100%{transform:rotate(-9deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="300" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 306L680 306" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="320" width="28" height="20" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="320" width="28" height="20" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(205 214.6) rotate(0) scale(1.22)">
+<g class="action" style="transform-origin:17px 70px;animation:m002be277b634 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-72 -6 L-138 -27 -114 5 -131 22 -61 17 Q-5 83 47 34 Q77 4 58 -32 Q-11 -60 -72 -6Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M15 51l1 19 18 0 M-8 48l-4 22h-17" fill="none" stroke="#15171c" stroke-width="4"/>
+<g transform="translate(54 -37) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:m6059b744536e 4s linear both">
+<path d="M27 -8 L69 1 L25 9Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 -2C-38 -35 9 -49 28 -17 Q42 17 7 28 Q-29 40 -29 -2Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-26 -16Q-9 -37 24 -19Q-9 -50 -26 -16Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="12" cy="-10" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="15" cy="-11" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(-7 -1) rotate(-7) scale(1)">
+<path d="M6 13 Q-19 35 -101 -15 Q-68 -10 -32 -37 Q-5 -49 16 -28 Q30 -6 6 13Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 -8Q-40 10 -6 -18M-60 0Q-31 20 -1 -7" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g transform="translate(-7 -1) rotate(0) scale(0.7)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(516 214.6) rotate(0) scale(-1.22 1.22)">
+<g class="action" style="transform-origin:17px 70px;animation:mef17c8b83f54 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-72 -6 L-138 -27 -114 5 -131 22 -61 17 Q-5 83 47 34 Q77 4 58 -32 Q-11 -60 -72 -6Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M15 51l1 19 18 0 M-8 48l-4 22h-17" fill="none" stroke="#15171c" stroke-width="4"/>
+<g transform="translate(54 -37) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:m77926b94aa64 4s linear both">
+<path d="M27 -8 L69 1 L25 9Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 -2C-38 -35 9 -49 28 -17 Q42 17 7 28 Q-29 40 -29 -2Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-26 -16Q-9 -37 24 -19Q-9 -50 -26 -16Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="12" cy="-10" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="15" cy="-11" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(-7 -1) rotate(-7) scale(1)">
+<path d="M6 13 Q-19 35 -101 -15 Q-68 -10 -32 -37 Q-5 -49 16 -28 Q30 -6 6 13Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 -8Q-40 10 -6 -18M-60 0Q-31 20 -1 -7" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g transform="translate(-7 -1) rotate(0) scale(0.7)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(335 290) rotate(-26) scale(1)">
+<ellipse cx="0" cy="0" rx="8" ry="3" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(357 294) rotate(13) scale(1)">
+<ellipse cx="0" cy="0" rx="8" ry="3" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(381 290) rotate(0) scale(1)">
+<ellipse cx="0" cy="0" rx="8" ry="3" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+<g transform="translate(406 294) rotate(-26) scale(1)">
+<ellipse cx="0" cy="0" rx="8" ry="3" fill="#1d4e89" stroke="#15171c" stroke-width="2"/>
+</g>
+</svg>

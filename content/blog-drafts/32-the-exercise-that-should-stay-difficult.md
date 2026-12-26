@@ -4,6 +4,8 @@ I can give you a programming exercise in which I will happily write every line o
 
 A character is supposed to move across the screen at sixty pixels a second. Every time we draw a frame we move it one pixel to the right. It looks fine on my computer. I send it to you and the character runs away.
 
+![Two copies take one step per frame. The lower one gets twice as many frames in the same interval.](scenes/032-a.svg)
+
 There is a terribly simple way for an assistant to make itself useful at this point. Let it fix the program. If we have a short film to finish before tomorrow morning, I would be grateful for a version I could run on both machines. I am unlikely to have chosen this evening to pursue an interest in how the screen is updated.
 
 But if you are learning to animate something, I would like to stop just before we fix the bug. How far do you expect the character to get in one second on each of these machines?
@@ -45,6 +47,8 @@ There are also moments when a direct answer is the useful form of help. A studen
 Here I would actually like to give the student the completed table. Write two versions of the program for them, and put a switch on the screen to choose between them. Now let them ask the machine to pause for half a second in the middle of a jump.
 
 At least two of my students might have a perfectly good reason to disagree about what should happen. I want to watch the whole jump, including the part I missed. You want the character to land on the beat of a piece of music that kept playing while the screen was frozen. Which clock should I use?
+
+![The screen freezes at the top of the jump. The clock beside it keeps running.](scenes/032-b.svg)
 
 There is an especially good reason to give the student a working solution here. They can now *see* the moment at which it stops matching what they wanted. It is a little difficult to care about the distinction between catching up to a clock and playing back every frame while the picture on the screen refuses to move at all. Making it easier to get to an answer can make a much more interesting kind of difficulty available to a beginner.
 

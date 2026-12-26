@@ -18,6 +18,8 @@ The third possibility appeals to me because I can see the boundary myself. I kno
 
 There is a more prosaic explanation of the week that I would like the assistant to consider. Every answer it gave me on Monday took four screens to read. Halfway through Tuesday I began putting “briefly” at the end of every question. By Wednesday I had saved myself the trouble of typing even that much and was asking for a sentence.
 
+![A message that fits on a phone can be welcome on a crowded train. How far does that preference travel?](scenes/082-a.svg)
+
 Now let a friend who uses a different assistant sit in the seat beside me. We are reading exactly the same paper. Their assistant responds to almost every question with a sentence or two. By the end of Wednesday my friend has learned to ask for an example, an explanation and perhaps a second example before they can get on with the paper.
 
 I can imagine giving a researcher the two sets of instructions without the responses. I would find it easy to write an account of the difference between the two readers. One likes to be told the answer and the other prefers to work things out in some detail. I could support this description with examples from almost every conversation the two of us had for a week. Give us the same paragraph of explanation and we might agree almost to the word on what ought to be in it.
@@ -35,6 +37,8 @@ I could have been trying to give a colleague just enough information to decide w
 These are three different things I can do with a paragraph. In all three cases it is my name on the account, I am sitting on a train, the topic is the same, and I may have used exactly the same document to start the conversation. The more carefully I fill in the circumstances of my life, the more it interests me how easily I can leave out what I was doing with the words.
 
 There is a familiar kind of help I would be happy to receive here. If I am writing a reply, let me work beside the message to which I am replying. If I am trying to work through an argument, let me keep the definitions in view and open the earlier exchange in which I had trouble with one of them. I am already doing quite a bit to tell the computer which parts of the world are relevant to me by deciding what to put in front of my eyes.
+
+![There is a whole page behind the two lines a colleague needs. Which one is the assistant helping you write?](scenes/082-b.svg)
 
 There are obvious limits to this idea. When I have seventeen documents open, I would not be particularly impressed by an assistant that tried to take all of them into account. I might be startled at what it brought into an email. I am interested in giving an ordinary gesture, bringing one piece of work next to another, a meaning I can see and correct.
 

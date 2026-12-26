@@ -6,6 +6,8 @@ First I want to know when the regular teacher opens the cupboard.
 
 Imagine a lesson in which students build towers. The written plan calls for a second set of materials after the first collapse. The regular teacher can see a tower beginning to lean and has the packet on the table before anyone asks for it. The substitute hears the crash, finds the right drawer and takes a few minutes to sort the pieces. While waiting, two children begin another tower with different rules. Bringing them back into the original activity costs considerably more than the trip to the cupboard.
 
+![The tower starts leaning. Watch when the spare pieces leave the shelf, then when the top finally falls.](scenes/181-a.svg)
+
 ## Where did the twenty minutes go?
 
 One way of accounting for the difference would be to time every trip to the cupboard. I would be fairly surprised to get twenty minutes out of it. What I would like to have beside the times is a drawing of the tower.
@@ -35,6 +37,8 @@ There is an ordinary engineering solution. Do some work early. Keep it where nob
 ## Watching for a movement that never happens
 
 The last row interests me. Suppose the tower leans and somehow stays up. The teacher puts the packet back. A transcript of the lesson can leave that event out entirely. Yet I have just learned something about what the teacher expected, when they revised that expectation and how little it cost them to be wrong.
+
+![The tower leans just as far, then stays up. The teacher can put the packet back before the students even know it was ready.](scenes/181-b.svg)
 
 If I want to learn to assist this teacher by observing the class, I have two problems. I need to notice the lean early enough to be useful. I also need to arrange the room so I can be wrong without a child having to abandon a good tower. A cupboard just within reach can help with the second problem even if my ability to predict a fall never improves.
 

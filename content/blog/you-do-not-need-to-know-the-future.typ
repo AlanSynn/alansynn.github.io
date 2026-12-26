@@ -38,6 +38,8 @@ I have some personal reason to distrust the idea that a life has to be predicted
 
 Written in one paragraph, that sounds almost deliberate. It was not.
 
+#scene("you-do-not-need-to-know-the-future/two-workbenches.svg")[A mixing desk and a rack of servers fit neatly into one picture. I could not have drawn the second half when I started.]
+
 I did not stand at eighteen and draw a line through audio, electronics, servers, games, infrastructure, systems, HCI, and graphics. At each point, I could usually see the next few steps. I could not see the whole path. Most of the connections became obvious only after I had already moved.
 
 Looking backward, my life has a shape. Looking forward, it rarely did.
@@ -85,6 +87,8 @@ If an eighteen-year-old asked me to choose between studying audio and studying c
 Here is a smaller thing worth learning. Imagine hearing an unwanted click in a recording. Play it again. Does it happen at the same instant in the recording, or at the same interval after you press play? Start in the middle. The two explanations now make different predictions. One small change in what you do can save you an afternoon of inspecting the wrong equipment.
 
 Now imagine an animation that stutters. Is it the same frame every time, or does it happen after the player has been running for a minute? I have no idea which audio program today's student will use in twenty years. I can tell them quite precisely what I would want them to have learned from trying to find that click.
+
+#scene("you-do-not-need-to-know-the-future/same-frame.svg")[Start the second clip farther in. Both birds stall above the same tree, but one stalls sooner. Which explanation for the stutter survives?]
 
 There is a catch. You need enough time in one place to be wrong about a click, take apart a perfectly good piece of equipment, and learn to ask the cheaper question next time. Skimming a dozen fields in the hope of keeping every option open can cost you the very experience that would have traveled between them.
 

@@ -12,6 +12,8 @@ I have picked October for a reason. March is when the maker and I have a common 
 
 What interests me is how an idea gets from one project to the other. We could have a hundred people use the tool for a day in March. Unless someone brings a project from an earlier occasion, we have arranged things so that none of the hundred people can show me what I am hoping to see.
 
+![The head turns beautifully, but the long drive piece sticks out from both sides of this small paper lion.](scenes/104-a.svg)
+
 ## What did we turn down in March?
 
 Consider what would be in my data if I ended the study in March. My system generated a number of variations, the maker chose one, and I know which ones they rejected. I could use that information to train a model to generate fewer variations like the ones the maker rejected.
@@ -23,6 +25,8 @@ To give the word *rejected* a little more substance, imagine a person making a m
 If I am going to make another suggestion in five seconds, I have a good reason to take the size of the piece into account. If I am going to suggest a movement seven months later, I would like to know how large the new figure is. It could be that I know more about the size of a particular piece of paper than I know about this person's taste in movement.
 
 The maker may know this very well. If there is a way of putting the design somewhere for later, they might have done so in March. They might even have taken a photograph of the screen with their phone. I could spend a year keeping detailed records of how my software was used and never see that photograph.
+
+![Try the old mechanism in a larger lion. There is room behind this body to hide the entire part.](scenes/104-b.svg)
 
 This is a limitation of my ideal study too. Having a long time to watch the wrong part of an activity doesn't help very much.
 

@@ -6,6 +6,8 @@ Suppose you wrote a program to print the names of all the students in your class
 
 Can you make the program leave out the *first* student instead?
 
+![Three names go in. The printout stops just before C. What could you change to leave out A instead?](scenes/107-a.svg)
+
 There are two things to be careful about here. Where do I start counting? And how many names do I print once I have started? I can change the first, leave the second alone and end up trying to read a name that does not exist. If you can show me where in your program each of those decisions is made, I already have a good idea of what you understood.
 
 There is a reason I am asking you to change the program after it works. If all I do is read your original program, I have several different explanations for what you wrote.
@@ -31,6 +33,8 @@ A child who fills a list with three identical names has discovered something use
 In fact there is a short proof hiding in the last row. If the two outputs are identical, the first name in the class must be the same as the second. The second must be the same as the third. You can keep going for as large a class as you like.
 
 It is easy for me to take too much credit as a teacher for the proof. A student may have found one list that worked by trying several. I would be interested in seeing what happens if I give them a class of four students in which the first and last have the same name and the two in the middle have different names.
+
+![Peel away opposite ends of A, B, C, A. Both outputs have one of each letter, in different orders.](scenes/107-b.svg)
 
 The two programs now print lists of the same length that contain exactly the same names. To tell them apart I have to look at the order. Somewhere in that last paragraph I have used the word *same* in two different ways. A student who points out that I never told them whether order mattered has identified a problem with my question.
 

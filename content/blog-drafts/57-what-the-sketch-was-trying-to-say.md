@@ -28,6 +28,8 @@ If the person had originally drawn only the spatial path, there may be little re
 
 There are occasions when I would very much like the software to insist on a particular path. Imagine that a moving figure has to reach through a little opening in the scenery. The maker may be willing to change almost everything about the greeting on the other side. The hand still has to fit through the hole.
 
+![The arm has to clear the slot in the scenery. There is room to try a different greeting once the hand is through.](scenes/057-a.svg)
+
 How would I tell which part of the path to hold fixed? The shape of the stroke gives me surprisingly little help. A person could draw carefully in an area where they are uncertain because they want to see a particular possibility. They might make a casual mark at the opening because it is obvious to them that the hand must pass through it. Asking them to distinguish these two places on the sketch might be far more useful than asking them to draw it more accurately.
 
 ## When a mechanism changes the idea
@@ -43,6 +45,8 @@ For automata making, the physical arrangement can matter as much as the appearan
 I keep thinking about a facility that a sketchbook provides almost accidentally. I can turn back a page. The earlier drawing is there even if I cannot explain what I was trying to do when I made it.
 
 Suppose I like the height of a gesture in a rejected linkage and the timing in the one I kept. Let me play the old movement beside the new one and point to the small interval I miss. I may have a precise opinion about that interval without having a word for it. The rejected candidate has become a second sketch, drawn for me by a machine.
+
+![Compare how high the hand gets with how long it stays there. A maker might want the height from one and the timing from the other.](scenes/057-b.svg)
 
 ## What a change of mind costs
 

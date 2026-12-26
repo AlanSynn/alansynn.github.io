@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The door starts opening while the loop of thread is still loose. The bell follows." stroke-linecap="round" stroke-linejoin="round">
+<title>The door starts opening while the loop of thread is still loose. The bell follows.</title>
+<style>@keyframes maec7a5d9111a{0%{transform:translate(0px,0px)}6%{transform:translate(0px,0px)}70%{transform:translate(-60px,0px)}100%{transform:translate(-60px,0px)}}
+@keyframes m313a96d75597{0%{transform:rotate(0deg)}54%{transform:rotate(0deg)}66%{transform:rotate(39deg)}73%{transform:rotate(9deg)}81%{transform:rotate(20deg)}90%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@keyframes mf875c1bf7218{0%{opacity:1}4.98%{opacity:1}5%{opacity:0}100%{opacity:0}}
+@keyframes mfbc81672ca9e{0%{opacity:0}4.99%{opacity:0}5%{opacity:1}9.99%{opacity:1}10%{opacity:0}100%{opacity:0}}
+@keyframes mc17befad3a07{0%{opacity:0}9.99%{opacity:0}10%{opacity:1}14.99%{opacity:1}15%{opacity:0}100%{opacity:0}}
+@keyframes md97b227a8e44{0%{opacity:0}14.99%{opacity:0}15%{opacity:1}19.99%{opacity:1}20%{opacity:0}100%{opacity:0}}
+@keyframes m9b82eb61f116{0%{opacity:0}19.99%{opacity:0}20%{opacity:1}24.99%{opacity:1}25%{opacity:0}100%{opacity:0}}
+@keyframes mb6003c0095c0{0%{opacity:0}24.99%{opacity:0}25%{opacity:1}29.99%{opacity:1}30%{opacity:0}100%{opacity:0}}
+@keyframes m04fc56083703{0%{opacity:0}29.99%{opacity:0}30%{opacity:1}34.99%{opacity:1}35%{opacity:0}100%{opacity:0}}
+@keyframes me590e5c2c8f9{0%{opacity:0}34.99%{opacity:0}35%{opacity:1}39.99%{opacity:1}40%{opacity:0}100%{opacity:0}}
+@keyframes m7cdb581e8d02{0%{opacity:0}39.99%{opacity:0}40%{opacity:1}44.99%{opacity:1}45%{opacity:0}100%{opacity:0}}
+@keyframes maafdaa78eb4d{0%{opacity:0}44.99%{opacity:0}45%{opacity:1}49.99%{opacity:1}50%{opacity:0}100%{opacity:0}}
+@keyframes me26d34a7289c{0%{opacity:0}49.99%{opacity:0}50%{opacity:1}54.99%{opacity:1}55%{opacity:0}100%{opacity:0}}
+@keyframes m4ee14944a0fb{0%{opacity:0}54.99%{opacity:0}55%{opacity:1}59.99%{opacity:1}60%{opacity:0}100%{opacity:0}}
+@keyframes m7b6925d7b1c1{0%{opacity:0}59.99%{opacity:0}60%{opacity:1}64.99%{opacity:1}65%{opacity:0}100%{opacity:0}}
+@keyframes m76eaede1ebbb{0%{opacity:0}64.99%{opacity:0}65%{opacity:1}69.99%{opacity:1}70%{opacity:0}100%{opacity:0}}
+@keyframes mc83008391460{0%{opacity:0}69.99%{opacity:0}70%{opacity:1}74.99%{opacity:1}75%{opacity:0}100%{opacity:0}}
+@keyframes mcce01b27524d{0%{opacity:0}74.99%{opacity:0}75%{opacity:1}79.99%{opacity:1}80%{opacity:0}100%{opacity:0}}
+@keyframes m4cd673f51067{0%{opacity:0}79.99%{opacity:0}80%{opacity:1}84.99%{opacity:1}85%{opacity:0}100%{opacity:0}}
+@keyframes m71ce0561a8f5{0%{opacity:0}84.99%{opacity:0}85%{opacity:1}89.99%{opacity:1}90%{opacity:0}100%{opacity:0}}
+@keyframes m2df3147d2fcc{0%{opacity:0}89.99%{opacity:0}90%{opacity:1}94.99%{opacity:1}95%{opacity:0}100%{opacity:0}}
+@keyframes m3bbd9cd39969{0%{opacity:0}94.98%{opacity:0}95%{opacity:1}100%{opacity:1}}
+@keyframes m2ee03f5f7d5a{0%{opacity:0}63%{opacity:0}68%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="46" y="297" width="628" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="46" y="319" width="628" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="59" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M56 311L62 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="661" cy="308" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M658 311L664 305" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="120" y="65" width="207" height="230" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:maec7a5d9111a 4s ease-in-out both">
+<rect x="127" y="71" width="191" height="223" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="145" y="88" width="154" height="69" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="145" y="200" width="154" height="77" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="299" cy="182" r="10" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="513" cy="68" r="13" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M459 173Q476 159 476 117A37 37 0 0 1 550 117Q550 160 569 173Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="455" y="173" width="118" height="12" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:513px 142px;animation:m313a96d75597 4s linear both">
+<path d="M513 142L513 210" fill="none" stroke="#15171c" stroke-width="5"/>
+<circle cx="513" cy="212" r="13" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mf875c1bf7218 4s linear both">
+<path d="M299 182Q390 307.0 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mfbc81672ca9e 4s linear both">
+<path d="M299 182Q390 296.6296296296296 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc17befad3a07 4s linear both">
+<path d="M295.25 182Q390 286.25925925925924 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:md97b227a8e44 4s linear both">
+<path d="M290.5625 182Q390 275.8888888888889 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9b82eb61f116 4s linear both">
+<path d="M285.875 182Q390 265.51851851851853 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb6003c0095c0 4s linear both">
+<path d="M281.1875 182Q390 255.14814814814815 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m04fc56083703 4s linear both">
+<path d="M276.5 182Q390 244.77777777777777 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me590e5c2c8f9 4s linear both">
+<path d="M271.8125 182Q390 234.4074074074074 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7cdb581e8d02 4s linear both">
+<path d="M267.125 182Q390 224.03703703703704 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:maafdaa78eb4d 4s linear both">
+<path d="M262.4375 182Q390 213.66666666666666 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me26d34a7289c 4s linear both">
+<path d="M257.75 182Q390 203.2962962962963 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m4ee14944a0fb 4s linear both">
+<path d="M253.0625 182Q390 195 509.14489044569035 209.89063359789972" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7b6925d7b1c1 4s linear both">
+<path d="M248.375 182Q390 195 490.3011335721036 206.09962139426813" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m76eaede1ebbb 4s linear both">
+<path d="M243.6875 182Q390 195 473.27102273665446 197.18703077362085" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc83008391460 4s linear both">
+<path d="M239 182Q390 195 487.6840312286677 205.11181921929466" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcce01b27524d 4s linear both">
+<path d="M239 182Q390 195 500.02498831439493 208.75064847444116" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m4cd673f51067 4s linear both">
+<path d="M239 182Q390 195 500.02498831439493 208.75064847444116" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m71ce0561a8f5 4s linear both">
+<path d="M239 182Q390 195 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m2df3147d2fcc 4s linear both">
+<path d="M239 182Q390 195 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3bbd9cd39969 4s linear both">
+<path d="M239 182Q390 195 513.0 210.0" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m2ee03f5f7d5a 4s linear both">
+<path d="M582 112q33 24 0 44M598 93q56 42 0 80" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+</svg>

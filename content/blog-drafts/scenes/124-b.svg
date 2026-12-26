@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The reopened copies look identical at rest. With the same point held still, only one tail can still bend independently." stroke-linecap="round" stroke-linejoin="round">
+<title>The reopened copies look identical at rest. With the same point held still, only one tail can still bend independently.</title>
+<style>@keyframes mff3315aa8b95{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(26px,-41px)}100%{transform:translate(26px,-41px)}}
+@keyframes m727cc72b3d4e{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(35deg)}100%{transform:rotate(35deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(177 153) rotate(0) scale(1.26)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(18 16) rotate(0) scale(0.56)">
+<path d="M76 -120L79 -59L113 -38L78 -18Q94 33 59 58H-75 Q-112 -18 -34 -32L31 -41L5 -110L44 -78Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M63 -32L39 -1L55 56L36 57L7 -7Q41 -13 63 -32Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="78" cy="-52" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="110" cy="-38" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-50 10 Q-21 8 -21 49L-33 56" fill="none" stroke="#15171c" stroke-width="3"/>
+<path d="M-69 4L43 4" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-69 0) rotate(0) scale(1)">
+<path d="M8 10Q-75 58 -132 5Q-98 -26 7 -12Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-132 5L-83 23L-72 10L-85 9L-69 1Q-81 -12 -73 -14Q-109 -12 -132 5Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-117 4L0 4" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 3) rotate(0) scale(0.87)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mff3315aa8b95 4s ease-in-out both">
+<g transform="translate(-87 21) rotate(0) scale(1)">
+<path d="M0 0L7 34L13 24L25 39L32 34L20 19L32 17Z" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g transform="translate(540 153) rotate(0) scale(1.26)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(18 16) rotate(0) scale(0.56)">
+<path d="M76 -120L79 -59L113 -38L78 -18Q94 33 59 58H-75 Q-112 -18 -34 -32L31 -41L5 -110L44 -78Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M63 -32L39 -1L55 56L36 57L7 -7Q41 -13 63 -32Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="78" cy="-52" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<circle cx="110" cy="-38" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-50 10 Q-21 8 -21 49L-33 56" fill="none" stroke="#15171c" stroke-width="3"/>
+<path d="M-69 4L43 4" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-69 0) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 4px;animation:m727cc72b3d4e 4s ease-in-out both">
+<path d="M8 10Q-75 58 -132 5Q-98 -26 7 -12Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-132 5L-83 23L-72 10L-85 9L-69 1Q-81 -12 -73 -14Q-109 -12 -132 5Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-117 4L0 4" fill="none" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 3) rotate(0) scale(0.87)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mff3315aa8b95 4s ease-in-out both">
+<g transform="translate(-87 21) rotate(0) scale(1)">
+<path d="M0 0L7 34L13 24L25 39L32 34L20 19L32 17Z" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+</g>
+</svg>

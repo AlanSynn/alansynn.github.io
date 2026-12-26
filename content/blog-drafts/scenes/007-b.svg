@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Only one flag catches the bar. No coordinate convention can make the other flag touch it." stroke-linecap="round" stroke-linejoin="round">
+<title>Only one flag catches the bar. No coordinate convention can make the other flag touch it.</title>
+<style>@keyframes me5feebfc95e0{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(-90deg)}100%{transform:rotate(-90deg)}}
+@keyframes m6fd30f617c1c{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(90deg)}100%{transform:rotate(90deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="80" y="32" width="560" height="22" rx="2" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(80 44) rotate(0) scale(1 1)">
+<path d="M0 0 q140 -5 280 0t280 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<g transform="translate(210 181) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:me5feebfc95e0 4s ease-in-out both">
+<circle cx="0" cy="0" r="85" fill="#f5f6f8" stroke="#15171c" stroke-width="6"/>
+<circle cx="0" cy="0" r="77" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 6l12 -12" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M56 0H127L127 46L112 30L95 43V0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M44 0H127" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+</g>
+<g transform="translate(510 181) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m6fd30f617c1c 4s ease-in-out both">
+<circle cx="0" cy="0" r="85" fill="#f5f6f8" stroke="#15171c" stroke-width="6"/>
+<circle cx="0" cy="0" r="77" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<path d="M0 0V76" fill="none" stroke="#15171c" stroke-width="7"/>
+</g>
+<circle cx="0" cy="0" r="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 6l12 -12" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M56 0H127L127 46L112 30L95 43V0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M44 0H127" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Take the two loose red blocks away. A third red block still supports the bridge." stroke-linecap="round" stroke-linejoin="round">
+<title>Take the two loose red blocks away. A third red block still supports the bridge.</title>
+<style>@keyframes mcb12461c6d6d{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(42px,-108px)}100%{transform:translate(42px,-108px)}}
+@keyframes mf9e693d865d1{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,-125px)}100%{transform:translate(0px,-125px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 211H565M55 220H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(174 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-19 -16L18 13" fill="none" stroke="#ffffff" stroke-width="5"/>
+</g>
+<g transform="translate(365 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#ec4647" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 -21H20M-21 -9H-1" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+<g transform="translate(127 119) rotate(0) scale(1 1)">
+<path d="M0 0v15h283v-15M283 15l20 -15v-15l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h283l-20 15z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcb12461c6d6d 4s ease-in-out both">
+<g transform="translate(488 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#ec4647" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 -21H20M-21 -9H-1" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mf9e693d865d1 4s ease-in-out both">
+<g transform="translate(62 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#ec4647" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 -21H20M-21 -9H-1" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Outside the well the same driver has nowhere to rise. Its shaft meets the wall." stroke-linecap="round" stroke-linejoin="round">
+<title>Outside the well the same driver has nowhere to rise. Its shaft meets the wall.</title>
+<style>@keyframes m2f37f148f986{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(103px,0px)}100%{transform:translate(103px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(360 291) rotate(0) scale(1)">
+<rect x="-115" y="-28" width="230" height="58" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-116" y="-28" width="230" height="9" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<path d="M-115 -28V-99H-25V-28M115 -28V-99H25V-28" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-18" y="-36" width="36" height="15" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<rect x="-9" y="-21" width="18" height="42" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-8 -12L7 -16" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M-8 -5L7 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M-8 2L7 -2" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M-8 9L7 5" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M-8 16L7 12" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+<rect x="210" y="15" width="300" height="18" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="210" y="33" width="300" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="223" cy="24" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M220 27L226 21" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="497" cy="24" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M494 27L500 21" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<g class="action" style="transform-origin:0px 0px;animation:m2f37f148f986 4s ease-in-out both">
+<g transform="translate(108 261) rotate(0) scale(1)">
+<rect x="-8" y="-120" width="16" height="109" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<path d="M-8 -23L-13 -6H13L8 -23" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-28" y="-212" width="56" height="108" rx="14" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 -193V-128M9 -193V-128" fill="none" stroke="#d8e6f6" stroke-width="5"/>
+<rect x="-26" y="-116" width="52" height="16" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

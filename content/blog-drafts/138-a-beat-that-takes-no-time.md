@@ -14,6 +14,8 @@ The dotted line is the beginning of the bow. Look at what the other puppet is do
 
 There is a small indulgence in my use of the word *moment*. If the hand appears and the bow begins a frame later, I have made a performance that meets one part of my instruction literally and does a rather poor job of giving the character a chance to consider the invitation. I could insist on a minimum number of frames. Or I could ask to see the character finish looking at the hand. I am moving from an instruction I can check with a ruler on the timeline to one about which the director and I might have a very good argument over lunch.
 
+![The offered hand has gone by the time the second puppet bows.](scenes/138-a.svg)
+
 ## Borrowing somebody else's clock
 
 When I think about how to represent expressive motion, I keep coming back to the little word *until*. It lets one character borrow a clock from another. If the first puppeteer is waiting for the second, a long pause can make the first character seem unusually patient. If both are following a fixed timeline, exactly the same long pause can break the scene.
@@ -37,6 +39,8 @@ I could make the computer maintain a fixed interval between the two events. That
 There is a very good objection to my interest in the word *until*. An animator might have put the hand exactly where they wanted it and be impressed by how diligently my new software undoes their work. The outstretched hand could be participating in a second interaction with a third character just outside the frame. The rest of the scene might have a much stronger claim on those twelve frames than the second puppet does.
 
 For this reason I would like to be able to look at a motion I am about to edit in two different ways. Show me the movement I asked for with everything else in the scene left alone. Show me the least you think I need to change elsewhere to preserve the agreements I have already made. I might pick the first performance. I would have a very hard time knowing what I had given up if the editor always showed me the second.
+
+![Let the first puppet wait. The same bow now acknowledges an outstretched hand.](scenes/138-b.svg)
 
 I am also a little suspicious of the word *least*. Suppose I want the hand to stay out for twelve more frames. I could freeze the entire arm in place, with a fairly spectacular economy of effort. The director might be more satisfied if the arm moved continuously through those frames, beginning to tire a little or reaching farther to encourage the other character. The movement of the hand could be important to making it look as though the offer was still open. I have an exceptionally difficult time specifying a fixed position for something I described as staying there.
 

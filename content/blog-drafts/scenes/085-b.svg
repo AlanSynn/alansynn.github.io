@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Select everything to move the mouse. The registration marks on the sheet and the ones in the drawing separate." stroke-linecap="round" stroke-linejoin="round">
+<title>Select everything to move the mouse. The registration marks on the sheet and the ones in the drawing separate.</title>
+<style>@keyframes mcb3fb650e873{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,40px)}100%{transform:translate(0px,40px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(300 117) rotate(0) scale(1.12 1.12)">
+<rect x="-180" y="-104" width="360" height="208" rx="0" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-134 69H144" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(-146 -72) rotate(0) scale(1 1)">
+<path d="M-13 0H13M0 -13V13" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="8" fill="none" stroke="#1d4e89" stroke-width="1.7"/>
+</g>
+<g transform="translate(143 46) rotate(0) scale(1 1)">
+<path d="M-13 0H13M0 -13V13" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="8" fill="none" stroke="#1d4e89" stroke-width="1.7"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcb3fb650e873 4s ease-in-out both">
+<path d="M60 12Q42 47 -51 26C-105 -18 -27 -70 52 4Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<circle cx="28" cy="-15" r="20" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="28" cy="-15" r="11" fill="#e5effa" stroke="none" stroke-width="3"/>
+<circle cx="41" cy="6" r="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="62" cy="13" r="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-61 10Q-91 18 -103 -10Q-108 -26 -123 -10" fill="none" stroke="#5e646b" stroke-width="3"/>
+<g transform="translate(-146 -72) rotate(0) scale(1 1)">
+<path d="M-13 0H13M0 -13V13" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="8" fill="none" stroke="#1d4e89" stroke-width="1.7"/>
+</g>
+<g transform="translate(143 46) rotate(0) scale(1 1)">
+<path d="M-13 0H13M0 -13V13" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="0" cy="0" r="8" fill="none" stroke="#1d4e89" stroke-width="1.7"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

@@ -37,6 +37,8 @@ The first owner would happily hand over the product details and think about the 
 
 Both owners want a *reliable* website. Beyond that shared requirement, they are asking for *different things*. For one, a good tool removes a task from her day. For the other, a good tool makes an activity more enjoyable and more fully her own. Giving both of them more automation could produce very different reactions.
 
+#scene("when-the-field-moves-2-domain-specialty-value/shop-windows.svg")[The same two pots, the same storefront. One owner can leave the page alone. The other can change her mind while looking at it.]
+
 These preferences can coexist in the same person. Someone may happily automate invoices while spending an hour choosing the photograph for the front page. From the outside, that hour might look inefficient. From the inside, it might be the most satisfying part of the afternoon. We learn more by asking what matters in that particular activity than by assigning the person a permanent label.
 
 I would ask to see the shop on the second Tuesday after launch. The first week belongs partly to the developer. The photographs are new, there is help on hand, and everyone has a reason to open the editor. On the second Tuesday a shipment arrives late. Somebody has to decide what to put on the front page while a customer is waiting.
@@ -56,6 +58,8 @@ The sentence is a starting point. Suppose the developer builds an editor with do
 Here the three questions can actually save me work. Give the second owner a temporary service that will make the changes she dictates, as often as she likes. If she directs ten careful revisions, the empty editor was weak evidence against her interest in shaping the page. I should investigate the interaction. If she asks the service to make its own choices for the next month, I have more reason to revisit my understanding of the work she wanted to keep.
 
 There is a third possibility. She wants to rearrange the page _while looking at it_. Dictating a sequence of changes is about as appealing as describing where to move a pencil over the phone. My attempt to isolate her values has removed the very experience she valued. Put a printed page and a pair of scissors on the counter before concluding that she has nothing to say.
+
+#scene("when-the-field-moves-2-domain-specialty-value/scissors.svg")[Let her try a different arrangement with her hands. Watch where she puts the first photograph while she makes room for the second.]
 
 I recognize this problem in #link("/projects/motionsmith")[my own work on motion]. I can help someone get a mechanism made. I can also help them think through a movement by changing a mechanism. The second ambition gives me a reason to learn things about interaction that the first would let me leave to someone else.
 

@@ -2,6 +2,8 @@
 
 Let two robots deliver packages through a doorway just wide enough for one of them. I can imagine giving both robots a rule that says to wait if the other is coming. We might have a very long afternoon without a single collision.
 
+![Both couriers stop short of the same doorway. A collision count would look excellent.](scenes/075-a.svg)
+
 Now suppose we solve that problem. We put a loading point at the door and admit one robot at a time. The combined number of deliveries looks excellent. Label the deliveries by robot and draw the longest interval each spent waiting while the other was served.
 
 Here are three possible records of the first eight visits. Suppose one visit takes a minute and both robots have work ready throughout.
@@ -45,6 +47,8 @@ I could give the first robot to arrive a turn and reserve the next one for anybo
 ## An empty doorway
 
 I could let a reservation expire after a minute. Put a third robot at the door with a large awkward package. It has to line itself up carefully to enter, and on some days the operation takes a little longer than a minute. From the point of view of somebody who cannot see the approach, this may look exactly like B going off to charge.
+
+![From above, the long package has to turn before it fits. The doorway looks empty while the courier lines up.](scenes/075-b.svg)
 
 The obvious way out is to let the waiting robot tell the rest of us that it is still coming. It can tell us how far away it is, whether the way is clear and when it thinks it will arrive. At some point I have to decide how long to believe that message in the absence of another one. There is a substantial piece of a distributed systems course in an apparently empty doorway.
 

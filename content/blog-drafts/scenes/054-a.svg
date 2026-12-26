@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Watch the gap beneath the vise as its shadow drifts. The feet never move." stroke-linecap="round" stroke-linejoin="round">
+<title>Watch the gap beneath the vise as its shadow drifts. The feet never move.</title>
+<style>@keyframes m90b7bbfacc60{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(78px,29px)}100%{transform:translate(78px,29px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(45 192) rotate(0) scale(1 1)">
+<path d="M0 0v18h480v-18M480 18l20 -15v-18l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h480l-20 15z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m90b7bbfacc60 4s ease-in-out both">
+<ellipse cx="264" cy="187" rx="112" ry="10" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(264 189) rotate(0) scale(1.24 1.24)">
+<rect x="-63" y="-12" width="126" height="12" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-46" y="-45" width="92" height="33" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-95" y="-58" width="190" height="16" rx="0" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<rect x="-84" y="-97" width="44" height="39" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="34" y="-97" width="38" height="39" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-69 -59v-25h20M53 -59v-25H43" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M72 -79H123M116 -106V-52" fill="none" stroke="#15171c" stroke-width="8"/>
+<circle cx="116" cy="-107" r="7" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<circle cx="116" cy="-53" r="7" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-29" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-5.4 -23.6l10.8 -10.8" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Look for the dark rim around the shaft as it enters the bore. A visible gap in the drawing can disappear in the shop." stroke-linecap="round" stroke-linejoin="round">
+<title>Look for the dark rim around the shaft as it enters the bore. A visible gap in the drawing can disappear in the shop.</title>
+<style>@keyframes m6c18bff634a9{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,46px)}100%{transform:translate(0px,46px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(83 225) rotate(0) scale(1 1)">
+<path d="M0 0v15h391v-15M391 15l20 -15v-15l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h391l-20 15z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(286 124) rotate(0) scale(1 1)">
+<path d="M-108 -3V69H108V-3" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="69" rx="108" ry="24" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-3" rx="108" ry="24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-3" rx="65" ry="14" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m6c18bff634a9 4s ease-in-out both">
+<rect x="227" y="6" width="118" height="69" rx="0" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="286" cy="6" rx="59" ry="13" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="286" cy="75" rx="59" ry="13" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

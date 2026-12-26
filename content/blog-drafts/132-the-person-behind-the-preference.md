@@ -4,6 +4,8 @@ I would put a small option on a request to have an object repaired.
 
 *Let me be there when you open it.*
 
+![The dial comes away. Which part of the clock did the customer hope to see?](scenes/132-a.svg)
+
 Imagine that I have taken an old clock to a repair shop. I would like to see what is inside. If you are going to recommend a repairer to me, it may be helpful to know that. How much would it help you to know why?
 
 | Why the clock matters | What I might ask |
@@ -27,6 +29,8 @@ What would I have to tell the person at the shop in order to leave with the cloc
 The second request is a good one for a piece of software. It is simple to communicate. The repairer can agree to it or tell me that this will take more time than they have. It lets me keep something to myself.
 
 It also has an obvious limitation. There may be a mark on the inside of the clock that I have never seen. If I told the repairer who used to work on it, they might have a good reason to show me the handwriting on the back of the face. I don't know enough to ask about it in advance.
+
+![The replacement has a clean face. A close look at three o’clock shows what the repair would take away.](scenes/132-b.svg)
 
 I am very much in favor of being able to tell someone why a clock matters to me. What I am less sure about is how much of the rest of my life I would like them to explain on the basis of what I said about the clock.
 

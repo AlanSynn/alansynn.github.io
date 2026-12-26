@@ -10,6 +10,8 @@ I would be very careful about interpreting the beautifully conventional flock th
 
 Give me a minute at the beginning of the afternoon and I can think of several interesting things to try. What if one wing folds before the other? Can I make the bird seem to be looking over its shoulder by keeping one wing still? What if I put the stick at the wrong end?
 
+![The fastener goes straight through the decorated bird. Moving the pivot would leave a hole.](scenes/176-a.svg)
+
 Give me the same minute at the end and I would probably use it to check that the fastener was going to hold until I got home. I suspect I could come out of this exercise looking like a person with a steadily declining interest in invention. What I have acquired in the intervening hour is an object I am rather fond of.
 
 Imagine wanting every child to take home a bird that works. I like this ambition. It gives the afternoon a destination and the bird a life beyond the classroom. At some point, a pair with a half-finished bird has to decide whether to try an odd idea or copy the one on the board. The time left until the bus arrives gives the same idea a different price every minute.
@@ -39,6 +41,8 @@ Somewhere between the spare fastener and a second complete bird there is a decis
 ## The bird that comes home looking ordinary
 
 Suppose I give the next class a hundred spare fasteners and a stack of replaceable mounts. At the end of the day I get the same flock. Is that evidence against my explanation?
+
+![Replace the small piece that takes the holes and try a different pivot. The face stays intact.](scenes/176-b.svg)
 
 I would want to see the wastebasket. A pair of students might have tried five wing positions, discovered a fairly good reason for the position in the drawing, and decided to keep it. Another might have set aside a single fastener for the trip home and spent the afternoon experimenting with the sound the wings make. A photograph of the birds could miss both afternoons.
 

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Cover the costly instrument before the researcher starts planning. Would it still appear on a purchase request?" stroke-linecap="round" stroke-linejoin="round">
+<title>Cover the costly instrument before the researcher starts planning. Would it still appear on a purchase request?</title>
+<style>@keyframes mc94ffa1a1147{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(178px,0px)}100%{transform:translate(178px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 286H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 294H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(553 284) rotate(0) scale(1.2 1.2)">
+<path d="M-36 0C66 -26 52 -135 0 -126" fill="none" stroke="#15171c" stroke-width="20"/>
+<path d="M-1 -152L-41 -95" fill="none" stroke="#5e646b" stroke-width="31"/>
+<path d="M9 -168L-56 -74" fill="none" stroke="#15171c" stroke-width="18"/>
+<circle cx="12" cy="-104" r="13" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-79" y="-68" width="89" height="11" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-74" y="-20" width="128" height="20" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 -52V-18" fill="none" stroke="#15171c" stroke-width="22"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc94ffa1a1147 4s ease-in-out both">
+<g transform="translate(362 284) rotate(0) scale(1.12 1.12)">
+<rect x="-74.5" y="-193" width="149" height="193" rx="1" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-74.5 -193l24 -20h149l-24 20z" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<path d="M74.5 -193l24 -20v193l-24 20z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 -171v-22l24 -20h23l-24 20v22l-7 -6l-6 6l-5 -6Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<rect x="-61.5" y="-26" width="30" height="13" rx="0" fill="#d3d7dd" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(145 213) rotate(0) scale(1.44 1.44)">
+<rect x="-66" y="-38" width="132" height="88" rx="8" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-65" y="-15" width="130" height="50" rx="2" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-30 -38L-20 -56H19L29 -38Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="37" y="-46" width="18" height="8" rx="5" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="6" r="35" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="6" r="28" fill="#15171c" stroke="#d3d7dd" stroke-width="2"/>
+<circle cx="0" cy="6" r="20" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-6" cy="-2" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="-52" y="-32" width="13" height="8" rx="1" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+</g>
+</svg>

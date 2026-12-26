@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Bring in a gray circle. Unlike another blue square, this is a choice nobody has seen yet." stroke-linecap="round" stroke-linejoin="round">
+<title>Bring in a gray circle. Unlike another blue square, this is a choice nobody has seen yet.</title>
+<style>@keyframes m575acbbc3842{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-244px,-9px)}100%{transform:translate(-244px,-9px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(176 131) rotate(-6) scale(0.81 0.81)">
+<rect x="-76" y="-87" width="152" height="174" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="45" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(338 153) rotate(6) scale(0.84 0.84)">
+<rect x="-76" y="-87" width="152" height="174" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-44" y="-44" width="88" height="88" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(523 145) rotate(-7) scale(0.86 0.86)">
+<rect x="-76" y="-87" width="152" height="174" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-44" y="-44" width="88" height="88" rx="0" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m575acbbc3842 4s ease-in-out both">
+<g transform="translate(512 264) rotate(10) scale(0.77 0.77)">
+<rect x="-76" y="-87" width="152" height="174" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="45" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

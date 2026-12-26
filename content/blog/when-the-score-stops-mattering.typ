@@ -16,6 +16,8 @@ I have spent a good part of my life trying to make programs run faster. If I cou
 
 Suppose tomorrow I give you the tool that helped me do it. By lunch your program is as fast as mine. I would be pleased to put that result in a paper about the tool. I would be considerably less pleased to take it into a conversation about my salary.
 
+#scene("when-the-score-stops-mattering/race.svg")[We both have the tool now. Which of us would you hire on the evidence of this run?]
+
 That is the difficulty I want to write about. The more successful I am at making my expertise available to other people, the less convincing my favorite argument about the value of my own work becomes.
 
 I expect AI to dominate quantified competition. Wherever we can specify a result, evaluate attempts, and use those evaluations to improve the next attempt, I expect machines to take over the work of getting better. This includes difficult research, clever algorithms, and improvements that once required years of specialist judgment. Difficulty can delay the process. It offers a poor claim to permanent ownership.
@@ -92,6 +94,8 @@ The reach of the systems that followed the Transformer surprised even some of th
 The paper “Vision language models are blind” showed striking difficulties with simple visual tasks. In some cases the visual features already contained information the system failed to use. #link("https://arxiv.org/abs/2407.06581")[\[10\]] A later evaluation reported considerable improvement alongside failures on altered familiar images. #link("https://vlmsarebiased.github.io/")[\[11\]] The observation I find most useful has a date attached to it.
 
 Suppose I put a cup in a drawer. Following it across successive frames, generating a plausible video in which it stays the same cup, and finding it after I shut the drawer require different evidence. SAM 3 uses memory in tracking objects, and VBench-2.0 evaluates object consistency and physical behavior in generated video. #link("https://arxiv.org/html/2511.16719v2")[\[23\]] #link("https://arxiv.org/html/2503.21755v2")[\[24\]] In a four-drawer retrieval task, Physical Intelligence reports improvements using a combination of recent visual history and longer-term language memory. #link("https://www.pi.website/research/memory")[\[12\]] A sentence that leaves out almost everything about an afternoon can preserve exactly the fact a robot needs about a cup.
+
+#scene("when-the-score-stops-mattering/drawer.svg")[Stop the film after the drawer closes. How much of it did you have to keep to find the cup?]
 
 I am much more interested now in what happens when somebody has a chance to work with the result. A flower opening and withering in RoSE4D is an object I can examine from a different direction. #link("https://arxiv.org/html/2412.05278v2")[\[16\]] In fabrication, a person who has spent a week explaining how a handle should feel can pick up the first one and discover a different way of holding it. In an encounter with a robot, a small change in the way it pulls can give me my first reason to think about how much control I want to retain.
 

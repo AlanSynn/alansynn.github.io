@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Edge on, the curl of the printed piece is taller than the gap it must pass through." stroke-linecap="round" stroke-linejoin="round">
+<title>Edge on, the curl of the printed piece is taller than the gap it must pass through.</title>
+<style>@keyframes m2eb585353496{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(19px,0px)}100%{transform:translate(19px,0px)}}
+@keyframes m59f2896cae00{0%{opacity:0}70%{opacity:0}83%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<ellipse cx="350" cy="282" rx="190" ry="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="299" y="69" width="260" height="58" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="299" y="181" width="260" height="58" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(331 98) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(331 208) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(531 98) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(531 208) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m2eb585353496 4s ease-in-out both">
+<g transform="translate(126 156) rotate(0) scale(1)">
+<path d="M-123 0C-12 0 76 9 154 -53L154 -30Q82 20 -123 20Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-116 4L-110 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-104 4L-98 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-92 4L-86 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-80 4L-74 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-68 4L-62 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-56 4L-50 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-44 4L-38 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-32 4L-26 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-20 4L-14 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-8 4L-2 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M4 4L10 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M16 4L22 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M28 4L34 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<path d="M40 4L46 15" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<g transform="translate(-96 9) rotate(0) scale(0.68)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m59f2896cae00 4s linear both">
+<g transform="translate(314 122) rotate(0) scale(1)">
+<path d="M-8 -16l-14 -20 M6 -17l4 -25 M18 -11l20 -12" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+</g>
+</svg>

@@ -10,6 +10,8 @@ To see why I would be tempted to do this experiment, imagine the alternatives. I
 
 With the drawings I can change one thing. I can show the same images on the same screen, make the same area available to inspect each one and decide in advance how to tell whether the difference mattered. I could use the answer to make a decision about an interface tomorrow. If generating a drawing takes a few seconds, should I show you each one as it becomes available or wait until I have all four?
 
+![A maker passes over three other birds to point at the curved blue wing on the last sketch.](scenes/097-a.svg)
+
 Somewhere between the first paragraph of my paper and the description of this experiment, however, I have made an assumption about what a person does with a drawing.
 
 ## What did I give up to make the question answerable?
@@ -35,6 +37,8 @@ I could do any of these experiments. I would probably learn something from each 
 I can still ask a small question. What happens to a part of an alternative after someone rejects the whole thing? I can follow that particular curve into the next drawing. Perhaps the maker tries it, discovers why it will not fit, and goes back to the original. It would be easy to count that as the same choice.
 
 There is a more difficult possibility. The maker looks at the curve and realizes that the birds I generated all look as if they are about to take off. They want a bird that has just landed. They draw a completely different wing.
+
+![The wing from the discarded sheet travels over to the new bird. The pencil can still change its curve.](scenes/097-b.svg)
 
 If I were writing software to find parts of the four drawings in the fifth one, this would be a difficult example. If my interest were in how looking at a set of alternatives helps someone develop an idea, this is a person I would like to talk to.
 

@@ -12,6 +12,8 @@ I can hide the descent behind a cloud. The audience will never see it. My mechan
 
 Try giving the sunrise half a second more. The return now has to average twenty centimeters a second. I have made a subtle change to the part of the movement I can see and doubled the speed I need from the part I can't.
 
+![It takes the sun three seconds to rise and only one to fall. Watch the last second.](scenes/139-a.svg)
+
 ## A rather expensive half second
 
 There is an interesting difference between changing the speed of a whole piece and changing the speed of one part of it. Give the entire performance twice as long. In the first version I can now take six seconds on the way up and two on the way down. If I play the same film at half speed, I see exactly that result. The second edit, taking half a second from the way down and giving it to the way up, has done considerably more to the character of the movement in spite of its modest appearance on the timeline.
@@ -33,6 +35,8 @@ Cut a second sun out of the same piece of paper. Give the first sunrise its thre
 I could put them on opposite sides of a wheel that takes two turns of the handle to go around once. That gives me a useful picture of the timing. It also gives the sun a curved path, which I may or may not be willing to accept. A solution to one problem has given me a good reason to examine another property of the line. How attached am I to the idea of a perfectly vertical sunrise?
 
 This is one of the things I find particularly attractive about mechanical design. I can begin with what looks like an unreasonable demand on the motion of an object and work my way back to a question about which object it has to be. The audience may be willing to accept a substitution that I would have a hard time defending if I were making a machine for moving a glass of water.
+
+![Behind the scenery a second sun waits on the opposite end of a rotating arm.](scenes/139-b.svg)
 
 ## What to put in the design window
 

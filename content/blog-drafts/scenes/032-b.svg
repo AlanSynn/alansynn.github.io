@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The screen freezes at the top of the jump. The clock beside it keeps running." stroke-linecap="round" stroke-linejoin="round">
+<title>The screen freezes at the top of the jump. The clock beside it keeps running.</title>
+<style>@keyframes m3e6af8eb84cb{0%{transform:translate(0px,0px)}11%{transform:translate(0px,0px)}26%{transform:translate(69px,-64px)}37%{transform:translate(109px,-76px)}53%{transform:translate(109px,-76px)}69%{transform:translate(157px,-61px)}84%{transform:translate(233px,0px)}100%{transform:translate(233px,0px)}}
+@keyframes m8f297f8a3f5c{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(258deg)}100%{transform:rotate(258deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(359 162) rotate(0) scale(1.1 1.1)">
+<rect x="-23" y="96" width="46" height="37" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-58" y="133" width="116" height="6" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-266" y="-104" width="532" height="215" rx="10" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-255" y="-94" width="510" height="182" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="99" r="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<rect x="-237" y="-83" width="474" height="164" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-210 62H210" fill="none" stroke="#15171c" stroke-width="4"/>
+<g class="action" style="transform-origin:0px 0px;animation:m3e6af8eb84cb 4s linear both">
+<g transform="translate(-186 29) rotate(0) scale(0.73 0.73)">
+<path d="M0 -38H29V-23H47V-6H27V13H12V29H-28V11H-45V-15H-29V-4H-12V-38Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="-32" width="11" height="11" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-20 29V38H-7M6 29V38H17" fill="none" stroke="#15171c" stroke-width="5"/>
+</g>
+</g>
+<g transform="translate(151 -12) rotate(0) scale(0.65 0.65)">
+<rect x="-15" y="-95" width="30" height="23" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="78" fill="#ffffff" stroke="#15171c" stroke-width="6"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(30) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(90) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(150) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(210) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(270) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(330) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8f297f8a3f5c 4s ease-in-out both">
+<path d="M0 9V-52" fill="none" stroke="#1d4e89" stroke-width="7"/>
+</g>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

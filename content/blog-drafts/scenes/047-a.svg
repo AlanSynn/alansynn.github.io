@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Watch the two handles while the stripes slide. Only the open handle lets the background move through it." stroke-linecap="round" stroke-linejoin="round">
+<title>Watch the two handles while the stripes slide. Only the open handle lets the background move through it.</title>
+<style>@keyframes mc3af971e8c90{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(36px,0px)}100%{transform:translate(36px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(170 178) rotate(0) scale(0.91 0.91)">
+<g class="action" style="transform-origin:0px 0px;animation:mc3af971e8c90 4s ease-in-out both">
+<rect x="-138" y="-108" width="276" height="216" rx="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-121" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="-85" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="-49" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="-13" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="23" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="59" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="95" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(0 -4) rotate(0) scale(1.15 1.15)">
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#15171c" stroke-width="17"/>
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#ffffff" stroke-width="11"/>
+<path d="M-48 -8V49Q-48 75 0 75T48 49V-8Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-8" rx="48" ry="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 15V47" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+</g>
+</g>
+<g transform="translate(504 178) rotate(0) scale(0.91 0.91)">
+<g class="action" style="transform-origin:0px 0px;animation:mc3af971e8c90 4s ease-in-out both">
+<rect x="-138" y="-108" width="276" height="216" rx="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-121" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="-85" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="-49" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="-13" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="23" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="59" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<rect x="95" y="-106" width="16" height="212" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<rect x="51" y="-3" width="26" height="54" rx="0" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="59" y="-3" width="16" height="54" rx="0" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<g transform="translate(0 -4) rotate(0) scale(1.15 1.15)">
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#15171c" stroke-width="17"/>
+<path d="M33 0C96 -12 89 48 29 53" fill="none" stroke="#ffffff" stroke-width="11"/>
+<path d="M-48 -8V49Q-48 75 0 75T48 49V-8Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-8" rx="48" ry="12" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 15V47" fill="none" stroke="#d3d7dd" stroke-width="4"/>
+</g>
+</g>
+</svg>

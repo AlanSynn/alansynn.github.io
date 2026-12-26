@@ -4,6 +4,8 @@ Move the command for merging layers to a different menu and I can learn its new 
 
 Ask a student to make that edit in a program they have never seen. I do not mind how many menus they open if the first question they ask is whether the tree still exists on its own.
 
+![Move the foreground tree. The cloud still has its small projecting nose, even where the leaves hid it.](scenes/116-a.svg)
+
 Here are two files I could give the student. Both open to exactly the same picture.
 
 ![One picture made of a sky layer and a tree layer and a flattened copy can look identical.](figures/116.svg)
@@ -49,6 +51,8 @@ This is where teaching someone to use AI becomes interesting to me. I can ask fo
 I would like to give the student a task on which the best thing to do is merge some layers. They have finished the background for a film. It includes a forest of a hundred trees, each with several hundred leaves. They would like to work on the movement of one bird. Moving the background takes longer than playing the movement they are trying to see.
 
 This time I am hoping they will ask me which parts of the background we still plan to change. If all I want is a picture behind the bird, I can give them a copy of the forest flattened into one image and keep the original somewhere else. If the bird has to land on a branch, perhaps we will want to separate out that one tree. If the leaves have to move when the bird lands, our answer changes again.
+
+![When the bird lands, only one branch needs to give under its weight. Which part of the forest should stay editable?](scenes/116-b.svg)
 
 A student who does this well might have forgotten where to find the command I taught them in the first program. They might even have to ask the program how to do it. There is something I want them to be able to do before they ask. I want them to be able to tell the person making the next part of the film what will still be possible with the file they are about to receive.
 

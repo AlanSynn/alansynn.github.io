@@ -6,6 +6,8 @@ I have no complaint about cake. I am curious how far away the next question is a
 
 There is a good reason to be pleased with my second answer. Perhaps I have just learned that four people need four portions and that the size of the thing we are cutting matters less than the relationship between the pieces. A change from a round pizza to a rectangular cake might have taken some thought. Give me another pizza with a different name written over each chair and I am a little less impressed.
 
+![An evening at the telescope. Time spent swinging from the Moon toward a planet comes out of the same twenty minutes.](scenes/182-a.svg)
+
 I think this is quite an interesting design problem for a machine that can write as many exercises as I am willing to do. Given a good first question, which parts of it should the machine go to considerable trouble to preserve? What would I like it to change?
 
 ## Four pieces of an evening
@@ -28,6 +30,8 @@ I have changed two things at once. Time is a little harder to put on a plate, an
 Try an evening when the four of us have agreed to look at the Moon. The telescope is already pointed at it. Pretend for a moment that changing places costs nothing. Five minutes apiece will work well. Now do something slightly unpleasant to my pizza. Every cut takes away a thin strip of food. The four friends may have an excellent reason to discuss how many cuts are necessary.
 
 I quite like the idea of making this last exercise physically. Cut a piece of paper with a broad marker by coloring in the part that each cut would remove. Fold it to find the middle. Draw two lines at right angles through the center of a disk. The four remaining pieces can be quite beautifully equal. Put them back together. What fraction of the original paper did each person get?
+
+![Draw the width of each cut on a paper pizza. Four equal shares remain, each smaller than a quarter of what you started with.](scenes/182-b.svg)
 
 There is a surprisingly small change of wording between a promise to give each person the same amount and a promise to give each a quarter of what was on the table when we arrived. My first two problems gave me no reason to notice the difference. Somebody drawing a thick line has given me a good reason to go back and read both promises carefully.
 

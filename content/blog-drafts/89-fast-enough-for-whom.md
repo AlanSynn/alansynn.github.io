@@ -4,6 +4,8 @@ One of the first things I would do to find out whether I had made a drawing prog
 
 Record a few minutes of somebody drawing, keep the positions and times of the pen, and play them back against two versions of the program. This is a comparison I would be happy to make as an engineer. I know that the two implementations have been asked to draw exactly the same lines. If the new one takes less time, I can start looking for the part of the implementation that made the difference.
 
+![Replay a recorded stroke. The ink reaches the tip of the pen throughout the movement.](scenes/089-a.svg)
+
 What if the part of the improvement I care most about is that the person no longer has to draw one of those lines?
 
 I find this distinction useful when thinking about the relationship between systems research and HCI. We can learn a great deal from a latency distribution. A claim that a system has improved someone's experience also requires us to understand where the measured operations occur within that experience.
@@ -47,6 +49,8 @@ The arithmetic mean has fallen from 29.8 to 19.9 milliseconds. I find it plausib
 ## Where the delay occurs in an activity
 
 A pause of half a second before I put the pen down gives me time to wonder whether the application is ready. The same pause after I begin drawing gives me a different problem. The line under my hand is missing. I may already be correcting a stroke the computer has yet to show me.
+
+![The pen repeats its path. Halfway across, a finger points to where ink is missing. How much of the line would you try to draw again?](scenes/089-b.svg)
 
 Run the same recorded stroke through both systems and any difference in how people would correct it disappears from the experiment. That is a fine way to measure the renderer. It is an unfortunate way to investigate how often a person has to draw a line twice.
 

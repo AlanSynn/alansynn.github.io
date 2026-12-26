@@ -30,9 +30,13 @@ There is a small mechanical project hiding in this drawing. I would like to put 
 
 There is a more serious omission. I have made a very good argument for why a point in the middle will remain still when the ends are exactly opposite one another. What happens to the face?
 
+![Bolt the face to the turning bar. Its nose stays put while its smile turns upside down.](scenes/038-a.svg)
+
 Draw two eyes and a mouth on the transparent paper, with the nose at the pin. Half a turn later the face is upside down. I can have two very different opinions about the success of my little invention depending on whether I am watching the nose or looking at the expression. The drawing has been extremely generous to me about what it means for a face to stay still.
 
 One way to repair it is to put the face on a separate piece with a joint at the midpoint. I can arrange for the ends to turn and for the face to stay upright. If I attach it to the fixed frame while I am at it, there is a rather embarrassing question about why I am going to so much trouble to manufacture a stationary point in the first place. Screw the face to the box. Let the two ends move behind it.
+
+![Fasten the face to the box. The bar now turns behind it without moving a single feature.](scenes/038-b.svg)
 
 What I was interested in, it turns out, was the opportunity to move the face a *little*. Change the separation of the endpoints and give the character a very slight circular motion while the two arms are flailing about. I have a reason to keep the moving midpoint. I now need a way of controlling the orientation of a part whose position changes. This is quite a bit more of a mechanism than I had on the transparent paper.
 

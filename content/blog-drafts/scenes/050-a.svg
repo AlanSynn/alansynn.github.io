@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="As you move across the window, the narrow post disappears behind the frame and emerges on the other side." stroke-linecap="round" stroke-linejoin="round">
+<title>As you move across the window, the narrow post disappears behind the frame and emerges on the other side.</title>
+<style>@keyframes m0dea9daebba5{0%{transform:translate(0px,0px)}8%{transform:translate(0px,0px)}55%{transform:translate(81px,0px)}77%{transform:translate(81px,0px)}98%{transform:translate(133px,0px)}100%{transform:translate(133px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<rect x="130" y="24" width="340" height="192" rx="0" fill="#e5effa" stroke="#d3d7dd" stroke-width="3"/>
+<path d="M130 172Q206 90 294 148T470 121V216H130" fill="#c8daee" stroke="none" stroke-width="3"/>
+<circle cx="208" cy="77" r="25" fill="#ffffff" stroke="none" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m0dea9daebba5 4s linear both">
+<rect x="209" y="66" width="20" height="147" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="219" cy="65" r="12" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<rect x="120" y="14" width="360" height="212" rx="0" fill="none" stroke="#15171c" stroke-width="8"/>
+<path d="M121 100H478" fill="none" stroke="#15171c" stroke-width="6"/>
+<rect x="277" y="15" width="46" height="211" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="106" y="226" width="388" height="10" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M285 19V220" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</svg>

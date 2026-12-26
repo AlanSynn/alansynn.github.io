@@ -80,7 +80,9 @@ is the importance-sampling ratio and $hat(A)_t$ is the advantage estimate.
 Diagrams drawn in native Typst render as embedded SVG. Coordinates may be
 absolute or relative to the container:
 
-#figure(
+#html.elem(
+  "figure",
+  attrs: ("role": "img", "aria-label": "A triangle drawn with three relative coordinates."),
   html.frame(
     block(fill: rgb("eef2f6"), inset: 8pt, width: 460pt, radius: 4pt)[
       #box(width: 460pt, height: 3.4cm)[
@@ -93,11 +95,12 @@ absolute or relative to the container:
         ]
       ]
     ]
-  ),
-  caption: [A native Typst polygon, rendered to SVG at build time.],
+  ) + html.elem("figcaption", [A native Typst polygon, rendered to SVG at build time.]),
 )
 
 That is the whole pipeline: write prose and math, get crisp typeset output.
+
+#scene("usage-guide/preview.svg")[The bird moves from the page to the preview. Pause halfway to examine the outline.]
 
 == Callouts and images
 
@@ -117,3 +120,8 @@ A co-located image lives in a folder next to the post's `.typ` file
   width: 460pt,
 )
 
+For an animated SVG, keep the keyframes in the drawing and write
+`#scene("usage-guide/drawing.svg")[Caption]`. The path starts at
+`content/blog/`. The player follows the duration in the drawing.
+
+#scene("usage-guide/drawing.svg")[A drawing can also carry its own motion. Drag the playback control to stop the pencil.]

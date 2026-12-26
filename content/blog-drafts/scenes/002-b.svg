@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Watch the foot nearest the handle. Each step could also give a listener a clue to the robot’s position." stroke-linecap="round" stroke-linejoin="round">
+<title>Watch the foot nearest the handle. Each step could also give a listener a clue to the robot’s position.</title>
+<style>@keyframes m60276d8c93e6{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(120px,0px)}100%{transform:translate(120px,0px)}}
+@keyframes m5490877dcd3a{0%{transform:rotate(12deg)}8%{transform:rotate(12deg)}28%{transform:rotate(-12deg)}48%{transform:rotate(12deg)}68%{transform:rotate(-12deg)}88%{transform:rotate(12deg)}100%{transform:rotate(12deg)}}
+@keyframes m7cc8ec194a42{0%{transform:rotate(-12deg)}8%{transform:rotate(-12deg)}28%{transform:rotate(12deg)}48%{transform:rotate(-12deg)}68%{transform:rotate(12deg)}88%{transform:rotate(-12deg)}100%{transform:rotate(-12deg)}}
+@keyframes m9ad0cbad23b3{0%{opacity:0}47%{opacity:0}52%{opacity:1}61%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 280H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 288H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m60276d8c93e6 4s ease-in-out both">
+<g transform="translate(334 158) rotate(0) scale(1.12 1.12)">
+<rect x="-80" y="-28" width="160" height="56" rx="18" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="69" y="-19" width="42" height="30" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="95" cy="-6" r="6" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-24 -28L-116 -92L-165 -92" fill="none" stroke="#15171c" stroke-width="10"/>
+<g transform="translate(60 0) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m5490877dcd3a 4s linear both">
+<path d="M0 0L-21 51L17 94" fill="none" stroke="#15171c" stroke-width="16"/>
+<circle cx="0" cy="0" r="16" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-21" cy="51" r="11" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="18" cy="96" rx="13" ry="7" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(-60 0) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 0px;animation:m7cc8ec194a42 4s linear both">
+<path d="M0 0L-21 51L17 94" fill="none" stroke="#15171c" stroke-width="16"/>
+<circle cx="0" cy="0" r="16" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="-21" cy="51" r="11" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="18" cy="96" rx="13" ry="7" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<path d="M-199 -117L-185 -97L-162 -92" fill="none" stroke="#5e646b" stroke-width="28"/>
+<circle cx="-163" cy="-93" r="15" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9ad0cbad23b3 4s linear both">
+<path d="M327 248l-25 -16M324 260l-32 -1M445 254l24 -11" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+</svg>

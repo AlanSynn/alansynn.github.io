@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The middle region touches all three neighbors. A pencil can check this map. What would convince me about every map?" stroke-linecap="round" stroke-linejoin="round">
+<title>The middle region touches all three neighbors. A pencil can check this map. What would convince me about every map?</title>
+<style>@keyframes me595f55d2130{0%{opacity:0}5%{opacity:0}14%{opacity:1}100%{opacity:1}}
+@keyframes m3450ee076734{0%{opacity:0}23%{opacity:0}32%{opacity:1}100%{opacity:1}}
+@keyframes mc113706c58bc{0%{opacity:0}41%{opacity:0}50%{opacity:1}100%{opacity:1}}
+@keyframes mf7cceda2979c{0%{opacity:0}59%{opacity:0}68%{opacity:1}100%{opacity:1}}
+@keyframes mea98c168d19c{0%{opacity:0}65%{opacity:0}74%{opacity:1}100%{opacity:1}}
+@keyframes m5ee44e69a5d4{0%{transform:translate(0px,0px)}6%{transform:translate(0px,0px)}25%{transform:translate(-21px,107px)}43%{transform:translate(-213px,22px)}62%{transform:translate(-108px,40px)}85%{transform:translate(-70px,54px)}100%{transform:translate(-70px,54px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(92 112) rotate(6) scale(1.27)">
+<path d="M-5 0L0 -26L5 0L6 125H-6Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -27L-5 0H5Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-1 -21L0 -26L1 -21Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(119 120) rotate(6) scale(1.27)">
+<path d="M-5 0L0 -26L5 0L6 125H-6Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -27L-5 0H5Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-1 -21L0 -26L1 -21Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(146 128) rotate(6) scale(1.27)">
+<path d="M-5 0L0 -26L5 0L6 125H-6Z" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -27L-5 0H5Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-1 -21L0 -26L1 -21Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(372 177) rotate(-6) scale(1)">
+<rect x="-169.5" y="-143" width="351" height="300" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-175.5" y="-150" width="351" height="300" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<path d="M0 -119L22 -60L14 -37L52 -20L57 -8L139 8L141 -58L81 -82L71 -116L49 -107L29 -131Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M57 -8L37 26L-3 35L-15 61L-76 94L-58 135L-14 107L3 121L66 99L84 63L130 68L139 8Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-76 94L-15 61L-3 35L-51 -10L-43 -32L14 -37L22 -60L0 -119L-58 -112L-95 -77L-130 -77L-115 -42L-131 -5L-122 52L-100 49Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M14 -37L52 -20L57 -8L37 26L-3 35L-51 -10L-43 -32Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:me595f55d2130 4s linear both">
+<path d="M0 -119L22 -60L14 -37L52 -20L57 -8L139 8L141 -58L81 -82L71 -116L49 -107L29 -131Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3450ee076734 4s linear both">
+<path d="M57 -8L37 26L-3 35L-15 61L-76 94L-58 135L-14 107L3 121L66 99L84 63L130 68L139 8Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc113706c58bc 4s linear both">
+<path d="M-76 94L-15 61L-3 35L-51 -10L-43 -32L14 -37L22 -60L0 -119L-58 -112L-95 -77L-130 -77L-115 -42L-131 -5L-122 52L-100 49Z" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mf7cceda2979c 4s linear both">
+<path d="M14 -37L52 -20L57 -8L37 26L-3 35L-51 -10L-43 -32Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mea98c168d19c 4s linear both">
+<path d="M-41 -14L-25 -31M-36 0L1 -35M-25 10L18 -31M-13 18L29 -24M-5 28L40 -18M13 27L47 -9" fill="none" stroke="#1d4e89" stroke-width="4"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5ee44e69a5d4 4s linear both">
+<g transform="translate(477 133) rotate(-27) scale(1.13)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

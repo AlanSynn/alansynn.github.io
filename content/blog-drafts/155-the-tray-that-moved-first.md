@@ -12,6 +12,8 @@ It is a little embarrassing how much easier it is to answer this question when I
 
 Suppose I decide that asking questions of a person is expensive. Instead I collect more demonstrations. I move the entire serving station to the other side of the room. I use a different table. I invite somebody considerably taller than the first person to stand on the other side of it. The camera images have changed beyond recognition. If every person begins by putting the middle of the tray under the dispenser, the two outlines still fall on top of each other.
 
+![Move the tray with the cup. The cup stays centered but misses the nozzle.](scenes/155-a.svg)
+
 Here is a small piece of arithmetic I can use to decide whether to ask for another afternoon of demonstrations. Give me the horizontal positions of the nozzle, the center of the tray and the cup at the end of each reach. I subtract the first number from the third and put the result in one column. I subtract the second number from the third and put it in the next column. If the first two positions agree every time, my two columns have to agree for every reach, even the ones in which the person misses.
 
 I can estimate the spread of those errors very accurately. I have learned practically nothing about which object the person was trying to line up with. I might actually lose the one demonstration I needed by asking somebody to tidy the table before I start recording.
@@ -31,6 +33,8 @@ Even the two outlines are leading. Perhaps the operator would like to slide the 
 There is a reason to let somebody do this in a copy of the scene. In a real demonstration a person can set the tray straight before I have even noticed that it was crooked. If I keep the picture from just before the correction, we can both make changes to it. I move the cup to solve the problem. You undo my change and move the tray. For once the difference between our accounts of the task is visible in the same picture.
 
 I would keep both edits. Give the robot a second cup already sitting on the tray and run the exercise again. Moving the whole tray now means moving somebody else's drink. The first disagreement may turn out to have been about how many things we expected to be serving. It might also have been about how far we were willing to reach. I am much more optimistic about finding out when a person can show me an arrangement in which their answer changes.
+
+![Line up the cup for a refill. Its new position is near the edge of the tray.](scenes/155-b.svg)
 
 There is a temptation to attach each segment to the nearest object. Bring the nozzle close to the rim and that may work beautifully. Raise the nozzle without changing where the liquid would land and see what happens. Distance is a convenient guess about a relationship. It is an awfully indirect way to describe what filling a cup means.
 

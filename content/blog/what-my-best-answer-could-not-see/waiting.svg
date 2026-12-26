@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The hands of the clock move. A second phone remains silent." stroke-linecap="round" stroke-linejoin="round">
+<title>The hands of the clock move. A second phone remains silent.</title>
+<style>@keyframes m8eb420654a04{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(300deg)}100%{transform:rotate(300deg)}}
+@keyframes m87ffecb3dd0b{0%{opacity:1}1%{opacity:1}5%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(197 168) rotate(0) scale(1.19)">
+<circle cx="0" cy="0" r="91" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="80" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(30 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(60 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(120 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(150 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(210 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(240 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(300 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(330 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<path d="M0 0L-7 -41" fill="none" stroke="#15171c" stroke-width="8"/>
+<g class="action" style="transform-origin:0px 0px;animation:m8eb420654a04 4s ease-in-out both">
+<path d="M0 0L0 -55" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-3.5 3.5L3.5 -3.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+<g transform="translate(512 177) rotate(0) scale(1)">
+<rect x="-77" y="-140" width="154" height="280" rx="21" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-68" y="-130" width="136" height="260" rx="16" fill="#ffffff" stroke="none" stroke-width="0"/>
+<rect x="-25" y="-124" width="50" height="9" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-20 117L20 117" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m87ffecb3dd0b 4s linear both">
+<g transform="translate(512 174) rotate(0) scale(1)">
+<rect x="-58" y="-26" width="116" height="52" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<text x="0" y="9" text-anchor="middle" font-size="27" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#ffffff">I’m here</text>
+</g>
+</g>
+</svg>

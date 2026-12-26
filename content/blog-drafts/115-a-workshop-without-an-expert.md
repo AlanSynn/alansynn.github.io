@@ -4,6 +4,8 @@ One of the more interesting things we could do with an AI assistant in a worksho
 
 Imagine three people at a table. One can read a plan, one can tell when a printed part is warped, one knows how the figure should move. Give each a few minutes alone with a mechanism that binds. Then let them work together.
 
+![Edge on, the curl of the printed piece is taller than the gap it must pass through.](scenes/115-a.svg)
+
 Here is how I would arrange the second part of the exercise. Give them a drawing of the mechanism in the position in which it gets stuck. Ask each person to mark the drawing.
 
 | What they know | What they might mark |
@@ -35,6 +37,8 @@ What could a computer do here? Even lining up a photograph of the object with th
 One feature I would like to try is to let someone ask a question by putting a finger on a point in the photograph. What touches this? Where will it be a quarter turn later? If I change the height of the hand, does this point have to move too?
 
 Some of these questions a program can answer if it has an adequate model of the mechanism. In this case it has a drawing of a flat part. I am more interested in whether the program can put the person holding the bent piece in a position to correct the model. It might be enough to ask them to hold the piece against the outline on the screen. The person moving the hand can watch which parts of the outline pass through the gap.
+
+![Hold the real part up to its straight outline. The corner passes the clearance line before the rest of the piece arrives.](scenes/115-b.svg)
 
 A really good assistant may be able to tell all three of them what to do. Why would I want to make this a group activity?
 

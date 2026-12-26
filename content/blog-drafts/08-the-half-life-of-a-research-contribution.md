@@ -10,6 +10,8 @@ Consider a program that needs the same quantity twice. We can save it the first 
 
 The memory operations got twice as fast. If somebody had told me only that, I might have become even more confident in my recommendation. What happened to arithmetic mattered more.
 
+![File the first answer for later. Getting it back takes a second trip to the drawer.](scenes/008-a.svg)
+
 ## What the old machine taught me
 
 On the older machine I can make an excellent figure for a paper by plotting the time taken by the two programs as the number of repeated operations increases. Every additional opportunity to reuse the result seems to be another argument in my favor. Now give the paper to a person building the newer machine. What would I have to put alongside the plot to make them a little suspicious of my conclusion?
@@ -31,6 +33,8 @@ What I can still do is ask which work I am committed to doing either way, and wh
 I have more sympathy for a very detailed explanation of why *this* program could afford to throw *this* result away. Where were the inputs the second time around? Could the value be reconstructed from a small part of the original data? Could we do it at the place where it was going to be used? What other work had we arranged around the assumption that a copy of the answer would be there?
 
 A good example outside the original decision would be deciding what to keep after a long simulation. I can keep a beautiful movie for very little space compared with the state from which I rendered it. If somebody asks to see the back of the object, I may have to run the whole simulation again. I might instead keep the state every few seconds and redo only the intervening work. The useful question I have borrowed from the little program is what I would have to keep in order to be able to do that. Are a few positions sufficient? Does the next step depend on the velocities, on previous contacts, on a sequence of decisions the user made during the run?
+
+![The film keeps one view of the cup. Turn the camera behind it and the film still shows the front.](scenes/008-b.svg)
 
 The ability to redo an operation is itself a property of a system somebody has to design. I can make the simulation much faster in isolation and still be a very long way from being able to throw its output away. This is the kind of detail I hope the old paper will make me sensitive to.
 

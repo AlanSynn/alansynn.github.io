@@ -2,6 +2,8 @@
 
 A photograph shows the front of a cabinet. The reconstruction gives it a beautiful wooden back. A second reconstruction leaves it open so that cables can pass through. Both reproduce the photograph.
 
+![The back panel slides away. From the front the closed cabinet still looks complete.](scenes/049-a.svg)
+
 If the cabinet has doors, a surprisingly good answer to the question of what is behind them may be to ask me to open one. I find this interesting because much of the excitement about a system that can generate the back of an object from a single image comes from how little it needs to ask of me.
 
 There are circumstances in which I would happily let the system finish the cabinet. Suppose I am making a game and need a cabinet against a wall. A player may eventually move it to the center of the room. At that point I need a back that belongs in the same game as the front. The person who photographed the cabinet might have no particular authority over what goes there.
@@ -19,6 +21,8 @@ But imagine that a carpenter buys fifty pairs of identical cabinets and makes an
 As an engineer I would be delighted to have this collection. In a typical evaluation I might spend most of my time examining the failures, trying to understand which cues a better system could have used. Here I know something about when the information I am looking for entered the world. It arrived after the exposure. I can ask a fairly clean question about the relationship between the evidence supplied to a system and the confidence with which it will complete an object.
 
 In fact, look at the two drawings of the back again. In neither drawing have I bothered to put in the little opening the carpenter might have made. If I give the system a choice of two models, the one with most of its back intact may be a good answer to every question on my test. A small hole would affect very little of the surface area and very few of the pixels of a photograph taken from across the room. It happens to be the entire reason I asked for the reconstruction.
+
+![The cord is thin enough for the opening. Try getting the molded plug through it.](scenes/049-b.svg)
 
 ## The view I would pay for
 

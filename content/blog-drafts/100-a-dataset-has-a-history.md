@@ -16,6 +16,8 @@ In the first collection the difference gives me a reason to investigate the cup,
 
 The question I forgot to ask was what made the photographer move on to the next object.
 
+![The camera gets its successful lift. How many cups slipped out of the jaws before this photograph?](scenes/100-a.svg)
+
 ## The missing attempts
 
 It seems easy to fix the first problem. Save all two hundred pictures, including the failures, and tell me how many times each object was attempted. Now I can tell you that in these trials the robot picked up a block nine times as often as it picked up a cup.
@@ -37,6 +39,8 @@ Writing down the number of attempts got me an answer. To decide which problem to
 Discarding the failures may have been a reasonable decision. If I want an example of how to hold a cup, I can use either collection. If I want to teach the robot to try again after it knocks the cup over, the most useful few seconds may have been deleted from both.
 
 Even if I kept a picture of every failure, I could lose the distinction between two different movements. In the first the robot turns the cup over by accident. In the second it deliberately lays the cup on its side so that it can get a finger through the handle. Stop the recording there and the two attempts might look identical.
+
+![The cup rolls onto its side. A finger of the gripper can now approach the opening in the handle.](scenes/100-b.svg)
 
 One way I can help the next researcher is to keep the movement that follows. Another is to say what I asked the robot to do. If I had filled the cup with water, the second strategy would be a poor way of doing almost anything I would usually want to do with a cup.
 

@@ -4,6 +4,8 @@ There is a kind of answer I suspect I would find very frustrating as a roboticis
 
 *You can feel it.*
 
+![Pull the string on a trial wing and let go. The return trip matters just as much as the bend.](scenes/127-a.svg)
+
 Suppose someone is teaching me to choose a piece of material for the wing of a little bird. I need a strip that will bend when I pull a string and spring back when I let go. Two strips look exactly the same. My teacher picks each one up, bends it a little and hands me the second.
 
 ![Hold the strip against the table with one hand and use the other to lift the end. The two strips bend by different amounts.](figures/127.svg)
@@ -29,6 +31,8 @@ Ask the teacher what they felt and we are back where we started.
 As an engineer I am inclined to add a sensor. I want to look at the force the teacher applied over the course of the movement. I would also like to find out when they became certain about which strip to hand me. Did they even get to the end of the movement before they knew? Did they wait to see what the strip did when they let go?
 
 I could spend a long time making a precise measurement of how far the two strips bent and discover that the person who picked one of them was waiting to see which one came back.
+
+![Bend the two samples to the same height and release them. One strip stays bent when the fingers leave.](scenes/127-b.svg)
 
 ## An instruction I can understand after I know how to do it
 

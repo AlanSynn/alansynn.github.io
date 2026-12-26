@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Slip the third gear out of the triangle. Now the gears can turn, but the pin at the bird’s wing has no drive." stroke-linecap="round" stroke-linejoin="round">
+<title>Slip the third gear out of the triangle. Now the gears can turn, but the pin at the bird’s wing has no drive.</title>
+<style>@keyframes mbf86ffc5a815{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(120deg)}100%{transform:rotate(120deg)}}
+@keyframes mf3ab1c567b8c{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(-120deg)}100%{transform:rotate(-120deg)}}
+@keyframes m351634add992{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(202px,116px)}100%{transform:translate(202px,116px)}}
+@keyframes mbb425f0dfb9e{0%{opacity:0}68%{opacity:0}86%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<ellipse cx="376" cy="309" rx="255" ry="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<g transform="translate(225 224) rotate(0) scale(0.9)">
+<g class="action" style="transform-origin:0px 0px;animation:mbf86ffc5a815 4s ease-in-out both">
+<g transform="translate(0 0) rotate(0) scale(1.473)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:149px 0px;animation:mf3ab1c567b8c 4s ease-in-out both">
+<g transform="rotate(15 149 0)">
+<g transform="translate(149 0) rotate(0) scale(1.473)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<circle cx="0" cy="0" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-5 5L5 -5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="149" cy="0" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M144 5L154 -5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+<g transform="translate(295 85) rotate(0) scale(0.91)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-72 -6 L-138 -27 -114 5 -131 22 -61 17 Q-5 83 47 34 Q77 4 58 -32 Q-11 -60 -72 -6Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M15 51l1 19 18 0 M-8 48l-4 22h-17" fill="none" stroke="#15171c" stroke-width="4"/>
+<g transform="translate(54 -37) rotate(0) scale(1)">
+<path d="M27 -8 L69 1 L25 9Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 -2C-38 -35 9 -49 28 -17 Q42 17 7 28 Q-29 40 -29 -2Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-26 -16Q-9 -37 24 -19Q-9 -50 -26 -16Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="12" cy="-10" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="15" cy="-11" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(-7 -1) rotate(28) scale(1)">
+<path d="M6 13 Q-19 35 -101 -15 Q-68 -10 -32 -37 Q-5 -49 16 -28 Q30 -6 6 13Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 -8Q-40 10 -6 -18M-60 0Q-31 20 -1 -7" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g transform="translate(-7 -1) rotate(0) scale(0.7)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m351634add992 4s ease-in-out both">
+<g transform="translate(291 108) rotate(0) scale(0.9)">
+<g transform="translate(0 0) rotate(0) scale(1.473)">
+<path d="M44.43 -11.91L45.43 -7.20L54.70 -5.75L54.70 5.75L45.43 7.20L44.43 11.91L42.94 16.48L50.25 22.37L44.50 32.33L35.75 28.95L32.53 32.53L28.95 35.75L32.33 44.50L22.37 50.25L16.48 42.94L11.91 44.43L7.20 45.43L5.75 54.70L-5.75 54.70L-7.20 45.43L-11.91 44.43L-16.48 42.94L-22.37 50.25L-32.33 44.50L-28.95 35.75L-32.53 32.53L-35.75 28.95L-44.50 32.33L-50.25 22.37L-42.94 16.48L-44.43 11.91L-45.43 7.20L-54.70 5.75L-54.70 -5.75L-45.43 -7.20L-44.43 -11.91L-42.94 -16.48L-50.25 -22.37L-44.50 -32.33L-35.75 -28.95L-32.53 -32.53L-28.95 -35.75L-32.33 -44.50L-22.37 -50.25L-16.48 -42.94L-11.91 -44.43L-7.20 -45.43L-5.75 -54.70L5.75 -54.70L7.20 -45.43L11.91 -44.43L16.48 -42.94L22.37 -50.25L32.33 -44.50L28.95 -35.75L32.53 -32.53L35.75 -28.95L44.50 -32.33L50.25 -22.37L42.94 -16.48Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="34" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M-6 10L-8 34Q0 37 8 34L6 10" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="13" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="5" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mbb425f0dfb9e 4s linear both">
+<g transform="translate(287 84) rotate(0) scale(1)">
+<path d="M-8 -16l-14 -20 M6 -17l4 -25 M18 -11l20 -12" fill="none" stroke="#1d4e89" stroke-width="5"/>
+</g>
+</g>
+</svg>

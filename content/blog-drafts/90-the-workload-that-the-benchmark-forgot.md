@@ -24,6 +24,8 @@ This example also makes me rather suspicious of a graph of time saved by the ide
 
 I could wait to see whether a program gets a second execution. In the little collection I just made up this would be a remarkably effective indicator of several hundred thousand more to come. In a lab where everybody runs each piece of code once to see whether it works and once to get a result, it could be a remarkably expensive mistake.
 
+![Run the same pivoting link again. Each trial can reuse the same description of the parts.](scenes/090-a.svg)
+
 There is a nice technical problem in trying to infer how much use is left in a piece of code from what we have seen of it so far. The answer might involve the structure of a loop, the history of other work submitted by the same program or the progress of a search. It might come much more cheaply from the person who pressed the button. “I am trying to get this to compile” and “I am about to run this on every frame of a movie” give me different ideas about what to do with an extra minute.
 
 ## Why the lab had only one program
@@ -37,6 +39,8 @@ Now give me a compiler that can start running a small program almost immediately
 Take an example from motion design. I have an implementation that lets me specify a point on a linkage, a few lengths and a range of angles. For a new arrangement of the same pieces, I change the lengths and run the calculation again. There is a fairly natural place for the boundary between a program and its inputs. The pieces and the way they are connected live in one. The values I would like to try live in the other.
 
 Now let me change the way two of the pieces are connected. I could generalize the program. Give me a small language in which to describe a mechanism and I will write a program that knows what to do with every construction in that language. There is a considerable advantage to doing this. I can put checks in one place, compare results across constructions and tell other people what sorts of mechanisms I know how to handle.
+
+![Now the upright shares a pivot with the horizontal strip. The connection itself has changed.](scenes/090-b.svg)
 
 I could also generate a little piece of code that does the calculation for this particular arrangement. If I did that every time a person made a structural change in an editor, what used to be the time I could afford to spend once before a demonstration has become part of the time a person waits after moving a joint. If the calculation runs for every frame of a preview, I still have a reason to spend some time making it fast. I have an excellent reason to let the first few frames go by while I am doing it.
 

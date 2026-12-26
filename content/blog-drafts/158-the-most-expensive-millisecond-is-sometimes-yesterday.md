@@ -8,6 +8,8 @@ There is a useful inversion here. We often describe the age of a measurement as 
 
 I can make this an absurdly easy assignment for a machine. There are only two possible decks. In one, the second card has a black circle. In the other it has a white one. The top card, the backs, the thickness, the edges and everything else my new camera can see are the same. I give you as many pictures as you want after I close the deck.
 
+![Look before the stack closes. Which card is now on the bottom?](scenes/158-a.svg)
+
 If you are doing a little better than chance in a balanced set of these trials, I would be interested in where I put the two piles before I started taking pictures. I might have left one of them closer to the window. I may also have failed to give you the problem I said I did. An impressive improvement in the classifier would be a fairly good reason to go and look at my desk.
 
 ## Watching somebody put the cards away
@@ -33,6 +35,8 @@ This is also a reason to keep an old picture around after making a new one. I ca
 ## The value of a paper band
 
 There are two versions of the dashed line. In one I am willing to assume nobody touched the deck. In the other I put a paper band around it and arrange for the robot to notice a broken band. The band buys me the ability to use an earlier observation. I would have a hard time deciding whether to charge it to packaging or perception.
+
+![A paper band protects the order. The earlier view is useful only if the stack stays intact.](scenes/158-b.svg)
 
 Suppose somebody opens the band to replace the damaged card. They are doing exactly what I would hope a careful person would do. A system that relies on an intact band can make their work difficult. Can they correct the record? Do they have to run the entire stack through the reader again? Will the next person be able to find out that the stack changed without having to read through the history of every card?
 

@@ -18,6 +18,8 @@ Look at the first drawing. B begins just as A finishes. When I said I could save
 
 Suppose A looks up a picture and B resizes the picture it gets from A. That is a reasonable assumption. Suppose instead the program sends a request to B one second after the user clicks, to give them a chance to change their mind. When the lookup happens to take a second I can draw exactly the same picture. Give me the four times I just asked for, to as many decimal places as you like, and I will have a fairly difficult time distinguishing these two programs on the strength of this one request.
 
+![A resizing service has to have the picture before it can make a smaller copy.](scenes/091-a.svg)
+
 I can go looking for other requests in which A finished sooner. Did B move with it? If it did, I have a useful lead. If it did not, I have saved myself quite a bit of work. If A takes almost exactly a second every time, I could have a large collection of requests and very little help with this particular problem.
 
 I can also go and read the program. I find this answer worth dwelling on. As soon as I describe the problem in terms of what to record it becomes surprisingly easy to forget what a privileged position I am in as a systems researcher. I may have access to the instructions that say when B is to start. It would be a peculiar use of a very large machine to estimate the effect of a line of code I could go upstairs and ask somebody to show me.
@@ -31,6 +33,8 @@ There is a second assumption in my original answer. In the bottom picture A and 
 Let the two services be doing computation on the same machine. Give them enough work to keep the machine occupied and have them take equal turns doing it. In a particularly simple version of the example each needs half a second of the machine to itself. Together they take a second. I make the work of A go away and am pleasantly surprised to discover that B has become twice as fast.
 
 There can be a benefit even if B stays exactly as it was. Go back to the queue in the bottom row. What was the machine doing in the second for which our request had to wait? Perhaps it was finishing the previous request, including a great deal of work for A. If I make that work cheaper, I could make a difference to the next person in line without making any difference to the time between the two marks I had been looking at.
+
+![Here the jobs share a printer. Finishing the first sheet earlier can make room for another job.](scenes/091-b.svg)
 
 Now I would like a little different information. How much time was the machine actually working on behalf of A, and what else was waiting for a turn? If I improve A on a quiet afternoon when there is nobody else in the queue, I might have an excellent demonstration of the first effect and miss the second one altogether.
 

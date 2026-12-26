@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Draw the width of each cut on a paper pizza. Four equal shares remain, each smaller than a quarter of what you started with." stroke-linecap="round" stroke-linejoin="round">
+<title>Draw the width of each cut on a paper pizza. Four equal shares remain, each smaller than a quarter of what you started with.</title>
+<style>@keyframes m766a5c494edc{0%{transform:scale(1,0)}41%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes ma03681df3790{0%{transform:scale(0,1)}47%{transform:scale(0,1)}83%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes me76f6bbecbd0{0%{transform:translate(0px,0px)}41%{transform:translate(0px,288px)}47%{transform:translate(-144px,145px)}83%{transform:translate(144px,145px)}100%{transform:translate(144px,145px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(337 179) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="141" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="128" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<circle cx="40" cy="-72" r="17" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="72" cy="-28" rx="15" ry="6" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="26" cy="-30" r="7" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M39 -100q19 -22 30 9" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+<g transform="rotate(90 0 0)">
+<circle cx="40" cy="-72" r="17" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="72" cy="-28" rx="15" ry="6" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="26" cy="-30" r="7" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M39 -100q19 -22 30 9" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+<g transform="rotate(180 0 0)">
+<circle cx="40" cy="-72" r="17" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="72" cy="-28" rx="15" ry="6" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="26" cy="-30" r="7" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M39 -100q19 -22 30 9" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+<g transform="rotate(270 0 0)">
+<circle cx="40" cy="-72" r="17" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="72" cy="-28" rx="15" ry="6" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="26" cy="-30" r="7" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M39 -100q19 -22 30 9" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px -144px;animation:m766a5c494edc 4s linear both">
+<rect x="-10" y="-144" width="20" height="288" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:-144px 0px;animation:ma03681df3790 4s linear both">
+<rect x="-144" y="-10" width="288" height="20" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me76f6bbecbd0 4s linear both">
+<g transform="translate(337 34) rotate(-4) scale(1.27)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

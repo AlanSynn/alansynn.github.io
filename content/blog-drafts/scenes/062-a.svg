@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A pass with the plane shortens this door. Does the next cabinet need the same repair?" stroke-linecap="round" stroke-linejoin="round">
+<title>A pass with the plane shortens this door. Does the next cabinet need the same repair?</title>
+<style>@keyframes me17a7d4220a8{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(203px,0px)}100%{transform:translate(203px,0px)}}
+@keyframes m316a9a69de46{0%{opacity:0}53%{opacity:0}78%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<rect x="72" y="131" width="448" height="87" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M78 138q224 -5 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 147q224 3 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 156q224 -5 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 165q224 3 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 174q224 -5 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 183q224 3 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 192q224 -5 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 201q224 3 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<path d="M78 210q224 -5 436 0" fill="none" stroke="#d3d7dd" stroke-width="1.6"/>
+<g class="action" style="transform-origin:0px 0px;animation:me17a7d4220a8 4s ease-in-out both">
+<g transform="translate(188 121) rotate(0) scale(1 1)">
+<path d="M-90 -12V9H87Q103 2 91 -12Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-74 -12Q-31 -12 -39 -58L-13 -58Q-22 -40 -4 -12Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<circle cx="60" cy="-26" r="14" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M2 6L24 -49L32 -46L11 6Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m316a9a69de46 4s linear both">
+<path d="M391 129Q469 98 426 75Q401 68 408 90Q421 103 423 90" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+</g>
+</svg>

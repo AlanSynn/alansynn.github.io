@@ -20,6 +20,8 @@ The first row could take away the whole reason for inventing the new tool. The s
 
 Take a photograph of a thin wire sculpture on a cluttered desk. Some of the dark lines on the desk are shadows. Others belong to a second sculpture behind the first one. Perhaps I made the sculpture. It takes me very little effort to run my finger along the wire in the photograph. In doing so I may have supplied a considerable amount of information about what was in the room. I may even have indicated where the wire goes behind another object.
 
+![A second wire sculpture stands behind the first. Try following just the nearer strand.](scenes/004-a.svg)
+
 I can give both programs precisely the same file and still have a fairly serious problem if I report this as a method with which anybody can reconstruct a sculpture from a photograph. Where did the drawer of the line get to stand? Could they walk around the desk? Did they have a second photograph? Can a person who has only seen the picture I printed in the paper draw a comparably useful line?
 
 I can also imagine the answer going the other way. A person preparing a catalog may already have spent the better part of a day cutting the sculpture out of the photograph. They have the outline. It would be ridiculous to tell them they have to pay for that day of work a second time to use my program. The same ten minutes of drawing can be a very expensive source of extra information in one comparison and cost almost nothing in another.
@@ -29,6 +31,8 @@ I can also imagine the answer going the other way. A person preparing a catalog 
 If my claim is that the drawing supplies useful information, I can try a fourth comparison within my own program. Take away the drawing, or deliberately make part of it inaccurate. Where does the reconstruction change? If a drawing of the wrong outline works just as well, I have a serious problem explaining the contribution even if I win every comparison in the table.
 
 Even this test requires some care. The person drawing a line may be telling the program where to look, which of the two objects they want, or where the surface of the object ends. Move the line clear across the photograph and all three answers change. To test my more ambitious claim about the value of a precise contour, give the program an accurate indication of the region in both cases. In one case follow the bends in the wire. In the other smooth them out. I am especially interested in the parts of the reconstruction near those bends.
+
+![Smooth away the little loop. The pencil still points to the same sculpture.](scenes/004-b.svg)
 
 Say the coarse indication does just as well. I have lost a rather nice account of how my algorithm works and possibly gained a much better interface. Why have I been asking an artist to draw all those bends?
 

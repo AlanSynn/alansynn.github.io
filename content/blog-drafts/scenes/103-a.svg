@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="An illustrator searches the menus for a mirror operation. How much can the time spent here tell us about their experience drawing?" stroke-linecap="round" stroke-linejoin="round">
+<title>An illustrator searches the menus for a mirror operation. How much can the time spent here tell us about their experience drawing?</title>
+<style>@keyframes m9b7e73d91ef9{0%{opacity:0}24%{opacity:0}37%{opacity:1}100%{opacity:1}}
+@keyframes mb7ed4459e132{0%{transform:translate(5px,6px)}22%{transform:translate(-90px,-53px)}60%{transform:translate(-36px,-6px)}100%{transform:translate(-36px,-6px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="303" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 309L680 309" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="323" width="28" height="17" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="323" width="28" height="17" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(108 171) rotate(0) scale(0.95)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#ffffff" stroke-width="2.6"/>
+</g>
+<g transform="translate(388 140) rotate(0) scale(1.55)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(28 5) rotate(0) scale(0.55)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-72 -6 L-138 -27 -114 5 -131 22 -61 17 Q-5 83 47 34 Q77 4 58 -32 Q-11 -60 -72 -6Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M15 51l1 19 18 0 M-8 48l-4 22h-17" fill="none" stroke="#15171c" stroke-width="4"/>
+<g transform="translate(54 -37) rotate(0) scale(1)">
+<path d="M27 -8 L69 1 L25 9Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 -2C-38 -35 9 -49 28 -17 Q42 17 7 28 Q-29 40 -29 -2Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-26 -16Q-9 -37 24 -19Q-9 -50 -26 -16Z" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<circle cx="12" cy="-10" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="15" cy="-11" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(-7 -1) rotate(32) scale(1)">
+<path d="M6 13 Q-19 35 -101 -15 Q-68 -10 -32 -37 Q-5 -49 16 -28 Q30 -6 6 13Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-80 -8Q-40 10 -6 -18M-60 0Q-31 20 -1 -7" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g transform="translate(-7 -1) rotate(0) scale(0.7)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9b7e73d91ef9 4s linear both">
+<rect x="-94" y="-51" width="87" height="103" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-92" y="-21" width="84" height="31" rx="4" fill="#1d4e89" stroke="#1d4e89" stroke-width="3"/>
+<text x="-52" y="1" text-anchor="middle" font-size="24" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#ffffff">Flip</text>
+<path d="M-80 -37L-38 -37" fill="none" stroke="#5e646b" stroke-width="4"/>
+<path d="M-80 31L-31 31" fill="none" stroke="#5e646b" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb7ed4459e132 4s linear both">
+<path d="M0 0L7 34L13 24L25 39L32 34L20 19L32 17Z" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(615 259) rotate(0) scale(1.04)">
+<path d="M0 -2Q-48 -16 -38 -59 Q-4 -47 0 -2 M5 -7Q-8 -64 21 -80 Q37 -42 5 -7 M13 -8Q26 -37 50 -34Q46 0 13 -8" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-35 -8H35L26 40H-26Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-39" y="-12" width="78" height="11" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</g>
+</svg>

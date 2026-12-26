@@ -12,6 +12,8 @@ Suppose a person joins a software team. They are given a relatively small task i
 
 A colleague reviewing the change may have a very good reason to turn it down. Another group relies on the current behavior. The new engineer gets to find the group, understand what they are doing, and negotiate the change. A rather large amount of professional education can be smuggled into the cost of a very small bug fix.
 
+![One small change, two people looking at the code. Who else depends on this line?](scenes/036-a.svg)
+
 Of course, much entry-level work is a poor educational experience. A beginner can spend a great deal of time performing a repetitive task without acquiring a useful understanding of the field. The fact that someone receives payment for an activity does not mean the activity is a good way to learn.
 
 The useful arrangement is the one in which work brings a beginner into contact with new problems, more experienced people, and the consequences of their own decisions. Collins and Kapur discuss some of the educational mechanisms involved in guided participation in their chapter on [cognitive apprenticeship](https://doi.org/10.1017/9781108888295.010). They consider how people can develop conceptual knowledge through situated activity, guidance, and reflection. The model helps explain why giving someone the answer to a small problem is different from helping them learn through participating in a practice.
@@ -47,6 +49,8 @@ A capable assistant can offer a beginner many kinds of help that were previously
 I expect those capabilities to make it much easier to develop some forms of expertise outside a conventional workplace. They might also improve the quality of the learning that occurs within one. A beginner could use an agent to investigate more possibilities, while a colleague helps them understand which possibilities matter to the actual work.
 
 There is another part of apprenticeship that deserves attention. A person needs to encounter conditions under which their knowledge is going to be used. They may need permission to examine an unfamiliar system, observe the consequences of a decision, or take responsibility for something that matters to other people.
+
+![Open the lab to the new engineer. The machine behind the door is part of the apprenticeship.](scenes/036-b.svg)
 
 An assistant can simulate many of those conditions. It can also help organize a real opportunity to participate. Whether an institution gives a beginner access to that opportunity is a different question. A person can have excellent instruction available and little access to the people, equipment, or decisions through which they would develop a particular professional understanding.
 

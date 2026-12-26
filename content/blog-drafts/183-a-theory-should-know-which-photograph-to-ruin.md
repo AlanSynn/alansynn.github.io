@@ -14,6 +14,8 @@ Look at the lower drawing for a moment. To me it has acquired a different kind o
 
 Here is a question I would be much happier to ask about the pair of pictures. In which one would you be more surprised to see the rope break in the next frame?
 
+![Lengthen the rope and hold the poses fixed. What keeps the two actors from falling?](scenes/183-a.svg)
+
 I would be surprised to see it break in the second. I would also be surprised to see the two people remain in exactly those positions if the rope continued to hang that way. I have given you two predictions about what I expect to see a second from now. I would have difficulty putting both of them into the one number you asked me for.
 
 I can already think of an exception to the first prediction. Perhaps the rope has just begun to move. The people have taken a step backward, the slack is about to run out and I am looking at the instant before a sudden pull. I might be more worried about what will happen to this rope than to one that has been holding two people comfortably for half an hour.
@@ -29,6 +31,8 @@ Graphics gives us an unusual privilege. We can keep the bodies exactly where the
 For the first picture I would leave the rope alone and crop out the actors. I have a straight line running from one side of the photograph to the other. I can still ask whether the rope looks taut. I have lost a lot of my interest in whether it is about to break.
 
 For the second I would put the people back and cover the middle of the rope. Leave enough at each end that I can see how it comes out of each hand. I might have no difficulty imagining the line that ought to connect them. I would like to know how much I can cover before I begin to entertain the possibility that the two people are holding different ropes.
+
+![A passerby covers the middle of the rope. Do the two visible ends still suggest tension?](scenes/183-b.svg)
 
 Now cover the hands instead. Let me see the entire middle of the rope, the people leaning away from each other and very little of what connects them. Put the picture next to the second one. Which one would I keep if I wanted to make you feel how hard it is to hold on?
 

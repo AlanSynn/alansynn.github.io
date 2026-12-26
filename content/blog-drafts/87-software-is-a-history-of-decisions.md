@@ -16,6 +16,8 @@ I want one more sentence. “The importer used to create the final filename befo
 
 I have a little sympathy for the person who added the delay. Put yourself in their place. A person in another building occasionally gets half a picture. Whenever they call, you ask them to send you the file. You open it on your machine. A beautifully complete picture arrives every time.
 
+![One copy has finished arriving. A viewer that opened the file halfway through is still showing half a landscape.](scenes/087-a.svg)
+
 One afternoon somebody notices that closing the picture and opening it again usually works. There is now an inexpensive way for a person to get on with their job and a fairly useful piece of evidence for the engineer. What could possibly be different about the second time the program opens the same file?
 
 I can think of several things worth investigating. The program might remember something from the first attempt that was unavailable before it. It might have loaded a library by the time the picture was opened again. Or the name might refer to a file that had a little more in it by then. I would hesitate to infer the third explanation just because somebody eventually put a wait in the program.
@@ -33,6 +35,8 @@ Suppose I can establish something satisfactory about the new program. It writes 
 Before I do, I would like to know who else can put a picture in that folder.
 
 Perhaps somebody has a camera with a little program that lets them send a photograph directly there. Perhaps once a year we get a large collection of old pictures on a disk and a person working late on a Friday puts them in the same place. Nothing in the call from the program that reads the directory to the program that opens a file need mention either of those people. As far as this part of the software knows, a picture just arrived.
+
+![The same picture can reach the folder by another route, straight from a camera.](scenes/087-b.svg)
 
 It is possible that the person who wrote the comment was correct. An earlier importer gave us a reason to wait. By the time I came along the folder might have acquired a considerably more interesting life. I can make a good argument about the expiration of the original reason without knowing much about the present usefulness of the wait.
 

@@ -4,6 +4,8 @@ Imagine a reviewer showing me a beautifully simple mechanism that beats the boun
 
 The first question I would have to answer is a slightly embarrassing one. What was I hoping to accomplish by counting the parts?
 
+![Looking along the table edge reveals a guide built into the bench. Only the blue slider travels.](scenes/101-a.svg)
+
 Suppose I want a small block to slide back and forth in a straight line. For simplicity, I can put two rails on a table. Let's count the parts I would have to bring to the workshop with me.
 
 ![A slider can move between two rails or in a groove already cut into a table.](figures/101.svg)
@@ -29,6 +31,8 @@ There is an intermediate case that I find particularly easy to misread. My progr
 How did I decide what goes in the library?
 
 For example, I might let you attach a rod at either end and at one of five holes along its length. Try to attach it halfway between two adjacent holes. To the person with the rod and a drill this is a small change. To my program you have introduced an object it has never considered. A complete answer to the question I asked the computer can be an incomplete answer to the question we thought we were asking about rods.
+
+![A pencil marks a possible new joint in the wood halfway between two of the five holes the search was allowed to use.](scenes/101-b.svg)
 
 I would still use this program if I were putting together a kit of parts for a class. In fact, if the only place an extra hole helps is halfway between the third and fourth holes, I have learned something specific about what to put in the next kit.
 

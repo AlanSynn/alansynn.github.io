@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A pencil draws a blue stroke on the page." stroke-linecap="round" stroke-linejoin="round">
+<title>A pencil draws a blue stroke on the page.</title>
+<style>@keyframes m3368c1e635d0{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(287px,0px)}100%{transform:translate(287px,0px)}}
+@keyframes m81aa9ff0aaab{0%{opacity:0}12%{opacity:0}14%{opacity:1}100%{opacity:1}}
+@keyframes m7bba260172d1{0%{opacity:0}14.2%{opacity:0}16.2%{opacity:1}100%{opacity:1}}
+@keyframes m72f01c550a9c{0%{opacity:0}16.4%{opacity:0}18.4%{opacity:1}100%{opacity:1}}
+@keyframes m9c2d0977ecb7{0%{opacity:0}18.6%{opacity:0}20.6%{opacity:1}100%{opacity:1}}
+@keyframes ma66789b51251{0%{opacity:0}20.8%{opacity:0}22.8%{opacity:1}100%{opacity:1}}
+@keyframes m5b85d3618a08{0%{opacity:0}23%{opacity:0}25%{opacity:1}100%{opacity:1}}
+@keyframes maf4b2e35dc82{0%{opacity:0}25.2%{opacity:0}27.2%{opacity:1}100%{opacity:1}}
+@keyframes mac93297ca8f8{0%{opacity:0}27.4%{opacity:0}29.4%{opacity:1}100%{opacity:1}}
+@keyframes me3a68bd38baa{0%{opacity:0}29.6%{opacity:0}31.6%{opacity:1}100%{opacity:1}}
+@keyframes medab3f1531f6{0%{opacity:0}31.8%{opacity:0}33.8%{opacity:1}100%{opacity:1}}
+@keyframes mc18f0fefc76f{0%{opacity:0}34%{opacity:0}36%{opacity:1}100%{opacity:1}}
+@keyframes med8cf90a1655{0%{opacity:0}36.2%{opacity:0}38.2%{opacity:1}100%{opacity:1}}
+@keyframes m9f96c218fce2{0%{opacity:0}38.4%{opacity:0}40.4%{opacity:1}100%{opacity:1}}
+@keyframes m1949e9406035{0%{opacity:0}40.6%{opacity:0}42.6%{opacity:1}100%{opacity:1}}
+@keyframes m8ce0dce438b1{0%{opacity:0}42.8%{opacity:0}44.8%{opacity:1}100%{opacity:1}}
+@keyframes m54cdc70b98e1{0%{opacity:0}45%{opacity:0}47%{opacity:1}100%{opacity:1}}
+@keyframes m5fc6b32a3547{0%{opacity:0}47.2%{opacity:0}49.2%{opacity:1}100%{opacity:1}}
+@keyframes m765ce913944e{0%{opacity:0}49.4%{opacity:0}51.4%{opacity:1}100%{opacity:1}}
+@keyframes mcd4abec82bc7{0%{opacity:0}51.6%{opacity:0}53.6%{opacity:1}100%{opacity:1}}
+@keyframes mdd9ae4f5f11f{0%{opacity:0}53.8%{opacity:0}55.8%{opacity:1}100%{opacity:1}}
+@keyframes mc40825323d4c{0%{opacity:0}56%{opacity:0}58%{opacity:1}100%{opacity:1}}
+@keyframes m116e698aa191{0%{opacity:0}58.2%{opacity:0}60.2%{opacity:1}100%{opacity:1}}
+@keyframes m1b44dfbf526b{0%{opacity:0}60.4%{opacity:0}62.4%{opacity:1}100%{opacity:1}}
+@keyframes m485fad81990a{0%{opacity:0}62.6%{opacity:0}64.6%{opacity:1}100%{opacity:1}}
+@keyframes m479f6ad9b9d0{0%{opacity:0}64.8%{opacity:0}66.8%{opacity:1}100%{opacity:1}}
+@keyframes m22b5d6161ebe{0%{opacity:0}67%{opacity:0}69%{opacity:1}100%{opacity:1}}
+@keyframes m488ac8970381{0%{opacity:0}69.2%{opacity:0}71.2%{opacity:1}100%{opacity:1}}
+@keyframes m42e505f00cb3{0%{opacity:0}71.4%{opacity:0}73.4%{opacity:1}100%{opacity:1}}
+@keyframes m7b7167d5ec4f{0%{opacity:0}73.6%{opacity:0}75.6%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g class="action" style="transform-origin:0px 0px;animation:m3368c1e635d0 4s ease-in-out both">
+<g transform="translate(194 217) rotate(-45) scale(1.14)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m81aa9ff0aaab 4s linear both">
+<path d="M194 217L203 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7bba260172d1 4s linear both">
+<path d="M204 217L213 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m72f01c550a9c 4s linear both">
+<path d="M214 217L223 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9c2d0977ecb7 4s linear both">
+<path d="M224 217L233 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:ma66789b51251 4s linear both">
+<path d="M234 217L243 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5b85d3618a08 4s linear both">
+<path d="M244 217L253 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:maf4b2e35dc82 4s linear both">
+<path d="M254 217L263 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mac93297ca8f8 4s linear both">
+<path d="M264 217L273 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:me3a68bd38baa 4s linear both">
+<path d="M274 217L283 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:medab3f1531f6 4s linear both">
+<path d="M284 217L293 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc18f0fefc76f 4s linear both">
+<path d="M294 217L303 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:med8cf90a1655 4s linear both">
+<path d="M304 217L313 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9f96c218fce2 4s linear both">
+<path d="M314 217L323 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m1949e9406035 4s linear both">
+<path d="M324 217L333 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8ce0dce438b1 4s linear both">
+<path d="M334 217L343 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m54cdc70b98e1 4s linear both">
+<path d="M344 217L353 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m5fc6b32a3547 4s linear both">
+<path d="M354 217L363 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m765ce913944e 4s linear both">
+<path d="M364 217L373 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcd4abec82bc7 4s linear both">
+<path d="M374 217L383 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mdd9ae4f5f11f 4s linear both">
+<path d="M384 217L393 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc40825323d4c 4s linear both">
+<path d="M394 217L403 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m116e698aa191 4s linear both">
+<path d="M404 217L413 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m1b44dfbf526b 4s linear both">
+<path d="M414 217L423 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m485fad81990a 4s linear both">
+<path d="M424 217L433 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m479f6ad9b9d0 4s linear both">
+<path d="M434 217L443 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m22b5d6161ebe 4s linear both">
+<path d="M444 217L453 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m488ac8970381 4s linear both">
+<path d="M454 217L463 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m42e505f00cb3 4s linear both">
+<path d="M464 217L473 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m7b7167d5ec4f 4s linear both">
+<path d="M474 217L483 217" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+</svg>

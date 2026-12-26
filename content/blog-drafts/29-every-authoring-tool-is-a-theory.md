@@ -12,6 +12,8 @@ Every authoring tool contains a theory of the activity it supports. It decides w
 
 Consider a simple vector drawing. A person creates a circle and a rectangle and places them next to one another. Because the program represents them as separate objects, the person can move one of them without moving the other. They can change the color of the circle, or make another copy of it.
 
+![Drag the blue disk away from the rectangle. The hidden corner of the rectangle is still there.](scenes/029-a.svg)
+
 Someone working with an image consisting of pixels can produce an image that looks the same. The operations available to them are different. To move the circle independently, they may need to identify the pixels belonging to it and reconstruct the area it previously covered. The distinction between the two shapes is not part of the representation in the same way.
 
 Neither form is generally superior. The vector representation is useful for operations that depend on identifiable shapes. A pixel-based representation supports kinds of painting and image manipulation that do not require the person to describe every part of an image as a separate object.
@@ -24,9 +26,15 @@ I am using the word *theory* rather liberally. Here is a way of making myself a 
 
 Our work on [MotionSmith](https://doi.org/10.1145/3772318.3791545) provides one example of such a theory. In automata making, someone may need to understand a desired movement, the mechanism that produces it, and the physical arrangement of the parts through which the mechanism will be realized.
 
+[![A maker sketches a step and previews the figure in motion. MotionSmith, 0:30–0:41.](clips/sketch.webp)](clips/sketch.mp4)
+
+*A maker sketches a step and previews the figure in motion. MotionSmith, 0:30–0:41. [MotionSmith film](../../public/videos/motionsmith-demo.mp4).*
+
 A conventional mechanical design environment can give a user detailed control over the parts. That control is valuable. It may require the person to express a movement through a mechanical representation before they have found a mechanism capable of producing it.
 
 MotionSmith offers another point of entry. A maker can sketch and edit the movement of a part of a character, examine generated mechanism candidates, and refine their design through simulation and direct editing. The system supports returning to earlier choices while the maker investigates what can be fabricated.
+
+![The flower is part of the drawing and part of a lever. Swing the lever to see the movement the linkage allows.](scenes/029-b.svg)
 
 The theory of the activity expressed through this workflow is that a person's motion idea and their understanding of a mechanism can develop together. The tool gives both of those things a visible form. A person can investigate the motion through the mechanism, and investigate the mechanism through changes to the motion.
 

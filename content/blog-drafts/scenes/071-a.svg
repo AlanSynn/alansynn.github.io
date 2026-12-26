@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The bottom of the cup has to clear the box before its rim can approach the glass." stroke-linecap="round" stroke-linejoin="round">
+<title>The bottom of the cup has to clear the box before its rim can approach the glass.</title>
+<style>@keyframes m2e8b301c3e5f{0%{transform:translate(0px,0px)}7%{transform:translate(0px,0px)}30%{transform:translate(34px,-120px)}62%{transform:translate(245px,-120px)}91%{transform:translate(281px,-79px)}100%{transform:translate(281px,-79px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 217H565M55 226H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(276 171) rotate(0) scale(1.17 1.17)">
+<path d="M-47 -40L-15 -58L48 -47L17 -28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-47 -40V28L17 41V-28Z" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<path d="M17 41L48 18V-47L17 -28Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-25 -36L7 -54L19 -52L-12 -33V-12L-25 -15Z" fill="#c8daee" stroke="#1d4e89" stroke-width="2"/>
+<path d="M-37 8L-11 13M-37 15L-17 19" fill="none" stroke="#5e646b" stroke-width="3"/>
+</g>
+<g transform="translate(487 215) rotate(0) scale(1 1)">
+<path d="M-41 -83L-33 0H33L41 -83Z" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<path d="M-36 -39H36L31 -4H-30Z" fill="#c8daee" stroke="none" stroke-width="3"/>
+<path d="M-28 -70L-23 -18" fill="none" stroke="#ffffff" stroke-width="5"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m2e8b301c3e5f 4s linear both">
+<g transform="translate(113 124) rotate(0) scale(0.95 0.95)">
+<path d="M-41 11C-88 -9 -94 67 -41 56V46C-76 49 -76 9 -41 22Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M-46 0H46L39 89H-38Z" fill="#e5effa" stroke="#15171c" stroke-width="3"/>
+<path d="M-42 16L-35 84H35L41 16Z" fill="#c8daee" stroke="none" stroke-width="3"/>
+<path d="M-29 24L-26 66" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</g>
+</g>
+</svg>

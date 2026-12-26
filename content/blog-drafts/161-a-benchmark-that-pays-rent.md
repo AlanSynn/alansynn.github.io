@@ -16,6 +16,8 @@ There is a moment in the life of a successful research result when we would like
 
 Imagine a buyer of animation software testing whether a character's feet slide during a turn. A developer can fix every example on the buyer's reel by editing those clips. A better developer might repair a shared cause and improve the clips no one sent. Both deserve credit for the reel if the buyer is making exactly that film. Only one has a plausible case for next year's contract.
 
+![Watch the stripe on the floor. The dancer’s planted foot slides away from it.](scenes/161-a.svg)
+
 A second reel held in reserve helps for a while. As soon as its verdict influences who wins, there is a reason to learn what kinds of movement get into the reserve. Keeping the file secret does relatively little if the same curator has a stable taste for slow ballroom turns. A buyer about to make a film about children on ice has an excellent reason to hire a different curator.
 
 | Reel | Who chooses the clips? | What would I decide? |
@@ -39,6 +41,8 @@ Suppose a group of buyers reserved a fraction of each evaluation contract for th
 This arrangement has an obvious bias toward disagreement. Use it to discover missing requirements. Keep a separately sampled reel for estimating how often defects occur. Confusing the two would create a lovely new incentive to buy exotic failures by the dozen.
 
 There is a fairly severe restriction I would put on the word *disagree*. Give the studio both clips and ask whether the difference would change a decision. Would somebody work late to fix one of them? Would the director have to give up a shot? I can imagine two clips that are far apart by every measure available to the computer and that an editor would happily use interchangeably for the two seconds before a cut. I can also imagine a barely visible slip that obliges somebody to go back and move the cut.
+
+![The blade travels just as far. A new buyer making a skating film may want to keep the glide.](scenes/161-b.svg)
 
 If every studio that joins the pool has to supply an answer to that question, we have begun to assemble a record of what a failure cost someone in the course of using the result. I might be willing to join simply for the chance to read that record.
 

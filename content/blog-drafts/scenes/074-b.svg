@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The handles stop at the same angle. Look at the two points where the bristles meet the paper." stroke-linecap="round" stroke-linejoin="round">
+<title>The handles stop at the same angle. Look at the two points where the bristles meet the paper.</title>
+<style>@keyframes mcf6edf2c8cdf{0%{transform:scale(.02,1)}12%{transform:scale(.02,1)}78%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes m3fbfb85cec2a{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-63px,0px)}100%{transform:translate(-63px,0px)}}
+@keyframes m515445925fb4{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(63px,0px)}100%{transform:translate(63px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 210H565M55 219H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g class="action" style="transform-origin:266px 210px;animation:mcf6edf2c8cdf 4s ease-in-out both">
+<rect x="202" y="204" width="64" height="9" rx="4" fill="#1d4e89" stroke="none" stroke-width="0"/>
+</g>
+<g class="action" style="transform-origin:305px 210px;animation:mcf6edf2c8cdf 4s ease-in-out both">
+<rect x="305" y="204" width="64" height="9" rx="4" fill="#1d4e89" stroke="none" stroke-width="0"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3fbfb85cec2a 4s ease-in-out both">
+<g transform="translate(221 208) rotate(0) scale(1 1)">
+<path d="M-16 -58Q-23 -20 46 1Q55 0 32 -13L16 -58Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -58Q0 -21 36 -3M6 -58Q12 -27 36 -7" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<g transform="translate(0 -58) rotate(16) scale(1 1)">
+<rect x="-16" y="-24" width="32" height="26" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 -24V-157Q0 -180 12 -157V-24Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m515445925fb4 4s ease-in-out both">
+<g transform="translate(350 208) rotate(0) scale(1 1)">
+<path d="M-16 -58Q-23 -20 -46 1Q-55 0 -32 -13L16 -58Z" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -58Q0 -21 -36 -3M6 -58Q12 -27 -36 -7" fill="none" stroke="#1d4e89" stroke-width="2"/>
+<g transform="translate(0 -58) rotate(16) scale(1 1)">
+<rect x="-16" y="-24" width="32" height="26" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 -24V-157Q0 -180 12 -157V-24Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

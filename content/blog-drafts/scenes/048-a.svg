@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Slide the two painted samples together. The two painted squares have the same gray despite their different surrounds." stroke-linecap="round" stroke-linejoin="round">
+<title>Slide the two painted samples together. The two painted squares have the same gray despite their different surrounds.</title>
+<style>@keyframes mf3fae7e35869{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-56px,19px)}100%{transform:translate(-56px,19px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(222 180) rotate(-4) scale(1.21 1.21)">
+<path d="M-86 -101H53L86 -68V100H-86Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-54" y="-66" width="108" height="99" rx="0" fill="#7e848c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="70" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mf3fae7e35869 4s ease-in-out both">
+<g transform="translate(503 166) rotate(3) scale(1.21 1.21)">
+<path d="M-86 -101H53L86 -68V100H-86Z" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-54" y="-66" width="108" height="99" rx="0" fill="#7e848c" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="70" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

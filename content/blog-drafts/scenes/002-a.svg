@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Run the program, watch the clock, change a line. Now who gets to make the next edit?" stroke-linecap="round" stroke-linejoin="round">
+<title>Run the program, watch the clock, change a line. Now who gets to make the next edit?</title>
+<style>@keyframes m9e09c629f484{0%{opacity:0}72%{opacity:0}82%{opacity:1}100%{opacity:1}}
+@keyframes mb1b9ea790886{0%{transform:translate(0px,0px)}51%{transform:translate(0px,0px)}77%{transform:translate(-152px,-42px)}100%{transform:translate(-152px,-42px)}}
+@keyframes m8f297f8a3f5c{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(258deg)}100%{transform:rotate(258deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(248 160) rotate(0) scale(1 1)">
+<rect x="-23" y="96" width="46" height="37" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-58" y="133" width="116" height="6" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-154" y="-104" width="308" height="215" rx="10" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<rect x="-144" y="-94" width="288" height="182" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="99" r="5" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-117 -62h86M-92 -25h147M-92 13h185M-117 50h80" fill="none" stroke="#d3d7dd" stroke-width="14"/>
+<g class="action" style="transform-origin:0px 0px;animation:m9e09c629f484 4s linear both">
+<path d="M-92 13h115" fill="none" stroke="#1d4e89" stroke-width="14"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb1b9ea790886 4s ease-in-out both">
+<g transform="translate(88 50) rotate(0) scale(1 1)">
+<path d="M0 0L8 49L17 36L28 54L36 50L25 31L43 28Z" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g transform="translate(553 169) rotate(0) scale(1.12 1.12)">
+<rect x="-15" y="-95" width="30" height="23" rx="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="78" fill="#ffffff" stroke="#15171c" stroke-width="6"/>
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(30) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(60) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(90) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(120) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(150) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(180) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(210) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(240) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(270) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(300) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="translate(0 0) rotate(330) scale(1 1)">
+<path d="M0 -62V-69" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8f297f8a3f5c 4s ease-in-out both">
+<path d="M0 9V-52" fill="none" stroke="#1d4e89" stroke-width="7"/>
+</g>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</svg>

@@ -14,6 +14,8 @@ I find this a particularly difficult kind of progress to explain from the system
 
 Imagine that we have an exceptionally considerate visitor who agrees to do exactly a hundred strokes, in the same order, in both versions. On the old program they make a preview after every ten. On the new one they look after every stroke. The first afternoon contains a hundred seconds of rendering. The second contains ten.
 
+![Four edits accumulate before the machine will show a single line.](scenes/166-a.svg)
+
 I have managed to turn a hundredfold improvement into a tenfold one, and I have been generous to the person making the measurement. I have not allowed the visitor to lift the pen and try a line again.
 
 Take a copy of the command history from the second afternoon. Play it on the first machine. A thousand seconds. In a museum that charges by the minute I have an excellent reason to do the opposite experiment, replay the ten previews on the new machine and get my result in a second.
@@ -31,6 +33,8 @@ It would be a pity to discard the thousand-second result. It measures something 
 I would have to give some thought to who gets the first hour in the museum. A visitor who starts on the new program will have already seen a hundred versions of a drawing by the time I sit them down at the old one. They can take that knowledge along. It may take very few previews to draw the same thing again. A visitor who begins on the old machine will have a different advantage. They may have developed a good way of drawing on paper while they wait, and be in no hurry to give it up.
 
 So I would like a second drawing, a new visitor who has used neither machine, and, if I am lucky, somebody who worked with the original program when there was no faster version in the museum. I would ask that last visitor to show me a way of spending the ten seconds that I had failed to preserve in my reconstruction of the old machine. A stopwatch can be quite faithful to a piece of hardware and remarkably unfaithful to an afternoon.
+
+![The same square arrives a stroke at a time. At which corner would you stop?](scenes/166-b.svg)
 
 ## When does a new way of working become affordable?
 

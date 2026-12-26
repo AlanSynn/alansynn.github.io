@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Let the branch give under the bird and spring back as its feet leave." stroke-linecap="round" stroke-linejoin="round">
+<title>Let the branch give under the bird and spring back as its feet leave.</title>
+<style>@keyframes m14c5763ddea3{0%{transform:translate(0px,0px)}45%{transform:translate(0px,34px)}55%{transform:translate(0px,34px)}73%{transform:translate(35px,-26px)}100%{transform:translate(155px,-53px)}}
+@keyframes m708544958632{0%{transform:rotate(-44deg)}46%{transform:rotate(-58deg)}69%{transform:rotate(13deg)}96%{transform:rotate(-31deg)}100%{transform:rotate(-31deg)}}
+@keyframes ma54660b492e5{0%{transform:rotate(0deg)}45%{transform:rotate(6deg)}55%{transform:rotate(6deg)}68%{transform:rotate(-1deg)}82%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g class="action" style="transform-origin:0px 0px;animation:m14c5763ddea3 4s ease-in-out both">
+<g transform="translate(350 170) rotate(0) scale(1)">
+<path d="M-54 -6L-104 -29L-83 9L-113 17L-50 31Q-10 70 42 24Q82 -22 50 -45Q22 -61 5 -25Q-20 -12 -54 -6Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<circle cx="40" cy="-27" r="5" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M59 -29L93 -17L60 -10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-29 38L-24 64H-9M7 40L15 64H30" fill="none" stroke="#15171c" stroke-width="5"/>
+<g class="action" style="transform-origin:0px 0px;animation:m708544958632 4s linear both">
+<path d="M16 -9C-34 -65 -50 -35 -113 -86Q-105 -45 -75 -33L-91 -42Q-81 -13 -54 -5L-74 -10Q-36 37 16 11Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-74 -44L-20 -16M-59 -16L-25 0" fill="none" stroke="#ffffff" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:32px 244px;animation:ma54660b492e5 4s linear both">
+<path d="M32 244Q182 217 357 235L639 227L678 206M144 229L103 191" fill="none" stroke="#15171c" stroke-width="13"/>
+</g>
+<path d="M123 204Q96 168 54 181Q77 210 123 204M639 226Q673 225 678 263Q644 254 639 226" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</svg>

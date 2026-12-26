@@ -14,6 +14,8 @@ What was the average reading? One program gives me ten, one gives me six and two
 
 Perhaps all five programs give me ten. I still think the student deserves credit for the file. They have found a decision the company made five times without asking the person who knows how the instrument works.
 
+![The left instrument reads zero. Switch the other one off. Should both send the same blank to the importer?](scenes/125-a.svg)
+
 ## I can fix the program without touching it
 
 There is a decision I made for the student when I drew the table. I left an empty space at ten. The person who wrote the first version of the instrument's software may have left out the entire row. Now you have two valid numbers and a question that is much more difficult to notice.
@@ -23,6 +25,8 @@ If I tell you that the instrument records a measurement once an hour, you can pu
 I can make the arithmetic as difficult as I like. I still need to find out what causes a row to appear in a file.
 
 The best change I could make might be in the program that writes the file. If I can arrange for it to distinguish an instrument that has been turned off from a reading of zero, I may be able to make all five importers much simpler. The programmer I sent off to select one of them comes back asking whether they can make a change to a machine in another department.
+
+![A small change upstream can save work in five programs. The instrument writes down that someone switched it off.](scenes/125-b.svg)
 
 There is a version of the job in which this is excellent work. There is another in which the person is told that someone else is responsible for the instrument and asked to get back to the assignment. If I want to know what is happening to programmers, I would like to know how often each of those things happens.
 

@@ -16,6 +16,8 @@ One asks whether an artist can now design a gesture they previously had to ask a
 
 I especially like the last question. On paper the crossing is a single point. In the performance it happens twice. A drawing that says only which points the hand visits allows several orders of visiting them. If my machine turns the wrong way, I can still put a pen in its hand and reproduce the drawing beautifully.
 
+#scene("on-truth-computer-research/crossing.svg")[Watch where the tip goes as it leaves the crossing.]
+
 A reviewer could reasonably call this a counterexample. Another could reasonably want to build on the system. Before deciding which reviewer is being unfair, I need to tell them what I promised to preserve when I said I could turn a drawing into a machine.
 
 #blockquote[
@@ -1117,6 +1119,8 @@ Research areas mature by moving among different questions, not by permanently gr
 = Back at the crossing
 
 Give the artist a pencil and ask them to trace the figure eight in the order they want it performed. Have the software keep that order. The original ambiguity is gone. I have also quietly changed my research problem.
+
+#scene("on-truth-computer-research/second-visit.svg")[Run the gesture in reverse. By the end I have covered every point I showed you at the beginning.]
 
 Suppose the first half of the gesture came out beautifully and the artist wants to redraw the second. The editor now has to distinguish two visits to exactly the same place. Moving the crossing on one visit might separate the two loops. Moving both visits might spoil the part the artist liked. An extra piece of information that settled a mathematical objection has become an interaction problem.
 

@@ -4,6 +4,8 @@ If I wanted to know how much a company had learned from its AI agents, I would g
 
 Suppose an AI agent has made a drawing program faster. The company ships it. A year later a programmer discovers a surprising amount of code devoted to deciding which parts of a drawing to keep in memory. The new machine has twice as much memory as the old one. Does the company still need that code?
 
+![Give the next engineer more memory and the original forest drawing. Which parts can stay in memory the next time the file opens?](scenes/123-a.svg)
+
 If I could leave the programmer one table from the original investigation, I think it would look something like this. These are hypothetical measurements for opening the same large drawing on a test machine. To ship a version, we had to keep the peak at or below 2 GB.
 
 | What stays in memory | Time | Peak use |
@@ -49,6 +51,8 @@ This is a modest request for three versions of a small program. I would be inter
 I don't think it makes sense for every company to keep a working copy of every experiment it pays for. Consider a problem I can describe in a sentence. If I can reproduce the conditions of the original test and run the whole investigation again in a few minutes, preserving a year's worth of old code might be an expensive way to avoid doing it.
 
 The drawing is different. Perhaps it came from a customer whose file takes an unusually long time to open. Perhaps they have since stopped using our software. If we have no permission to keep the original, I want to know which property of the drawing made it difficult. Can we construct a small example of our own that exhibits the same problem? This is a decision to make while we can still compare the two.
+
+![Can the engineer make a tiny file that still causes the slowdown? Try carrying one difficult tree into an otherwise empty document.](scenes/123-b.svg)
 
 I can imagine two organizations paying for exactly the same service and shipping exactly the same improvement. One has access to the program and the report of how much faster it became. The other can show a new programmer a particular kind of drawing that defeats an otherwise good idea. I expect the difference to become apparent the next time someone proposes that idea in another part of the company.
 

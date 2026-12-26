@@ -10,6 +10,8 @@ In computer science we often call an experiment in which we remove part of a sys
 
 Imagine a method for creating a three-dimensional object from a collection of observations. One component constructs an intermediate representation. Another component uses that representation to refine the object.
 
+![An imagined reconstruction turns views of a cup into a rough shell. The handle appears only in the refined object.](scenes/098-a.svg)
+
 Suppose the complete method performs very well. Removing the first component gives the second component a kind of input it was not designed to process. The resulting method performs worse. Removing the second component also hurts performance because the first component was not designed to produce the final result.
 
 We now have evidence that both components matter to the system as implemented. We do not yet know whether the first component provides a particularly useful representation compared with other plausible representations. We also do not know whether a different arrangement could realize the same relationship with fewer components.
@@ -64,6 +66,8 @@ Imagine that a paper proposes a representation of motion in which path and timin
 I could spend the afternoon trying to change the timing of a gesture in an editor that gives me no way to change anything at all. My failure would be very poor evidence for the particular value of separating path and timing.
 
 Give me an editor in which I can move a keyframe in time and also accidentally move it in space. Give me another in which I can lock the path. Play back the results. Did the shape survive? How many times did I have to repair a movement I had already decided to keep?
+
+![Two puppets lift their hands. Slowing the rise on the right has also made it higher. Which change did the animator ask for?](scenes/098-b.svg)
 
 Now let me draw a new gesture. I might find that I *want* to lift the hand a little higher when it moves more slowly. A system that does exceptionally well at my first task might make this second change unnecessarily difficult.
 

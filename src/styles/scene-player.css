@@ -1,0 +1,52 @@
+figure[data-scene] > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.scene-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font: 400 14px/1.5 var(--font-body);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.scene-controls button {
+  min-width: 4rem;
+  padding: 0;
+  min-height: 44px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-weight: 600;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--accent);
+  cursor: pointer;
+}
+.scene-controls input[type='range'] {
+  min-width: 0;
+  flex: 1;
+  height: 44px;
+  accent-color: var(--accent);
+  margin: 0;
+  cursor: pointer;
+}
+.scene-controls span {
+  color: var(--muted);
+}
+.scene-controls :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+figure[data-scene] figcaption {
+  margin: 0;
+  font: 400 15px/1.5 var(--font-body);
+  color: var(--muted);
+}
+@media print {
+  .scene-controls {
+    display: none;
+  }
+}

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The booking link opens at noon. A single click takes the machine for the hour." stroke-linecap="round" stroke-linejoin="round">
+<title>The booking link opens at noon. A single click takes the machine for the hour.</title>
+<style>@keyframes m64a7c11cea0d{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(360deg)}100%{transform:rotate(360deg)}}
+@keyframes m3ac793e3b274{0%{opacity:0}43%{opacity:0}48%{opacity:1}100%{opacity:1}}
+@keyframes mfaebaf2ba8f4{0%{transform:translate(0px,0px)}47%{transform:translate(0px,0px)}60%{transform:translate(39px,-39px)}100%{transform:translate(39px,-39px)}}
+@keyframes m8cd4089d51a5{0%{opacity:0}61%{opacity:0}67%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(176 167) rotate(0) scale(1.2)">
+<circle cx="0" cy="0" r="91" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="80" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="rotate(0 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(30 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(60 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(90 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(120 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(150 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(180 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(210 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(240 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(270 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(300 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<g transform="rotate(330 0 0)">
+<path d="M0 -72L0 -64" fill="none" stroke="#15171c" stroke-width="4"/>
+</g>
+<path d="M0 0L-7 -41" fill="none" stroke="#15171c" stroke-width="8"/>
+<g class="action" style="transform-origin:0px 0px;animation:m64a7c11cea0d 4s ease-in-out both">
+<path d="M0 0L0 -55" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<circle cx="0" cy="0" r="7" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-3.5 3.5L3.5 -3.5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+<g transform="translate(492 163) rotate(0) scale(1.25)">
+<path d="M-23 62L-28 97L-60 103H60L28 97L23 62Z" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-119" y="-74" width="238" height="156" rx="9" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-108" y="-63" width="216" height="126" rx="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<circle cx="0" cy="72" r="3" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3ac793e3b274 4s linear both">
+<rect x="408" y="123" width="163" height="60" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<text x="490" y="163" text-anchor="middle" font-size="32" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#ffffff">Book</text>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mfaebaf2ba8f4 4s ease-in-out both">
+<path d="M419 182L418 273L441 251L464 289L485 277L464 238H503Z" fill="#15171c" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8cd4089d51a5 4s linear both">
+<rect x="408" y="123" width="163" height="60" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<text x="490" y="163" text-anchor="middle" font-size="32" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">Taken</text>
+</g>
+</svg>

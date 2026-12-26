@@ -16,6 +16,8 @@ The agreement on Monday is much more impressive than it deserves to be. Even on 
 
 There is an even more interesting way for an assistant to appear to have understood me. Suppose it leaves a generous space at the near end of the table every morning. On Tuesday I am on my way out, see the empty space and sit down for a moment to go through my mail. On Wednesday I have a paper and on Thursday I open my laptop there.
 
+![Move the vase away from the edge and there is room to unfold the newspaper.](scenes/070-a.svg)
+
 The program could have a fairly impressive record of my using the place it cleared for me. I would be hard pressed to say whether I would have done any of those things there had the space been full of flowers.
 
 As somebody who works on interactive systems, I find this a particularly nice difficulty to have. The reason I am interested in making the table available in the first place is that somebody might find a use for it. It would be a shame to regard the fact that I changed my morning a little in response to something the robot did as a problem to be eliminated from the study. It is, however, a problem if I was hoping to establish that the robot discovered something about my mornings that was already true before it got here.
@@ -41,6 +43,8 @@ Suppose I could point to the newspaper before moving the vase. “I need this mu
 ## What was I correcting?
 
 I have been speaking as though we agreed that the thing to pay attention to was the vase. The person who sees me carrying the newspaper might give a different account. Perhaps I am trying to make a place to read near the window. If they put a chair at the other end of the table and moved a little pile of books, I might have no reason ever to disturb the flowers.
+
+![The vase stays at the edge. Moving two books frees a place to read by the window.](scenes/070-b.svg)
 
 It would be easy to miss this possibility in a study in which the robot places an object and the participant is invited to correct its placement. We could measure the distance from the chosen position to the position after the correction down to a fraction of a centimeter. We could ask the person to do this often enough to get a fairly good picture of the places a vase is welcome under different conditions. We have already decided which of the things in the room is going to change.
 

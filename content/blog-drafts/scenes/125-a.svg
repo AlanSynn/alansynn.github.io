@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The left instrument reads zero. Switch the other one off. Should both send the same blank to the importer?" stroke-linecap="round" stroke-linejoin="round">
+<title>The left instrument reads zero. Switch the other one off. Should both send the same blank to the importer?</title>
+<style>@keyframes md827bbda81d7{0%{transform:rotate(28deg)}60%{transform:rotate(28deg)}100%{transform:rotate(28deg)}}
+@keyframes m6dde4fe36e16{0%{opacity:0}31%{opacity:0}53%{opacity:1}100%{opacity:1}}
+@keyframes m10622f717b74{0%{opacity:1}31%{opacity:1}53%{opacity:0}100%{opacity:0}}
+@keyframes m27c7a8634156{0%{transform:rotate(22deg)}8%{transform:rotate(22deg)}45%{transform:rotate(123deg)}100%{transform:rotate(123deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="306" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 312L680 312" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="326" width="28" height="14" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="326" width="28" height="14" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(183 198) rotate(0) scale(1)">
+<rect x="-124" y="-108" width="248" height="215" rx="12" fill="#e8eaee" stroke="#15171c" stroke-width="4"/>
+<rect x="-107" y="-91" width="214" height="107" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-31 54L-31 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M-21 54L-21 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M-11 54L-11 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M-1 54L-1 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M9 54L9 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M19 54L19 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M29 54L29 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M39 54L39 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M49 54L49 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<rect x="65" y="34" width="40" height="54" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-110 87) rotate(0) scale(0.63)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(106 87) rotate(0) scale(0.63)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<text x="0" y="-17" text-anchor="middle" font-size="61" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">0</text>
+<g transform="translate(86 64) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:md827bbda81d7 4s linear both">
+<rect x="-13" y="-45" width="26" height="55" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-46" r="15" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(532 198) rotate(0) scale(1)">
+<rect x="-124" y="-108" width="248" height="215" rx="12" fill="#e8eaee" stroke="#15171c" stroke-width="4"/>
+<rect x="-107" y="-91" width="214" height="107" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-31 54L-31 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M-21 54L-21 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M-11 54L-11 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M-1 54L-1 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M9 54L9 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M19 54L19 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M29 54L29 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M39 54L39 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<path d="M49 54L49 85" fill="none" stroke="#5e646b" stroke-width="2.5"/>
+<rect x="65" y="34" width="40" height="54" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(-110 87) rotate(0) scale(0.63)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(106 87) rotate(0) scale(0.63)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m6dde4fe36e16 4s linear both">
+<rect x="-105" y="-89" width="210" height="103" rx="4" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m10622f717b74 4s linear both">
+<text x="0" y="-17" text-anchor="middle" font-size="61" font-weight="600" font-family="Hanken Grotesk,Arial,sans-serif" fill="#15171c">0</text>
+</g>
+<g transform="translate(86 64) rotate(0) scale(1)">
+<g class="action" style="transform-origin:0px 0px;animation:m27c7a8634156 4s linear both">
+<rect x="-13" y="-45" width="26" height="55" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="-46" r="15" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

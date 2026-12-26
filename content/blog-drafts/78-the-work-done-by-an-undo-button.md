@@ -12,6 +12,8 @@ Look for the first decision to cut through a finished part of the picture. A dif
 
 Take a portrait. I move the two eyes a little farther apart. I work on the mouth for half an hour. I decide I liked the eyes better where they were.
 
+![Restore the original eyes and leave the new mouth in place. The corner of the smile is now outside the pupil.](scenes/078-a.svg)
+
 There is a history of every stroke I made and a way to go back as far as I like. In a fairly precise sense, I could never lose my work. I still have a good reason to be nervous about changing the eyes.
 
 If I go back through the history to the moment before I touched them, I will have to give up the mouth. I could copy the mouth to a separate layer before I go, retrieve the earlier face and put it back. I might have to remember whether I changed the scale of the head in the meantime. At some point it becomes easier to take a good look at the earlier picture and try to move the eyes back by hand.
@@ -23,6 +25,8 @@ Now suppose I moved the corner of the mouth to lie directly below the pupil. My 
 What do you think I meant to keep?
 
 I could give you a precise instruction to keep the mouth where I left it. I could be equally precise about wanting to keep my last edit to the mouth, the one that put it under the pupil. They have become different instructions. It would be reasonable for an engineer to answer that I should have told the program whether I meant the alignment to persist when I made it. I would have to admit that I had no idea I was going back for the old eyes when I drew the smile.
+
+![Both versions put the eyes back. Only the face on the right keeps the end of the smile directly below the pupil.](scenes/078-b.svg)
 
 In a case like this I might be happy to see the two pictures. I might even discover that the place I want the corner of the mouth is somewhere between them. A tool I reached for to recover something I had already made has just shown me a version of the portrait I had never seen.
 

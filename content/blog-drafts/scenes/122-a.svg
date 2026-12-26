@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A second report lands on the desk while someone is still looking for the source of yesterday’s error." stroke-linecap="round" stroke-linejoin="round">
+<title>A second report lands on the desk while someone is still looking for the source of yesterday’s error.</title>
+<style>@keyframes ma0162f150ba9{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(96px,-52px)}100%{transform:translate(96px,-52px)}}
+@keyframes m9dc1ae7e66d3{0%{transform:translate(183px,4px)}2%{transform:translate(183px,4px)}48%{transform:translate(0px,0px)}78%{transform:translate(-58px,2px)}100%{transform:translate(-58px,2px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(254 174) rotate(-9) scale(1.41)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+<circle cx="25" cy="-24" r="5" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:ma0162f150ba9 4s ease-in-out both">
+<g transform="translate(184 188) rotate(0) scale(0.99)">
+<path d="M34 36L96 103" fill="none" stroke="#15171c" stroke-width="24"/>
+<circle cx="0" cy="0" r="62" fill="none" stroke="#1d4e89" stroke-width="8"/>
+<path d="M-40 -16Q-29 -43 -9 -43" fill="none" stroke="#d8e6f6" stroke-width="6"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m9dc1ae7e66d3 4s linear both">
+<g transform="translate(486 177) rotate(8) scale(1.3)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<path d="M-73 -91H46L73 -64V91H-73Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M46 -91V-64H73" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-52 -62L19 -62" fill="none" stroke="#1d4e89" stroke-width="9"/>
+<path d="M-52 -35L50 -35" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -22L39 -22" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 -9L50 -9" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 4L12 4" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 17L51 17" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 30L43 30" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 43L24 43" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 56L50 56" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+<path d="M-52 69L4 69" fill="none" stroke="#5e646b" stroke-width="3.5"/>
+</g>
+</g>
+</g>
+</svg>

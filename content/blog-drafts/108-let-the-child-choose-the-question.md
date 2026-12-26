@@ -6,6 +6,8 @@ What would convince me that the child had designed it? For one thing, the child 
 
 Suppose the child wants a bird to peck twice and then look around. The teacher can offer a pile of parts, or ask the child to tap the rhythm on the table. Does the looking last as long as both pecks together? When should the next pair begin? The child can answer by tapping again.
 
+![Two taps and a long wait. A paper bird and a fingertip try the same rhythm before anyone drills the wheel.](scenes/108-a.svg)
+
 Let's make a simple version of this bird. Every time a pin on a turning wheel passes a lever, the bird pecks. Turn the wheel at a constant speed. There are eight places to put a pin.
 
 ![On an eight-beat wheel the two pins can be four beats apart or just two beats apart.](figures/108.svg)
@@ -39,6 +41,8 @@ A child might want to know why the bird is eating alone.
 If the answer is that we are going to learn about wheels today, I hope I can say that out loud. A child following a good set of instructions for putting a mechanism together can learn something difficult. There is no reason for me to describe that activity as an invitation to decide what we are going to investigate. I am particularly reluctant to do so if I plan to keep bringing the child back to my question until they ask it themselves.
 
 On the other hand, try putting two birds at the table. Do they take turns? Does one wait until the other looks away and eat quickly? Could we get both of them to move with one wheel?
+
+![A second bird shares the food. Watch whose head comes up just before the other one pecks.](scenes/108-b.svg)
 
 I now have a reason to teach something I didn't have a particularly good reason to teach a minute ago. If we want one bird to act just as the other lifts its head, we need to decide where each bird is in its movement relative to the other. The mark on the wheel may suddenly become useful. If both birds just happen to be hungry, we may be happier to give each of them a separate handle.
 

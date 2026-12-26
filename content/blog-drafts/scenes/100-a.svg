@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The camera gets its successful lift. How many cups slipped out of the jaws before this photograph?" stroke-linecap="round" stroke-linejoin="round">
+<title>The camera gets its successful lift. How many cups slipped out of the jaws before this photograph?</title>
+<style>@keyframes m64714d3aac0f{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(0px,-107px)}100%{transform:translate(0px,-107px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="40" y="300" width="640" height="20" rx="4" fill="#e8eaee" stroke="#5e646b" stroke-width="2"/>
+<path d="M40 306L680 306" fill="none" stroke="#a1aab4" stroke-width="2"/>
+<rect x="63" y="320" width="28" height="20" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<rect x="625" y="320" width="28" height="20" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(125 251) rotate(0) scale(1.2)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<rect x="-55" y="-31" width="110" height="70" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-39" y="-40" width="24" height="9" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-14 -31L-5 -47H23L33 -31" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="7" cy="4" r="27" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="7" cy="4" r="17" fill="#15171c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="2" cy="-1" r="5" fill="#ffffff" stroke="none" stroke-width="3"/>
+<rect x="-45" y="-21" width="19" height="9" rx="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<rect x="189" y="223" width="77" height="77" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M189 223L207 207H285L266 223Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M266 223L285 207V283L266 300Z" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="491" cy="296" rx="90" ry="9" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:m64714d3aac0f 4s ease-in-out both">
+<g transform="translate(487 237) rotate(0) scale(1)">
+<path d="M42 -24C104 -63 93 22 38 27L42 11C73 1 84 -28 46 -8Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-48 -47L-40 52Q0 74 40 52L48 -47Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-47" rx="48" ry="16" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-44" rx="36" ry="9" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<path d="M-31 -20L-27 32" fill="none" stroke="#e8eaee" stroke-width="6"/>
+<g transform="translate(0 -26) rotate(0) scale(1)">
+<path d="M-17 -330V-33H17V-330" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-60" y="-45" width="120" height="27" rx="4" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-59 -18L-65 43L-43 43V28L-45 26V-18Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(-1 1)">
+<path d="M-59 -18L-65 43L-43 43V28L-45 26V-18Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+</g>
+<g transform="translate(0 -32) rotate(0) scale(0.61)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

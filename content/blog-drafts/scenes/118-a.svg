@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Look at the cheek below the eye. Matching the face does not necessarily recover the way light falls on it." stroke-linecap="round" stroke-linejoin="round">
+<title>Look at the cheek below the eye. Matching the face does not necessarily recover the way light falls on it.</title>
+<style>@keyframes m51081ef70cf1{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(295px,34px)}100%{transform:translate(295px,34px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(192 172) rotate(-7) scale(1.39)">
+<rect x="-68.5" y="-89.5" width="149" height="193" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-74.5" y="-96.5" width="149" height="193" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(0 -24) rotate(0) scale(0.7)">
+<g transform="translate(0 5) rotate(0) scale(1.29)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#5e646b" stroke-width="2.6"/>
+</g>
+<g opacity="0.43">
+<path d="M1 -16L4 27L26 52Q6 53 -9 28Q-31 18 -19 -5Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(514 175) rotate(4) scale(1.36)">
+<rect x="-68.5" y="-89.5" width="149" height="193" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-74.5" y="-96.5" width="149" height="193" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+<g transform="translate(0 -24) rotate(0) scale(0.7)">
+<g transform="translate(0 5) rotate(0) scale(1.29)">
+<path d="M-26 12L-25 51L-48 65L-10 96L22 74L7 55L9 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 9L9 41L8 55Q-15 48 -21 9" fill="#5e646b" stroke="none" stroke-width="3"/>
+<path d="M-34 -8C-38 -57 19 -55 27 -27L31 -8L42 9L32 13L30 27Q31 47 12 42Q-2 40 -11 24" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 25Q-29 18 -41 14Q-58 -7 -43 -32C-33 -53 -7 -42 4 -53Q8 -48 6 -46Q26 -49 34 -40Q42 -25 25 -26Q-8 -28 -11 -6L-12 10Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 -3C-26 -19 -26 20 -7 15M-15 3L-11 7M12 -11Q18 -14 23 -12M31 20L23 21" fill="none" stroke="#15171c" stroke-width="2.6"/>
+<circle cx="21" cy="-4" r="2.6" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M-64 135L-61 89Q-60 69 -34 57L-27 47Q-14 63 9 60L20 67Q49 78 54 135Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-38 59Q-5 85 16 67M-31 82Q-12 88 -5 134M32 94L44 130" fill="none" stroke="#5e646b" stroke-width="2.6"/>
+</g>
+<g opacity="0.43">
+<path d="M-7 3L32 -27L38 -6L53 18L41 23L36 46Q14 65 -7 30Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m51081ef70cf1 4s ease-in-out both">
+<g transform="translate(225 156) rotate(-26) scale(1.36)">
+<path d="M0 0L12 -9L117 -9L132 -5L128 6L16 8Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L25 -8L25 7Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M30 0L115 0" fill="none" stroke="#1d4e89" stroke-width="5"/>
+<path d="M110 -8L110 6" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

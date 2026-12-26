@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A reviewer can show the initial pose. Release the same little pendulum from two different heights." stroke-linecap="round" stroke-linejoin="round">
+<title>A reviewer can show the initial pose. Release the same little pendulum from two different heights.</title>
+<style>@keyframes mc099d6a4d4ef{0%{transform:rotate(32deg)}16%{transform:rotate(32deg)}43%{transform:rotate(0deg)}70%{transform:rotate(-32deg)}100%{transform:rotate(-32deg)}}
+@keyframes m864bce6b4dec{0%{transform:rotate(14deg)}16%{transform:rotate(14deg)}43%{transform:rotate(0deg)}70%{transform:rotate(-14deg)}100%{transform:rotate(-14deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="86" y="33" width="548" height="27" rx="2" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(86 45) rotate(0) scale(1 1)">
+<path d="M0 0 q137 -5 274 0t274 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<g transform="translate(86 55) rotate(0) scale(1 1)">
+<path d="M0 0 q137 -5 274 0t274 0" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+</g>
+<g transform="translate(235 57) rotate(0) scale(1.13 1.13)">
+<g class="action" style="transform-origin:0px 0px;animation:mc099d6a4d4ef 4s linear both">
+<path d="M0 0V182" fill="none" stroke="#15171c" stroke-width="5"/>
+<circle cx="0" cy="182" r="24" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(483 57) rotate(0) scale(1.13 1.13)">
+<g class="action" style="transform-origin:0px 0px;animation:m864bce6b4dec 4s linear both">
+<path d="M0 0V182" fill="none" stroke="#15171c" stroke-width="5"/>
+<circle cx="0" cy="182" r="24" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-4 4l9 -9" fill="none" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The theater artist can try a pivot on a sketch and trace the exposed wedge before cutting the jaw." stroke-linecap="round" stroke-linejoin="round">
+<title>The theater artist can try a pivot on a sketch and trace the exposed wedge before cutting the jaw.</title>
+<style>@keyframes m558ed9c4d8e2{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(79px,9px)}100%{transform:translate(79px,9px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(307 218) rotate(-8) scale(0.86)">
+<g transform="translate(0 -48) rotate(0) scale(1)">
+<rect x="-147" y="-135" width="306" height="284" rx="4" fill="#e8eaee" stroke="none" stroke-width="3"/>
+<rect x="-153" y="-142" width="306" height="284" rx="4" fill="#ffffff" stroke="#5e646b" stroke-width="2"/>
+</g>
+<path d="M0 0L91 -17L79 72Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M-12 1Q-87 -149 26 -161Q84 -163 89 -100L114 -64L92 -60L102 -7Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-32 -34Q-96 -161 18 -180Q91 -186 92 -129Q14 -149 4 -81Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="69" cy="-93" r="9" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="72" cy="-94" r="5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M44 -115L79 -121" fill="none" stroke="#15171c" stroke-width="6"/>
+<g opacity="0.59">
+<g transform="rotate(31 0 0)">
+<path d="M0 -25L76 -15L101 3Q93 44 33 42Q-6 40 -5 0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M47 4H101Q70 18 47 4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m558ed9c4d8e2 4s ease-in-out both">
+<g transform="translate(309 221) rotate(-27) scale(1.54)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+<g transform="translate(528 250) rotate(6) scale(1.02)">
+<path d="M0 -25L76 -15L101 3Q93 44 33 42Q-6 40 -5 0Z" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<path d="M47 4H101Q70 18 47 4Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(0 0) rotate(0) scale(1)">
+<circle cx="0" cy="0" r="12" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-6 5L6 -5" fill="none" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

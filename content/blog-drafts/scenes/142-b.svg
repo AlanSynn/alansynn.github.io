@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The tip slides across its stage while the handle must clear the upright below." stroke-linecap="round" stroke-linejoin="round">
+<title>The tip slides across its stage while the handle must clear the upright below.</title>
+<style>@keyframes mce6184b1d47b{0%{transform:translate(0px,0px)}50%{transform:translate(99px,0px)}100%{transform:translate(197px,0px)}}
+@keyframes mc02c9f6f16f1{0%{transform:rotate(50deg)}50%{transform:rotate(99deg)}100%{transform:rotate(120deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="60" y="122" width="600" height="22" rx="2" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="60" y="144" width="600" height="9" rx="2" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<circle cx="73" cy="133" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M70 136L76 130" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<circle cx="647" cy="133" r="6" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M644 136L650 130" fill="none" stroke="#15171c" stroke-width="2.7"/>
+<rect x="126" y="117" width="468" height="30" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:mce6184b1d47b 4s linear both">
+<g transform="translate(255 132) rotate(0) scale(0.74)">
+<g class="action" style="transform-origin:0px 0px;animation:mc02c9f6f16f1 4s linear both">
+<g transform="translate(0 0) rotate(0) scale(1.6)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="6" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+</g>
+<circle cx="0" cy="0" r="20" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="0" cy="0" r="10" fill="#ffffff" stroke="#15171c" stroke-width="2.5"/>
+<path d="M-5 5L5 -5" fill="none" stroke="#15171c" stroke-width="2.7"/>
+</g>
+</g>
+<rect x="128" y="252" width="85" height="72" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+</svg>

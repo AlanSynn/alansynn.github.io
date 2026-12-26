@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Lift the bird out of the sheet. The marked corner stays with the scrap." stroke-linecap="round" stroke-linejoin="round">
+<title>Lift the bird out of the sheet. The marked corner stays with the scrap.</title>
+<style>@keyframes m3ce7d960d922{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(321px,0px)}100%{transform:translate(321px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<rect x="55" y="61" width="321" height="239" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M55 64H117L55 126Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(216 178) rotate(0) scale(1)">
+<path d="M-98 15L-76 -6L-29 3L-58 -67Q-8 -65 12 -12Q62 -56 69 -21L96 -14L68 -5Q34 52 -20 33Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<circle cx="53" cy="-22" r="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-51 13Q-18 24 11 14" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m3ce7d960d922 4s ease-in-out both">
+<g transform="translate(216 178) rotate(0) scale(1)">
+<path d="M-98 15L-76 -6L-29 3L-58 -67Q-8 -65 12 -12Q62 -56 69 -21L96 -14L68 -5Q34 52 -20 33Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="53" cy="-22" r="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M-51 13Q-18 24 11 14" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+</g>
+</svg>

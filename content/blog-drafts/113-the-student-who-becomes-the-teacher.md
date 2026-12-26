@@ -4,6 +4,8 @@ I want to follow two students when an AI tutor comes into a classroom. The first
 
 What has the second student lost?
 
+![Three wheels on a straight board. Look at one spoke on each outer wheel as the middle one turns.](scenes/113-a.svg)
+
 Suppose I am that student. I know which way two gears turn when I turn one of them. I can tell you confidently what will happen if you add a third. Each gear turns in the direction opposite to the one next to it.
 
 ![Each pair in a straight line can turn in opposite directions. A closed triangle would require the third gear to turn both ways.](figures/113.svg)
@@ -39,6 +41,8 @@ I suspect I will remember to look at all the neighbors of a gear the next time I
 I can imagine asking an AI system to behave like a student who is going to follow my instructions exactly. Give it a drawing program. Let me describe how to place the gears. Have it show me one of the ways I have allowed it to put them together. In fact I might want it to show me several. Put the gear I meant to describe next to the gear I actually described.
 
 I like this possibility a lot. I can use it even when I am studying alone. But I know one thing about the person sitting next to me that I have not given the program. They have an idea of what they want their machine to do. Perhaps the third gear went there because that was where the wing of a bird needed to be. If we move it away from the first gear, the machine turns and the wing has nowhere to go.
+
+![Slip the third gear out of the triangle. Now the gears can turn, but the pin at the bird’s wing has no drive.](scenes/113-b.svg)
 
 I now owe my friend something more difficult than a correct explanation of why the machine stopped. Can we get a movement to that particular spot? Could we attach the wing to a different piece? I would enjoy having the tutor help both of us work on this question.
 

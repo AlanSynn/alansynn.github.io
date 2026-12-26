@@ -6,6 +6,8 @@ Suppose a team wants to study whether an interface helps people finish a task mo
 
 Let the task be preparing a figure for a paper. If I drag the file into a shared document, the system does all the tedious work of converting it, sizing it, and keeping it up to date. I can instead make a copy, do the conversion myself, and replace the figure in the document when I am ready. It seems a little perverse that I might be proud of spending an afternoon implementing the first operation and use the second one to prepare the figures for the paper describing it.
 
+![The picture snaps into the paper while two collaborators are already watching the page.](scenes/003-a.svg)
+
 I may be trying two different accounts of the same result. In an hour I will have a reason to discuss one of them with my coauthor. I have very little interest in persuading them to spend an hour helping me choose between two labels for an axis.
 
 ## When I acquired the explanation
@@ -33,6 +35,8 @@ It would be absurd to conclude from this that I should look less closely. I want
 ## What survived the first study?
 
 Give the next team a way to embarrass the new explanation. Offer a private version of the same feature, with the same number of steps, and tell participants exactly who can see the result. If people avoid that version too, inspect what the feature interrupts. The colleague who might see the work may also be the colleague whose reply the participant is waiting for. A promising account of privacy could turn into an investigation of coordination.
+
+![The same picture now drops into a private copy. A reply from the other desk will have to wait.](scenes/003-b.svg)
 
 There is a particularly interesting possibility in which very few people have any objection to using the shared document. Most people may be glad to see what their colleagues are doing. Yet we could have learned something important from the person who avoided the feature.
 

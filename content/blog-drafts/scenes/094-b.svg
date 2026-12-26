@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="A new support goes under the bridge. Is it now all right to take the red one?" stroke-linecap="round" stroke-linejoin="round">
+<title>A new support goes under the bridge. Is it now all right to take the red one?</title>
+<style>@keyframes m0ae5f65aa199{0%{opacity:0}14%{opacity:0}41%{opacity:1}100%{opacity:1}}
+@keyframes md7511585b84d{0%{transform:translate(0px,0px)}49%{transform:translate(0px,0px)}83%{transform:translate(126px,0px)}100%{transform:translate(126px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M35 211H565M55 220H525" fill="none" stroke="#d3d7dd" stroke-width="2"/>
+<g transform="translate(174 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-19 -16L18 13" fill="none" stroke="#ffffff" stroke-width="5"/>
+</g>
+<g transform="translate(127 119) rotate(0) scale(1 1)">
+<path d="M0 0v15h283v-15M283 15l20 -15v-15l-20 15" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0l20 -15h283l-20 15z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m0ae5f65aa199 4s linear both">
+<g transform="translate(271 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-19 -16L18 13" fill="none" stroke="#ffffff" stroke-width="5"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:md7511585b84d 4s ease-in-out both">
+<g transform="translate(365 180) rotate(0) scale(1 1)">
+<path d="M-38 -44L-18 -57H55L38 -44V29L55 15V-57" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<rect x="-38" y="-44" width="76" height="73" rx="0" fill="#ec4647" stroke="#15171c" stroke-width="3"/>
+<path d="M-21 -21H20M-21 -9H-1" fill="none" stroke="#ffffff" stroke-width="4"/>
+</g>
+</g>
+</g>
+</svg>

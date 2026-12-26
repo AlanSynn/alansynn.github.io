@@ -2,6 +2,8 @@
 
 Try returning a paper with just one question in the margin. “Which sentence would you have to withdraw if the second paragraph disappeared?” Give the writer ten minutes to move, replace or defend that paragraph. Then let them read the rest of the comments.
 
+![Cover one paragraph. Which claim on the rest of the page is going to be hard to defend?](scenes/033-a.svg)
+
 The interesting record for me is the version that exists just before the remaining advice arrives. It shows what one piece of feedback set in motion, including changes the teacher never proposed. If the student has a good reason to leave the paragraph alone, I want that reason in the record too.
 
 I am interested in what happens if the author has a perfectly good answer and the teacher is wrong. Here is a little paper I might give a student. All the numbers are made up.
@@ -35,6 +37,8 @@ I have been generous to myself in imagining a student who can make such good use
 A capable tutor could help the learner identify a manageable revision, examine the difference it makes, and reconsider the original explanation. It could demonstrate an improved version when that example gives the learner a useful way to understand the problem. In another setting, it might be appropriate to give the student a finished revision so they can continue with a larger project.
 
 The interesting design problem to me is how to give the writer something to decide. One possibility is to give them the best revision I can make and ask which observation from the lab notebook I must have assumed in writing it. Another is to give them two versions with a single word changed. Which one could they still defend if the two broken objects had been the most expensive ones in the experiment? I suspect there are occasions when seeing a very good answer is by far the quickest way to acquire a useful question about it.
+
+![The eight cups on the shelf survived. Slide the shards back into view before revising the sentence.](scenes/033-b.svg)
 
 There is a fairly strong economic reason for getting this wrong. I can ask an agent to review a manuscript and come back in a few minutes to a thorough account of what I should do next. Some of the suggestions will take less time to accept than to read. Others could give me a few days of work on a single sentence. I could clear a long list of comments and make considerable progress toward a deadline without once having to decide what happened to the objects.
 

@@ -8,6 +8,8 @@ Consider an assistant that helps someone purchase equipment for a laboratory. Th
 
 I find the form for a routine purchase an unusually good example of something I would like never to see again and would be sorry to lose. Filling in the same address for the twentieth time seems like an appalling use of the opportunity to work with a computer. But somewhere between my name and the address there might have been a little box asking why I wanted to buy this particular item. Somebody else was going to have to read what I wrote in that box.
 
+![The instrument arrives. The box on the form where I could have explained my choice stays empty.](scenes/023-a.svg)
+
 ## The requests that never reached the office
 
 Try making a purchase one unit over a spending limit. Ask for the reason it failed. Then ask what would happen if the request were split in two. There is a world of difference between a tool that can explain an exception, one that can file for it, and one that quietly restructures the purchase to avoid it.
@@ -33,6 +35,8 @@ Move the instrument in front of the cache and I can count what people asked for.
 ## When there is no request to count
 
 There is a limit to the comparison which I think is consequential for an intelligent interface. If my assistant has been helping me all the way through the design of an experiment, I might never have thought of asking for the more expensive instrument. Early in the project it gave me a list of possible approaches. Perhaps it knows a great deal about how purchases are handled in my university. It knows which approaches are going to create difficulties for me, and it sensibly presents the three I can get started on this afternoon.
+
+![Cover the costly instrument before the researcher starts planning. Would it still appear on a purchase request?](scenes/023-b.svg)
 
 Counting every request at the input to the purchasing system now gives us a beautiful record of an entirely different decision. The interesting selection took place while I was thinking about the science. This could be a great service to me. I have a student leaving in a month who would like to see the experiment work before they go. I might have made exactly the same choice myself.
 

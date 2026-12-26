@@ -4,9 +4,15 @@ There is a small problem with putting a video of a hand-cranked automaton in a r
 
 In [MotionSmith](https://alansynn.com/projects/motionsmith), Lu Lyu made an elephant with a flower. A four-bar linkage gave her a way to raise the leg, linger, and settle. I like the pause. It also makes me uneasy about the word *gave*. How much of the pause could I take home with me if I bought the elephant?
 
+[![Lu Lyu’s finished elephant. Follow the raised foot. MotionSmith, 1:52–1:58.](clips/leg.webp)](clips/leg.mp4)
+
+*Lu Lyu’s finished elephant. Follow the raised foot. MotionSmith, 1:52–1:58. [MotionSmith film](../../public/videos/motionsmith-demo.mp4).*
+
 To explain why I am asking, let me leave Lu's elephant alone and try to build two of my own.
 
 Imagine two mechanisms behind identical paper elephants. In the first, the leg hardly moves through a quarter turn of the crank. In the second, it keeps moving. To film the second elephant I slow my hand almost to a stop near the flower. With a little practice I might make a very good imitation of the first film.
+
+![Two toy elephants hold a leg up. Watch which crank stops during the pause.](scenes/137-a.svg)
 
 Now I give the two elephants to a child who turns both handles at an almost uniform speed. One elephant loses its hesitation.
 
@@ -39,6 +45,8 @@ In the first performance I turn at ninety degrees a second throughout. In the se
 Try it once more. Take the two seconds near the flower. Let the rest of the turn have its original three. Now I have a five-second performance, which may be an excellent solution for an elephant alone on a table and a dreadful one for an elephant expected to keep time with a marching band.
 
 For the maker I want three short films on the screen at once. Line them up at the moment the leg begins to settle. The viewer can now see where the extra second came from. I think a person could have a sophisticated argument about the timing of a machine this way before learning what any of its parts are called.
+
+![Turn both handles evenly. Only the elephant on the left keeps its hesitation.](scenes/137-b.svg)
 
 ## A drawing of the hand
 

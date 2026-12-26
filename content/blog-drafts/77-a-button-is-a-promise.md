@@ -2,6 +2,8 @@
 
 Close the laptop the instant the word “Saved” appears. Open the project on a second machine. If it is missing, ask the designer to finish the sentence the button began.
 
+![As the train goes into the tunnel the first laptop has a picture. Open the other one and the folder is empty.](scenes/077-a.svg)
+
 “Saved on this laptop” might be exactly the assurance I wanted before a train entered a tunnel. “Available to my collaborator” is the assurance I needed before telling them to start work. There is a moment when the first sentence is true and the second is a promise about an uncertain future. A few extra words in the interface could give me my last chance to stay on the platform.
 
 There is a fairly ordinary engineering reason for the temptation to say “Saved” a little early. I would like to give you an immediate response. You have pressed a button and deserve some indication that I noticed. The trouble starts when you use my response to decide what to do next.
@@ -19,6 +21,8 @@ As the person implementing the button I have a perfectly good reason to keep the
 As the person with the laptop I can imagine being satisfied with the same answer in both cases. I have a copy, and when the connection comes back the program will take care of the rest. I can start working on the next page.
 
 Change the operation a little. Instead of storing the drawing for my colleague, send it to the workshop and ask for a copy to be cut. If the reply never comes, should I press the button again?
+
+![The first order already reached the workshop. Sending a fresh order can leave two copies on the bench.](scenes/077-b.svg)
 
 My interest in the moving circle has suddenly increased considerably. Did the workshop get the order? If I ask again, can anybody at the shop tell whether I want a second copy or an answer to my first question? If they can, I am quite interested in what I need to take with me into the tunnel to be able to ask about the same order on the other side.
 

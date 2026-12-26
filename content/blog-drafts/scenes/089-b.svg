@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="The pen repeats its path. Halfway across, a finger points to where ink is missing. How much of the line would you try to draw again?" stroke-linecap="round" stroke-linejoin="round">
+<title>The pen repeats its path. Halfway across, a finger points to where ink is missing. How much of the line would you try to draw again?</title>
+<style>@keyframes m2f69944e4210{0%{transform:scale(.001,1)}10%{transform:scale(.001,1)}34%{transform:scale(.375,1)}54%{transform:scale(.375,1)}97%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes mb3be0804b3ac{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}34%{transform:translate(146px,0px)}77%{transform:translate(388px,0px)}100%{transform:translate(388px,0px)}}
+@keyframes md373dfa748db{0%{opacity:0}42%{opacity:0}53%{opacity:1}100%{opacity:1}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(298 144) rotate(0) scale(1 1)">
+<rect x="-248" y="-79" width="496" height="158" rx="14" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-235" y="-66" width="470" height="132" rx="8" fill="#ffffff" stroke="#7d848b" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:97px 155px;animation:m2f69944e4210 4s linear both">
+<path d="M97 155H485" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb3be0804b3ac 4s linear both">
+<g transform="translate(97 155) rotate(35) scale(1.1 1.1)">
+<path d="M0 0L-10 -28V-148H10V-28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-144" width="20" height="116" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -141V-31" fill="none" stroke="#c8daee" stroke-width="2"/>
+<path d="M-4 -9L0 0L4 -9Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-11" y="-150" width="22" height="12" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:md373dfa748db 4s linear both">
+<g transform="translate(307 177) rotate(-14) scale(0.74 0.74)">
+<g transform="translate(0 0) rotate(0) scale(1 1)">
+<path d="M-191 -9C-133 -5 -116 -8 -86 -24Q-67 -32 -46 -27L-10 -23Q2 -21 1 -11Q0 -3 -14 -4L-34 -4Q-23 -2 -28 12Q-16 21 -30 32Q-25 48 -44 50Q-61 54 -90 44L-114 35L-191 37" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-34 -4H-55Q-66 -3 -64 6Q-63 12 -52 13H-27M-30 32H-56Q-68 30 -62 16L-57 13M-54 33Q-68 42 -53 51M-105 9Q-76 -1 -74 15" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M-226 -16L-119 -16L-126 47L-226 47Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-136 -13L-142 44" fill="none" stroke="#c8daee" stroke-width="4"/>
+</g>
+</g>
+</g>
+</g>
+</svg>

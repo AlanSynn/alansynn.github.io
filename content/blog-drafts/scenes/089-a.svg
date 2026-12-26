@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Replay a recorded stroke. The ink reaches the tip of the pen throughout the movement." stroke-linecap="round" stroke-linejoin="round">
+<title>Replay a recorded stroke. The ink reaches the tip of the pen throughout the movement.</title>
+<style>@keyframes m1f7857404818{0%{transform:scale(.001,1)}10%{transform:scale(.001,1)}34%{transform:scale(.375,1)}77%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes mb3be0804b3ac{0%{transform:translate(0px,0px)}10%{transform:translate(0px,0px)}34%{transform:translate(146px,0px)}77%{transform:translate(388px,0px)}100%{transform:translate(388px,0px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<g transform="translate(298 144) rotate(0) scale(1 1)">
+<rect x="-248" y="-79" width="496" height="158" rx="14" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+<rect x="-235" y="-66" width="470" height="132" rx="8" fill="#ffffff" stroke="#7d848b" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:97px 155px;animation:m1f7857404818 4s linear both">
+<path d="M97 155H485" fill="none" stroke="#1d4e89" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb3be0804b3ac 4s linear both">
+<g transform="translate(97 155) rotate(35) scale(1.1 1.1)">
+<path d="M0 0L-10 -28V-148H10V-28Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="-10" y="-144" width="20" height="116" rx="0" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 -141V-31" fill="none" stroke="#c8daee" stroke-width="2"/>
+<path d="M-4 -9L0 0L4 -9Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="-11" y="-150" width="22" height="12" rx="0" fill="#eceef1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

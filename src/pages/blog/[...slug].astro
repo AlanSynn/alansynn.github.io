@@ -101,3 +101,15 @@ const fmt = (d: Date) =>
     </div>
   </article>
 </Base>
+
+<script>
+  import { mountScenes } from '@/lib/scene-player.js';
+  import '@/styles/scene-player.css';
+
+  document.addEventListener('astro:page-load', () => {
+    const article = document.querySelector('.post .prose');
+    if (!article) return;
+    const teardown = mountScenes(article);
+    document.addEventListener('astro:before-swap', teardown, { once: true });
+  });
+</script>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Shade three parts of this strip. The pencil has passed three sections. Has it covered three quarters?" stroke-linecap="round" stroke-linejoin="round">
+<title>Shade three parts of this strip. The pencil has passed three sections. Has it covered three quarters?</title>
+<style>@keyframes md091388ab97c{0%{transform:scale(0,1)}9%{transform:scale(0,1)}78%{transform:scale(1,1)}100%{transform:scale(1,1)}}
+@keyframes mcbbbd54e1066{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(296px,-21px)}100%{transform:translate(296px,-21px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(352 172) rotate(-4) scale(1)">
+<rect x="-245" y="-60" width="490" height="120" rx="4" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-203 -60L-203 60" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M9 -60L9 60" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M67 -60L67 60" fill="none" stroke="#5e646b" stroke-width="2"/>
+<g class="action" style="transform-origin:-242px 0px;animation:md091388ab97c 4s linear both">
+<rect x="-242" y="-56" width="306" height="112" rx="4" fill="#d8e6f6" stroke="none" stroke-width="3"/>
+<path d="M-235 -53L-205 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-215 -53L-185 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-195 -53L-165 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-175 -53L-145 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-155 -53L-125 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-135 -53L-105 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-115 -53L-85 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-95 -53L-65 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-75 -53L-45 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-55 -53L-25 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-35 -53L-5 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-15 -53L15 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M5 -53L35 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+<path d="M25 -53L55 52" fill="none" stroke="#1d4e89" stroke-width="3"/>
+</g>
+<path d="M-203 -60L-203 60" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M9 -60L9 60" fill="none" stroke="#5e646b" stroke-width="2"/>
+<path d="M67 -60L67 60" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mcbbbd54e1066 4s ease-in-out both">
+<g transform="translate(110 182) rotate(-40) scale(1.25)">
+<path d="M0 0L25 -10H167Q177 -10 177 0Q177 10 167 10H25Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M25 -10H145V10H25L30 0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M0 0L10 -4V4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<path d="M37 -2H145" fill="none" stroke="#d8e6f6" stroke-width="2"/>
+<rect x="145" y="-10" width="13" height="20" rx="1" fill="#a1aab4" stroke="#15171c" stroke-width="2"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Both figures can greet you. Start one with a wave and let the other nod instead." stroke-linecap="round" stroke-linejoin="round">
+<title>Both figures can greet you. Start one with a wave and let the other nod instead.</title>
+<style>@keyframes m8ecff7b27b72{0%{transform:rotate(0deg)}10%{transform:rotate(0deg)}28%{transform:rotate(14deg)}45%{transform:rotate(-12deg)}63%{transform:rotate(14deg)}81%{transform:rotate(0deg)}100%{transform:rotate(0deg)}}
+@keyframes m8e23ff5627ca{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(23deg)}100%{transform:rotate(23deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<path d="M38 299H682" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M80 307H640" fill="none" stroke="#d3d7dd" stroke-width="3"/>
+<g transform="translate(192 297) rotate(0) scale(1.65 1.65)">
+<g transform="translate(0 -101) rotate(0) scale(1 1)">
+<path d="M-14 8V28H12L11 16Q28 19 24 2L31 0 24 -6Q24 -31 2 -31C-26 -31 -33 -3 -14 8Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 10Q-48 -18 -19 -31Q-10 -45 18 -38L30 -43Q42 -22 7 -19L3 -5Q-10 -13 -9 1Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="16" cy="-7" r="2.5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M18 8q2 1 6 0" fill="none" stroke="#15171c" stroke-width="1.5"/>
+</g>
+<path d="M-58 0V-29Q-56 -72 -14 -78Q4 -66 13 -78Q52 -69 52 -12V0Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-33 -48l4 48M32 -38v38" fill="none" stroke="#c6d3e1" stroke-width="2"/>
+<g transform="translate(22 -48) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:-4px -6px;animation:m8ecff7b27b72 4s linear both">
+<path d="M0 0L48 36L77 -53" fill="none" stroke="#15171c" stroke-width="18"/>
+<g transform="translate(80 -87) rotate(97) scale(0.29 0.29)">
+<path d="M132 -38L92 -38C70 -45 57 -41 43 -30L7 -14Q-8 -6 4 0L48 -9L58 15C64 24 84 21 99 10L132 10Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M44 -12L39 5Q34 15 45 16L49 16Q52 24 62 19L69 12M49 16L55 -2M71 -8Q66 0 49 2M61 -21L37 -11" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M106 -47H195V24H108Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="123" cy="10" r="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</g>
+</g>
+<g transform="translate(518 298) rotate(0) scale(-1.65 1.65)">
+<g transform="translate(0 -101) rotate(0) scale(1 1)">
+<g class="action" style="transform-origin:0px 22px;animation:m8e23ff5627ca 4s ease-in-out both">
+<path d="M-14 8V28H12L11 16Q28 19 24 2L31 0 24 -6Q24 -31 2 -31C-26 -31 -33 -3 -14 8Z" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 14Q-39 2 -30 -11C-42 -22 -24 -45 -11 -36C-5 -51 18 -44 21 -37Q43 -38 34 -22Q25 -14 8 -19L3 -4Q-10 -10 -8 4Z" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<circle cx="16" cy="-7" r="2.5" fill="#15171c" stroke="none" stroke-width="3"/>
+<path d="M18 8q2 1 6 0" fill="none" stroke="#15171c" stroke-width="1.5"/>
+</g>
+</g>
+<path d="M-58 0V-29Q-56 -72 -14 -78Q4 -66 13 -78Q52 -69 52 -12V0Z" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<path d="M-33 -48l4 48M32 -38v38" fill="none" stroke="#5e646b" stroke-width="2"/>
+</g>
+</svg>

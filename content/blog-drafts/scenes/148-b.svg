@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Align the first hole on a plate with different spacing. The second pin stops on solid material." stroke-linecap="round" stroke-linejoin="round">
+<title>Align the first hole on a plate with different spacing. The second pin stops on solid material.</title>
+<style>@keyframes m20c401d446dd{0%{transform:translate(0px,0px)}7%{transform:translate(0px,0px)}38%{transform:translate(58px,0px)}100%{transform:translate(58px,0px)}}
+@keyframes m01ca68a83685{0%{transform:translate(0px,0px)}40%{transform:translate(0px,0px)}89%{transform:translate(0px,144px)}100%{transform:translate(0px,144px)}}
+@keyframes m8161c531fdb8{0%{transform:translate(0px,0px)}40%{transform:translate(0px,0px)}74%{transform:translate(0px,94px)}100%{transform:translate(0px,94px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(368 275) rotate(0) scale(1)">
+<rect x="-160" y="-52" width="320" height="104" rx="4" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<rect x="-160" y="48" width="320" height="15" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="-78" cy="0" rx="23" ry="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-100 4Q-78 -17 -56 4" fill="none" stroke="#5e646b" stroke-width="6"/>
+<ellipse cx="143" cy="0" rx="23" ry="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M121 4Q143 -17 165 4" fill="none" stroke="#5e646b" stroke-width="6"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m20c401d446dd 4s ease-in-out both">
+<g transform="translate(310 167) rotate(0) scale(1)">
+<rect x="-160" y="-52" width="320" height="104" rx="4" fill="#d8e6f6" stroke="#15171c" stroke-width="3"/>
+<rect x="-160" y="48" width="320" height="15" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="-78" cy="0" rx="23" ry="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M-100 4Q-78 -17 -56 4" fill="none" stroke="#5e646b" stroke-width="6"/>
+<ellipse cx="106" cy="0" rx="23" ry="19" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M84 4Q106 -17 128 4" fill="none" stroke="#5e646b" stroke-width="6"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m01ca68a83685 4s ease-in-out both">
+<g transform="translate(290 145) rotate(0) scale(1)">
+<rect x="-11" y="-134" width="22" height="128" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<rect x="-31" y="-137" width="62" height="16" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-137" rx="31" ry="10" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 -138L21 -135" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M-11 -6L0 0L11 -6" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m8161c531fdb8 4s ease-in-out both">
+<g transform="translate(474 145) rotate(0) scale(1)">
+<rect x="-11" y="-134" width="22" height="128" rx="4" fill="#a1aab4" stroke="#15171c" stroke-width="3"/>
+<rect x="-31" y="-137" width="62" height="16" rx="4" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+<ellipse cx="0" cy="-137" rx="31" ry="10" fill="#e8eaee" stroke="#15171c" stroke-width="3"/>
+<path d="M-22 -138L21 -135" fill="none" stroke="#15171c" stroke-width="4"/>
+<path d="M-11 -6L0 0L11 -6" fill="#5e646b" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+</svg>

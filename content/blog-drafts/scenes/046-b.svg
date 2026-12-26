@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Set the housing listings aside without losing the research paper that first caught your eye." stroke-linecap="round" stroke-linejoin="round">
+<title>Set the housing listings aside without losing the research paper that first caught your eye.</title>
+<style>@keyframes mb1378fb04359{0%{transform:translate(0px,0px)}12%{transform:translate(0px,0px)}78%{transform:translate(-212px,78px)}100%{transform:translate(-212px,78px)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(297 68) rotate(-4) scale(1.19 1.19)">
+<rect x="0" y="0" width="152" height="190" rx="2" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="18" y="20" width="82" height="12" rx="5" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<path d="M19 51h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M19 66h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M19 81h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M19 96h114" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M19 111h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M19 126h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M19 141h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+<path d="M19 156h83" fill="none" stroke="#5e646b" stroke-width="5"/>
+<path d="M19 171h114" fill="none" stroke="#d3d7dd" stroke-width="5"/>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mb1378fb04359 4s ease-in-out both">
+<g transform="translate(262 104) rotate(-16) scale(1.33 1.33)">
+<rect x="0" y="0" width="140" height="120" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<rect x="9" y="9" width="122" height="86" rx="0" fill="#c6d3e1" stroke="#5e646b" stroke-width="1"/>
+<circle cx="100" cy="35" r="13" fill="#ffffff" stroke="none" stroke-width="3"/>
+<path d="M9 71L44 41L91 95H9Z" fill="#1d4e89" stroke="none" stroke-width="3"/>
+<path d="M44 95L88 63L131 83V95Z" fill="#5e646b" stroke="none" stroke-width="3"/>
+</g>
+<g transform="translate(308 76) rotate(9) scale(1.22 1.22)">
+<rect x="0" y="0" width="140" height="120" rx="1" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(70 92) rotate(0) scale(0.53 0.53)">
+<rect x="-67" y="-85" width="134" height="115" rx="5" fill="#f5f6f8" stroke="#15171c" stroke-width="3"/>
+<path d="M-88 -80L0 -154L88 -80Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<rect x="-21" y="-42" width="42" height="71" rx="5" fill="#d3d7dd" stroke="#15171c" stroke-width="3"/>
+<circle cx="9" cy="-7" r="4" fill="#15171c" stroke="#15171c" stroke-width="3"/>
+<rect x="35" y="-62" width="20" height="28" rx="5" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+<rect x="-55" y="-62" width="20" height="28" rx="5" fill="#c6d3e1" stroke="#15171c" stroke-width="3"/>
+</g>
+</g>
+<g transform="translate(390 109) rotate(0) scale(1 1)">
+<path d="M132 -38L92 -38C70 -45 57 -41 43 -30L7 -14Q-8 -6 4 0L48 -9L58 15C64 24 84 21 99 10L132 10Z" fill="#ffffff" stroke="#15171c" stroke-width="3"/>
+<path d="M44 -12L39 5Q34 15 45 16L49 16Q52 24 62 19L69 12M49 16L55 -2M71 -8Q66 0 49 2M61 -21L37 -11" fill="none" stroke="#15171c" stroke-width="2"/>
+<path d="M106 -47H195V24H108Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<circle cx="123" cy="10" r="4" fill="#ffffff" stroke="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -33,9 +33,13 @@ There is a temptation to let each group teach the next one what they have worked
 
 There is a particular drawing I would like to save. It is the last sketch that failed before the first one that worked. The two may differ by a single mark, a small line telling the old model that one arm passes behind the body. A stack of finished pictures gives me little reason to notice the mark. With the two sketches I can at least ask whether the new model still listens to it. I can also discover that it gets the arm right either way.
 
+![A short continuation across the shirt brings the arm in front of the body.](scenes/168-a.svg)
+
 Now ask the artist to draw the arm in front. I am much more interested in this seemingly unreasonable instruction than in another twenty pictures in which the arm is behind the body. A model that puts it behind the body regardless of what I draw can look like a wonderful improvement on the first pair of sketches. I have to ask for the other thing to find out whether the artist has gained a convenience or given up a choice.
 
 It is particularly easy to miss this if I compare two portfolios. The artist who has learned to work wonderfully well with A may have no examples at all of what A makes unusually difficult. The first time she tries B she is asked to reproduce the work she has carefully chosen to do with A. If I were B's author, I would want a little time with the drawings that never made it into the portfolio.
+
+![Make the opposite request. Does the arm stay behind the shirt even after the pencil crosses it?](scenes/168-b.svg)
 
 ## When the program changes more often than I use it
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" class="motion" role="img" aria-label="Find the marked spot as the flower opens. The lamp has stayed still." stroke-linecap="round" stroke-linejoin="round">
+<title>Find the marked spot as the flower opens. The lamp has stayed still.</title>
+<style>@keyframes me807338e1ec8{0%{opacity:1}20%{opacity:1}65%{opacity:0}100%{opacity:0}}
+@keyframes m980da8dc1a4d{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(-54deg)}100%{transform:rotate(-54deg)}}
+@keyframes mc32ecb7d2eb9{0%{transform:rotate(0deg)}12%{transform:rotate(0deg)}78%{transform:rotate(52deg)}100%{transform:rotate(52deg)}}
+@media (prefers-reduced-motion: reduce), print {svg.motion .action{animation-duration:0s!important}}</style>
+<rect width="720" height="360" fill="white"/>
+<g transform="translate(0 30) rotate(0) scale(1.2 1.2)">
+<path d="M306 165Q258 205 306 258" fill="none" stroke="#1d4e89" stroke-width="7"/>
+<path d="M287 229Q219 231 184 187Q247 181 287 229" fill="#c8daee" stroke="#15171c" stroke-width="3"/>
+<g transform="translate(316 177) rotate(0) scale(1.25 1.25)">
+<path d="M0 0C-69 -39 -55 -135 -3 -124C53 -122 54 -38 0 0Z" fill="#e5effa" stroke="#1d4e89" stroke-width="3"/>
+<path d="M0 -10Q-21 -64 -8 -99" fill="none" stroke="#c8daee" stroke-width="3"/>
+<circle cx="-22" cy="-68" r="8" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<g class="action" style="transform-origin:0px 0px;animation:me807338e1ec8 4s linear both">
+<g opacity="0.32">
+<path d="M0 0C-69 -39 -55 -135 -3 -124C53 -122 54 -38 0 0Z" fill="#e5effa" stroke="#1d4e89" stroke-width="3"/>
+<path d="M0 -10Q-21 -64 -8 -99" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:m980da8dc1a4d 4s ease-in-out both">
+<g transform="translate(0 0) rotate(-12) scale(1 1)">
+<path d="M0 0C-69 -39 -55 -135 -3 -124C53 -122 54 -38 0 0Z" fill="#e5effa" stroke="#1d4e89" stroke-width="3"/>
+<path d="M0 -10Q-21 -64 -8 -99" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+<g class="action" style="transform-origin:0px 0px;animation:mc32ecb7d2eb9 4s ease-in-out both">
+<g transform="translate(0 0) rotate(4) scale(1 1)">
+<path d="M0 0C-69 -39 -55 -135 -3 -124C53 -122 54 -38 0 0Z" fill="#e5effa" stroke="#1d4e89" stroke-width="3"/>
+<path d="M0 -10Q-21 -64 -8 -99" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+</g>
+<g transform="translate(501 47) rotate(39) scale(0.92 0.92)">
+<ellipse cx="0" cy="19" rx="17" ry="18" fill="#c8daee" stroke="#1d4e89" stroke-width="3"/>
+<path d="M-44 17Q-42 -22 -9 -23V-33H9V-23Q42 -22 44 17Z" fill="#1d4e89" stroke="#15171c" stroke-width="3"/>
+<path d="M-31 7Q-28 -5 -17 -9" fill="none" stroke="#c8daee" stroke-width="3"/>
+</g>
+</g>
+</svg>

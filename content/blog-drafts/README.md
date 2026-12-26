@@ -8,7 +8,13 @@ For a first reading, try three different ways into the collection.
 - In [A Diagram Can Change the Question](38-a-diagram-can-change-the-question.md), trace the point between two moving dots. What changed when the two paths stayed the same?
 - In [The Robot Should Miss Me When I Leave](153-the-robot-should-miss-me-when-i-leave.md), choose a partner for Bo before you add up the two teams’ times.
 
-Each essay includes an illustration or a comparison in the body. Expand the note at the end for its status, sources and open questions.
+Each essay has two animated illustrations. Five also include a silent excerpt from the MotionSmith project film. The drawings are imagined examples. A film or photograph carries its own credit. Expand the note at the end for sources and open questions.
+
+### Read or watch locally
+
+Run `just web`, then `node scripts/preview-essays.mjs`. Open `content/blog-drafts/dist/index.html` in a browser. This local file includes the 188 manuscripts, the blog essays and the writing guide. The page embeds the illustrations, photos and film excerpts. Source links still point to the repository or to the original sites.
+
+Choose **Visuals only** to move between examples with the prose hidden. Drag the playback control or use its arrow keys to compare two moments. Try [137](137-who-gets-to-play-the-elephant.md) for a change of tempo, [155](155-the-tray-that-moved-first.md) for a change of position and [188](188-what-i-want-the-next-machine-to-make-difficult.md) to set the pause yourself. Choose **Read full essay** to restore the text.
 
 Browse [the new collection of 52 essays](INDEX-137-188.md), including six suggested first reads and three paths through the earlier manuscripts. The numbers are stable editorial IDs. They do not imply a publication order.
 

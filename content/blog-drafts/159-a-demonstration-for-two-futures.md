@@ -8,6 +8,8 @@ What I want from the first movement is a pair of cheap continuations. They need 
 
 This is quite an inconvenient request to make of somebody who is willing to show me how to do the task. If you know the guest wants tea, why would you demonstrate a good way to keep the possibility of coffee open? On the way to making the best cup of tea you know how to make, you may never put the cup down at the place I am looking for.
 
+![Take the midpoint between the tea and coffee destinations and the cup goes into the sink.](scenes/159-a.svg)
+
 I could ask you for a thousand demonstrations of each drink. At the end I might have a library of wonderful examples of what I should do the instant I understand you, and very little idea of what to do while you are still talking.
 
 ## Some indecision I can put a price on
@@ -38,6 +40,8 @@ Suppose I can do it while the guest finishes a sentence. If the guest answers a 
 There is a nice role for a demonstration here. I would ask a person to make a drink for me and tell them I will decide which kind at some point while they are getting ready. Then I would change when I tell them. I would like to see the first place at which the person turns around and asks me to make up my mind. I suspect I could learn quite a bit about the structure of a kitchen from a collection of pictures of people about to ask that question.
 
 Say the person asks just before opening a cupboard. That would be a good place to look for two piles of different cups. Say they ask while standing still in a perfectly empty part of the room. I may have to look at the clock. We could be approaching the last moment at which the kettle can be started if we want to sit down together.
+
+![Set the cup by the spoons while the guest answers. Both drinks are still possible.](scenes/159-b.svg)
 
 One of the things I find exciting about this problem is how small a change in a machine could give a person more time to decide. A free hand, a place to rest the stack, a cupboard door that stays open. In an evaluation where the instruction is given in full at the start of every episode, I could easily miss the value of every one of those changes.
 

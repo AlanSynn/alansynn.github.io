@@ -2,6 +2,8 @@
 
 Suppose the last person in town who can make a particular joint offers to teach it for one more winter. The museum can afford either to film the lessons beautifully or to pay a beginner to attend them and spend the spring making enough joints to furnish a room.
 
+![A joint that looked straightforward on film splits in the chair the beginner is making. Where would the maker look next?](scenes/135-a.svg)
+
 This is an unfair choice. I would try very hard to find somebody with a camera who would let us do both. But before doing so I would like to know which of these questions the museum is hoping somebody will be able to answer five years from now.
 
 | Question | Whom would I ask? |
@@ -25,6 +27,8 @@ Would the person making my film have known to ask for those three pieces?
 One of the things I lose if I send the camera crew in November and ask the beginner to learn from the film in March is the opportunity for the mistake in March to change what we recorded in November. The joint may never have split for the person we filmed. They made a decision before the camera started running that left the difficult piece of wood on a shelf.
 
 If I knew enough to ask the right questions I could make an extraordinary film. I might be able to show the grain of the wood at a scale at which it would be difficult for a student standing next to the teacher to see it. A hundred people could go back to a movement that happens in a fraction of a second and watch it as slowly and as often as they like. A person on the other side of the world who knows more about why a joint splits than anybody in town might be able to teach us something from watching it.
+
+![A camera can show the grain in each offcut. Who would have thought to keep three rejected pieces in front of the lens?](scenes/135-b.svg)
 
 I don't take the choice lightly. There are things we can preserve in a recording that will be difficult for a person who learned to make the chair to show us. Once the beginner finds a way of holding a tool that works for their own hands, they may have trouble remembering exactly how somebody with much larger hands held it. If what we want to know is how this particular person made a chair, the beginner's success in developing a skill of their own may take us farther away from the answer.
 

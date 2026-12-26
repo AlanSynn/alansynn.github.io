@@ -4,6 +4,8 @@ Consider a tutor that predicts a student will struggle with fractions and postpo
 
 This bothers me more than the possibility that the tutor made a poor prediction. I make poor predictions about how difficult other people will find things all the time. One of the pleasures of teaching someone is how quickly I can find out that I was wrong.
 
+![Shade three parts of this strip. The pencil has passed three sections. Has it covered three quarters?](scenes/114-a.svg)
+
 What would it take for the student to change the tutor's mind?
 
 ## One answer about fractions
@@ -19,6 +21,8 @@ Notice how much work I did to create an opportunity for the child to make a very
 I have assumed the child understands a lot on the basis of the picture. Try changing one thing. Give them a strip that has already been divided into four parts, two very wide and two very narrow. Ask them to shade three quarters.
 
 If they shade three of the parts without looking at the widths, I might have been in too much of a hurry to explain the notation. On the other hand, if I had always given them strips divided into equal pieces and suddenly handed them this one, they might have reasonably assumed that I had drawn it badly. Ask them to share an actual strip of paper between two people and they may take great care to give each person the same amount.
+
+![Fold the paper until the free edges meet. A child can check the size of two shares without reading a fraction.](scenes/114-b.svg)
 
 I can go on inventing possibilities. In a classroom, I can give them a strip without any lines and ask them to show me what they meant. The answer will determine which part of my account I still have a reason to believe.
 

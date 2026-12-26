@@ -12,6 +12,8 @@ I think the third festival is the interesting one. The first transfer bundled th
 
 Let the machine be a row of little figures that rise one after another when a visitor turns a handle. Each figure stands on a stick. The stick goes through two holes, one in each of two shelves a little distance apart. If the two holes are badly out of line, a figure can make it most of the way up and then stick there in front of a considerable audience.
 
+![The first shipment contains the plans, two wheels and a connecting rod.](scenes/174-a.svg)
+
 In my imaginary first workshop somebody has an excellent way to avoid this. Put the shelves on top of one another and drill through both. Put a pencil line on the front edges while they are still together so you know which way to put them back. With a little care the holes agree well enough, even if you missed a mark on the first shelf.
 
 Send out a pair of shelves already drilled. Every hole in the drawing can be dimensioned correctly. The person in the second workshop knows how the machine goes together and could draw you another excellent picture of it from memory. I can still imagine them doing something quite reasonable when the third group asks for a pair. Print two copies of the pattern, glue one to each piece of wood and spend the afternoon trying to match the dots.
@@ -33,6 +35,8 @@ I can also imagine the original group objecting to my enthusiasm for a long chai
 The easiest repair is for the original workshop to send out another box. I can imagine an excellent program run exactly this way for years. Every recipient would be able to say quite truthfully that they had built the machine themselves. The first workshop would have become a small factory. The difference would become particularly apparent the year its most enthusiastic volunteer moved away.
 
 If the purpose of the program is to get a hundred working machines in front of children by next summer, I might put all my money into helping that factory. It could be the kindest possible use of the volunteers' time. If the purpose is to give a hundred neighborhoods the ability to develop their own machines, the question of what somebody can do after the box is empty deserves a line in the budget.
+
+![Open the next shipment. The plans traveled twice. The parts stayed in the first copy.](scenes/174-b.svg)
 
 ## The second workshop as a designer
 
