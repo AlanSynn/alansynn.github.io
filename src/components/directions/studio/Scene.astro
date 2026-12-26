@@ -8,19 +8,23 @@ import {
   cams,
   closed,
   drawn,
+  firstTurn,
   hand,
   holds,
   line,
   linkage,
   paperArm,
+  pose,
   type Point,
 } from './parts';
 const c = directions.studio.copy;
+const sheetFrom = new URL(Astro.originPathname + '#cut', site.url).href;
 const pick = (...keys: string[]) => JSON.stringify(Object.fromEntries(keys.map((k) => [k, c[k]])));
 const media = '/directions/studio/';
 
 const turn = (n: number) => Array.from({ length: n }, (_, i) => i / n);
 const round = (p: Point) => p.map((v) => v.toFixed(1)).join(' ');
+const first = pose(firstTurn);
 const machines = [
   { key: 'bars', path: closed(turn(40).map(holds.bars)) },
   {
@@ -209,11 +213,26 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
         <svg viewBox="0 44 440 466" role="img" aria-label={c[key + 'Alt']}>
           {key === 'bars' && (
             <g class="machine">
-              <line data-rocker x1={linkage.rocker[0]} y1={linkage.rocker[1]} x2="200" y2="440" />
-              <polygon data-coupler points="100,130 200,440 330,300" />
-              <line data-crank x1={linkage.crank[0]} y1={linkage.crank[1]} x2="230" y2="110" />
-              <circle data-a r="6" />
-              <circle data-b r="6" />
+              <line
+                data-rocker
+                x1={linkage.rocker[0]}
+                y1={linkage.rocker[1]}
+                x2={first.b[0]}
+                y2={first.b[1]}
+              />
+              <polygon
+                data-coupler
+                points={[first.a, first.b, first.hands.bars].map(round).join(' ')}
+              />
+              <line
+                data-crank
+                x1={linkage.crank[0]}
+                y1={linkage.crank[1]}
+                x2={first.a[0]}
+                y2={first.a[1]}
+              />
+              <circle data-a cx={first.a[0]} cy={first.a[1]} r="6" />
+              <circle data-b cx={first.b[0]} cy={first.b[1]} r="6" />
               <circle cx={linkage.crank[0]} cy={linkage.crank[1]} r="8" />
               <circle cx={linkage.rocker[0]} cy={linkage.rocker[1]} r="8" />
             </g>
@@ -221,12 +240,12 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
           {key === 'gears' && (
             <g class="machine" transform={`translate(${arc.centre.join(' ')})`}>
               <g transform="translate(-141.7 0)">
-                <g data-small>
+                <g data-small transform={`rotate(${first.small})`}>
                   <path d={gear(10, 41.7)} />
                   <circle r="7" />
                 </g>
               </g>
-              <g data-big>
+              <g data-big transform={`rotate(${first.big})`}>
                 <path d={gear(24, 100)} />
                 <path class="arm" d="M0 0H142" />
                 <circle r="9" />
@@ -236,7 +255,7 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
           {key === 'cam' && (
             <g class="machine">
               <g transform={`translate(${line.x} ${line.bottom + 46 + lift})`}>
-                <path data-disc d={disc} />
+                <path data-disc d={disc} transform={`rotate(${first.disc})`} />
               </g>
               <line
                 data-rod
@@ -244,7 +263,7 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
                 y1="0"
                 x2={line.x}
                 y2="46"
-                transform={`translate(0 ${line.bottom})`}
+                transform={`translate(0 ${first.hands.cam[1]})`}
               />
             </g>
           )}
@@ -254,7 +273,7 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
             const [x, y] = holds[key](t);
             return <circle class="beat" cx={x.toFixed(1)} cy={y.toFixed(1)} r="2.6" />;
           })}
-          <g data-hand={key} transform={`translate(${round(holds[key](0.06))})`}>
+          <g data-hand={key} transform={`translate(${round(first.hands[key])})`}>
             <g transform="translate(-30 -56) scale(.6)">
               <path class="shadow" d={hand} />
               <path class="paper" d={hand} />
@@ -262,8 +281,10 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
           </g>
         </svg>
         <span class="name">{c[key]}</span>
-        <span class="score" data-match aria-hidden="true">
-          <b>{c[key + 'Match']}</b> {c.match}
+        <span class="score">
+          <span class="match">
+            <b>{c[key + 'Match']}</b> {c.match}
+          </span>
           <i></i>
         </span>
         <span class="tags">
@@ -275,6 +296,9 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
   </fieldset>
   <div class="verdict" aria-live="polite">
     <p class="cover">{c.covered}</p>
+    <noscript>
+      <p>{c.why}</p>
+    </noscript>
     <div data-result hidden>
       <p class="first" data-first></p>
       <p>{c.why}</p>
@@ -395,8 +419,8 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
           .filter((k) => k.startsWith('sheet'))
           .map((k) => [k, c[k]]),
       ),
-      ...JSON.parse(pick('pause', 'play', 'steep', 'flat', 'lift')),
-      sheetFrom: site.url,
+      ...JSON.parse(pick('pause', 'play', 'steep', 'flat', 'lift', 'need')),
+      sheetFrom,
     })}
   ></script>
 </section>
@@ -444,6 +468,7 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
   }
   h2 {
     font: var(--big);
+    scroll-margin-top: clamp(1.5rem, 4svh, 3.5rem);
   }
   p {
     text-wrap: pretty;
@@ -909,9 +934,14 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
     rotate: 24deg;
     opacity: 0;
   }
-  .choose:not([data-picked]) .score b,
-  .choose:not([data-picked]) .score {
-    color: transparent;
+  :global(html:not(.no-js)) .choose:not([data-picked]) .match {
+    visibility: hidden;
+  }
+  :global(.no-js) .choose :is(input, .score i, .cover) {
+    display: none;
+  }
+  :global(.no-js) .choose label {
+    cursor: default;
   }
   .tags {
     grid-column: 1 / -1;
@@ -935,7 +965,8 @@ const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at
     color: #fff;
   }
   [data-picked] :checked ~ .tags em,
-  [data-picked] .tags strong {
+  [data-picked] .tags strong,
+  :global(.no-js) .choose .tags strong {
     display: block;
   }
   .verdict {

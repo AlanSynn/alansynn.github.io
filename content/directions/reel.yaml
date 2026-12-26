@@ -65,7 +65,7 @@ copy:
   counted: Frames were counted in the demo film, which runs at about 24 frames a second. The paper reports that Marc and Tom preferred cams, particularly for how they use gravity.
   # ---- the drawing --------------------------------------------------------
   wantTitle: I want to see it while it’s still a drawing.
-  want1: This is Marc’s drawing in MotionSmith. The green lines are the paths he gave his robot’s hands and feet. The preview works out where every part goes. It has no idea what they weigh.
+  want1: This is Marc’s drawing in MotionSmith. The green lines are the paths he gave his robot’s hands and feet. The preview shows me where the parts go. I still want to know how the weight of an arm changes the way it falls.
   want2: I’d like a design tool to show you the drop on the day you draw the line, so the artist can decide whether to keep it. Later I’d like to ask a robot for the same thing. Show me how you’ll put the glass down before you pick it up.
   drawing: Marc Horovitz’s tin robot on the MotionSmith canvas. Green curves mark the paths he drew for its hands and feet.
   essay: Same Computer Science, Different Senses of Reality

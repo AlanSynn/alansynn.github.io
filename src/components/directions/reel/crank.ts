@@ -233,9 +233,13 @@ export function start(hero: HTMLElement) {
     lap = Math.floor(t / shot.frames);
   }
 
+  let latestCut = 0;
   async function cut(to: ShotName, moving: boolean) {
+    const id = ++latestCut;
     const next = shots[to],
       sheet = await load(next.src);
+    // The visitor can choose a different shot while a sprite sheet decodes.
+    if (id !== latestCut) return;
     name = to;
     shot = next;
     image = sheet;
@@ -300,10 +304,13 @@ export function start(hero: HTMLElement) {
     }
     if (!by) return;
     e.preventDefault();
-    if (landing !== null && t < landing) return;
+    if (!view || (landing !== null && t < landing)) return;
     take();
     landing = null;
     want = angleAt(shot, Math.floor(t) + by) + 0.01;
+    // Count each keystroke even when several arrive between animation frames.
+    follow(0);
+    paint();
     wakeUp();
   });
 

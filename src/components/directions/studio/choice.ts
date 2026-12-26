@@ -1,7 +1,7 @@
 // The three machines MotionSmith offered Tom, running. Their scores stay under
 // tape until the visitor has chosen one.
 
-import { gearAngle, holds, solve } from './parts';
+import { firstTurn, pose } from './parts';
 
 const TURN = 3.4; // seconds for one turn of a crank
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
@@ -24,30 +24,33 @@ export function choice(root: HTMLElement) {
     rod = get('[data-rod]');
   const result = get<HTMLElement>('[data-result]'),
     first = get<HTMLElement>('[data-first]');
-  let t = 0.06,
+  let t = firstTurn,
     seen = false,
     request = 0,
     last = 0;
 
   function paint() {
-    const { a, b, hand } = solve(-t * 2 * Math.PI),
-      f = (v: number) => v.toFixed(1);
+    const p = pose(t),
+      { a, b } = p;
+    const f = (v: number) => v.toFixed(1);
     crank.setAttribute('x2', f(a[0]));
     crank.setAttribute('y2', f(a[1]));
-    coupler.setAttribute('points', [a, b, hand].map((p) => p.map(f).join()).join(' '));
+    coupler.setAttribute(
+      'points',
+      [a, b, p.hands.bars].map((point) => point.map(f).join()).join(' '),
+    );
     joints.forEach((j, i) => {
       j.setAttribute('cx', f([a, b][i][0]));
       j.setAttribute('cy', f([a, b][i][1]));
     });
     rocker.setAttribute('x2', f(b[0]));
     rocker.setAttribute('y2', f(b[1]));
-    const g = (gearAngle(t) * 180) / Math.PI;
-    big.setAttribute('transform', `rotate(${f(g)})`);
-    small.setAttribute('transform', `rotate(${f(18 - (g * 24) / 10)})`);
-    disc.setAttribute('transform', `rotate(${f(360 * t)})`);
-    rod.setAttribute('transform', `translate(0 ${f(holds.cam(t)[1])})`);
+    big.setAttribute('transform', `rotate(${f(p.big)})`);
+    small.setAttribute('transform', `rotate(${f(p.small)})`);
+    disc.setAttribute('transform', `rotate(${f(p.disc)})`);
+    rod.setAttribute('transform', `translate(0 ${f(p.hands.cam[1])})`);
     for (const key of ['bars', 'gears', 'cam'] as const) {
-      const [x, y] = holds[key](t);
+      const [x, y] = p.hands[key];
       hands[key].setAttribute('transform', `translate(${f(x)} ${f(y)})`);
     }
   }
@@ -72,7 +75,6 @@ export function choice(root: HTMLElement) {
   root.querySelectorAll<HTMLInputElement>('input[name=machine]').forEach((r) =>
     r.addEventListener('change', () => {
       root.dataset.picked = r.value;
-      root.querySelectorAll('[data-match]').forEach((el) => el.removeAttribute('aria-hidden'));
       first.textContent = say['chose' + r.value[0].toUpperCase() + r.value.slice(1)];
       result.hidden = false;
     }),

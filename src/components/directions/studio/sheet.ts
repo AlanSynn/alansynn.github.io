@@ -25,6 +25,6 @@ export function sheet(outline: string, say: Record<string, string>) {
   const steps = [1, 2, 3, 4].map((n) => `<li>${safe(say['sheet' + n])}</li>`).join('');
   return `<!doctype html><html lang="en"><meta charset="utf-8"><title>${safe(say.sheetTitle)}</title>
 <style>@page{margin:10mm}body{margin:0;font:12pt/1.4 Georgia,serif;color:#000;background:#fff}main{width:186mm;margin:auto}h1{font-size:22pt;font-weight:500;margin:0 0 5mm}svg{display:block}ol{columns:2;column-gap:10mm;padding-left:5mm;margin:2mm 0 4mm}li{break-inside:avoid;margin-bottom:2mm}p{margin:0;font-size:10pt}@media screen{main{padding:12mm 0}}</style>
-<main><h1>${safe(say.sheetTitle)}</h1>${cutfile(outline, say)}<ol>${steps}</ol><p>${safe(say.sheetFrom)}</p></main>
+<main><h1>${safe(say.sheetTitle)}</h1><p>${safe(say.need)}</p>${cutfile(outline, say)}<ol>${steps}</ol><p>${safe(say.sheetFrom)}</p></main>
 <script>addEventListener('load',()=>setTimeout(print,150))</script></html>`;
 }

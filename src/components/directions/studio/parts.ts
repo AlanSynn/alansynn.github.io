@@ -114,6 +114,21 @@ export const holds: Record<'bars' | 'gears' | 'cam', (t: number) => Point> = {
   ],
 };
 
+// Server-rendered diagrams and the running animation share one pose.
+export const firstTurn = 0.06;
+export function pose(t: number) {
+  const { a, b, hand } = solve(-t * 2 * Math.PI);
+  const big = (gearAngle(t) * 180) / Math.PI;
+  return {
+    a,
+    b,
+    hands: { bars: hand, gears: holds.gears(t), cam: holds.cam(t) },
+    big,
+    small: 18 - (big * 24) / 10,
+    disc: 360 * t,
+  };
+}
+
 /** A smooth closed path through points. */
 export function closed(points: Point[]) {
   const n = points.length,
