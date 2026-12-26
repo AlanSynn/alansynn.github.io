@@ -28,11 +28,14 @@ const say = Object.fromEntries(
           type="button"
           data-visit={visit}
           aria-label={`${c[visit + 'Visit']}. ${c.visitHelp}`}
+          aria-describedby={`visit-${visit}-state`}
         >
           <i aria-hidden="true">{i + 1}</i>
-          <span class:list={['tag', { before: i === 1 }]} aria-hidden="true">
+          <span class:list={['tag', { before: i === 1 }]}>
             <b>{c[visit + 'Visit']}</b>
-            <span data-state>{c.visitStill}</span>
+            <span id={`visit-${visit}-state`} data-state aria-live="polite">
+              {c.visitStill}
+            </span>
           </span>
         </button>
       ))}
@@ -504,11 +507,15 @@ const say = Object.fromEntries(
     pointer-events: none;
   }
   .mark {
+    --diameter: 46px;
     position: absolute;
     left: 0;
     top: 0;
-    width: 0;
-    height: 0;
+    width: var(--diameter);
+    height: var(--diameter);
+    translate: -50% -50%;
+    pointer-events: auto;
+    border-radius: 50%;
     padding: 0;
     border: 0;
     background: none;
@@ -526,11 +533,8 @@ const say = Object.fromEntries(
     outline: none;
   }
   .mark i {
-    position: absolute;
-    left: -23px;
-    top: -23px;
-    width: 46px;
-    height: 46px;
+    width: 100%;
+    height: 100%;
     display: grid;
     place-items: center;
     border-radius: 50%;
@@ -538,7 +542,6 @@ const say = Object.fromEntries(
     color: var(--v-paper);
     box-shadow: 0 0 0 4px var(--v-paper);
     font: 700 1.2rem/1 var(--font-body);
-    pointer-events: auto;
     transition: box-shadow 0.12s;
   }
   .mark:hover i,
@@ -557,8 +560,8 @@ const say = Object.fromEntries(
   }
   .tag {
     position: absolute;
-    top: -1.35em;
-    left: 40px;
+    top: calc(50% - 1.35em);
+    left: calc(50% + 40px);
     display: grid;
     padding: 0.3em 0.6em 0.36em;
     background: var(--v-paper);
@@ -574,15 +577,15 @@ const say = Object.fromEntries(
   }
   .tag.before {
     left: auto;
-    right: 40px;
+    right: calc(50% + 40px);
   }
   .vol:global(.together) .visit .tag {
     opacity: 0;
   }
   .wait .tag {
     top: auto;
-    bottom: 34px;
-    left: -8px;
+    bottom: calc(50% + 34px);
+    left: calc(50% - 8px);
   }
   .length {
     font-size: 2.1rem;
@@ -679,20 +682,17 @@ const say = Object.fromEntries(
       width: 34vw;
       min-width: 64px;
     }
-    .mark i {
-      left: -22px;
-      top: -22px;
-      width: 44px;
-      height: 44px;
+    .mark {
+      --diameter: 44px;
     }
     .visit .tag {
-      left: -22px;
+      left: 0;
       right: auto;
       top: auto;
-      bottom: 34px;
+      bottom: calc(50% + 34px);
     }
     .visit .tag.before {
-      top: 34px;
+      top: calc(50% + 34px);
       bottom: auto;
     }
     .length {
