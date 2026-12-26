@@ -1,0 +1,200 @@
+---
+import { directions } from '@/lib/data';
+import {
+  defaults,
+  position,
+  fixed,
+  pivot,
+  table,
+  trace,
+  translate,
+  segment,
+  degrees,
+  initialAngle,
+  link,
+  rocker,
+  colors,
+} from './kinematics';
+const c = directions.linkage.copy;
+const first = position(initialAngle, defaults.radius);
+const print = trace(defaults);
+---
+
+<svg
+  id="drafter"
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="30 -13 780 755"
+  role="group"
+  aria-label={c.figure}
+>
+  <defs>
+    <pattern
+      id="print-hatch"
+      patternUnits="userSpaceOnUse"
+      width="6"
+      height="6"
+      patternTransform="rotate(35)"
+    >
+      <path d="M0 0v6" stroke="#1d1d1f" stroke-width="2.5" />
+    </pattern>
+    <g id="pin">
+      <circle r="19" fill="#fffdf3" stroke="#1d1d1f" stroke-width="3.5" />
+      <circle r="11" fill="#d1d1d6" stroke="#1d1d1f" stroke-width="3" />
+      <path d="M-6 0H6" stroke="#1d1d1f" stroke-width="3.5" stroke-linecap="round" />
+    </g>
+    <g id="baseplate" stroke="#1d1d1f" stroke-width="3.6">
+      <path fill="#fffdf3" d="M-54 46-32-6A33 33 0 0 1 32-6L54 46Z" />
+      <rect x="-61" y="44" width="122" height="17" rx="6" fill="url(#print-hatch)" />
+    </g>
+  </defs>
+  <g transform={translate(table)}>
+    <circle cx="8" cy="11" r="302" fill="#1d1d1f" />
+    <circle r="302" fill="#fffdf3" stroke="#1d1d1f" stroke-width="4.5" />
+    <circle r="276" fill="none" stroke="#a89e94" stroke-width="1.2" />
+    <g
+      class="disk"
+      transform={`rotate(${(degrees(initialAngle) * defaults.paper) / defaults.turns})`}
+    >
+      {Array.from({ length: 120 }, (_, i) => (
+        <path
+          transform={`rotate(${i * 3})`}
+          d={i % 10 === 0 ? 'M0-300v20' : i % 5 === 0 ? 'M0-300v13' : 'M0-300v7'}
+          stroke="#1d1d1f"
+          stroke-width={i % 5 ? 1.6 : 3}
+        />
+      ))}
+      <circle cx="0" cy="-288" r="8" fill="#ff5a36" stroke="#1d1d1f" stroke-width="2.5" />
+      <path
+        class="drawing"
+        d={print.path}
+        stroke={colors[0]}
+        fill="none"
+        stroke-width="2.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </g>
+    <path d="M-10 0H10M0-10V10" stroke="#98918c" stroke-width="2" />
+  </g>
+  <g class="cranks">
+    <g class="compass" fill="none" stroke-width="2" stroke-dasharray="8 5">
+      <circle class="moving-circle" r={link} cx={first.pin.x} cy={first.pin.y} stroke="#9c2c00" />
+      <circle r={rocker} cx={pivot.x} cy={pivot.y} stroke="#084e5c" />
+      <path d={segment(fixed, pivot)} stroke="#1d1d1f" />
+    </g>
+    <use href="#baseplate" x={pivot.x} y={pivot.y} />
+    <g transform={translate(fixed)}>
+      <circle r="132" cx="5" cy="8" fill="#1d1d1f" />
+      <circle r="132" fill="#ff9065" stroke="#1d1d1f" stroke-width="4.5" />
+      <circle r="119" fill="#fff4c2" stroke="#1d1d1f" stroke-width="3" />
+      <circle
+        class="travel"
+        r={defaults.radius}
+        fill="none"
+        stroke="#1d1d1f"
+        stroke-width="2"
+        stroke-dasharray="5 8"
+      />
+      <g class="wheel" transform={`rotate(${degrees(initialAngle)})`}>
+        {[60, 180, 300].map((angle) => (
+          <g transform={`rotate(${angle})`}>
+            <circle cx="73" r="29" fill="#1d1d1f" />
+            <circle cx="70" r="25" fill="#ffd966" />
+          </g>
+        ))}
+      </g>
+    </g>
+    {(
+      [
+        ['rocker', segment(pivot, first.end), '#2fd6e0', 36],
+        ['driver', segment(fixed, first.pin), '#ff642d', 38],
+        ['arm', segment(first.pin, first.end), '#7562ec', 39],
+        ['mount', segment(first.foot, first.point), '#ff7eb6', 27],
+      ] as const
+    ).map(([id, d, color, width]) => (
+      <g class={`rod ${id}`} stroke-linejoin="round" stroke-linecap="round" fill="none">
+        <path d={d} stroke="#1d1d1f" stroke-width={Number(width) + 7} transform="translate(3 5)" />
+        <path d={d} stroke="#1d1d1f" stroke-width={Number(width) + 7} />
+        <path d={d} stroke={color} stroke-width={width} />
+        <path
+          d={d}
+          stroke="#fff"
+          stroke-opacity=".38"
+          stroke-width="4.5"
+          transform="translate(-3 -4)"
+        />
+      </g>
+    ))}
+    <use href="#pin" x={fixed.x} y={fixed.y} />
+    <use href="#pin" x={pivot.x} y={pivot.y} />
+    <use class="elbow" href="#pin" transform={translate(first.end)} />
+    <use class="clamp" href="#pin" transform={translate(first.foot)} />
+    <g class="pen" transform={translate(first.point)}>
+      <circle r="26" fill="#1d1d1f" />
+      <circle r="22" fill="#fffdf3" />
+      <circle r="15.5" fill={colors[0]} class="tip" />
+      <circle r="4" fill="#fffdf3" />
+    </g>
+    <g
+      class="handle"
+      transform={translate(first.pin)}
+      tabindex="0"
+      role="slider"
+      aria-label={c.handle}
+      aria-describedby="machine-help"
+      aria-valuemin="0"
+      aria-valuemax="360"
+      aria-valuenow={Math.round(degrees(initialAngle))}
+    >
+      <circle r="56" fill="transparent" />
+      <circle class="rim" r="37" fill="#ff5a36" stroke="#1d1d1f" stroke-width="4" />
+      <circle r="29" fill="#ff5a36" stroke="#1d1d1f" stroke-width="2.4" />
+      <path
+        d="M-17 0H17M0-17V17M-11-6-17 0-11 6M11-6 17 0 11 6M-6-11 0-17 6-11M-6 11 0 17 6 11"
+        fill="none"
+        stroke="#1d1d1f"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        stroke-width="3.2"
+      />
+    </g>
+  </g>
+</svg>
+
+<style>
+  #drafter {
+    width: 100%;
+    height: auto;
+    max-height: min(760px, calc(100svh - 182px));
+    display: block;
+    overflow: visible;
+    user-select: none;
+  }
+  .handle {
+    cursor: grab;
+    touch-action: none;
+    outline: none;
+  }
+  .handle:focus-visible .rim,
+  .handle:hover .rim {
+    stroke: #6b2bc8;
+    stroke-width: 7px;
+  }
+  .handle:active {
+    cursor: grabbing;
+  }
+  .compass {
+    display: none;
+  }
+  #drafter.guides .compass {
+    display: block;
+  }
+  #drafter.lift .cranks {
+    display: none;
+  }
+  @media (max-width: 800px) {
+    #drafter {
+      max-height: min(490px, 47svh);
+    }
+  }
+</style>

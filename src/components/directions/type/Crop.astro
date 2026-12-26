@@ -1,0 +1,30 @@
+---
+// One panel of a published figure, shown on its own.
+interface Props {
+  src: string;
+  alt: string;
+  /** Left, top, width and height of the panel, in pixels of the figure. */
+  area: [number, number, number, number];
+}
+const { src, alt, area } = Astro.props;
+const [x, y, w, h] = area;
+const [W, H] = [1400, 555];
+const at = `left:${(-x / w) * 100}%;top:${(-y / h) * 100}%;width:${(W / w) * 100}%;height:${(H / h) * 100}%`;
+---
+
+<span style={`aspect-ratio:${w}/${h}`}>
+  <img src={src} alt={alt} width={W} height={H} loading="lazy" style={at} />
+</span>
+
+<style>
+  span {
+    position: relative;
+    display: block;
+    height: 100%;
+    overflow: hidden;
+  }
+  img {
+    position: absolute;
+    max-width: none;
+  }
+</style>

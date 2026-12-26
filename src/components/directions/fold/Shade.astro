@@ -1,0 +1,60 @@
+---
+import { arc, shades, sheet, unfold } from './pleats';
+interface Props {
+  index: number;
+}
+const { index } = Astro.props;
+const { direction, start } = shades[index];
+const shape = unfold(start);
+---
+
+<g transform={`translate(${sheet.x} ${sheet.y}) scale(${direction} 1)`} data-shade={index}>
+  <g clip-path="url(#fold-half)" pointer-events="none">
+    <ellipse data-wall cx="0" cy="-126" rx={shape.glow} ry="631" fill="url(#fold-wall)" />
+    <ellipse data-pool cx="0" cy="278" rx={shape.pool} ry="109" fill="url(#fold-pool)" />
+    <ellipse data-falloff cx="0" cy="278" rx={shape.pool * 0.87} ry="47" fill="url(#fold-glint)" />
+  </g>
+  <g data-paper>
+    <polygon data-outline points={shape.outline} fill="url(#fold-silk)" />
+    <g data-grooves fill="url(#fold-amber)" opacity={shape.contrast}>
+      {shape.faces.map((points, i) => (
+        <polygon data-facet={i} points={points} stroke="url(#fold-edge)" stroke-width="1.6" />
+      ))}
+    </g>
+    <polygon
+      data-outline
+      points={shape.outline}
+      transform="scale(.942)"
+      fill="none"
+      stroke="#7e1f063b"
+      stroke-width="1.35"
+    />
+    <polygon
+      data-outline
+      points={shape.outline}
+      transform="scale(.950)"
+      fill="none"
+      stroke="#fff7c962"
+      stroke-width="1.6"
+    />
+    <path data-rail d={shape.rail} stroke="#512508" stroke-width="10" stroke-linecap="round" />
+    <path data-rail d={shape.rail} stroke="#fca548" stroke-width="4" transform="translate(0 -1)" />
+    <path
+      data-rail
+      d={shape.rail}
+      stroke="#ffe8a6"
+      stroke-width="1.4"
+      transform="translate(0 -2)"
+    />
+  </g>
+  <path
+    class="arc"
+    d={arc}
+    stroke="#351917"
+    stroke-dasharray="3 9"
+    fill="none"
+    stroke-width="2"
+    opacity="0"
+    pointer-events="none"
+  />
+</g>

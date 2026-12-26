@@ -1,0 +1,621 @@
+---
+import { directions, site, home } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import Machine from './Machine.astro';
+import { colors, defaults, limits, trace } from './kinematics';
+const c = directions.linkage.copy;
+const first = trace(defaults);
+const parameters = [
+  { name: 'radius', text: c.length, min: limits.min, max: limits.max },
+  { name: 'turns', text: c.ratio, min: 3, max: 42 },
+  { name: 'paper', text: c.paper, min: 1, max: 17 },
+] as const;
+---
+
+<section id="drawing-press" aria-label={c.credit}>
+  <div class="desk">
+    <div class="message">
+      <h1>
+        {c.headline} <span>{c.end}</span>
+      </h1>
+      <p>
+        {c.intro} {site.short_name}. {c.purpose}
+      </p>
+    </div>
+    <div class="tools">
+      <div class="sliders">
+        {parameters.map(({ name, text, min, max }) => (
+          <label>
+            <span>{text}</span>
+            <output for={'pen-' + name}>{defaults[name]}</output>
+            <input
+              type="range"
+              id={'pen-' + name}
+              name={name}
+              min={min}
+              max={max}
+              value={defaults[name]}
+            />
+          </label>
+        ))}
+      </div>
+      <div class="toolbar">
+        <button type="button" class="toggle" data-play={c.go} data-pause={c.stop}>
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 16 16" fill="currentColor">
+            <path class="on" d="M2 1H6V15H2ZM10 1H14V15H10Z" />
+            <path class="off" d="M2 0 15 8 2 16Z" />
+          </svg>
+          <span>{c.stop}</span>
+        </button>
+        <button
+          class="lift"
+          type="button"
+          aria-pressed="false"
+          data-hide={c.hide}
+          data-show={c.show}
+        >
+          {c.hide}
+        </button>
+        <button class="reset" type="button">
+          {c.reset}
+        </button>
+      </div>
+      <a class="why" href="#inside-drawing">
+        {c.open} <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+    <figure>
+      <Machine />
+      <span class="visually-hidden" id="machine-help">
+        {c.help}
+      </span>
+      <figcaption>
+        <span>{c.try}</span>
+        <button
+          type="button"
+          class="compass-toggle"
+          data-off={c.construction}
+          data-on={c.both}
+          aria-pressed="false"
+        >
+          {c.construction}
+        </button>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="rack">
+    <div class="station">
+      <div class="colors" role="group" aria-label={c.ink}>
+        {[c.violet, c.red, c.blue].map((name, i) => (
+          <button
+            type="button"
+            data-ink={i}
+            aria-label={name}
+            title={name}
+            aria-pressed={i === 0 ? 'true' : 'false'}
+            style={`--color:${colors[i]}`}
+          >
+            <span></span>
+          </button>
+        ))}
+      </div>
+      <div class="ratio" aria-label={c.cycle}>
+        <span>
+          <b class="cycles">{first.cycles}</b> {c.revolution}
+        </span>
+        <span>
+          <b class="revolutions">{first.revolutions}</b> {c.sheet}
+        </span>
+      </div>
+      <button class="keep" type="button">
+        {c.take} <span aria-hidden="true">＋</span>
+      </button>
+      <button class="export" type="button" data-author={site.short_name}>
+        {c.save} ↓
+      </button>
+    </div>
+    <div class="proofs" hidden>
+      <div class="prints-head">
+        <h2>{c.shelf}</h2>
+        <button class="clear" type="button">
+          {c.clear}
+        </button>
+      </div>
+      <ol class="prints" aria-live="polite" data-name={c.load} data-remove={c.delete}></ol>
+    </div>
+  </div>
+  <noscript>
+    <style>
+      .rack,
+      #drawing-press figcaption,
+      #drawing-press .tools {
+        display: none !important;
+      }
+    </style>
+  </noscript>
+</section>
+<section id="inside-drawing">
+  <div class="essay">
+    <aside>
+      <svg viewBox="0 0 600 600" aria-label={c.diagram} role="img">
+        <g transform="translate(300 300)">
+          <path class="proof" d={first.path} stroke={colors[0]} fill="none" stroke-width="2.2" />
+        </g>
+      </svg>
+      <details>
+        <summary>{c.diagram}</summary>
+        <p>{c.notes}</p>
+        <p>{c.limits}</p>
+      </details>
+    </aside>
+    <article>
+      <p class="byline">
+        {site.short_name} · {home.field}
+      </p>
+      <h2>{c.title}</h2>
+      <p>{c.direction}</p>
+      <p>{c.work}</p>
+      <div class="sources">
+        <a href={motionSmith.project}>{c.project} ↗</a>
+        <a href="/blog/on-truth-computer-research/">{c.thinking} ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+<script>
+  import './plotter';
+</script>
+<style>
+  #drawing-press {
+    background: #ffd966;
+    color: #191920;
+    overflow: clip;
+    --d: var(--page-edge);
+    color-scheme: light;
+  }
+  .desk {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    padding: clamp(1.6rem, 3.4vh, 3rem) var(--d);
+    max-width: 1680px;
+    margin: auto;
+    align-content: center;
+  }
+  .message {
+    grid-column: 1;
+    align-self: end;
+  }
+  h1 {
+    font: 820 clamp(4.3rem, 6.75vw, 7.8rem)/0.94 var(--font-body);
+    letter-spacing: -0.058em;
+    margin-left: -0.048em;
+  }
+  h1 span {
+    display: block;
+  }
+  .message p {
+    max-width: 33ch;
+    font-size: clamp(1.15rem, 1.57vw, 1.5rem);
+    letter-spacing: -0.025em;
+    line-height: 1.34;
+    margin: 1.4rem 0 0;
+    text-wrap: pretty;
+  }
+  .tools {
+    grid-column: 1;
+    align-self: start;
+    max-width: 425px;
+    margin-top: 1.9rem;
+  }
+  .sliders {
+    display: grid;
+    gap: 10px;
+    border-block: 1px solid #292216;
+    padding-block: 1.1rem;
+  }
+  label {
+    display: grid;
+    align-items: center;
+    grid-template-columns: minmax(134px, 1.3fr) 3ch 1.8fr;
+    gap: 12px;
+    font-weight: 650;
+    font-size: 1.01rem;
+  }
+  output {
+    font: 500 1rem var(--font-mono);
+    text-align: right;
+  }
+  input {
+    appearance: none;
+    margin: 0;
+    background: transparent;
+    width: 100%;
+    min-width: 0;
+    height: 30px;
+  }
+  input::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: 4px;
+    background: #1d1d1f;
+  }
+  input::-moz-range-track {
+    height: 4px;
+    border-radius: 4px;
+    background: #1d1d1f;
+  }
+  input::-webkit-slider-thumb {
+    appearance: none;
+    width: 23px;
+    height: 23px;
+    background: #fffdf3;
+    border: 3px solid #191920;
+    border-radius: 50%;
+    margin-top: -9px;
+  }
+  input::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #fffdf3;
+    border: 3px solid #191920;
+    border-radius: 50%;
+  }
+  input:is(:hover, :focus-visible)::-webkit-slider-thumb {
+    background: #ff642d;
+  }
+  .toolbar,
+  .station,
+  .colors,
+  .sources {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .toolbar {
+    gap: 0.5rem 1.1rem;
+    margin-top: 1.3rem;
+  }
+  button,
+  .why,
+  .sources a,
+  summary {
+    display: inline-flex;
+    gap: 9px;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: 0;
+    padding: 0;
+    min-height: 44px;
+    font: 680 1.04rem/1.2 var(--font-body);
+    text-underline-offset: 0.17em;
+    letter-spacing: -0.015em;
+  }
+  button:hover,
+  .why:hover,
+  .sources a:hover,
+  summary:hover {
+    text-decoration: underline;
+    color: inherit;
+  }
+  .toggle {
+    color: #fffdf3;
+    padding: 0 1.1rem;
+    border-radius: 6px;
+    background: #191920;
+    min-width: 107px;
+  }
+  .toggle:hover {
+    background: #413453;
+    color: #fff;
+    text-decoration: none;
+  }
+  .toggle .off,
+  .toggle.stopped .on {
+    display: none;
+  }
+  .toggle.stopped .off {
+    display: block;
+  }
+  .why {
+    margin-top: 0.95rem;
+  }
+  figure {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: center;
+    min-width: 0;
+  }
+  figcaption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.7rem;
+    font-size: var(--step-0);
+  }
+  figcaption button {
+    text-decoration: underline;
+  }
+  .rack {
+    color: #fffdf3;
+    background: #191920;
+  }
+  .station,
+  .proofs {
+    max-width: 1680px;
+    margin: auto;
+    padding: 1rem var(--d);
+  }
+  .station {
+    gap: 1rem 2rem;
+  }
+  .colors {
+    background: #fffdf3;
+    color: #191920;
+    padding: 0 0.4rem;
+    border-radius: 4px;
+    gap: 0;
+  }
+  .colors button {
+    width: 44px;
+  }
+  .colors span {
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: var(--color);
+  }
+  .colors button[aria-pressed='true'] span {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+  }
+  .ratio {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+    margin-right: auto;
+  }
+  .ratio b {
+    font: 500 var(--step-0) var(--font-mono);
+    margin-right: 0.2rem;
+    color: #ffd966;
+  }
+  .keep {
+    color: #191920;
+    background: #ffd966;
+    padding: 0 1rem;
+    border-radius: 5px;
+  }
+  .keep:hover {
+    background: #fff4c2;
+    color: #191920;
+    text-decoration: none;
+  }
+  .export,
+  .clear {
+    text-decoration: underline;
+  }
+  .prints-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #eee5;
+    padding-top: 1rem;
+  }
+  .prints {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 16px;
+    margin: 1rem 0;
+    padding: 0;
+  }
+  .prints :global(li) {
+    background: #fffdf3;
+    color: #191920;
+    position: relative;
+    width: min(200px, calc(50% - 8px));
+  }
+  .prints :global(button) {
+    display: block;
+    border: 0;
+    background: none;
+    width: 100%;
+    padding: 0 0.7rem 0.75rem;
+    font: 500 var(--step--1) var(--font-mono);
+  }
+  .prints :global(button:hover) {
+    text-decoration: underline;
+  }
+  .prints :global(button:last-child) {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40px;
+    height: 40px;
+    background: #fffdf3;
+    font-size: 23px;
+    padding: 0;
+  }
+  .prints :global(svg) {
+    width: 100%;
+  }
+  .essay {
+    max-width: 1440px;
+    padding: clamp(4rem, 7vw, 8rem) var(--page-edge);
+    margin: auto;
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    gap: 7%;
+    align-items: center;
+  }
+  .essay h2 {
+    font: 700 clamp(2.75rem, 4.7vw, 5rem)/1.01 var(--font-body);
+    letter-spacing: -0.055em;
+    text-wrap: balance;
+  }
+  .essay p {
+    margin-top: 1.25rem;
+    font-size: clamp(1.14rem, 1.6vw, 1.4rem);
+    line-height: 1.4;
+    text-wrap: pretty;
+  }
+  .essay .byline {
+    font: 500 var(--step--1)/1.5 var(--font-mono);
+    margin: 0 0 1.6rem;
+    color: var(--muted);
+  }
+  .essay svg {
+    width: 100%;
+    display: block;
+    margin: auto;
+  }
+  :global([data-theme='dark']) .essay svg {
+    background: #fffdf3;
+    border-radius: 50%;
+    margin-bottom: 1.35rem;
+  }
+  details {
+    border-block: 1px solid var(--line);
+    padding-block: 0.45rem;
+  }
+  summary {
+    display: flex;
+    justify-content: space-between;
+  }
+  summary::after {
+    content: '+';
+    font-size: 1.5rem;
+  }
+  details[open] summary::after {
+    content: '–';
+  }
+  details p {
+    color: var(--ink-soft);
+    font-size: 1.05rem;
+    margin: 0 0 1rem;
+  }
+  .sources {
+    margin-top: 1.5rem;
+    gap: 0.4rem 1.5rem;
+  }
+  .sources a {
+    color: var(--reading-link);
+  }
+  @media (min-width: 970px) {
+    .desk {
+      min-height: clamp(640px, 100svh - var(--header-height) - 76px, 920px);
+    }
+  }
+  @media (max-width: 969px) {
+    .desk {
+      grid-template-columns: 46% 54%;
+    }
+    h1 {
+      font-size: clamp(3.6rem, 6.9vw, 5rem);
+    }
+    .station {
+      gap: 1rem;
+    }
+    .ratio {
+      flex-direction: column;
+      gap: 0.05rem;
+    }
+    figcaption {
+      flex-direction: column;
+      gap: 0;
+    }
+    .toolbar {
+      gap: 0.75rem;
+    }
+  }
+  @media (max-width: 800px) {
+    .desk {
+      display: flex;
+      flex-direction: column;
+      max-width: 620px;
+      padding-top: 2.2rem;
+    }
+    .message {
+      align-self: stretch;
+    }
+    .message p {
+      margin-top: 1rem;
+      max-width: 44ch;
+      font-size: 1.08rem;
+    }
+    h1 {
+      font-size: clamp(2.12rem, 10.65vw, 3.75rem);
+    }
+    h1 span {
+      display: inline;
+    }
+    figure {
+      order: 1;
+      width: 100%;
+      margin: 1.4rem auto 0;
+    }
+    figcaption {
+      flex-direction: row;
+      gap: 1rem;
+      font-size: 0.95rem;
+    }
+    figcaption button {
+      font-size: 0.95rem;
+    }
+    .tools {
+      order: 2;
+      width: 100%;
+      margin: 0.35rem auto 0;
+      max-width: none;
+    }
+    .sliders {
+      padding: 0.55rem 0;
+      gap: 6px;
+    }
+    .toolbar {
+      margin: 0.9rem 0 0;
+      justify-content: space-between;
+    }
+    .why {
+      display: none;
+    }
+    .station {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      justify-items: start;
+    }
+    .colors {
+      gap: 0;
+    }
+    .ratio {
+      font-size: 0.95rem;
+    }
+    .essay {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 1.8rem;
+    }
+    aside {
+      width: 100%;
+    }
+    aside svg {
+      max-width: 365px;
+    }
+  }
+  @media (max-width: 370px) {
+    .colors button {
+      width: 34px;
+    }
+    .keep {
+      padding-inline: 0.5rem;
+    }
+    label {
+      grid-template-columns: 126px 3ch 1fr;
+      gap: 7px;
+    }
+    .toggle {
+      min-width: 80px;
+      padding-inline: 0.65rem;
+    }
+  }
+</style>

@@ -1,0 +1,157 @@
+---
+import { directions } from '@/lib/data';
+import Crane from './Crane.astro';
+
+const c = directions.intentions.copy;
+let seed = 341;
+function random() {
+  seed = (16807 * seed) % 2147483647;
+  return seed / 2147483647;
+}
+---
+
+<svg class="lake" viewBox="0 0 960 860" role="img" aria-label={c.scene}>
+  <defs>
+    <linearGradient id="in-ivory" x1=".15" y1="0" x2=".43" y2="1">
+      <stop stop-color="#fffef2" />
+      <stop offset=".7" stop-color="#ffeacd" />
+      <stop offset="1" stop-color="#ffbea7" />
+    </linearGradient>
+    <linearGradient id="in-shadow" x1=".47" y1="0" x2=".3" y2="1">
+      <stop stop-color="#ffe1b5" />
+      <stop offset=".85" stop-color="#e18582" />
+      <stop offset="1" stop-color="#f89c8a" />
+    </linearGradient>
+    <linearGradient id="in-rose" x1="0" y1="0" x2=".62" y2=".92">
+      <stop stop-color="#ffbcab" />
+      <stop offset=".87" stop-color="#df7280" />
+      <stop offset="1" stop-color="#b95672" />
+    </linearGradient>
+    <linearGradient id="in-moon" x2=".14" y2="1">
+      <stop stop-color="#ffc587" />
+      <stop offset=".37" stop-color="#ff8187" />
+      <stop offset=".8" stop-color="#df417c" />
+      <stop offset="1" stop-color="#a22f6a" />
+    </linearGradient>
+    <radialGradient id="in-halo">
+      <stop stop-color="#f75a72" stop-opacity=".65" />
+      <stop offset=".49" stop-color="#9b3777" stop-opacity=".44" />
+      <stop offset=".8" stop-color="#5a3476" stop-opacity=".25" />
+      <stop offset="1" stop-color="#5a3476" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="in-mountain" x2="0" y2="1">
+      <stop stop-color="#5f3561" />
+      <stop offset="1" stop-color="#32244e" />
+    </linearGradient>
+    <linearGradient id="in-lake" x2="0" y2="1">
+      <stop stop-color="#41315f" />
+      <stop offset=".3" stop-color="#242246" />
+      <stop offset="1" stop-color="#0c1023" />
+    </linearGradient>
+    <linearGradient id="in-light" x2="0" y2="1">
+      <stop stop-color="#ee6592" />
+      <stop offset="1" stop-color="#f2af88" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="in-fade" x2="0" y2="1">
+      <stop stop-color="white" stop-opacity=".66" />
+      <stop offset="1" stop-color="white" stop-opacity="0" />
+    </linearGradient>
+    <mask id="in-water-mask" maskUnits="userSpaceOnUse" x="0" y="670" width="960" height="225">
+      <rect x="0" y="670" width="960" height="220" fill="url(#in-fade)" />
+      {Array.from({ length: 20 }, (_, i) => (
+        <rect
+          x="0"
+          y={675 + i * 9 + random() * 3}
+          height={1 + random() * 4}
+          width="960"
+          fill="#000"
+        />
+      ))}
+    </mask>
+    <pattern width="4" height="4" id="in-print" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".83" fill="#5e2255" opacity=".38" />
+    </pattern>
+    <path id="in-star" d="M0 -8Q.4 -.5 6 0Q.4 .5 0 8Q-.4 .5 -6 0Q-.4 -.5 0 -8" fill="#ffecd5" />
+  </defs>
+  <ellipse cx="528" cy="420" rx="718" ry="625" fill="url(#in-halo)" />
+  <g fill="#ffe5d2">
+    {Array.from({ length: 92 }, () => (
+      <circle
+        cx={random() * 1280 - 170}
+        cy={random() * 555}
+        r={0.6 + random() * 1.4}
+        opacity={0.22 + random() * 0.68}
+      />
+    ))}
+    {[
+      [44, 120],
+      [177, 375],
+      [281, 53],
+      [108, 443],
+      [876, 246],
+      [953, 73],
+      [651, 19],
+    ].map(([x, y]) => (
+      <use href="#in-star" x={x} y={y} />
+    ))}
+  </g>
+  <circle cx="543" cy="352" r="253" fill="url(#in-moon)" />
+  <circle cx="543" cy="352" r="253" fill="url(#in-print)" />
+  <path
+    d="M-56 321 267 314Q318 313 341 324L199 327ZM1060 382 729 377Q711 378 664 390L868 391ZM464 481 87 478 216 470 77 462 254 463Z"
+    fill="#f5a1b1"
+    opacity=".31"
+  />
+  <path
+    d="M-600 535L-56 398 128 499 228 458 335 510 430 490 513 532 605 504 673 525 908 394 957 415 1066 338 1810 443V602H-600Z"
+    fill="url(#in-mountain)"
+  />
+  <path
+    d="M673 525 908 394 874 438 818 469 796 467 745 504ZM-56 398 128 499 97 512Z"
+    fill="#e28196"
+    opacity=".28"
+  />
+  <path
+    d="M-600 518 -44 446 58 512 120 524 159 542 262 529 495 565 555 536 666 567 810 528 981 446 1630 540V603H-600Z"
+    fill="#2b234b"
+  />
+  <path
+    d="M-600 536 53 530 127 548 156 547 218 566 358 575 456 598 555 586 732 556 760 562 930 504 1143 489 1720 547V609H-600Z"
+    fill="#191933"
+  />
+  <rect x="-600" y="600" width="2300" height="260" fill="url(#in-lake)" />
+  <path d="M342 600H756L840 860H200Z" fill="url(#in-light)" opacity=".19" />
+  <g stroke-linecap="round">
+    {Array.from({ length: 91 }, () => {
+      const y = random() ** 1.5;
+      const x = 522 + (random() - 0.5) * (431 + y * 188);
+      const length = 10 + random() * (28 + y * 87);
+      return (
+        <path
+          d={`M${x} ${603 + y * 241}h${length}`}
+          stroke="#ff979d"
+          stroke-width={1 + 2.1 * random()}
+          opacity={0.49 * (1 - y) + 0.065}
+        />
+      );
+    })}
+    {Array.from({ length: 73 }, () => (
+      <path
+        d={`M${random() * 1550 - 300} ${606 + random() * 220}h${20 + random() * 115}`}
+        stroke="#9683c3"
+        stroke-width={1.5}
+        opacity={random() * 0.23}
+      />
+    ))}
+  </g>
+  <Crane id="in-bird-a" />
+  <Crane id="in-bird-b" paired />
+</svg>
+
+<style>
+  .lake {
+    overflow: visible;
+    width: 100%;
+    display: block;
+  }
+</style>

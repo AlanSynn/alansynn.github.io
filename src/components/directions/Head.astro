@@ -1,0 +1,76 @@
+---
+import { site, home } from '@/lib/data';
+import { personNode, websiteNode } from '@/lib/profile';
+import '@/styles/directions.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+  preview: boolean;
+  slug?: string;
+}
+const { title = site.name, description = home.bio, preview, slug } = Astro.props;
+const pageTitle = title + ' · ' + home.field;
+const canonical = new URL(preview ? Astro.url.pathname : '/', site.url).href;
+const image = new URL(slug ? '/directions/previews/' + slug + '.jpg' : '/og.png', site.url).href;
+const graph = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  '@id': canonical,
+  mainEntity: { ...personNode, description: home.bio },
+};
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<title>{pageTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<meta
+  name="robots"
+  content={
+    preview ? 'noindex, nofollow' : 'max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+  }
+/>
+<meta property="og:url" content={canonical} />
+<meta property="og:site_name" content={site.short_name} />
+<meta property="og:title" content={pageTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={image} />
+<meta property="og:image:alt" content={pageTitle} />
+<meta property="og:image:width" content={slug ? '1080' : '1200'} />
+<meta property="og:image:height" content={slug ? '675' : '630'} />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={pageTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={pageTitle} />
+<link
+  rel="alternate"
+  type="application/rss+xml"
+  title={site.short_name + ' · Blog'}
+  href="/rss.xml"
+/>
+{!preview &&
+  [graph, websiteNode].map((node) => (
+    <script
+      type="application/ld+json"
+      is:inline
+      set:html={JSON.stringify(node).replace(/</g, '\\u003c')}
+    ></script>
+  ))}
+<script is:inline>
+  (() => {
+    let theme = 'light';
+    try {
+      if (localStorage.getItem('theme') === 'dark') theme = 'dark';
+    } catch {}
+    const root = document.documentElement;
+    root.dataset.theme = theme;
+    root.classList.remove('no-js');
+    if (window.top !== window) root.classList.add('embedded');
+  })();
+</script>

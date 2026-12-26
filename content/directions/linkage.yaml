@@ -1,0 +1,46 @@
+name: The Drawing Machine
+summary: I build tools that help people move between the gesture they imagine and the mechanism that can draw it.
+gesture: Move a crank pin and take home the curve it draws.
+accent: '#7c3aed'
+copy:
+  headline: Drawing
+  end: with joints.
+  intro: I’m
+  purpose: I build tools for designing motion. Move one pin to redraw the entire pattern.
+  credit: A four-bar drawing machine
+  figure: A hand crank drives two hinged bars and a violet pen over a turning sheet of paper.
+  handle: Crank pin
+  help: Drag the orange pin or use the sliders. The arrow keys on the pin change its angle and reach.
+  length: Crank length
+  ratio: Crank turns
+  paper: Paper turns
+  ink: Ink
+  violet: Violet
+  red: Vermilion
+  blue: Blue
+  go: Run
+  stop: Pause
+  reset: Reset
+  hide: Lift the arms
+  show: Show the arms
+  save: Save SVG
+  try: Drag the orange pin
+  take: Keep a print
+  shelf: Prints
+  load: Load print
+  delete: Remove print
+  clear: Clear prints
+  open: How this works
+  title: I want sketching to work both ways.
+  direction: Here you specify the machine and discover the line. An artist often knows the line first. What kinds of machines could draw it? Which one would feel right in their hands?
+  work: We built MotionSmith with automata makers to explore that other direction. They could sketch a motion, compare mechanisms and prepare the parts for fabrication.
+  project: See MotionSmith
+  thinking: What a drawing leaves out
+  diagram: The geometry behind the drawing
+  notes: Two fixed pivots anchor the bars. The crank locates one end of the middle bar. The other end sits where two circles meet. The pen stays fixed to that bar as the sheet turns beneath it.
+  limits: This sketch models ideal joints in a plane. It leaves out collisions, friction and the thickness of real parts.
+  construction: Show construction
+  both: Hide construction
+  cycle: One complete drawing
+  revolution: crank turns
+  sheet: paper turns

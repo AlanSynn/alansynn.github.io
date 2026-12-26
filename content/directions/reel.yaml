@@ -1,0 +1,74 @@
+name: The Way Down
+summary: I want design tools to show what gravity will do to a gesture while it’s still a drawing.
+gesture: Turn the crank and wait for his arms to let go.
+accent: '#f3cf1b'
+copy:
+  # ---- first screen -------------------------------------------------------
+  title1: Let gravity
+  title2: finish.
+  intro: I’m
+  stance: I build tools that turn a drawn motion into a machine you can hold. Some of the gesture is drawn. The rest only turns up when the machine moves.
+  project: MotionSmith, CHI 2026
+  paper: Read the paper
+  crank: Crank. Drag it around, or use the arrow keys to move one frame at a time.
+  play: Play as filmed
+  pause: Pause
+  shots: Choose a shot
+  robot: Tin robot
+  robotMaker: Marc Horovitz
+  robotCue: Take the crank.
+  cheer: Cheering man
+  cheerMaker: Tom Haney
+  cheerCue: Turn the cam.
+  elephant: Shy elephant
+  elephantMaker: Lu Lyu
+  elephantCue: Lift the flower.
+  fell: That part wasn’t you.
+  held: You had it the whole way.
+  frame: Frame
+  of: of
+  still: A tin robot stands on a yellow board with its arms raised. Below it a hand turns a wooden crank. Earlier frames of the same film recede behind the robot like a solid object.
+  # ---- every frame --------------------------------------------------------
+  downTitle: Watch the way down.
+  down: Each row is one gesture, every frame of it, from left to right.
+  lu: The linkage never lets go of the flower, so it comes down about as gently as it went up. Lu Lyu wanted a shy rhythm.
+  luUp: up in 16
+  luDown: down in 14
+  tom: The cam turns out from under the slider, and for three frames nothing is holding it up. A four-bar would have followed Tom Haney’s sketch more closely. He chose the cam for the accent it gave him at the top.
+  tomUp: up in 12
+  tomDown: down in 5
+  luAlt: Fifty-two film frames of the blue elephant, side by side. The orange flower rises and settles in a low, even wave.
+  tomAlt: Thirty-nine film frames of the cheering man and the cams below him. His arm climbs slowly and then drops.
+  closeAlt: Five close-ups of Tom Haney’s slider. The edge of the white cam moves away from under it, the slider hangs in the air, and it lands on the black hub.
+  # ---- recut --------------------------------------------------------------
+  cutTitle: Now direct him.
+  marc: The same thing happens to the robot. Marc Horovitz’s cams lift his arms and gravity brings them back.
+  cut: On film, his arms and legs take turns. Slide the legs along until they open while his arms are up. Or pull on the end of his fall and make it last.
+  marcAlt: Thirty-nine film frames of the tin robot. His arms climb, stay up, and drop as his legs swing out.
+  marcUp: up in 9
+  downIn: down in
+  legs: Slide the legs
+  fall: Frames for the arms to come down
+  filmed: As filmed
+  recut: Your cut
+  same: Both the same so far.
+  legsAre: Legs
+  frame1: frame
+  frames: frames
+  early: early
+  late: late
+  together: Arms and legs open together, like a snow angel.
+  repeats: The film only has four frames of the fall, so a slower one repeats them.
+  playBoth: Play both
+  again: Back to the film
+  edit: This rearranges film. It can’t tell you whether a cam could do it.
+  counted: Frames were counted in the demo film, which runs at about 24 frames a second. The paper reports that Marc and Tom preferred cams, particularly for how they use gravity.
+  # ---- the drawing --------------------------------------------------------
+  wantTitle: I want to see it while it’s still a drawing.
+  want1: This is Marc’s drawing in MotionSmith. The green lines are the paths he gave his robot’s hands and feet. The preview works out where every part goes. It has no idea what they weigh.
+  want2: I’d like a design tool to show you the drop on the day you draw the line, so the artist can decide whether to keep it. Later I’d like to ask a robot for the same thing. Show me how you’ll put the glass down before you pick it up.
+  drawing: Marc Horovitz’s tin robot on the MotionSmith canvas. Green curves mark the paths he drew for its hands and feet.
+  essay: Same Computer Science, Different Senses of Reality
+  essayText: The machine traces the line I drew. What have I proved?
+  film: Every frame above comes from this film.
+  filmLabel: The MotionSmith demo film

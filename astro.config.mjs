@@ -89,6 +89,7 @@ export default defineConfig({
       // scanned at config load above, so adding a draft needs no manual filter
       // edit.
       filter: (page) =>
+        !page.includes('/directions/') &&
         !page.includes('/projects/example-graphics') &&
         !page.includes('/projects/young-makers') &&
         // Feeds: /rss.xml, /blog/rss.xml, and per-topic /blog/rss/<tag>.xml:

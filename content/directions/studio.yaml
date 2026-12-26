@@ -1,0 +1,90 @@
+name: Behind the Elephant
+summary: A design tool should help people build a feeling, and keep helping when they choose against its advice.
+gesture: Turn the elephant around to see how shy works.
+accent: '#4cb7ff'
+copy:
+  # ---- three boards -------------------------------------------------------
+  ask1: How do
+  ask2: you build
+  intro: I’m
+  stance: I work in HCI and computer graphics, on tools for people who build things that move. Each board has a feeling on the front. How it was built is on the back.
+  project: MotionSmith, CHI 2026
+  paper: Read the paper
+  boards: Choose a board
+  turn: Turn it around
+  turnBack: Turn it back
+  shy: shy
+  shyMade: Shy elephant by Lu Lyu. About 13 hours.
+  shyAnswer: Four bars and a pause.
+  shyHow: Gears would have followed Lu’s motion more closely. She chose the four-bar because it lifts, pauses and settles.
+  shyFront: A blue paper elephant on a white canvas, holding an orange dandelion.
+  funny: funny
+  funnyMade: Cheering man by Tom Haney. About 8 hours.
+  funnyAnswer: Leave it a little rough.
+  funnyHow: Tom tried smoothing his drawing and went back to the rough one. He was after “funny enough.” He kept the machine on the front, where you can watch it work.
+  funnyFront: A white paper man on a black board. Wires run from his hands to two wooden sliders, and each slider stands on a white cam.
+  angel: an angel
+  angelMade: Tin robot by Marc Horovitz. 44 hours over 16 days.
+  angelAnswer: Stack the cams on one crank.
+  angelHow: MotionSmith couldn’t combine motions, so Marc did that part himself. Big cams lift the arms, small ones swing the legs, and he set the timing by hand.
+  angelFront: A tin robot on a yellow board above a small wooden crank.
+  # ---- three machines -----------------------------------------------------
+  chooseTitle: Which one would you build?
+  choose: Tom drew the red loop for his cheering man’s hand. MotionSmith offered him three machines. Blue is where each one takes it.
+  bars: Four-bar
+  barsAlt: A turning crank moves a triangular link. The hand loops up and down close to the red line.
+  barsMatch: 78.7%
+  gears: Gears
+  gearsAlt: A small gear turns a big one. The hand swings through a wide arc that crosses the red line.
+  gearsMatch: 70.9%
+  cam: Cam
+  camAlt: A white cam turns under a rod. The hand goes straight up, stays there, and drops.
+  camMatch: 65.3%
+  match: match
+  you: Your pick
+  tom: Tom’s pick
+  covered: MotionSmith scored each one. Pick first, then you can see how it scored.
+  choseBars: You agree with the software. Tom didn’t.
+  choseGears: Second place. Tom went for third.
+  choseCam: So did Tom.
+  why: Tom built the cam, which had the lowest score of the three. He knew cams well, and he liked the clean accent this one gave him at the top.
+  rebuilt: Redrawn from MotionSmith’s own dialog, two minutes and three seconds into the demo film. The cam follows the outline on Tom’s blueprint.
+  # ---- one cam ------------------------------------------------------------
+  cutTitle: A perfect circle does nothing.
+  cut: Pull its edge. The pencil has to climb whatever you make, and gravity brings it back down.
+  edge: Cam. Left and right turn it. Up and down move the edge under the pencil.
+  pull: Pull
+  pause: Stop turning
+  play: Keep turning
+  shapes: Start from
+  circle: Circle
+  tomCam: Tom’s arm
+  armCam: Marc’s arm
+  legCam: Marc’s leg
+  steep: The red edge is steep. A pencil might catch there.
+  flat: Nothing yet.
+  lift: 'The pencil climbs {mm} mm.'
+  print: Print it full size
+  save: Save the SVG
+  need: You’ll need a cereal box, a pencil, tape and three paper fasteners. Card bends and pencils slip, so yours will wave in its own way.
+  mine: This little machine was made for this page. It isn’t MotionSmith. Tom’s and Marc’s cams are traced from the demo film and scaled down.
+  sheetTitle: A wave you cut yourself
+  sheetCheck: This bar should measure 50 mm. If it doesn’t, print again at 100%.
+  sheetCam: Cam
+  sheetArm: Arm
+  sheetStrap: Strap
+  sheetTurn: turn this way
+  sheet1: Glue this sheet to a cereal box and cut out the four parts.
+  sheet2: Fasten the cam through its middle, near the bottom of another box, so it turns freely. The second fastener goes through the small hole. That’s the handle.
+  sheet3: Stand a pencil on the cam’s edge, point down. Tape the straps over it, loose enough for the pencil to slide.
+  sheet4: Use the third fastener to pin the arm by its round end, with the dashed line resting on top of the pencil. Turn the handle.
+  # ---- next ---------------------------------------------------------------
+  wantTitle: I want tools that can lose an argument.
+  want1: MotionSmith scored three machines for Tom, and he built the one it liked least. That’s how I want it to work. The tool knew the geometry. He knew what was funny.
+  want2: I’d like the next one to know more than geometry. What does this part weigh? Where will the card bend? How would a robot have to hold it? And when the artist still disagrees, it should help them do it their way.
+  essay: What My Best Answer Could Not See
+  essayText: Sometimes my task was to ask what my answer had failed to see.
+  bench: Hands at a table fit blue gears behind a paper figure in purple trousers.
+  benchText: Putting one together, from the MotionSmith demo film.
+  stopFilm: Pause
+  playFilm: Play

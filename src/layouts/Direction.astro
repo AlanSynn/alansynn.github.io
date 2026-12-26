@@ -1,0 +1,61 @@
+---
+import Head from '@/components/directions/Head.astro';
+import Header from '@/components/directions/Header.astro';
+import Archive from '@/components/directions/Archive.astro';
+import { directions, site } from '@/lib/data';
+import { sequence, directionURL } from '@/lib/directions';
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const d = directions[slug];
+const preview = Astro.originPathname !== '/';
+const number = sequence.indexOf(slug);
+const next = sequence[(number + 1) % sequence.length];
+---
+
+<!doctype html>
+<html lang="en" class="no-js" data-design={slug} style={`--signature:${d.accent}`}>
+  <head>
+    <Head
+      preview={preview}
+      slug={slug}
+      title={preview ? d.name + ' · ' + site.short_name : site.name}
+      description={preview ? d.summary : undefined}
+    />
+  </head>
+  <body data-pagefind-ignore={preview ? 'all' : undefined}>
+    <a href="#main" class="skip">
+      Skip to content
+    </a>
+    <Header preview={preview} slug={slug} />
+    <main id="main" data-pagefind-body={preview ? undefined : ''}>
+      <slot />
+      <Archive slug={slug} />
+    </main>
+    {preview && (
+      <nav class="explore" aria-label="Explore designs">
+        <a href="/directions/">All designs</a>
+        <a href={directionURL(next)}>Next · {directions[next].name} →</a>
+      </nav>
+    )}
+  </body>
+</html>
+
+<style>
+  .explore {
+    display: flex;
+    justify-content: space-between;
+    gap: 18px;
+    align-items: center;
+    padding: 1.2rem var(--page-edge);
+    font-weight: 600;
+    background: var(--ground);
+  }
+  .explore a:last-child {
+    text-align: right;
+  }
+  :global(.embedded) .explore {
+    display: none;
+  }
+</style>

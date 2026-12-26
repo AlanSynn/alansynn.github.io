@@ -1,0 +1,686 @@
+---
+import {
+  site,
+  home,
+  education,
+  experience,
+  teaching,
+  activities,
+  honors,
+  entryVisible,
+} from '@/lib/data';
+import { getHomeContent } from '@/lib/home';
+import CompactPub from '../CompactPub.astro';
+import Timeline from '../Timeline.astro';
+import Markdown from '../Markdown.astro';
+import Socials from '../Socials.astro';
+import WorkProjectRow from '../WorkProjectRow.astro';
+import NewsList from '../NewsList.astro';
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const { papers, morePubs, projects, news, posts } = await getHomeContent();
+const { question, test, belief, essay } = home.questions[slug];
+const essays = [...new Set([essay, ...home.essays])].map((id) => {
+  const post = posts.find((post) => post.id === id);
+  if (!post) throw new Error(`[content/home.yaml] Unknown or unpublished essay "${id}"`);
+  return post;
+});
+const [mailUser, mailDomain] = site.email
+  .split('@')
+  .map((part) => Buffer.from(part).toString('base64'));
+const history = [
+  { id: 'education', label: 'Education', items: education },
+  { id: 'experience', label: 'Experience', items: experience },
+  { id: 'teaching', label: 'Teaching', items: teaching },
+  { id: 'service', label: 'Activities & service', items: activities },
+];
+const narrative = ['ink', 'type', 'intentions', 'lesson'].includes(slug);
+const catalogue = ['studio', 'reel', 'fold'].includes(slug);
+---
+
+<section id="next-question" class="next" aria-labelledby="question">
+  <div>
+    <span class="lead">What I’d like to find out</span>
+    <div>
+      <h2 id="question">{question}</h2>
+      <details>
+        <summary>How I’d test it</summary>
+        <p>{test}</p>
+      </details>
+    </div>
+  </div>
+</section>
+<div class:list={['record', { narrative, catalogue }]}>
+  <section class="identity" id="profile">
+    <div class="face">
+      <img src="/profile-photo.webp" loading="lazy" width="600" height="600" alt={site.name} />
+    </div>
+    <div>
+      <h2>{site.name}</h2>
+      <p class="designation">
+        {site.title} · <a href={site.affiliation_url}>{site.affiliation}</a>
+      </p>
+      <p class="bio">{home.bio}</p>
+      <p class="future">{belief}</p>
+      <a class="essay-link" href={'/blog/' + essay + '/'}>
+        {essays[0].data.title} <span aria-hidden="true">↗</span>
+      </a>
+      {site.advisors.length > 0 && (
+        <p class="advisors">
+          Advised by{' '}
+          {site.advisors.map((person, i) => (
+            <>
+              {i > 0 && ' and '}
+              <a href={person.url}>{person.name}</a>
+            </>
+          ))}
+          .
+        </p>
+      )}
+      <Socials />
+    </div>
+  </section>
+  <nav class="contents" aria-label="Academic sections">
+    <a href="#publications">Publications</a>
+    <a href="#writing">Writing</a>
+    <a href="#news">News</a>
+    <a href="#projects">Projects</a>
+    <a href="#background">Background</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section id="publications" class="block">
+    <div class="chapter">
+      <h2>Publications</h2>
+      <a href="/search/">
+        Search the site <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="work">
+      {papers.map((paper) => (
+        <CompactPub paper={paper} />
+      ))}
+      {morePubs.length > 0 && (
+        <details>
+          <summary>All publications ({morePubs.length} more)</summary>
+          {morePubs.map((paper) => (
+            <CompactPub paper={paper} />
+          ))}
+        </details>
+      )}
+    </div>
+  </section>
+  <section id="writing" class="block">
+    <div class="chapter">
+      <h2>Writing</h2>
+      <a href="/blog/">
+        All posts <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="essays">
+      {essays.map((post) => (
+        <a class="essay" href={'/blog/' + post.id + '/'}>
+          <h3>{post.data.title}</h3>
+          <span aria-hidden="true">↗</span>
+          <p>{post.data.description}</p>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section id="news" class="block">
+    <div class="chapter">
+      <h2>News</h2>
+    </div>
+    <NewsList items={news} />
+  </section>
+  <section id="projects" class="block">
+    <div class="chapter">
+      <h2>Projects</h2>
+    </div>
+    <div class="work">
+      {projects.map((project) => (
+        <WorkProjectRow project={project} />
+      ))}
+    </div>
+  </section>
+  <section id="background" class="block">
+    <div class="chapter">
+      <h2>Background</h2>
+      {site.socials
+        .filter((s) => s.icon === 'cv')
+        .map((s) => (
+          <a href={s.url} target="_blank" rel="noopener">
+            Full CV ↗
+          </a>
+        ))}
+    </div>
+    <div class="history">
+      {history.map(({ id, label, items }) => (
+        <details id={id}>
+          <summary>{label}</summary>
+          <Timeline items={items} />
+        </details>
+      ))}
+      <details id="honors">
+        <summary>Honors & awards</summary>
+        {honors.filter(entryVisible).map((g) => (
+          <div class="honors">
+            <h3>{g.group}</h3>
+            <ul>
+              {g.items.map((item) => (
+                <li>
+                  <Markdown content={item} />
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </details>
+    </div>
+  </section>
+</div>
+<footer id="contact">
+  <div>
+    <h2>Get in touch</h2>
+    <p>{home.invitation}</p>
+    <a class="email" href="#contact" data-u={mailUser} data-d={mailDomain}>
+      {site.email_obfuscated} <span aria-hidden="true">↗</span>
+    </a>
+    <div class="signoff">
+      <span>
+        © {new Date().getFullYear()} {site.short_name}
+      </span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function revealEntry() {
+    const target = document.getElementById(location.hash.slice(1));
+    const group = target?.closest('details');
+    if (group && !group.open) {
+      group.open = true;
+      target?.scrollIntoView();
+    }
+  }
+  window.addEventListener('hashchange', revealEntry);
+  revealEntry();
+</script>
+<style>
+  .record,
+  footer > div,
+  .next > div {
+    width: min(1160px, 100% - 2 * var(--page-edge));
+    margin-inline: auto;
+  }
+  .record {
+    display: flex;
+    flex-direction: column;
+    --accent: var(--reading-link);
+  }
+  .record,
+  .identity > div,
+  .block > * {
+    min-width: 0;
+  }
+  h2 {
+    font: var(--head-weight) clamp(2rem, 3vw, 3.1rem)/1.07 var(--title);
+    letter-spacing: -0.048em;
+    text-wrap: balance;
+  }
+  .next {
+    background: color-mix(in srgb, var(--signature) 11%, var(--paper));
+    padding: clamp(2.8rem, 5.6vw, 5rem) 0;
+  }
+  .next > div {
+    display: grid;
+    grid-template-columns: 27% 1fr;
+    gap: 4%;
+  }
+  .lead {
+    font: 550 var(--step-0)/1.25 var(--font-body);
+    display: flex;
+    align-items: center;
+    height: max-content;
+    gap: 0.65rem;
+    padding-top: 0.38rem;
+  }
+  .lead::before {
+    content: '';
+    width: 0.88rem;
+    height: 0.88rem;
+    flex: none;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink);
+    background: var(--signature);
+  }
+  .next h2 {
+    font-size: clamp(2rem, 3.3vw, 3.35rem);
+    line-height: 1.08;
+    max-width: 32ch;
+  }
+  .next details {
+    margin-top: 1.05rem;
+    border: 0;
+  }
+  .next summary {
+    display: inline-flex;
+    min-height: 44px;
+    padding: 0.3rem 0;
+    gap: 0.8rem;
+    font-size: var(--step-0);
+  }
+  .next summary::after {
+    line-height: 1;
+  }
+  .next p {
+    font-size: var(--step-1);
+    line-height: 1.45;
+    max-width: 61ch;
+    margin-top: 0.3rem;
+    text-wrap: pretty;
+  }
+  .identity {
+    display: grid;
+    grid-template-columns: 23% 1fr;
+    align-items: start;
+    gap: clamp(24px, 6vw, 90px);
+    padding: clamp(60px, 8vw, 116px) 0;
+  }
+  .face {
+    position: relative;
+    isolation: isolate;
+  }
+  .face::before {
+    content: '';
+    position: absolute;
+    inset: 8% -5% -4% 10%;
+    background: var(--signature);
+    z-index: -1;
+  }
+  .face img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .designation {
+    color: var(--muted);
+    margin: 0.5rem 0 1.7rem;
+    font-size: var(--step-0);
+  }
+  .bio,
+  .future,
+  footer p {
+    max-width: 56ch;
+    font-size: clamp(1.25rem, 1.6vw, 1.5rem);
+    line-height: 1.38;
+    letter-spacing: -0.022em;
+    text-wrap: pretty;
+  }
+  .future {
+    margin-top: 0.7em;
+    color: var(--ink-soft);
+  }
+  .essay-link {
+    display: inline-block;
+    margin-top: 0.6em;
+    font-size: var(--step-0);
+    color: var(--reading-link);
+    font-weight: 550;
+  }
+  .advisors {
+    margin-top: 1.5rem;
+  }
+  .record :global(.contact-links) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.15rem;
+    margin-top: 1.5rem;
+    font-weight: 650;
+  }
+  .record :global(.contact-links a) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    color: var(--reading-link);
+  }
+  .record :global(.contact-links__sep) {
+    display: none;
+  }
+  .email {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    min-height: 44px;
+    margin-top: 1.4rem;
+    font-weight: 600;
+    color: var(--reading-link);
+  }
+  .contents {
+    border-block: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5rem;
+    justify-content: space-between;
+    padding: 0.5rem 0;
+  }
+  .contents a,
+  .chapter a {
+    font-size: var(--step-0);
+    font-weight: 600;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+  }
+  .contents a:hover,
+  .chapter a:hover {
+    text-decoration: underline;
+  }
+  .block {
+    padding-block: clamp(3rem, 5vw, 5rem);
+    display: grid;
+    grid-template-columns: 27% minmax(0, 1fr);
+    gap: 4%;
+  }
+  .block + .block {
+    border-top: 1px solid var(--line);
+  }
+  .chapter {
+    height: max-content;
+    position: sticky;
+    top: 1.5rem;
+  }
+  .chapter h2::before {
+    content: '';
+    display: block;
+    width: 32px;
+    height: 5px;
+    background: var(--signature);
+    margin-bottom: 1.15rem;
+  }
+  .chapter a {
+    color: var(--reading-link);
+    margin-top: 6px;
+  }
+  .record :global(.cpub),
+  .record :global(.wcard) {
+    padding-block: 1.45rem;
+    gap: clamp(16px, 2vw, 32px);
+  }
+  .work > :global(.cpub:first-child),
+  .work > :global(.wcard:first-child) {
+    padding-top: 0;
+  }
+  .record :global(.cpub__title),
+  .record :global(.wcard__title) {
+    font-size: var(--step-1);
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+  }
+  .record :global(.cpub__title a),
+  .record :global(.wcard__title a) {
+    text-decoration: none;
+  }
+  .record :global(.cpub__authors),
+  .record :global(.cpub__venue),
+  .record :global(.wcard__org),
+  .record :global(.wcard__summary) {
+    font-size: 1rem;
+    line-height: 1.42;
+    margin-top: 0.45rem;
+  }
+  .record :global(.cpub__authors a),
+  .record :global(.cpub__venue),
+  .record :global(.cpub__links a),
+  .record :global(.wcard__links a) {
+    text-decoration: none;
+  }
+  .record :global(.cpub a:hover),
+  .record :global(.wcard a:hover) {
+    text-decoration: underline;
+  }
+  .record :global(.cpub__links),
+  .record :global(.wcard__links) {
+    gap: 0 1rem;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  .record :global(.cpub__links a),
+  .record :global(.wcard__links a) {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+  .record :global(.wcard__summary) {
+    display: block;
+  }
+  .record :global(.cpub__thumb),
+  .record :global(.wcard__thumb) {
+    align-self: start;
+    aspect-ratio: 1.5;
+    border-radius: 6px;
+  }
+  .record :global(.lazy-video__poster) {
+    pointer-events: none;
+  }
+  .essay {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.5rem 1.7rem;
+    padding: 1.6rem 0;
+    text-decoration: none;
+    border-top: 1px solid var(--line);
+  }
+  .essay:first-child {
+    border: 0;
+    padding-top: 0;
+  }
+  .essay h3 {
+    font: var(--head-weight) clamp(1.45rem, 2vw, 2rem)/1.16 var(--title);
+    letter-spacing: -0.032em;
+    text-wrap: balance;
+  }
+  .essay p {
+    font-size: var(--step-0);
+    color: var(--ink-soft);
+    max-width: 65ch;
+  }
+  .essay span {
+    font-size: 1.55rem;
+    line-height: 1;
+    transition: transform 0.15s;
+  }
+  .essay:hover span {
+    transform: translate(3px, -3px);
+  }
+  .record :global(.news-list),
+  .record :global(.timeline) {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .record :global(.news-item),
+  .record :global(.timeline__item) {
+    display: grid;
+    gap: 1.2rem;
+    grid-template-columns: 7rem 1fr;
+    border-top: 1px solid var(--line);
+    padding: 1.1rem 0;
+  }
+  .record :global(.news-item:first-child) {
+    padding-top: 0;
+    border: 0;
+  }
+  .record :global(.news-item__body p) {
+    display: inline;
+  }
+  .record :global(.news-item__body a),
+  .record :global(.timeline__body a) {
+    color: var(--reading-link);
+  }
+  .record :global(.timeline__title) {
+    font-weight: 650;
+  }
+  .record :global(.timeline__location) {
+    color: var(--muted);
+  }
+  .record :global(.timeline__body) {
+    margin-top: 0.4rem;
+  }
+  .record :global(.news-item__date),
+  .record :global(.timeline__period),
+  .record :global(.cpub__year) {
+    color: var(--muted);
+    font: 500 var(--step--1)/1.55 var(--labels, var(--font-body));
+  }
+  details {
+    border-top: 1px solid var(--line);
+  }
+  summary {
+    list-style: none;
+    padding: 1.15rem 0;
+    font-size: var(--step-1);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    letter-spacing: -0.02em;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  summary:after {
+    content: '+';
+    font-size: 1.55rem;
+    font-weight: 400;
+  }
+  details[open] > summary::after {
+    content: '−';
+  }
+  summary:hover {
+    color: var(--reading-link);
+  }
+  .honors {
+    padding-block: 1rem;
+  }
+  .honors li {
+    padding: 0.35rem 0;
+  }
+  footer {
+    background: var(--ground);
+    padding-top: clamp(3rem, 6vw, 6rem);
+  }
+  footer p {
+    margin-top: 1.1rem;
+  }
+  .signoff {
+    border-top: 1px solid var(--hairline-strong);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.35rem 0;
+    margin-top: 3rem;
+  }
+  .narrative .essay h3 {
+    font-size: clamp(1.7rem, 2.7vw, 2.45rem);
+  }
+  .narrative #writing .chapter h2 {
+    font-style: italic;
+  }
+  .catalogue .block:is(#publications, #projects) {
+    display: block;
+  }
+  .catalogue :is(#publications, #projects) .chapter {
+    position: static;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    margin-bottom: 2.2rem;
+  }
+  .catalogue .work :global(.cpub),
+  .catalogue .work :global(.wcard) {
+    grid-template-columns: minmax(180px, 28%) 1fr;
+    align-items: center;
+  }
+  .catalogue .work :global(.cpub__thumb),
+  .catalogue .work :global(.wcard__thumb) {
+    aspect-ratio: 1.85;
+  }
+  .catalogue .work :global(.cpub__title),
+  .catalogue .work :global(.wcard__title) {
+    font: var(--head-weight) clamp(1.4rem, 2.2vw, 2rem)/1.12 var(--title);
+    letter-spacing: -0.03em;
+  }
+  @media (max-width: 960px) {
+    .next > div {
+      display: block;
+    }
+    .lead {
+      margin-bottom: 1.3rem;
+    }
+    .block {
+      display: block;
+    }
+    .chapter {
+      position: static;
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 1.9rem;
+    }
+    .chapter a {
+      min-height: 30px;
+    }
+    .identity {
+      grid-template-columns: 25% 1fr;
+    }
+  }
+  @media (max-width: 640px) {
+    .identity {
+      display: block;
+    }
+    .face {
+      width: 100px;
+      margin-bottom: 2rem;
+    }
+    .contents {
+      justify-content: flex-start;
+      gap: 0 1.1rem;
+    }
+    .record .work :global(.cpub),
+    .record .work :global(.wcard) {
+      display: block;
+    }
+    .record .work :global(.cpub__thumb),
+    .record .work :global(.wcard__thumb) {
+      width: 100%;
+      aspect-ratio: 2.1;
+      margin-bottom: 1rem;
+    }
+    .record :global(.cpub__thumb img),
+    .record :global(.cpub__thumb video),
+    .record :global(.wcard__thumb img),
+    .record :global(.wcard__thumb video) {
+      object-fit: contain;
+    }
+    .record :global(.news-item),
+    .record :global(.timeline__item) {
+      display: block;
+    }
+    .record :global(.news-item__date),
+    .record :global(.timeline__period) {
+      margin-bottom: 0.3rem;
+    }
+    .chapter {
+      flex-wrap: wrap;
+    }
+    .essay {
+      gap: 0.7rem;
+    }
+  }
+</style>

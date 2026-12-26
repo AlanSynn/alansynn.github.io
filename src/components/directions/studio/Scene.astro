@@ -1,0 +1,1385 @@
+---
+// A making studio. Three real boards you can turn around, the choice one of
+// their makers was given, and a cam to cut and print.
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import {
+  arc,
+  cams,
+  closed,
+  drawn,
+  hand,
+  holds,
+  line,
+  linkage,
+  paperArm,
+  type Point,
+} from './parts';
+const c = directions.studio.copy;
+const pick = (...keys: string[]) => JSON.stringify(Object.fromEntries(keys.map((k) => [k, c[k]])));
+const media = '/directions/studio/';
+
+const turn = (n: number) => Array.from({ length: n }, (_, i) => i / n);
+const round = (p: Point) => p.map((v) => v.toFixed(1)).join(' ');
+const machines = [
+  { key: 'bars', path: closed(turn(40).map(holds.bars)) },
+  {
+    key: 'gears',
+    path:
+      'M' +
+      turn(40)
+        .map((t) => round(holds.gears(t / 2)))
+        .join('L') +
+      'L' +
+      round(holds.gears(0.5)),
+  },
+  { key: 'cam', path: `M${line.x} ${line.top}V${line.bottom}` },
+] as const;
+function gear(teeth: number, r: number) {
+  const at = (deg: number, q: number) =>
+    `${(q * Math.cos((deg * Math.PI) / 180)).toFixed(2)} ${(q * Math.sin((deg * Math.PI) / 180)).toFixed(2)}`;
+  const step = 360 / teeth;
+  return (
+    'M' +
+    Array.from({ length: teeth }, (_, i) =>
+      [
+        at((i - 0.29) * step, r - 9),
+        at((i - 0.15) * step, r + 8),
+        at((i + 0.15) * step, r + 8),
+        at((i + 0.29) * step, r - 9),
+      ].join('L'),
+    ).join('L') +
+    'Z'
+  );
+}
+const lift = (line.bottom - line.top) / 0.778,
+  n = cams.tom.length;
+const disc = closed(
+  cams.tom.map((r, i): Point => [
+    r * lift * Math.cos((i / n) * 2 * Math.PI),
+    -r * lift * Math.sin((i / n) * 2 * Math.PI),
+  ]),
+);
+const answers = ['shy', 'funny', 'angel'];
+const circle = 'M24 0A24 24 0 1 1-24 0A24 24 0 1 1 24 0Z'; // the cutting mat at rest, before or without its script
+---
+
+<section class="hero" data-boards>
+  <div class="say">
+    <h1>
+      {c.ask1}
+      <br />
+      {c.ask2}
+      <br />
+      <em data-word>{c.shy}</em>?
+    </h1>
+    <p class="who">
+      {c.intro} <a href="#profile">{site.short_name}</a>. {c.stance}
+    </p>
+    <p class="links">
+      <a href={motionSmith.project}>{c.project}</a>
+      <a href={motionSmith.pdf}>{c.paper}</a>
+    </p>
+  </div>
+  <div class="floor" data-floor>
+    <div
+      class="board"
+      data-board="shy"
+      style="--ratio:.8;--deep:.036;--edge:#e9e6df;--rail:#d8d4ca"
+    >
+      <i class="ground"></i>
+      <i class="side left"></i>
+      <i class="side right"></i>
+      <i class="side top"></i>
+      <div class="face front">
+        <img
+          src={media + 'elephant.webp'}
+          alt={c.shyFront}
+          width="800"
+          height="1000"
+          fetchpriority="high"
+          draggable="false"
+        />
+      </div>
+      <div class="face back">
+        <p>{c.shyAnswer}</p>
+        <img src={media + 'elephant-back.webp'} alt="" width="800" height="694" draggable="false" />
+      </div>
+    </div>
+    <div
+      class="board"
+      data-board="funny"
+      style="--ratio:.68;--deep:.018;--edge:#15110e;--rail:#231d19"
+    >
+      <i class="ground"></i>
+      <i class="side left"></i>
+      <i class="side right"></i>
+      <i class="side top"></i>
+      <div class="face front">
+        <img
+          src={media + 'man.webp'}
+          alt={c.funnyFront}
+          width="720"
+          height="1060"
+          draggable="false"
+        />
+      </div>
+      <div class="face back black">
+        <p>{c.funnyAnswer}</p>
+      </div>
+    </div>
+    <div
+      class="board"
+      data-board="angel"
+      style="--ratio:.69;--deep:.024;--edge:#c39b52;--rail:#d9b36a"
+    >
+      <i class="ground"></i>
+      <i class="side left"></i>
+      <i class="side right"></i>
+      <i class="side top"></i>
+      <div class="face front">
+        <img
+          src={media + 'robot.webp'}
+          alt={c.angelFront}
+          width="720"
+          height="1040"
+          draggable="false"
+        />
+      </div>
+      <div class="face back whole">
+        <p>{c.angelAnswer}</p>
+        <img
+          src={media + 'robot-back.webp'}
+          alt=""
+          width="720"
+          height="1040"
+          loading="lazy"
+          draggable="false"
+        />
+      </div>
+    </div>
+  </div>
+  <div class="hold">
+    <fieldset>
+      <legend class="visually-hidden">{c.boards}</legend>
+      {answers.map((a) => (
+        <label>
+          <input type="radio" name="board" value={a} checked={a === 'shy'} />
+          <span>{c[a]}</span>
+        </label>
+      ))}
+    </fieldset>
+    <button type="button" class="button" data-turn aria-pressed="false">
+      <span>{c.turn}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 12c0-3 3.6-5.4 8-5.4s8 2.4 8 5.4-3.6 5.4-8 5.4M15 14.2l-3.4 3.2 3.4 3.2" />
+      </svg>
+    </button>
+    <p data-note aria-live="polite">
+      {c.shyMade}
+    </p>
+  </div>
+  <script
+    is:inline
+    type="application/json"
+    data-say
+    set:html={pick(
+      'shy',
+      'funny',
+      'angel',
+      'turn',
+      'turnBack',
+      'stopFilm',
+      'playFilm',
+      ...answers.flatMap((a) => [a + 'Made', a + 'Answer', a + 'How']),
+    )}
+  ></script>
+</section>
+
+<section class="choose" data-choice aria-labelledby="choose">
+  <div class="head">
+    <h2 id="choose">{c.chooseTitle}</h2>
+    <p>{c.choose}</p>
+  </div>
+  <fieldset>
+    <legend class="visually-hidden">{c.chooseTitle}</legend>
+    {machines.map(({ key, path }) => (
+      <label class={key}>
+        <input type="radio" name="machine" value={key} />
+        <svg viewBox="0 44 440 466" role="img" aria-label={c[key + 'Alt']}>
+          {key === 'bars' && (
+            <g class="machine">
+              <line data-rocker x1={linkage.rocker[0]} y1={linkage.rocker[1]} x2="200" y2="440" />
+              <polygon data-coupler points="100,130 200,440 330,300" />
+              <line data-crank x1={linkage.crank[0]} y1={linkage.crank[1]} x2="230" y2="110" />
+              <circle data-a r="6" />
+              <circle data-b r="6" />
+              <circle cx={linkage.crank[0]} cy={linkage.crank[1]} r="8" />
+              <circle cx={linkage.rocker[0]} cy={linkage.rocker[1]} r="8" />
+            </g>
+          )}
+          {key === 'gears' && (
+            <g class="machine" transform={`translate(${arc.centre.join(' ')})`}>
+              <g transform="translate(-141.7 0)">
+                <g data-small>
+                  <path d={gear(10, 41.7)} />
+                  <circle r="7" />
+                </g>
+              </g>
+              <g data-big>
+                <path d={gear(24, 100)} />
+                <path class="arm" d="M0 0H142" />
+                <circle r="9" />
+              </g>
+            </g>
+          )}
+          {key === 'cam' && (
+            <g class="machine">
+              <g transform={`translate(${line.x} ${line.bottom + 46 + lift})`}>
+                <path data-disc d={disc} />
+              </g>
+              <line
+                data-rod
+                x1={line.x}
+                y1="0"
+                x2={line.x}
+                y2="46"
+                transform={`translate(0 ${line.bottom})`}
+              />
+            </g>
+          )}
+          <path class="drawn" d={closed(drawn)} />
+          <path class="path" d={path} />
+          {turn(24).map((t) => {
+            const [x, y] = holds[key](t);
+            return <circle class="beat" cx={x.toFixed(1)} cy={y.toFixed(1)} r="2.6" />;
+          })}
+          <g data-hand={key} transform={`translate(${round(holds[key](0.06))})`}>
+            <g transform="translate(-30 -56) scale(.6)">
+              <path class="shadow" d={hand} />
+              <path class="paper" d={hand} />
+            </g>
+          </g>
+        </svg>
+        <span class="name">{c[key]}</span>
+        <span class="score" data-match aria-hidden="true">
+          <b>{c[key + 'Match']}</b> {c.match}
+          <i></i>
+        </span>
+        <span class="tags">
+          <em>{c.you}</em>
+          {key === 'cam' && <strong>{c.tom}</strong>}
+        </span>
+      </label>
+    ))}
+  </fieldset>
+  <div class="verdict" aria-live="polite">
+    <p class="cover">{c.covered}</p>
+    <div data-result hidden>
+      <p class="first" data-first></p>
+      <p>{c.why}</p>
+    </div>
+  </div>
+  <p class="source">{c.rebuilt}</p>
+  <script
+    is:inline
+    type="application/json"
+    data-say
+    set:html={pick('choseBars', 'choseGears', 'choseCam')}
+  ></script>
+</section>
+
+<section class="mat" data-cut aria-labelledby="cut">
+  <svg
+    data-mat
+    viewBox="-150 -178 330 232"
+    preserveAspectRatio="xMidYMid slice"
+    tabindex="0"
+    role="application"
+    aria-label={c.edge}
+  >
+    <defs>
+      <pattern id="cm" width="10" height="10" patternUnits="userSpaceOnUse">
+        <path d="M0 0H10M0 0V10" />
+      </pattern>
+      <pattern id="five" width="50" height="50" patternUnits="userSpaceOnUse">
+        <path d="M0 0H50M0 0V50" />
+      </pattern>
+    </defs>
+    <rect class="grid" x="-600" y="-600" width="1800" height="1200" fill="url(#cm)" />
+    <rect class="grid" x="-600" y="-600" width="1800" height="1200" fill="url(#five)" />
+    <path data-trace />
+    <g class="deep" transform="translate(2.2 3)">
+      <path data-edge data-turns d={circle} />
+    </g>
+    <g data-pencil transform="translate(0 -24)">
+      <path class="deep" d="M0 0L3.7-11V-76H-3.7V-11Z" transform="translate(1.6 2.2)" />
+      <path class="lead" d="M0 0L-1.1-2.8H1.1Z" />
+      <path class="wood" d="M-1.1-2.8L-3.7-11H3.7L1.1-2.8Z" />
+      <path class="p1" d="M-3.7-11Q-2.5-9.6-1.3-11V-66H-3.7Z" />
+      <path class="p2" d="M-1.3-11Q0-9.6 1.3-11V-66H-1.3Z" />
+      <path class="p3" d="M1.3-11Q2.5-9.6 3.7-11V-66H1.3Z" />
+      <path class="tin" d="M-3.8-66H3.8V-71H-3.8Z" />
+      <path
+        class="rubber"
+        d="M-3.6-71H3.6V-74.5A1.5 1.5 0 0 1 2.1-76H-2.1A1.5 1.5 0 0 1-3.6-74.5Z"
+      />
+    </g>
+    <g class="straps">
+      <rect x="-12" y="-62" width="24" height="7" rx=".6" />
+      <rect x="-12" y="-84" width="24" height="7" rx=".6" />
+    </g>
+    <g data-arm transform="translate(-13 -108) rotate(31.6)">
+      <path
+        class="deep"
+        d={paperArm.d}
+        transform={`translate(1.6 2.2) rotate(90) ${paperArm.transform}`}
+      />
+      <path class="card" d={paperArm.d} transform={`rotate(90) ${paperArm.transform}`} />
+      <circle class="brass" r="2.6" />
+    </g>
+    <g class="kraft" transform="translate(.7 .9)">
+      <path data-edge data-turns d={circle} />
+    </g>
+    <g data-turns>
+      <path class="card" data-edge d={circle} />
+      <path data-steep />
+      <circle class="hub" r="17" />
+      <path class="hub" d="M-21 0H-13M17 0H21M0-21V-13M0 13V21" />
+      <circle class="brass" cx="13" r="2" />
+      <g data-tab>
+        <circle r="4.4" />
+        <path d="M-2.7 0H2.7M-1.5-1.3L-2.8 0L-1.5 1.3M1.5-1.3L2.8 0L1.5 1.3" />
+      </g>
+    </g>
+    <circle class="brass" r="2.8" />
+    <text data-pull>{c.pull}</text>
+    <circle data-grip r="60" />
+  </svg>
+  <div class="note">
+    <h2 id="cut">{c.cutTitle}</h2>
+    <p>{c.cut}</p>
+    <p class="lift" data-lift aria-live="polite">
+      {c.flat}
+    </p>
+    <fieldset>
+      <legend>{c.shapes}</legend>
+      {['circle', 'tom', 'arm', 'leg'].map((k) => (
+        <label>
+          <input type="radio" name="cam" value={k} checked={k === 'circle'} />
+          <span>{k === 'circle' ? c.circle : c[k + 'Cam']}</span>
+        </label>
+      ))}
+    </fieldset>
+    <div class="row">
+      <button type="button" class="button" data-print>
+        {c.print}
+      </button>
+      <button type="button" class="plain" data-save>
+        {c.save}
+      </button>
+      <button type="button" class="plain" data-spin>
+        {c.pause}
+      </button>
+    </div>
+    <p>{c.need}</p>
+    <p class="fine">{c.mine}</p>
+  </div>
+  <script
+    is:inline
+    type="application/json"
+    data-say
+    set:html={JSON.stringify({
+      ...Object.fromEntries(
+        Object.keys(c)
+          .filter((k) => k.startsWith('sheet'))
+          .map((k) => [k, c[k]]),
+      ),
+      ...JSON.parse(pick('pause', 'play', 'steep', 'flat', 'lift')),
+      sheetFrom: site.url,
+    })}
+  ></script>
+</section>
+
+<section class="want" aria-labelledby="want">
+  <div class="text">
+    <h2 id="want">{c.wantTitle}</h2>
+    <p>{c.want1}</p>
+    <p>{c.want2}</p>
+    <p class="essay">
+      <a href="/blog/what-my-best-answer-could-not-see/">{c.essay}</a>
+      {c.essayText}
+    </p>
+  </div>
+  <figure data-bench>
+    <video
+      muted
+      loop
+      playsinline
+      preload="none"
+      poster={media + 'bench.webp'}
+      src={media + 'bench.mp4'}
+      aria-label={c.bench}
+    ></video>
+    <figcaption>
+      {c.benchText}
+      <button type="button" class="plain" data-stop>
+        {c.playFilm}
+      </button>
+    </figcaption>
+  </figure>
+</section>
+
+<style>
+  section {
+    --serif: var(--font-display);
+    --blue: #4cb7ff;
+    --big: 500 clamp(3rem, 6.6vw, 7.6rem)/0.96 var(--serif);
+    position: relative;
+  }
+  h1,
+  h2 {
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  h2 {
+    font: var(--big);
+  }
+  p {
+    text-wrap: pretty;
+  }
+  svg {
+    display: block;
+  }
+  fieldset {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  input[type='radio'] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    border: 0;
+    border-radius: 99px;
+    min-height: 50px;
+    padding: 0 1.4rem;
+    background: var(--ink);
+    color: var(--scene);
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .button:hover {
+    background: var(--action);
+    color: #fff;
+  }
+  .button svg {
+    width: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .plain {
+    border: 0;
+    background: none;
+    min-height: 50px;
+    padding: 0 0.3rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+
+  /* The three boards */
+  .hero {
+    --H: min(77svh, 47vw, 860px);
+    --free: calc(62.8vw - var(--H) * 0.42 - var(--page-edge) - 1.5rem);
+    height: calc(100svh - var(--header-height));
+    min-height: 660px;
+    overflow: hidden;
+    background: var(--scene);
+  }
+  .say {
+    position: absolute;
+    z-index: 1;
+    left: var(--page-edge);
+    top: clamp(1.2rem, 4.4svh, 4rem);
+    width: 42vw;
+    pointer-events: none;
+  }
+  .say a {
+    pointer-events: auto;
+  }
+  h1 {
+    font: 500 min(10.2vw, 17svh)/0.88 var(--serif);
+    letter-spacing: -0.055em;
+    margin-left: -0.03em;
+    white-space: nowrap;
+  }
+  h1 em {
+    display: inline-block;
+    color: #0a7fd4;
+    letter-spacing: -0.05em;
+    padding: 0 0.12em 0 0.26em;
+    margin: 0 -0.075em 0 -0.26em;
+  } /* room for the swash of the f, which Safari would clip */
+  :global([data-theme='dark']) h1 em {
+    color: var(--blue);
+  }
+  .who {
+    max-width: min(29em, var(--free));
+    margin-top: clamp(1rem, 2.6svh, 1.9rem);
+    font-size: clamp(1.06rem, min(1.26vw, 2.3svh), 1.35rem);
+    line-height: 1.42;
+  }
+  .who a {
+    font-weight: 650;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 1.6rem;
+    margin-top: 0.5rem;
+    font-weight: 600;
+  }
+  .links a {
+    padding: 0.3rem 0;
+  }
+  .hold {
+    position: absolute;
+    z-index: 1;
+    left: var(--page-edge);
+    bottom: clamp(1.2rem, 3.4svh, 2.6rem);
+    width: min(40vw, var(--free));
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem 1.7rem;
+  }
+  .hold fieldset {
+    display: flex;
+    gap: 1.2rem;
+  }
+  .hold label {
+    cursor: pointer;
+    font: italic 500 clamp(1.6rem, 2.3vw, 2.4rem)/1.2 var(--serif);
+    letter-spacing: -0.03em;
+    color: var(--muted);
+  }
+  .hold label span {
+    display: block;
+    padding: 0.1em 0 0.06em;
+    border-bottom: 3px solid transparent;
+  }
+  .hold label:hover {
+    color: var(--ink);
+  }
+  .hold :checked + span {
+    color: var(--ink);
+    border-color: var(--blue);
+  }
+  .hold :focus-visible + span,
+  .choose :focus-visible ~ .name,
+  .mat :focus-visible + span {
+    outline: 3px solid var(--action);
+    outline-offset: 5px;
+  }
+  [data-note] {
+    flex-basis: 100%;
+    min-height: 4.3em;
+    max-width: 34em;
+    line-height: 1.42;
+    font-size: clamp(1rem, min(1.12vw, 2.1svh), 1.2rem);
+  }
+
+  .floor {
+    position: absolute;
+    inset: 0 0 0 40vw;
+    perspective: 1900px;
+    perspective-origin: 24% 14%;
+    transform-style: preserve-3d;
+    pointer-events: none;
+  }
+  .board {
+    position: absolute;
+    left: 38%;
+    bottom: 8%;
+    height: var(--H);
+    width: calc(var(--H) * var(--ratio));
+    margin-left: calc(var(--H) * var(--ratio) / -2);
+    --d: calc(var(--H) * var(--deep));
+    transform-style: preserve-3d;
+    transform: translate3d(0, 0, 0) rotateY(-21deg);
+    pointer-events: auto;
+    touch-action: pan-y;
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .board:nth-child(2) {
+    transform: translate3d(calc(var(--H) * 0.52), 0, calc(var(--H) * -0.52)) rotateY(-31deg);
+  }
+  .board:nth-child(3) {
+    transform: translate3d(calc(var(--H) * 0.89), 0, calc(var(--H) * -1.06)) rotateY(-38deg);
+  }
+  .hero[data-board='shy'] [data-board='shy'],
+  .hero[data-board='funny'] [data-board='funny'],
+  .hero[data-board='angel'] [data-board='angel'] {
+    cursor: grab;
+  }
+  .floor.held,
+  .floor.held .board {
+    cursor: grabbing;
+  }
+  .face,
+  .side {
+    position: absolute;
+    backface-visibility: hidden;
+  }
+  .face {
+    inset: 0;
+    overflow: hidden;
+    background: var(--edge);
+  }
+  .face img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    pointer-events: none;
+  }
+  .front {
+    transform: translateZ(calc(var(--d) / 2));
+  }
+  .back {
+    transform: rotateY(180deg) translateZ(calc(var(--d) / 2));
+    background: #f7f4ed;
+    color: #1d1d1f;
+    display: flex;
+    flex-direction: column;
+  }
+  .face::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #0d1626;
+    opacity: var(--front, 0);
+    pointer-events: none;
+  }
+  .back::after {
+    opacity: var(--back, 0);
+  }
+  .away .front,
+  .board:not(.away) .back {
+    visibility: hidden;
+  } /* also where a page is painted flat, as in print */
+  .back p {
+    flex: 1;
+    display: grid;
+    align-items: center;
+    padding: 0 calc(var(--H) * 0.05);
+    font: 500 calc(var(--H) * 0.104)/0.93 var(--serif);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  .back img {
+    height: auto;
+  }
+  .black {
+    background: #1b1714;
+    color: #fffdf8;
+  }
+  .black p {
+    align-items: start;
+    padding-top: calc(var(--H) * 0.08);
+    font-size: calc(var(--H) * 0.125);
+  }
+  .whole p {
+    position: absolute;
+    z-index: 1;
+    left: 3.5%;
+    top: 2.4%;
+    padding: 0.3em 0.55em 0.4em;
+    background: #fffefa;
+    font-size: calc(var(--H) * 0.0495);
+    line-height: 1;
+    white-space: nowrap;
+    box-shadow: 0 1px 3px rgb(30 24 10 / 0.4);
+    rotate: -1deg;
+  }
+  .whole img {
+    height: 100%;
+  }
+  .side {
+    top: 0;
+    height: 100%;
+    width: calc(var(--d) + 1px);
+    left: calc(50% - var(--d) / 2 - 0.5px);
+    background: linear-gradient(90deg, var(--rail), var(--edge));
+  }
+  .left {
+    transform: rotateY(-90deg) translateZ(calc(var(--H) * var(--ratio) / 2));
+  }
+  .right {
+    transform: rotateY(90deg) translateZ(calc(var(--H) * var(--ratio) / 2));
+    filter: brightness(0.74);
+  }
+  .top {
+    height: var(--d);
+    width: 100%;
+    left: 0;
+    top: calc(var(--d) / -2);
+    transform: rotateX(90deg);
+    background: var(--rail);
+  }
+  .ground {
+    position: absolute;
+    left: -7%;
+    right: -7%;
+    bottom: calc(var(--H) * -0.17);
+    height: calc(var(--H) * 0.34);
+    transform: rotateX(90deg);
+    background: radial-gradient(
+      closest-side,
+      rgb(16 26 48 / 0.52),
+      rgb(16 26 48 / 0.2) 46%,
+      transparent
+    );
+  }
+  :global([data-theme='dark']) .ground {
+    background: radial-gradient(closest-side, rgb(0 0 0 / 0.8), rgb(0 0 0 / 0.4) 46%, transparent);
+  }
+  :global([data-theme='dark']) .front {
+    box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.12);
+  }
+  :global(.no-js) :is(.hold, [data-tab], [data-pull], .mat .note > :not(h2, .fine)) {
+    display: none;
+  }
+  :global(.no-js) .note::before {
+    display: none;
+  }
+
+  /* Three machines for one line */
+  .choose {
+    background: var(--scene);
+    padding: clamp(5rem, 9vw, 9rem) var(--page-edge) clamp(4rem, 7vw, 7rem);
+  }
+  .head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: 1.6rem clamp(2rem, 6vw, 7rem);
+    align-items: end;
+  }
+  .head p {
+    font-size: clamp(1.1rem, 1.35vw, 1.4rem);
+    line-height: 1.42;
+  }
+  .choose fieldset {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.5rem, 4vw, 5rem);
+    margin-top: clamp(2rem, 4vw, 4rem);
+  }
+  .choose label {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: 0.1rem 1rem;
+    cursor: pointer;
+  }
+  .choose svg {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .cam svg {
+    mask-image:
+      linear-gradient(#000 88%, transparent),
+      linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
+    mask-composite: intersect;
+  }
+  .machine :is(path, polygon) {
+    fill: color-mix(in srgb, var(--blue) 24%, var(--scene));
+    stroke: var(--ink);
+    stroke-width: 2;
+    stroke-linejoin: round;
+  }
+  .machine line,
+  .machine .arm {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 7;
+    stroke-linecap: round;
+  }
+  .machine circle {
+    fill: var(--scene);
+    stroke: var(--ink);
+    stroke-width: 3;
+  }
+  .drawn {
+    fill: none;
+    stroke: #e0306a;
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-dasharray: 0.1 9;
+  }
+  :global([data-theme='dark']) .drawn {
+    stroke: #ff7aa6;
+  }
+  .path {
+    fill: none;
+    stroke: var(--action);
+    stroke-width: 11;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .beat {
+    fill: var(--scene);
+  }
+  .paper {
+    fill: #fff;
+    stroke: #1d1d1f;
+    stroke-width: 3.4;
+    stroke-linejoin: round;
+  }
+  .shadow {
+    fill: rgb(14 30 60 / 0.28);
+    translate: 6px 8px;
+  }
+  .name {
+    font: 500 clamp(2rem, 3.3vw, 3.6rem)/1 var(--serif);
+    letter-spacing: -0.04em;
+    border-bottom: 4px solid transparent;
+    padding-bottom: 0.06em;
+  }
+  .choose label:hover .name {
+    border-color: var(--line);
+  }
+  .choose :checked ~ .name {
+    border-color: var(--action);
+  }
+  .score {
+    position: relative;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .score b {
+    font: 500 clamp(1.5rem, 2.2vw, 2.3rem)/1 var(--serif);
+    letter-spacing: -0.03em;
+  }
+  .score i {
+    position: absolute;
+    inset: -14% -7%;
+    background: #3f86d8;
+    rotate: -2.5deg;
+    transition:
+      translate 0.5s var(--ease),
+      rotate 0.5s var(--ease),
+      opacity 0.35s 0.15s;
+    box-shadow: 0 1px 2px rgb(10 30 70 / 0.4);
+    clip-path: polygon(
+      0 6%,
+      2% 0,
+      98% 2%,
+      100% 12%,
+      98.6% 34%,
+      100% 58%,
+      98.4% 80%,
+      100% 100%,
+      1% 98%,
+      2% 76%,
+      0 52%,
+      1.6% 28%
+    );
+  }
+  .gears .score i {
+    rotate: 1.6deg;
+  }
+  [data-picked] .score i {
+    translate: 46% -120%;
+    rotate: 24deg;
+    opacity: 0;
+  }
+  .choose:not([data-picked]) .score b,
+  .choose:not([data-picked]) .score {
+    color: transparent;
+  }
+  .tags {
+    grid-column: 1 / -1;
+    min-height: 2.3rem;
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 0.4rem;
+  }
+  .tags > * {
+    display: none;
+    font-style: normal;
+    font-weight: 650;
+    padding: 0.3rem 0.8rem;
+    border-radius: 99px;
+    background: var(--ink);
+    color: var(--scene);
+    line-height: 1.4;
+  }
+  .tags strong {
+    background: #e0306a;
+    color: #fff;
+  }
+  [data-picked] :checked ~ .tags em,
+  [data-picked] .tags strong {
+    display: block;
+  }
+  .verdict {
+    min-height: clamp(9rem, 13vw, 13rem);
+    margin-top: clamp(1.4rem, 3vw, 3rem);
+    display: grid;
+  }
+  .verdict > * {
+    grid-area: 1 / 1;
+  }
+  .cover {
+    font-size: clamp(1.1rem, 1.35vw, 1.4rem);
+    max-width: 34em;
+  }
+  [data-picked] .cover {
+    visibility: hidden;
+  }
+  .verdict p {
+    font-size: clamp(1.1rem, 1.35vw, 1.4rem);
+    line-height: 1.42;
+    max-width: 38em;
+  }
+  .verdict .first {
+    font: 500 clamp(2.2rem, 4.4vw, 5rem)/1 var(--serif);
+    letter-spacing: -0.04em;
+    margin-bottom: 0.35em;
+    max-width: none;
+  }
+  .source {
+    color: var(--muted);
+    max-width: 46em;
+    margin-top: 1.4rem;
+  }
+
+  /* The cutting mat */
+  .mat {
+    background: var(--blue);
+    color: #08182b;
+    height: max(100svh, 800px);
+    max-height: 1080px;
+    overflow: hidden;
+  }
+  .mat > svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    outline-offset: -6px;
+  }
+  .mat :focus-visible {
+    outline-color: #08182b;
+  }
+  .grid {
+    pointer-events: none;
+  }
+  pattern path {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 0.22;
+    opacity: 0.62;
+  }
+  #five path {
+    stroke-width: 0.5;
+    opacity: 0.8;
+  }
+  .deep {
+    fill: #0b5fa3;
+    opacity: 0.42;
+  }
+  .kraft {
+    fill: #b8946a;
+  }
+  .card {
+    fill: #fffefb;
+    stroke: #08182b;
+    stroke-width: 0.42;
+    stroke-linejoin: round;
+  }
+  g > .card[transform] {
+    stroke-width: 0.95;
+  }
+  .hub {
+    fill: none;
+    stroke: #08182b;
+    stroke-width: 0.24;
+    stroke-dasharray: 1.6 1.4;
+    opacity: 0.5;
+  }
+  .brass {
+    fill: #e9b02c;
+    stroke: #6b4a05;
+    stroke-width: 0.4;
+  }
+  [data-steep] {
+    fill: none;
+    stroke: #ff3d1f;
+    stroke-width: 2.2;
+    stroke-linecap: round;
+  }
+  [data-trace] {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .lead {
+    fill: #26262a;
+  }
+  .wood {
+    fill: #f0cf9c;
+  }
+  .p1 {
+    fill: #ffd53d;
+  }
+  .p2 {
+    fill: #fdbf14;
+  }
+  .p3 {
+    fill: #dd9a06;
+  }
+  .tin {
+    fill: #c7ccd3;
+  }
+  .rubber {
+    fill: #ff8fa6;
+  }
+  .straps rect {
+    fill: #fffefb;
+    stroke: #08182b;
+    stroke-width: 0.3;
+  }
+  [data-tab] circle {
+    fill: #08182b;
+  }
+  [data-tab] path {
+    fill: none;
+    stroke: #fff;
+    stroke-width: 0.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  [data-pull] {
+    font: 650 6.6px var(--font-body);
+    text-anchor: middle;
+    fill: #08182b;
+  }
+  .touched [data-pull] {
+    display: none;
+  }
+  [data-grip] {
+    fill: transparent;
+    touch-action: none;
+  }
+  .note {
+    position: absolute;
+    z-index: 1;
+    isolation: isolate;
+    left: var(--page-edge);
+    top: 0;
+    bottom: 0;
+    width: min(36vw, 38rem);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    pointer-events: none;
+  }
+  .note::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 0 -7vw 0 calc(var(--page-edge) * -1);
+    background: linear-gradient(90deg, var(--blue) 70%, transparent);
+    opacity: 0.74;
+  }
+  .note :is(button, label, a) {
+    pointer-events: auto;
+  }
+  .note h2 {
+    font-size: clamp(3rem, 6vw, 7rem);
+  }
+  .note p {
+    margin-top: 1.1rem;
+    max-width: 30em;
+    font-size: clamp(1.06rem, 1.2vw, 1.3rem);
+    line-height: 1.42;
+  }
+  .note .lift {
+    font-weight: 700;
+    min-height: 2.84em;
+    margin-top: 0.8rem;
+  }
+  .note fieldset {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2rem 1.1rem;
+  }
+  .note legend {
+    float: left;
+    margin-right: 0.2rem;
+    padding: 0;
+  }
+  .note label {
+    cursor: pointer;
+  }
+  .note label span {
+    display: block;
+    padding: 0.5rem 0 0.2rem;
+    font: italic 500 1.5rem/1.1 var(--serif);
+    border-bottom: 3px solid transparent;
+  }
+  .note label:hover span {
+    border-color: rgb(8 24 43 / 0.3);
+  }
+  .note :checked + span {
+    border-color: #08182b;
+  }
+  .note .button {
+    background: #08182b;
+    color: #fff;
+  }
+  .note .button:hover {
+    background: #fff;
+    color: #08182b;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 1.2rem;
+    margin-top: 1.2rem;
+  }
+  .note .fine {
+    font-size: 1rem;
+  }
+
+  /* What comes next */
+  .want {
+    background: var(--scene);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+    gap: clamp(2rem, 5vw, 6rem);
+    align-items: center;
+    padding: clamp(5rem, 9vw, 9rem) 0 clamp(5rem, 9vw, 9rem) var(--page-edge);
+  }
+  .text {
+    font-size: clamp(1.12rem, 1.35vw, 1.42rem);
+    line-height: 1.45;
+  }
+  .text h2 {
+    margin-bottom: 0.42em;
+    font-size: clamp(3rem, 5.9vw, 6.8rem);
+  }
+  .text p + p {
+    margin-top: 1.05em;
+  }
+  .essay {
+    border-top: 1px solid var(--ink);
+    padding-top: 1.1rem;
+  }
+  .essay a {
+    display: block;
+    font: 500 1.5em/1.15 var(--serif);
+    letter-spacing: -0.025em;
+    margin-bottom: 0.25rem;
+  }
+  .want video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    background: #eee;
+  }
+  .want figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.3rem var(--page-edge) 0 0;
+  }
+
+  @media (min-width: 900px) and (max-height: 760px) {
+    h1 {
+      font-size: min(9.4vw, 16.4svh);
+    }
+    [data-note] {
+      min-height: 3.6em;
+    }
+    .links {
+      margin-top: 0.2rem;
+    }
+  }
+  @media (min-width: 900px) and (max-width: 1160px) and (max-height: 780px) {
+    h1 {
+      font-size: 8.6vw;
+    }
+  }
+  @media (max-width: 899px) {
+    .hero {
+      --H: min(41.5svh, 92vw);
+      --free: 100%;
+      height: auto;
+      min-height: 0;
+      padding-bottom: 1.4rem;
+    }
+    .say,
+    .hold {
+      position: relative;
+      left: auto;
+      top: auto;
+      bottom: auto;
+      width: auto;
+      margin: 0 var(--page-edge);
+    }
+    .say {
+      padding-top: 1.1rem;
+    }
+    h1 {
+      font-size: min(15.6vw, 8.4rem);
+      line-height: 0.87;
+    }
+    .floor {
+      position: relative;
+      inset: auto;
+      height: calc(var(--H) * 1.14);
+      margin-top: 0;
+      perspective-origin: 30% 16%;
+    }
+    .board {
+      left: 40%;
+      bottom: 7%;
+    }
+    .hold {
+      margin-top: 0;
+      gap: 0.5rem 0.9rem;
+      justify-content: space-between;
+    }
+    .hold fieldset {
+      gap: 0.9rem;
+    }
+    .hold label {
+      font-size: 1.42rem;
+    }
+    .hold .button {
+      padding: 0 1.1rem;
+    }
+    .hold .button svg {
+      display: none;
+    }
+    [data-note] {
+      min-height: 5.7em;
+    }
+    .head {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .mat {
+      height: auto;
+      max-height: none;
+      padding-bottom: 2.4rem;
+      display: flex;
+      flex-direction: column;
+    }
+    .mat > svg {
+      position: relative;
+      order: -1;
+      flex: none;
+      height: min(74svh, 176vw);
+      margin-top: 1rem;
+    }
+    .note {
+      display: contents;
+    }
+    .note > * {
+      margin-inline: var(--page-edge);
+    }
+    .note h2 {
+      order: -3;
+      padding-top: 4rem;
+    }
+    .note h2 + p {
+      order: -2;
+    }
+    .want {
+      grid-template-columns: minmax(0, 1fr);
+      padding-right: 0;
+    }
+    .text {
+      padding-right: var(--page-edge);
+    }
+    .want figure {
+      margin-left: calc(var(--page-edge) * -1);
+    }
+    .want figcaption {
+      padding-left: var(--page-edge);
+    }
+  }
+  @media (min-width: 600px) and (max-width: 899px) {
+    .hero {
+      --H: min(33svh, 60vw);
+    }
+  }
+  @media (max-width: 640px) {
+    .choose fieldset {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2.6rem;
+    }
+    .choose svg {
+      max-height: 62svh;
+    }
+  }
+</style>
+
+<script>
+  import { boards } from './boards';
+  import { cam } from './cam';
+  import { choice } from './choice';
+
+  const find = (q: string) => document.querySelector<HTMLElement>(q)!;
+  boards(find('[data-boards]'));
+  choice(find('[data-choice]'));
+  cam(find('[data-cut]'));
+
+  // The bench film runs while it is on screen, unless the visitor stops it or prefers less motion.
+  const bench = find('[data-bench]'),
+    video = bench.querySelector('video')!,
+    stop = bench.querySelector('button')!;
+  const words = JSON.parse(find('[data-boards] [data-say]').textContent!);
+  let wanted = !matchMedia('(prefers-reduced-motion: reduce)').matches,
+    near = false;
+  const run = () => {
+    if (wanted && near) video.play().catch(() => {});
+    else video.pause();
+    stop.textContent = wanted ? words.stopFilm : words.playFilm;
+  };
+  stop.addEventListener('click', () => {
+    wanted = !wanted;
+    run();
+  });
+  new IntersectionObserver(
+    ([e]) => {
+      near = e.isIntersecting;
+      run();
+    },
+    { threshold: 0.2 },
+  ).observe(video);
+</script>

@@ -1,0 +1,36 @@
+name: A Shy Hello
+summary: A maker should be able to ask for one more beat of hesitation and keep the rest of a gesture intact.
+gesture: Retime the greeting, then try it without a pause.
+accent: '#e4ff1a'
+copy:
+  intro: I’m
+  work: I build tools for people to compose motion.
+  headline: hello.
+  down: Why timing matters
+  example: A greeting in three beats
+  lift: Lift
+  hold: Hold
+  settle: Settle
+  unit: s
+  liftEnd: End of the lift in seconds
+  settleStart: Start of the return in seconds
+  pause: Pause the greeting
+  play: Play the greeting
+  reset: Reset
+  skip: Skip pause
+  recover: Restore pause
+  change: Drag a handle. Can you make my hello feel shy?
+  compare: Same path, same three seconds. Still shy?
+  study: Illustrative motion study
+  question: How long is a hesitation?
+  evidence: In MotionSmith, Lu Lyu wanted her elephant to look shy as it held a flower. The rhythm of the gesture helped her choose a mechanism. It had to lift, pause, then settle.
+  conviction: I want to make it as easy to ask for another beat of hesitation in a physical object as it is to add a frame to an animation.
+  paper: MotionSmith at CHI 2026
+  essay: What a drawing leaves out
+  sample: The dot’s height every tenth of a second, read left to right.
+  withHold: Your timing
+  withoutHold: Same path, no pause
+  remove: Take out the pause
+  restore: Put the pause back
+  figure: The dot rises, holds its height and settles back down.
+  figureShort: The dot rises and returns immediately.

@@ -6,6 +6,93 @@
 
 import { z } from 'astro/zod';
 
+export const homeSchema = z
+  .object({
+    active: z.string().regex(/^[a-z][a-z-]*$/),
+    field: z.string().min(1),
+    shortField: z.string().min(1),
+    gallery: z.object({ title: z.string().min(1), intro: z.string().min(1) }).strict(),
+    bio: z.string().min(1),
+    invitation: z.string().min(1),
+    essays: z.array(z.string()).min(1),
+    questions: z.record(
+      z.string(),
+      z
+        .object({
+          belief: z.string().min(1),
+          essay: z.string().min(1),
+          question: z.string().min(1),
+          test: z.string().min(1),
+        })
+        .strict(),
+    ),
+  })
+  .strict();
+
+// Each scene uses a different set of captions and control labels. A record
+// with an enum key requires every label and rejects stale or misspelled ones.
+const directionFields: Record<string, string> = {
+  ink: `question verb intro work hint help arm cancel guide short undo reset play pause bend fish
+    why paragraph chart explain try return original changed download example project essay`,
+  volume: `title1 title2 title3 identityLead identity label stage turn turnPaper turnSide apart
+    whole draw drawAgain drawHere cancel reset drag swipe crossingTitle crossing crossingDo
+    crossingLink firstVisit secondVisit visitStill visitMoved visitHelp pauseTitle pause
+    pauseDo pauseName pauseHelp seconds secondsLong drawingSame photoAlt photoCredit
+    pauseLink yoursTitle yours yoursTook yoursNoCrossing yoursOneCrossing yoursCrossings
+    yoursPause yoursNoPause yoursTooShort save nextTitle next nextQuestion nextPaper
+    nextEssay`,
+  reel: `title1 title2 intro stance project paper crank play pause shots robot robotMaker robotCue
+    cheer cheerMaker cheerCue elephant elephantMaker elephantCue fell held frame of still
+    downTitle down lu luUp luDown tom tomUp tomDown luAlt tomAlt closeAlt cutTitle marc cut
+    marcAlt marcUp downIn legs fall filmed recut same legsAre frame1 frames early late
+    together repeats playBoth again edit counted wantTitle want1 want2 drawing essay
+    essayText film filmLabel`,
+  linkage: `headline end intro purpose credit figure handle help length ratio paper ink violet red
+    blue go stop reset hide show save try take shelf load delete clear open title direction
+    work project thinking diagram notes limits construction both cycle revolution sheet`,
+  score: `intro work headline down example lift hold settle unit liftEnd settleStart pause play
+    reset skip recover change compare study question evidence conviction paper essay sample
+    withHold withoutHold remove restore figure figureShort`,
+  studio: `ask1 ask2 intro stance project paper boards turn turnBack shy shyMade shyAnswer shyHow
+    shyFront funny funnyMade funnyAnswer funnyHow funnyFront angel angelMade angelAnswer
+    angelHow angelFront chooseTitle choose bars barsAlt barsMatch gears gearsAlt gearsMatch
+    cam camAlt camMatch match you tom covered choseBars choseGears choseCam why rebuilt
+    cutTitle cut edge pull pause play shapes circle tomCam armCam legCam steep flat lift
+    print save need mine sheetTitle sheetCheck sheetCam sheetArm sheetStrap sheetTurn sheet1
+    sheet2 sheet3 sheet4 wantTitle want1 want2 essay essayText bench benchText stopFilm
+    playFilm`,
+  type: `word1 word2 word3 word4 word5 word6 identityLead identity identityMore pull tap keys
+    stress took tookTwin gave chosen protect release protected reset q1 a1 l1 q2 a2 l2 q3 a3
+    l3 q4 a4 l4 q5 a5 l5 q6 a6 l6 altLu altTom altMarc altSketch altCam altBack yoursTitle
+    yours yoursLabel yoursDefault yoursHint save color`,
+  lesson: `heading second roll intro brand graphic angle change keys lower raise left stay right
+    description resultLeft resultStay resultRight explainLeft explainStay explainRight
+    balance retry fallback hello idea work geometry diagram pivot principle assumption
+    research title body takeaway image compare sketch cams build project essay`,
+  fold: `line1 line2 intro work more lamp illustration drag linked left right link undo degree
+    question essayLead essay essayLink projectLead project bridge projectLink`,
+  intentions: `first second third intro stance direction shy eager formal shyDetail eagerDetail
+    formalDetail compare solo replay step left right scene still caption body paired marker
+    title case purpose alt project essay prompt question sketch finished sketchAlt held
+    heldPair two stepLabel linger`,
+};
+
+export function directionSchema(slug: string) {
+  if (!Object.hasOwn(directionFields, slug)) {
+    throw new Error(`[content/directions/${slug}.yaml] Unknown design`);
+  }
+  const fields = directionFields[slug].split(/\s+/);
+  return z
+    .object({
+      name: z.string().min(1),
+      summary: z.string().min(1),
+      gesture: z.string().min(1),
+      accent: z.string().regex(/^#[0-9a-f]{6}$/i),
+      copy: z.record(z.enum(fields), z.string().min(1)),
+    })
+    .strict();
+}
+
 // only:/except: on any CV entry: string or list (mirrors lib.typ entry-visible).
 const targetList = z.union([z.string(), z.array(z.string())]);
 

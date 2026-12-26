@@ -7,6 +7,7 @@ import SiteChrome from '../components/SiteChrome.astro';
 import RobotArm from '../components/RobotArm.astro';
 import RobotIK from '../components/RobotIK.astro';
 import { site, type Paper } from '@/lib/data';
+import { personNode, websiteNode } from '@/lib/profile';
 
 interface Props {
   title?: string;
@@ -64,12 +65,6 @@ const pageTitle = title
 const desc = description ?? paper?.abstract ?? site.description;
 const year = new Date().getFullYear();
 
-const sameAs = (site.socials ?? [])
-  .map((s: { url: string }) => s.url)
-  .filter((u: string) => !u.startsWith('mailto:'))
-  // sameAs must be absolute: the CV social entry is a root-relative path.
-  .map((u: string) => (/^https?:\/\//.test(u) ? u : `${site.url}${u}`));
-
 // Absolute-URL guard: pass through http(s)/protocol-relative URLs unchanged,
 // prefix root-relative paths with the site origin. Avoids double-prefix if a
 // field is ever absolute (e.g. an arXiv PDF).
@@ -94,37 +89,6 @@ const citeDate =
 // homepage's ProfilePage wrapping it) for everything else. The branch keeps
 // each page type's structured data honest: a blog post is an Article, not a
 // Person.
-// The site owner as a schema.org entity. `@id` gives it a stable identity that
-// other pages' JSON-LD can point at (BlogPosting author does, via the
-// conditional below). Real profile photo, not the og composite: entity
-// identity wants a face. alternateName carries BOTH public name variants so
-// queries on the legal name ("DoangJoo Synn") resolve to the same entity.
-const legalName = `${site.first_name} ${site.last_name}`;
-const personNode = {
-  '@type': 'Person',
-  '@id': `${site.url}/#person`,
-  name: site.name,
-  alternateName: [site.short_name, legalName],
-  description: site.description,
-  jobTitle: site.title,
-  url: site.url,
-  image: `${site.url}/profile-photo.webp`,
-  worksFor: { '@type': 'Organization', name: site.affiliation },
-  subjectOf: { '@type': 'WebSite', url: site.url },
-  ...(site.keywords?.length ? { knowsAbout: site.keywords } : {}),
-  sameAs,
-};
-// Top-level WebSite node: Google's site-name SERP feature reads `name`/
-// `alternateName` from exactly this shape (the nested Person.subjectOf node
-// has no name and is ignored for it). Emitted alongside the ProfilePage.
-const websiteNode = {
-  '@type': 'WebSite',
-  '@id': `${site.url}/#website`,
-  url: site.url,
-  name: site.short_name,
-  alternateName: [legalName],
-  publisher: { '@id': `${site.url}/#person` },
-};
 const jsonld = paper
   ? JSON.stringify({
       '@context': 'https://schema.org',

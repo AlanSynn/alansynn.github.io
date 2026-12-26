@@ -1,0 +1,171 @@
+---
+import { directions, site } from '@/lib/data';
+import { startAngle, thread } from './thread';
+
+const c = directions.lesson.copy;
+const { x, y, tipX, tipY } = thread(startAngle);
+const dotted = Array.from({ length: 46 }, (_, i) => {
+  const t = thread(2 * i);
+  return `${i ? 'L' : 'M'}${t.tipX.toFixed(2)} ${t.tipY.toFixed(2)}`;
+}).join(' ');
+const star = Array.from({ length: 64 }, (_, i) => {
+  const r = i % 2 ? 86 : 105;
+  const a = (Math.PI * i) / 32;
+  return `${(r * Math.cos(a)).toFixed(2)},${(r * Math.sin(a)).toFixed(2)}`;
+}).join(' ');
+---
+
+<svg viewBox="0 0 960 600" class="spool" data-spool role="img" aria-label={c.graphic}>
+  <defs>
+    <linearGradient id="ls-edge" x2="0" y2="1">
+      <stop stop-color="#4ea3ff" />
+      <stop offset=".21" stop-color="#2252f4" />
+      <stop offset=".74" stop-color="#082894" />
+      <stop offset="1" stop-color="#030d4c" />
+    </linearGradient>
+    <linearGradient id="ls-blue" x2=".72" y2="1">
+      <stop stop-color="#296aff" />
+      <stop offset=".45" stop-color="#1849ed" />
+      <stop offset="1" stop-color="#0b32bd" />
+    </linearGradient>
+    <linearGradient id="ls-yarn" x2=".055" y2="1">
+      <stop stop-color="#ff4b21" />
+      <stop offset=".14" stop-color="#ff8562" />
+      <stop offset=".32" stop-color="#ff4a28" />
+      <stop offset=".56" stop-color="#f03219" />
+      <stop offset=".84" stop-color="#a7190b" />
+      <stop offset="1" stop-color="#790e0d" />
+    </linearGradient>
+    <linearGradient id="ls-brass" x1=".15" y1="0" x2=".82" y2="1">
+      <stop stop-color="#b46112" />
+      <stop offset=".15" stop-color="#ffe698" />
+      <stop offset=".36" stop-color="#e79619" />
+      <stop offset=".6" stop-color="#ffe26b" />
+      <stop offset=".84" stop-color="#f4b31a" />
+      <stop offset="1" stop-color="#8c3e07" />
+    </linearGradient>
+    <linearGradient id="ls-hole" x2="1" y2=".35">
+      <stop stop-color="#090c26" />
+      <stop offset="1" stop-color="#293370" />
+    </linearGradient>
+    <radialGradient id="ls-shade">
+      <stop stop-color="#31150f" stop-opacity=".46" />
+      <stop offset=".54" stop-color="#68391b" stop-opacity=".22" />
+      <stop offset="1" stop-color="#a25b00" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="ls-ink" width="4" height="4" patternUnits="userSpaceOnUse">
+      <circle r=".9" cx="1" cy="1" fill="#10073e" opacity=".28" />
+    </pattern>
+    <path id="ls-brand" d="M-126,0 A126,126 0 1,1 126,0" />
+    <path id="ls-discipline" d="M-151,0 A151,151 0 0,0 151,0" />
+    <g id="ls-disk">
+      <path d="M0 -200 25 -206A166 200 0 0 1 25 194L0 200Z" fill="url(#ls-edge)" />
+      <path d="M0 -200 25 -206A166 200 0 0 1 25 194L0 200Z" fill="url(#ls-ink)" />
+      <ellipse rx="166" ry="200" fill="url(#ls-blue)" />
+      <ellipse rx="166" ry="200" fill="url(#ls-ink)" opacity=".38" />
+      <ellipse rx="163" ry="197" stroke="#679aff" stroke-width="2.5" fill="none" />
+      <ellipse rx="152" ry="183" stroke="#0925a3" stroke-width="5" fill="none" />
+    </g>
+    <path id="ls-string" data-string d={`M${x} ${y}L${tipX} ${tipY}`} />
+  </defs>
+  <path
+    d={dotted}
+    fill="none"
+    stroke="#c5371c"
+    opacity=".5"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-dasharray="1 12"
+    data-arc
+  />
+  <path d="M22 551H975" stroke="#29211f" stroke-width="2.5" />
+  <path d="M13 555H925" stroke="#493831" opacity=".19" stroke-width="6" />
+  <g data-origin visibility="hidden">
+    <path d="M270 337V553" stroke="#20140e" stroke-dasharray="7 6" stroke-width="3" />
+    <path d="M270 554l-11 16h22Z" fill="#20140e" />
+  </g>
+  <g data-roll>
+    <ellipse
+      cx="435"
+      cy="518"
+      rx="391"
+      ry="40"
+      fill="url(#ls-shade)"
+      transform="rotate(-4 435 518)"
+    />
+    <ellipse cx="298" cy="544" rx="149" ry="11" fill="url(#ls-shade)" />
+    <use href="#ls-disk" x="488" y="299" />
+    <ellipse cx="488" cy="299" rx="105" ry="127" fill="#0827ac" />
+    <ellipse cx="488" cy="299" rx="90" ry="108" fill="#081c75" />
+    {Array.from({ length: 49 }, (_, i) => (
+      <ellipse
+        cx={484 - i * 4}
+        cy={300 + i * 0.94}
+        rx={83}
+        ry={100}
+        stroke-width={i % 3 === 0 ? 2 : 1.6}
+        stroke={i % 6 === 0 ? '#fb4d22' : '#ac240e'}
+        fill="url(#ls-yarn)"
+      />
+    ))}
+    {Array.from({ length: 22 }, (_, i) => (
+      <path
+        d={`M${303 + i * 8} ${243 - i * 1.88}a83 100 0 0 1 0 200`}
+        stroke="#ffad79"
+        fill="none"
+        stroke-width="2"
+        opacity=".46"
+      />
+    ))}
+    <g stroke-linecap="round">
+      <use href="#ls-string" stroke="#b3260d" stroke-width="11" />
+      <use href="#ls-string" stroke="#ff4422" stroke-width="9" />
+      <use href="#ls-string" stroke="#ffa077" stroke-width="2" stroke-dasharray="2 8" />
+    </g>
+    <use href="#ls-disk" x="270" y="350" />
+    <g transform="translate(270 350) scale(.83 1)">
+      <g data-face>
+        <circle r="179" stroke="#779fff" stroke-width="1.5" fill="none" />
+        <circle r="167" stroke="#fff4cc" stroke-width="3" fill="none" />
+        <circle r="113" stroke="#fff4cc" stroke-width="1.8" fill="none" />
+        <polygon points={star} fill="#ffe099" />
+        <circle r="82" fill="#fff5d5" />
+        <circle r="69" fill="none" stroke="#c27823" stroke-width="2" />
+        <g fill="#fff5d5" text-anchor="middle">
+          <text font-size="45" font-weight="800" letter-spacing="2">
+            <textPath href="#ls-brand" startOffset="50%">
+              {site.short_name.toUpperCase()}
+            </textPath>
+          </text>
+          <text font-size="32" font-weight="800" letter-spacing="2.9">
+            <textPath href="#ls-discipline" startOffset="50%">
+              {c.brand}
+            </textPath>
+          </text>
+          {[-140, 140].map((dx) => (
+            <path
+              transform={`translate(${dx} 0)`}
+              d="M0 -18L5 -5 18 0 5 5 0 18 -5 5 -18 0 -5 -5Z"
+            />
+          ))}
+        </g>
+        <circle r="52" fill="#bb5911" />
+        <circle r="50" fill="url(#ls-brass)" />
+        <circle r="39" fill="#58412b" />
+        <circle r="35" fill="url(#ls-hole)" stroke="#ffe18c" stroke-width="2" />
+        <path d="M15 -31a35 35 0 0 0 -24 64 35 35 0 0 0 24 -64" fill="#070d2a" />
+      </g>
+    </g>
+    <path data-position d="M270 554l-11 16h22Z" fill="#1843df" />
+  </g>
+</svg>
+
+<style>
+  .spool {
+    display: block;
+    width: 100%;
+    overflow: visible;
+    font-family: var(--font-body);
+    pointer-events: none;
+  }
+</style>

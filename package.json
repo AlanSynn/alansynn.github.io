@@ -23,6 +23,9 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
+    "@fontsource-variable/hanken-grotesk": "^6.0.0",
+    "@fontsource-variable/newsreader": "^6.0.0",
+    "@fontsource/ibm-plex-mono": "^6.0.0",
     "@modyfi/vite-plugin-yaml": "^1.1.1",
     "astro": "^7.3.3",
     "astro-typst": "^0.12.4",

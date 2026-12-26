@@ -1,0 +1,27 @@
+name: A Reading Lamp
+summary: Tools should let us revise one choice while protecting the choices we want to keep.
+gesture: Open one shade, then link the two.
+accent: '#e8590c'
+copy:
+  line1: Keep this fold.
+  line2: Change that one.
+  intro: I’m
+  work: I design graphics tools for makers. You want more light on your page. I like the light on mine. Can we change just your side?
+  more: Why one fold matters
+  lamp: An illustrated reading lamp. Two fans of folded paper share a brass stand and cast a pool of light on each side.
+  illustration: Paper lamp study
+  drag: Drag a shade to move just its light.
+  linked: Now either shade moves both.
+  left: Left paper shade
+  right: Right paper shade
+  link: Link shades
+  undo: Restore split
+  degree: percent open
+  question: What should a correction leave alone?
+  essayLead: A question for robotics
+  essay: Imagine a robot that folds my towels to fit a shelf. I show it how to leave the embroidered edge of a gift towel visible. Which of tomorrow’s towels should it fold differently?
+  essayLink: When Doing the Task Is Not Enough
+  projectLead: Making with artists
+  project: For his tin robot, Marc Horovitz wanted the arms and legs to move together. He used MotionSmith’s printed plans as cutting guides and worked out how to combine the motions by hand.
+  bridge: I want to bring decisions made at the workbench back to the screen. Could Marc change the way one arm rises and keep the parts he’s already cut?
+  projectLink: MotionSmith at CHI 2026

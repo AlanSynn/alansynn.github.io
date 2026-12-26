@@ -1,0 +1,890 @@
+---
+// Every picture of an automaton on this page is a frame of the public demo film
+// (prepare.py cuts them out). The page takes the colour of whichever board is on
+// screen, so the board has no edge.
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import { shots } from './film';
+const c = directions.reel.copy;
+const names = Object.keys(shots) as (keyof typeof shots)[];
+const board = (name: keyof typeof shots) => `--page:${shots[name].page};--on:${shots[name].ink}`;
+const pick = (...keys: string[]) => JSON.stringify(Object.fromEntries(keys.map((k) => [k, c[k]])));
+---
+
+<section class="hero" data-reel style={board('robot')}>
+  <img
+    class="still"
+    src="/directions/reel/still.webp"
+    alt={c.still}
+    width="1440"
+    height="828"
+    fetchpriority="high"
+  />
+  <canvas aria-hidden="true"></canvas>
+  <div class="words">
+    <h1>
+      {c.title1}
+      <br />
+      {c.title2}
+    </h1>
+    <p class="stance">
+      {c.intro} <a href="#profile">{site.short_name}</a>. {c.stance}
+    </p>
+    <p class="links">
+      <a href={motionSmith.project}>{c.project}</a>
+      <a href={motionSmith.pdf}>{c.paper}</a>
+    </p>
+  </div>
+  <div
+    class="crank"
+    role="slider"
+    tabindex="0"
+    aria-label={c.crank}
+    aria-valuemin="1"
+    aria-valuemax="39"
+    aria-valuenow="1"
+  >
+    <span class="track"></span>
+    <span class="knob" data-knob>
+      <i></i>
+    </span>
+  </div>
+  <p class="cue" data-cue aria-live="polite">
+    {c.robotCue}
+  </p>
+  <div class="controls">
+    <button type="button" class="button" data-play aria-pressed="false">
+      {c.play}
+    </button>
+    <fieldset>
+      <legend class="visually-hidden">{c.shots}</legend>
+      {names.map((name) => (
+        <label>
+          <input
+            type="radio"
+            name="shot"
+            value={name}
+            checked={name === 'robot'}
+            aria-label={`${c[name]}, ${c[name + 'Maker']}`}
+          />
+          <span class={`frame ${name}`} style={board(name)}>
+            <span></span>
+          </span>
+          <span class="who">
+            <b>{c[name]}</b>
+            {c[name + 'Maker']}
+          </span>
+        </label>
+      ))}
+    </fieldset>
+  </div>
+  <script
+    is:inline
+    type="application/json"
+    data-say
+    set:html={pick(
+      'play',
+      'pause',
+      'robotCue',
+      'cheerCue',
+      'elephantCue',
+      'fell',
+      'held',
+      'frame',
+      'of',
+    )}
+  ></script>
+</section>
+
+<section class="every" aria-labelledby="down">
+  <div class="band" data-row="elephant" style={board('elephant')}>
+    <div class="head">
+      <h2 id="down">{c.downTitle}</h2>
+      <p>{c.down}</p>
+    </div>
+    <canvas role="img" aria-label={c.luAlt}></canvas>
+    <div class="marks" style="--limb:44px">
+      <span style="--a:10;--b:26">{c.luUp}</span>
+      <span style="--a:34;--b:48">{c.luDown}</span>
+    </div>
+    <p class="aside below">{c.lu}</p>
+  </div>
+  <div class="band dark" data-row="cheer" style={board('cheer')}>
+    <canvas role="img" aria-label={c.tomAlt}></canvas>
+    <div class="marks" style="--limb:44px">
+      <span style="--a:1;--b:13">{c.tomUp}</span>
+      <span style="--a:21;--b:26">{c.tomDown}</span>
+    </div>
+    <p class="aside">{c.tom}</p>
+    <canvas class="close" data-close role="img" aria-label={c.closeAlt}></canvas>
+  </div>
+</section>
+
+<section class="stage" data-stage aria-labelledby="direct" style={board('robot')}>
+  <div class="desk">
+    <div class="brief">
+      <h2 id="direct">{c.cutTitle}</h2>
+      <p>{c.marc}</p>
+      <p>{c.cut}</p>
+      <div class="row">
+        <button type="button" class="button" data-run>
+          {c.pause}
+        </button>
+        <button type="button" class="plain" data-again>
+          {c.again}
+        </button>
+      </div>
+    </div>
+    <figure>
+      <canvas data-filmed aria-hidden="true"></canvas>
+      <figcaption>{c.filmed}</figcaption>
+    </figure>
+    <figure>
+      <canvas data-recut aria-hidden="true"></canvas>
+      <figcaption>
+        {c.recut}
+        <span data-note aria-live="polite">
+          {c.same}
+        </span>
+      </figcaption>
+    </figure>
+  </div>
+  <canvas class="line" data-line role="img" aria-label={c.marcAlt}></canvas>
+  <div class="marks">
+    <span style="--a:0;--b:9">{c.marcUp}</span>
+    <span class="drop" style="--a:16;--b:calc(16 + var(--fall, 4))" data-fallen>
+      {c.downIn} 4
+    </span>
+    <label class="fall">
+      <span class="visually-hidden">{c.fall}</span>
+      <input type="range" name="fall" min="4" max="16" value="4" />
+    </label>
+  </div>
+  <label class="legs">
+    <span class="visually-hidden">{c.legs}</span>
+    <input type="range" name="legs" min="-19" max="19" value="0" />
+    <b aria-hidden="true">{c.legs}</b>
+  </label>
+  <p class="small">
+    {c.edit} {c.counted}
+  </p>
+  <script
+    is:inline
+    type="application/json"
+    data-say
+    set:html={pick(
+      'playBoth',
+      'pause',
+      'same',
+      'legsAre',
+      'frame1',
+      'frames',
+      'early',
+      'late',
+      'together',
+      'repeats',
+      'downIn',
+    )}
+  ></script>
+</section>
+
+<section class="want" aria-labelledby="want">
+  <div class="drawing">
+    <img
+      src="/images/motionsmith/motionsmith-case-marc.webp"
+      alt={c.drawing}
+      width="1400"
+      height="555"
+      loading="lazy"
+    />
+  </div>
+  <div class="text">
+    <h2 id="want">{c.wantTitle}</h2>
+    <p>{c.want1}</p>
+    <p>{c.want2}</p>
+    <p class="essay">
+      <a href="/blog/on-truth-computer-research/">{c.essay}</a>
+      {c.essayText}
+    </p>
+  </div>
+  <figure>
+    <figcaption>{c.film}</figcaption>
+    <video
+      controls
+      preload="none"
+      playsinline
+      poster="/images/motionsmith/motionsmith-demo-poster.webp"
+      src={motionSmith.video}
+      aria-label={c.filmLabel}
+    ></video>
+  </figure>
+</section>
+
+<style>
+  section {
+    --big: 750 clamp(2.9rem, 6.9vw, 8rem)/0.9 var(--font-body);
+  }
+  h1,
+  h2 {
+    letter-spacing: -0.055em;
+    text-wrap: balance;
+  }
+  h2 {
+    font: var(--big);
+  }
+  p {
+    text-wrap: pretty;
+  }
+  canvas {
+    display: block;
+  }
+  .button {
+    border: 0;
+    border-radius: 99px;
+    min-height: 48px;
+    padding: 0 1.35rem;
+    background: var(--on);
+    color: var(--page);
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  .button:hover {
+    box-shadow:
+      inset 0 0 0 2px var(--page),
+      0 0 0 2px var(--on);
+  }
+  .plain {
+    border: 0;
+    background: none;
+    min-height: 48px;
+    padding: 0 0.4rem;
+    font-weight: 650;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  section :focus-visible {
+    outline-color: currentColor;
+  }
+
+  /* First screen */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    height: calc(100svh - var(--header-height));
+    min-height: 640px;
+    background: var(--page);
+    color: var(--on);
+  }
+  .hero > canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    touch-action: pan-y;
+  }
+  .still {
+    position: absolute;
+    inset: auto auto 0 0;
+    height: 100%;
+    width: auto;
+    max-width: none;
+    z-index: -2;
+  }
+  .hero[data-ready] .still {
+    visibility: hidden;
+  }
+  .words {
+    position: absolute;
+    left: 44vw;
+    right: var(--page-edge);
+    bottom: 122px;
+    pointer-events: none;
+  }
+  .words a {
+    pointer-events: auto;
+  }
+  h1 {
+    font: 750 max(3.4rem, min(8.9vw, (100svh - var(--header-height)) * 0.144))/0.95 var(--font-body);
+    letter-spacing: -0.06em;
+    margin-left: -0.045em;
+  }
+  .stance {
+    max-width: 38em;
+    margin-top: 1.5rem;
+    font-size: clamp(1.06rem, 1.32vw, 1.4rem);
+    line-height: 1.4;
+  }
+  .stance a {
+    font-weight: 750;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.2rem 1.7rem;
+    margin-top: 0.55rem;
+    font-weight: 650;
+  }
+  .links a {
+    padding: 0.3rem 0;
+  }
+  .links a:hover,
+  .stance a:hover {
+    color: inherit;
+    text-decoration-thickness: 3px;
+  }
+
+  .crank {
+    --size: calc(var(--arm, 70px) * 2 + 76px);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: var(--size);
+    height: var(--size);
+    margin: calc(var(--size) / -2);
+    border-radius: 50%;
+    cursor: grab;
+    touch-action: none;
+  }
+  .crank.held {
+    cursor: grabbing;
+  }
+  .crank:focus-visible {
+    outline-offset: -8px;
+  }
+  .track {
+    position: absolute;
+    inset: 38px;
+    border: 2.5px dashed var(--on);
+    border-radius: 50%;
+    opacity: 0.85;
+  }
+  .knob {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: var(--arm, 70px);
+    height: 0;
+    transform-origin: 0 0;
+  }
+  .knob i {
+    position: absolute;
+    right: -23px;
+    top: -23px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: var(--on);
+    border: 4px solid var(--page);
+    box-shadow: 0 0 0 2.5px var(--on);
+    transition: scale 0.18s var(--ease);
+  }
+  .knob i::after {
+    content: '';
+    position: absolute;
+    inset: 11px 8px;
+    border: solid var(--page);
+    border-width: 2.5px 0;
+  }
+  .crank:hover i,
+  .crank.held i {
+    scale: 1.13;
+  }
+  .cue {
+    position: absolute;
+    left: 0;
+    top: 0;
+    max-width: 7em;
+    font: 750 clamp(1.2rem, 1.75vw, 1.7rem)/1.02 var(--font-body);
+    letter-spacing: -0.03em;
+    pointer-events: none;
+  }
+
+  .hero:not([data-shot='robot']) .cue {
+    max-width: 4.7em;
+  }
+
+  .controls {
+    position: absolute;
+    left: 44vw;
+    right: var(--page-edge);
+    bottom: 34px;
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 2.2vw, 2.4rem);
+  }
+  fieldset {
+    display: flex;
+    gap: clamp(0.7rem, 1.6vw, 1.8rem);
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+  }
+  fieldset label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    line-height: 1.22;
+  }
+  fieldset input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .who {
+    white-space: nowrap;
+  }
+  .who b {
+    display: block;
+    font-weight: 700;
+  }
+  .frame {
+    flex: none;
+    width: 50px;
+    height: 66px;
+    background: var(--page);
+    overflow: hidden;
+    outline: 1.5px solid color-mix(in srgb, var(--on) 35%, transparent);
+    outline-offset: 0;
+  }
+  .frame > span {
+    display: block;
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+  }
+  .frame.robot > span {
+    background-image: url(/directions/reel/robot-row.webp);
+    background-size: 676px auto;
+    background-position: -4px 6px;
+  }
+  .frame.cheer > span {
+    background-image: url(/directions/reel/cheer-row.webp);
+    background-size: 858px auto;
+    background-position: -330px 2px;
+  }
+  .frame.elephant > span {
+    background-image: url(/directions/reel/elephant-row.webp);
+    background-size: 700px auto;
+    background-position: -1px 2px;
+  }
+  fieldset input:checked + .frame {
+    outline: 3px solid;
+    outline-color: inherit;
+    outline-offset: 3px;
+  }
+  .hero :checked + .frame {
+    outline-color: currentColor;
+  }
+  fieldset label:hover b {
+    text-decoration: underline;
+  }
+  fieldset input:focus-visible + .frame {
+    outline: 3px dashed currentColor;
+    outline-offset: 6px;
+  }
+  :global(.no-js) .crank,
+  :global(.no-js) .cue,
+  :global(.no-js) .controls,
+  .hero:not([data-ready]) .crank,
+  .hero:not([data-ready]) .cue,
+  .hero.off .controls {
+    visibility: hidden;
+  }
+
+  /* Every frame */
+  .band {
+    position: relative;
+    background: var(--page);
+    color: var(--on);
+    padding-bottom: clamp(3rem, 6vw, 6rem);
+    overflow: hidden;
+  }
+  .head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: 2rem clamp(2rem, 6vw, 7rem);
+    align-items: end;
+    padding: clamp(4.5rem, 10vw, 10rem) var(--page-edge) clamp(2rem, 4vw, 4rem);
+  }
+  .head p,
+  .aside {
+    font-size: clamp(1.1rem, 1.42vw, 1.5rem);
+    line-height: 1.4;
+  }
+  .band > canvas {
+    width: 100%;
+    height: clamp(190px, 21vw, 330px);
+    cursor: crosshair;
+    touch-action: pan-y;
+  }
+  .dark {
+    padding: clamp(3rem, 6vw, 6rem) 0 0;
+  }
+  .dark > canvas:first-child {
+    height: clamp(230px, 25vw, 400px);
+  }
+  .marks {
+    position: relative;
+    height: 4rem;
+    font: 750 clamp(1.15rem, 1.9vw, 1.9rem)/1 var(--font-body);
+    letter-spacing: -0.035em;
+  }
+  .marks > span {
+    position: absolute;
+    top: 12px;
+    left: calc(var(--limb, 40px) + var(--a) * var(--step, 2vw));
+    width: calc((var(--b) - var(--a)) * var(--step, 2vw));
+    border-top: 4px solid;
+    padding-top: 0.55rem;
+    white-space: nowrap;
+  }
+  .aside {
+    position: absolute;
+    right: var(--page-edge);
+    top: clamp(3rem, 6vw, 6rem);
+    width: min(19vw, 22rem);
+  }
+  .aside.below {
+    position: static;
+    width: auto;
+    max-width: 34em;
+    margin: 1.3rem var(--page-edge) 0;
+  }
+  .band > .close {
+    height: auto;
+    aspect-ratio: 5 / 1.41;
+    margin-top: clamp(2rem, 5vw, 5rem);
+    cursor: default;
+  }
+
+  /* Recut */
+  .stage {
+    background: var(--page);
+    color: var(--on);
+    padding: clamp(4rem, 7vw, 7rem) 0 clamp(3rem, 5vw, 5rem);
+    overflow: hidden;
+  }
+  .desk {
+    display: grid;
+    grid-template-columns: minmax(20rem, 1.25fr) 1fr 1fr;
+    gap: clamp(1rem, 2.4vw, 3rem);
+    padding: 0 var(--page-edge);
+    align-items: end;
+  }
+  .brief {
+    padding-bottom: 1.6rem;
+  }
+  .brief p {
+    margin-top: 1.1rem;
+    max-width: 29em;
+    font-size: clamp(1.05rem, 1.24vw, 1.3rem);
+    line-height: 1.42;
+  }
+  .stage figure canvas {
+    width: 100%;
+    height: clamp(240px, min(31vw, 46svh), 520px);
+  }
+  .stage figcaption {
+    font-weight: 750;
+    font-size: clamp(1.1rem, 1.5vw, 1.5rem);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    padding-top: 0.7rem;
+    min-height: 5.6rem;
+  }
+  .stage figcaption span {
+    display: block;
+    font-weight: 500;
+    font-size: clamp(1rem, 1.1vw, 1.15rem);
+    letter-spacing: 0;
+    line-height: 1.35;
+    margin-top: 0.2rem;
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-top: 1.5rem;
+  }
+  .line {
+    width: 100%;
+    height: clamp(120px, min(14.5vw, 22svh), 250px);
+    touch-action: pan-y;
+  }
+  input[type='range'] {
+    appearance: none;
+    -webkit-appearance: none;
+    display: block;
+    width: 100%;
+    height: 52px;
+    margin: 0;
+    background: none;
+  }
+  input[type='range']::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--on);
+    border: 5px solid var(--page);
+    box-shadow: 0 0 0 2.5px var(--on);
+    cursor: ew-resize;
+  }
+  input[type='range']::-moz-range-thumb {
+    box-sizing: border-box;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--on);
+    border: 5px solid var(--page);
+    box-shadow: 0 0 0 2.5px var(--on);
+    cursor: ew-resize;
+  }
+  /* The end of the fall is a handle: its slider lies along the frames it can take up. */
+  .fall {
+    position: absolute;
+    top: -12px;
+    left: calc(var(--limb, 40px) + 20 * var(--step, 2vw) - 18px);
+    width: calc(12 * var(--step, 2vw) + 36px);
+  }
+  .fall::before {
+    content: '';
+    position: absolute;
+    top: 24px;
+    left: calc(var(--fall, 4) * var(--step, 2vw) - 4 * var(--step, 2vw) + 40px);
+    right: 18px;
+    border-top: 4px dotted;
+    opacity: 0.55;
+  }
+  .legs {
+    position: relative;
+    display: block;
+    width: calc(100% - var(--wide, 200px) + 172px);
+    margin: 0.5rem auto 0;
+  }
+  .legs b {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    translate: calc((var(--at, 0) / 38) * (100% - 172px)) 0;
+    color: var(--page);
+    pointer-events: none;
+    font-weight: 700;
+  }
+  .legs input {
+    background: linear-gradient(var(--on), var(--on)) center/100% 3px no-repeat;
+  }
+  .legs input::-webkit-slider-thumb {
+    width: 172px;
+    height: 50px;
+    border-radius: 99px;
+    border: 0;
+    box-shadow: none;
+  }
+  .legs input::-moz-range-thumb {
+    width: 172px;
+    height: 50px;
+    border-radius: 99px;
+    border: 0;
+    box-shadow: none;
+  }
+  .small {
+    margin: 1.8rem var(--page-edge) 0;
+    max-width: 62em;
+    line-height: 1.45;
+  }
+
+  /* The drawing. Its squared paper runs out into the page. */
+  .want {
+    background: #fff;
+    color: #1d1d1f;
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr);
+    gap: clamp(2rem, 6vw, 6rem) clamp(2rem, 4vw, 5rem);
+    padding: 0 var(--page-edge) clamp(4rem, 7vw, 7rem) 0;
+    align-items: center;
+  }
+  .drawing {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    aspect-ratio: 428 / 474;
+    mask-image:
+      linear-gradient(90deg, #000 95%, transparent), linear-gradient(#000 92%, transparent);
+    mask-composite: intersect;
+  }
+  .drawing img {
+    position: absolute;
+    left: 0;
+    top: -10.13%;
+    width: 327.1%;
+    height: auto;
+    max-width: none;
+  }
+  .want h2 {
+    font-size: clamp(2.7rem, 5.3vw, 6rem);
+    line-height: 0.94;
+    margin-bottom: 1.7rem;
+  }
+  .text {
+    font-size: clamp(1.15rem, 1.42vw, 1.5rem);
+    line-height: 1.42;
+    padding-block: clamp(3rem, 6vw, 6rem);
+  }
+  .text p + p {
+    margin-top: 1.05em;
+  }
+  .essay {
+    border-top: 4px solid;
+    padding-top: 1.1rem;
+  }
+  .essay a {
+    display: block;
+    font-weight: 750;
+    font-size: 1.18em;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.3rem;
+  }
+  .want figure {
+    grid-column: 1 / -1;
+    margin-left: var(--page-edge);
+  }
+  .want figcaption {
+    font-weight: 700;
+    margin-bottom: 0.9rem;
+    font-size: 1.15rem;
+  }
+  video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+  }
+
+  @media (min-width: 900px) and (max-height: 760px) {
+    .words {
+      bottom: 104px;
+    }
+    .stance {
+      margin-top: 1rem;
+    }
+    .links {
+      margin-top: 0.3rem;
+    }
+    .controls {
+      bottom: 22px;
+    }
+  }
+  @media (max-width: 1340px) {
+    .who {
+      display: none;
+    }
+    :checked ~ .who {
+      display: block;
+    }
+  }
+  @media (max-width: 899px) {
+    .hero {
+      min-height: 690px;
+    }
+    .words {
+      position: relative;
+      left: auto;
+      right: auto;
+      bottom: auto;
+      padding: 1.35rem var(--page-edge) 0;
+    }
+    h1 {
+      font-size: clamp(3.1rem, 15.4vw, 8.4rem);
+    }
+    .stance {
+      font-size: 1.06rem;
+      margin-top: 0.85rem;
+      line-height: 1.36;
+    }
+    .links {
+      margin-top: 0.35rem;
+    }
+    .controls {
+      left: auto;
+      right: var(--page-edge);
+      bottom: 18px;
+      flex-direction: column;
+      align-items: end;
+      gap: 0.8rem;
+    }
+    fieldset {
+      gap: 0.85rem;
+    }
+    :checked ~ .who {
+      display: none;
+    }
+    .hero[data-shot='robot'] .cue {
+      left: auto;
+      top: auto;
+      right: var(--page-edge);
+      bottom: 152px;
+      max-width: 8em;
+      text-align: right;
+    }
+    .frame {
+      width: 43px;
+      height: 57px;
+    }
+    .still {
+      height: 66%;
+    }
+    .head,
+    .want {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .want {
+      padding-left: 0;
+    }
+    .drawing {
+      width: 100vw;
+    }
+    .text {
+      padding: 0 0 1rem var(--page-edge);
+    }
+    .aside {
+      position: static;
+      width: auto;
+      max-width: 34em;
+      margin: 1.2rem var(--page-edge) 0;
+    }
+    .desk {
+      grid-template-columns: 1fr 1fr;
+    }
+    .brief {
+      grid-column: 1 / -1;
+    }
+    .stage .marks {
+      height: 4.9rem;
+    }
+    .stage .marks > span {
+      padding-top: 1.4rem;
+    }
+    .legs {
+      width: calc(100% - 2 * var(--page-edge));
+    }
+  }
+</style>
+
+<script>
+  import { start } from './crank';
+  import { closeup, row, stage } from './rows';
+
+  const hero = document.querySelector<HTMLElement>('[data-reel]')!;
+  start(hero).catch(() => hero.classList.add('off'));
+  document.querySelectorAll<HTMLElement>('[data-row]').forEach(row);
+  closeup(document.querySelector<HTMLCanvasElement>('[data-close]')!);
+  stage(document.querySelector<HTMLElement>('[data-stage]')!);
+</script>

@@ -1,0 +1,57 @@
+name: Pull a Word
+summary: Emphasis is a decision about who gives way, in a sentence and in a tool.
+gesture: Pull one word and the sentence asks a different question.
+accent: '#ff5a36'
+copy:
+  word1: People
+  word2: should
+  word3: shape
+  word4: how
+  word5: machines
+  word6: move
+  identityLead: I’m
+  identity: I work in human-computer interaction and graphics, on tools for drawing, editing and making motion.
+  identityMore: This sentence is why. Each word in it is a different question.
+  pull: Pull any letter. The rest of the sentence has to give way.
+  tap: Tap a word, or pull a letter sideways.
+  keys: Up and down change the height. Left and right choose a letter. Hold Shift with left or right to change its width.
+  stress: Stress
+  took: '{word} took more room. {other} gave up the most.'
+  tookTwin: 'One {word} took more room. Another {other} gave up the most.'
+  gave: '{word} gave way. {other} took the most.'
+  chosen: 'Letter {word}. Hold Shift with left or right to change its width.'
+  protect: 'Protect {word}'
+  release: 'Release {word}'
+  protected: '{word} is protected. The others give more.'
+  reset: Start over
+  q1: Who is in the room?
+  a1: MotionSmith took a year of design work with three artists who make automata. Its controls, its pacing and its support for fabrication were refined with them.
+  l1: MotionSmith at CHI 2026
+  q2: Who gets to decide?
+  a2: I can understand every person in the room and still have no right to decide which of them carries a new responsibility. Someone who agreed should be able to come back later with a reason not to.
+  l2: What My Best Answer Could Not See
+  q3: With what kind of control?
+  a3: An artist sketches the path a hand should take. MotionSmith suggests mechanisms that can make it, and the artist keeps refining one on the same canvas. They can choose for expression as well as for accuracy.
+  l3: See the system
+  q4: Is finishing the task enough?
+  a4: Two robots may both hand you a cup. One makes you reach, wait and guess. I want people to be able to point at that difference and change it.
+  l4: When Doing the Task Is Not Enough
+  q5: Which machines?
+  a5: Paper cams, wire linkages, wooden followers. Machines you can understand by building one. What has to stay the same when the machine is a robot?
+  l5: How the three pieces were built
+  q6: What can a movement say?
+  a6: A shy elephant. A cheering man. A tin robot that opens its arms like an angel. Not one of them says a word.
+  l6: Meet the three automata
+  altLu: Shy elephant by Lu Lyu, holding a flower.
+  altTom: Cheering man by Tom Haney, one arm raised.
+  altMarc: Tin robot by Marc Horovitz on a yellow board.
+  altSketch: The elephant in MotionSmith with a motion path sketched at its raised hand.
+  altCam: A paper cam for the cheering man on its wooden follower.
+  altBack: The wooden mechanism behind the tin robot.
+  yoursTitle: Set your own sentence
+  yours: Then give one word room and see who pays for it.
+  yoursLabel: Your sentence
+  yoursDefault: Who gives way when I insist
+  yoursHint: Up to seven words. It stays in this browser tab.
+  save: Save it as an SVG
+  color: Change the color

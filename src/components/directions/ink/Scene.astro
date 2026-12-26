@@ -1,0 +1,587 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import { school } from './fish';
+import { initial, pathOf, handles } from './pond';
+const c = directions.ink.copy;
+const pools = [
+  [645, 202, 150, 50, -30],
+  [354, 569, 145, 44, -25],
+  [640, 235, 286, 124, -33],
+  [243, 344, 72, 30, 14],
+];
+---
+
+<section id="pond" aria-labelledby="pond-question">
+  <div class="water">
+    <div class="letter">
+      <h1 id="pond-question">
+        {c.question} <em>{c.verb}</em>
+      </h1>
+      <p>
+        {c.intro} {site.nick_name}. {c.work}
+      </p>
+      <a class="below" href="#preserve">
+        {c.why} <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+    <figure>
+      <div class="pond-stage">
+        <svg
+          id="swim"
+          viewBox="0 0 960 800"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-label={c.fish}
+          role="group"
+        >
+          <title>{c.fish}</title>
+          <g fill="none" stroke="currentColor" stroke-linecap="round" opacity=".23">
+            {pools.map(([x, y, r, h, a]) => (
+              <g transform={`translate(${x} ${y}) rotate(${a})`}>
+                {Array.from({ length: 6 }, (_, j) => (
+                  <ellipse
+                    rx={r + 17 * j}
+                    ry={h + 11 * j}
+                    stroke-width={j % 3 === 0 ? 2.5 : 1.4}
+                    stroke-dasharray={`${r * (j % 2 ? 2.25 : 1.8)} ${r * 0.65} 16 19`}
+                    stroke-dashoffset={r * 0.7 + j * 4}
+                  />
+                ))}
+              </g>
+            ))}
+          </g>
+          <g fill="none" stroke="currentColor" opacity=".48">
+            {[
+              [187, 248],
+              [214, 226],
+              [629, 719],
+              [840, 493],
+              [813, 515],
+              [805, 484],
+              [400, 302],
+            ].map(([x, y], i) => (
+              <circle cx={x} cy={y} r={(i % 3) * 4 + 4} stroke-width="2.4" />
+            ))}
+          </g>
+          <path
+            class="route"
+            d={pathOf(initial)}
+            stroke="currentColor"
+            stroke-width="3.5"
+            stroke-dasharray="8 11"
+            stroke-linecap="round"
+            fill="none"
+          />
+          {school(initial).map((layers) => (
+            <g class="koi">
+              {layers.map(({ d, fill, stroke, width, opacity }) => (
+                <path
+                  d={d}
+                  fill={fill}
+                  stroke={stroke}
+                  stroke-width={width}
+                  opacity={opacity}
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              ))}
+            </g>
+          ))}
+          <g class="edit">
+            <path
+              class="free"
+              d=""
+              fill="none"
+              stroke="currentColor"
+              stroke-width="5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            {handles.map((id, i) => (
+              <g
+                class="node"
+                transform={`translate(${initial[id].join(' ')})`}
+                data-index={id}
+                tabindex="0"
+                role="button"
+                aria-label={c.bend + ' ' + (i + 1)}
+                aria-describedby="pond-help"
+              >
+                <circle r="42" fill="transparent" />
+                <circle class="ring" r="17" stroke="white" stroke-width="5" fill="currentColor" />
+                <path
+                  d="M-7 0h14M0-7v14"
+                  stroke="white"
+                  stroke-width="3.4"
+                  stroke-linecap="round"
+                />
+              </g>
+            ))}
+          </g>
+        </svg>
+      </div>
+      <figcaption>
+        <p
+          role="status"
+          id="pond-hint"
+          data-label={c.hint}
+          data-guide={c.guide}
+          data-short={c.short}
+        >
+          {c.hint}
+        </p>
+        <span class="visually-hidden" id="pond-help">
+          {c.help}
+        </span>
+        <div class="controls">
+          <button
+            class="draw"
+            type="button"
+            aria-pressed="false"
+            data-arm={c.arm}
+            data-cancel={c.cancel}
+          >
+            <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 21l5-1 13-13-4-4L4 16zM14 6l4 4"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>{c.arm}</span>
+          </button>
+          <button class="undo" type="button" disabled>
+            {c.undo}
+          </button>
+          <button class="reset" type="button">
+            {c.reset}
+          </button>
+          <button
+            class="play"
+            type="button"
+            aria-label={c.pause}
+            data-play={c.play}
+            data-pause={c.pause}
+          >
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path class="stop" d="M4 3h4v14H4zm8 0h4v14h-4z" />
+              <path class="go" d="M4 2l13 8-13 8z" />
+            </svg>
+          </button>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+  <noscript>
+    <style>
+      .edit,
+      .water figcaption,
+      .try,
+      .save {
+        display: none !important;
+      }
+    </style>
+  </noscript>
+</section>
+<section id="preserve">
+  <div class="study">
+    <div class="claim">
+      <h2>{c.why}</h2>
+      <p>{c.paragraph}</p>
+      <p>{c.example}</p>
+      <div class="references">
+        <a href={motionSmith.project}>{c.project} ↗</a>
+        <a href="/blog/on-truth-computer-research/">{c.essay} ↗</a>
+      </div>
+    </div>
+    <figure>
+      <div class="key">
+        <span>{c.original}</span>
+        <span>{c.changed}</span>
+      </div>
+      <svg viewBox="0 0 960 800" role="img" aria-label={c.chart}>
+        <path class="was" d={pathOf(initial)} fill="none" stroke="#83c4ff" stroke-width="4" />
+        <path
+          class="now"
+          d={pathOf(initial)}
+          fill="none"
+          stroke="#ff8867"
+          stroke-width="4"
+          stroke-dasharray="10 9"
+        />
+        {initial
+          .filter((_, i) => i % 8 === 0)
+          .map(([x, y]) => (
+            <g class="sample">
+              <line x1={x} y1={y} x2={x} y2={y} stroke="#fff" stroke-width="2" opacity=".6" />
+              <circle cx={x} cy={y} r="12" fill="#83c4ff" />
+              <circle cx={x} cy={y} r="7" fill="#ff8867" />
+            </g>
+          ))}
+      </svg>
+      <figcaption>{c.explain}</figcaption>
+      <div class="refs">
+        <button class="try" type="button">
+          {c.try}
+        </button>
+        <a href="#pond">{c.return} ↑</a>
+        <button type="button" class="save" data-author={site.short_name}>
+          {c.download} ↓
+        </button>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<script>
+  import './swim';
+</script>
+<style>
+  #pond {
+    background: #f5fafd;
+    color: #131e32;
+    overflow: clip;
+  }
+  .water {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    position: relative;
+    margin: auto;
+    max-width: 1780px;
+    min-height: clamp(660px, 100svh - var(--header-height), 930px);
+    align-items: center;
+    padding: 1.1rem 3.2% 1.6rem var(--page-edge);
+  }
+  .letter {
+    z-index: 1;
+    position: relative;
+    padding-bottom: 6%;
+  }
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 460;
+    letter-spacing: -0.062em;
+  }
+  h1 {
+    font-size: clamp(5rem, 7.8vw, 9.15rem);
+    line-height: 0.98;
+    word-spacing: 0.05em;
+    letter-spacing: -0.05em;
+    text-wrap: balance;
+  }
+  h1 em {
+    display: block;
+    color: #124ac8;
+    font-weight: 440;
+    font-size: 1.24em;
+    line-height: 0.96;
+  }
+  .letter p,
+  .claim p {
+    font-size: clamp(1.2rem, 1.62vw, 1.64rem);
+    line-height: 1.35;
+    letter-spacing: -0.023em;
+    text-wrap: pretty;
+  }
+  .letter p {
+    max-width: 31ch;
+    margin: 1.35rem 0 1.7rem;
+  }
+  .below {
+    display: inline-flex;
+    gap: 12px;
+    align-items: center;
+    font-size: 1.08rem;
+    font-weight: 650;
+    text-decoration: none;
+    color: #124ac8;
+    padding-block: 7px;
+  }
+  .below span {
+    font-size: 1.35em;
+    transition: transform 200ms;
+  }
+  .below:hover span {
+    transform: translateY(4px);
+  }
+  .water figure {
+    margin-left: -5%;
+    min-width: 0;
+  }
+  #swim {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: min(765px, calc(100svh - 206px));
+    color: #235cdc;
+    overflow: visible;
+    user-select: none;
+  }
+  .node {
+    cursor: grab;
+    touch-action: none;
+    outline: none;
+  }
+  .node:active {
+    cursor: grabbing;
+  }
+  .node:focus-visible .ring,
+  .node:hover .ring {
+    stroke: #ffe380;
+    stroke-width: 7px;
+    fill: #182d64;
+  }
+  .node .ring {
+    transition: stroke 0.2s;
+  }
+  #swim.armed {
+    cursor: crosshair;
+    touch-action: none;
+  }
+  #swim.armed .node {
+    opacity: 0.24;
+    pointer-events: none;
+  }
+  .water figcaption {
+    position: relative;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.83rem;
+  }
+  #pond-hint {
+    font-size: 1.02rem;
+    font-weight: 550;
+  }
+  button {
+    background: none;
+    border: 0;
+    padding: 0.6rem 0.9rem;
+    font-size: 1.01rem;
+    font-weight: 650;
+    border-radius: 40px;
+    min-height: 44px;
+  }
+  .controls {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .controls button:hover:not(:disabled) {
+    background: #dcecf9;
+  }
+  .controls button:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+  .controls .draw {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-inline: 1.3rem;
+    background: #164ed4;
+    color: #fff;
+  }
+  .controls .draw[aria-pressed='true'],
+  .controls .draw:hover:not(:disabled) {
+    background: #0f3181;
+  }
+  .play {
+    width: 44px;
+    display: grid;
+    place-items: center;
+    border: 1px solid #a3b8cf;
+    padding: 0;
+  }
+  .play .go,
+  .play.still .stop {
+    display: none;
+  }
+  .play.still .go {
+    display: block;
+  }
+  #preserve {
+    background: #082458;
+    color: #f5fafd;
+  }
+  .study {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 7vw;
+    max-width: 1440px;
+    padding: clamp(4rem, 7vw, 7rem) var(--page-edge);
+    margin: auto;
+  }
+  .study h2 {
+    font-size: clamp(3.2rem, 5.1vw, 6rem);
+    line-height: 0.99;
+    text-wrap: balance;
+  }
+  .study p {
+    margin-top: 1.25rem;
+    font-size: clamp(1.17rem, 1.6vw, 1.42rem);
+    line-height: 1.45;
+  }
+  .study figure > svg {
+    width: 100%;
+    max-height: 440px;
+  }
+  .study figcaption {
+    color: #dbe9ff;
+  }
+  .references,
+  .refs,
+  .key {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.2rem;
+  }
+  .key {
+    justify-content: center;
+  }
+  .key span::before {
+    content: '';
+    display: inline-block;
+    width: 0.75rem;
+    height: 0.75rem;
+    margin-right: 0.5rem;
+    border-radius: 50%;
+    background: #83c4ff;
+  }
+  .key span + span::before {
+    background: #ff8867;
+  }
+  .references,
+  .refs {
+    margin-top: 1.65rem;
+  }
+  .study a,
+  .study button {
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+  .study .try {
+    background: #fff;
+    color: #082458;
+    padding-inline: 1.15rem;
+  }
+  .study .save {
+    padding-inline: 0;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .study a:hover,
+  .study .save:hover {
+    color: #ffd966;
+  }
+  .study .try:hover {
+    background: #ffd966;
+  }
+  :global([data-theme='dark']) #pond {
+    background: #091727;
+    color: #f2f6ff;
+  }
+  :global([data-theme='dark']) #swim,
+  :global([data-theme='dark']) .below,
+  :global([data-theme='dark']) h1 em {
+    color: #82bfff;
+  }
+  :global([data-theme='dark']) .controls button:hover:not(.draw) {
+    background: #223654;
+  }
+  @media (max-width: 980px) {
+    .water {
+      grid-template-columns: 42% 58%;
+      min-height: 620px;
+    }
+    h1 {
+      font-size: clamp(3.9rem, 7.85vw, 5rem);
+    }
+    .letter p {
+      font-size: 1.2rem;
+    }
+    .water figure {
+      margin-left: 0;
+    }
+    .controls {
+      gap: 0;
+    }
+    .controls button {
+      padding-inline: 0.7rem;
+    }
+  }
+  @media (max-width: 740px) {
+    .water {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      padding: clamp(2rem, 6svh, 3.2rem) var(--page-edge) 1.6rem;
+      min-height: 0;
+    }
+    h1 {
+      font-size: clamp(3.05rem, 9.7vw, 5rem);
+      line-height: 1.02;
+    }
+    h1 em {
+      display: inline;
+      font-size: 1em;
+    }
+    .letter {
+      padding: 0;
+    }
+    .letter p {
+      font-size: clamp(1.09rem, 3.4vw, 1.34rem);
+      margin: 0.65rem 0 0;
+      max-width: 39ch;
+    }
+    .water figure {
+      margin: 0 -0.35rem;
+    }
+    .below {
+      display: none;
+    }
+    #swim {
+      max-height: min(53svh, 490px);
+      margin: 1rem auto 0.9rem;
+    }
+    .node circle:first-child {
+      r: 58px;
+    }
+    .node .ring {
+      r: 24px;
+    }
+    #pond-hint {
+      font-size: 1rem;
+    }
+    .study {
+      display: block;
+    }
+    .study figure {
+      margin-top: 3rem;
+    }
+    .controls button {
+      font-size: 0.96rem;
+    }
+    .controls .draw {
+      padding-inline: 0.86rem;
+    }
+  }
+  @media (max-width: 385px) {
+    .controls button {
+      padding-inline: 0.53rem;
+    }
+    .draw svg {
+      display: none;
+    }
+    .play {
+      width: 44px;
+    }
+  }
+</style>

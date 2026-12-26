@@ -1,0 +1,134 @@
+# Set active to classic or to any filename stem in directions/.
+active: classic
+field: HCI & Computer Graphics
+shortField: HCI & Graphics
+gallery:
+  title: Ten ways into my work
+  intro: Open a homepage to try it. Select two to compare them side by side.
+bio: >-
+  I work at the intersection of human–computer interaction and computer
+  graphics. I build tools for drawing and fabricating motion, and study how
+  people learn and teach through making.
+invitation: >-
+  If you’re making a tool for artists, trying to teach a difficult idea
+  through making, or wrestling with a motion that almost feels right,
+  I’d love to see what you’re working on.
+essays:
+  - on-truth-computer-research
+  - when-doing-the-task-is-not-enough
+  - what-my-best-answer-could-not-see
+  - when-the-field-moves-2-domain-specialty-value
+
+# The order here is also the order of the homepage gallery. These are proposed
+# research questions, distinct from the results described in the publications.
+questions:
+  ink:
+    belief: >-
+      As AI gets better at first drafts, I care more about the second draft.
+      I want an artist who loves everything except one turn in a fish’s path
+      to be able to keep everything except that turn.
+    essay: when-doing-the-task-is-not-enough
+    question: Can I redraw a turn and still hit the same beat?
+    test: >-
+      I’d ask an animator to change one turn in a finished loop. Before the
+      edit, they’d mark the moments that have to survive it. I’d check each
+      of those moments and watch what they have to repair by hand.
+  volume:
+    belief: >-
+      I want a conversation with an artist to change the mathematics of a
+      tool. Here that means giving each visit to the crossing an identity.
+      Then I want the artist to see the result while the pencil is still down.
+    essay: on-truth-computer-research
+    question: When a gesture crosses itself, which moment does an artist mean?
+    test: >-
+      I’d give artists the same revision in a timeline and in a drawing
+      with depth. Can they separate the two visits to the crossing, change
+      just one, and tell which parts of the motion stayed put?
+  reel:
+    belief: >-
+      I want a simulation to show me where I should doubt it. If the
+      follower leaves the cam for a split second, I’d like to know that’s
+      the part of the machine I should prototype first.
+    essay: on-truth-computer-research
+    question: What can a sketch tell a maker about the way a part will fall?
+    test: >-
+      I’d ask makers to predict the return motion of a cam before cutting it.
+      Then I’d compare what they expected, what a simulation showed and
+      what the built part actually did, frame by frame.
+  linkage:
+    belief: >-
+      I imagine an artist taking scissors to a design my software just
+      produced. I’d like them to be able to put that piece back on the
+      table and have the software take the cut as its next instruction.
+    essay: when-the-field-moves-2-domain-specialty-value
+    question: Can you recognize your drawing in a machine you’d actually build?
+    test: >-
+      I’d start with one drawing and several mechanisms that trace it closely.
+      I’d ask a maker to choose one, build it and make a second version.
+      Which choices made it easier to keep the gesture through that revision?
+  score:
+    belief: >-
+      An animator can ask a colleague for a little more hesitation. I want
+      the two of them to be able to point to the moment they mean and try
+      the change, even when the character is made of wood.
+    essay: when-doing-the-task-is-not-enough
+    question: How much of a gesture can you change with timing alone?
+    test: >-
+      I’d let artists edit the pauses in an animation while holding the poses
+      fixed. Then I’d ask other people to describe what changed, without
+      telling them which feeling the artist had in mind.
+  studio:
+    belief: >-
+      I want design software to bring back a few possibilities whose
+      differences teach a maker something. The mechanism that misses a
+      drawing by a little might be the one worth building.
+    essay: on-truth-computer-research
+    question: Which alternatives should a design tool keep on the table?
+    test: >-
+      I’d compare a list ranked by path accuracy with a set chosen for
+      differences a maker can see and feel. I want to know which options
+      survive a trip to the workbench and why.
+  type:
+    belief: >-
+      When a design tool resolves a conflict, it decides whose plans
+      can move. I want the people who live with that decision to be
+      able to see it, refuse it and change their minds later.
+    essay: what-my-best-answer-could-not-see
+    question: Who should decide what gives way when an edit needs more space?
+    test: >-
+      I’d ask designers to mark what they want to protect before making
+      a change. Then I’d compare the compromises they expected with
+      the ones an automatic layout actually made.
+  lesson:
+    belief: >-
+      I want a beginner’s first guess to matter. A good tool should
+      let you try a hunch, see exactly where it goes wrong and walk
+      away able to explain the next machine without the tool.
+    essay: you-do-not-need-to-know-the-future
+    question: Does a good preview help you predict the next machine?
+    test: >-
+      I’d let a learner change the pull angle, then put away the animation
+      and hand them a spool with a different core. Can they tell me
+      where the motion will reverse and show me why?
+  fold:
+    belief: >-
+      A setting can be convenient for one person because someone else
+      keeps fixing it. I want the cost of an edit to be visible to
+      everyone who has to live with it.
+    essay: what-my-best-answer-could-not-see
+    question: When two people share an object, whose settings does an edit change?
+    test: >-
+      I’d have two readers set their own lights, then ask one to make
+      a change. Can both predict the effect on the other page before
+      either reader has to reach for a control?
+  intentions:
+    belief: >-
+      I think one of the hardest things to teach a robot will be how far
+      to take a correction. A longer pause for this person, today, might
+      be exactly wrong for someone else tomorrow.
+    essay: when-doing-the-task-is-not-enough
+    question: How do we teach a robot to wait without teaching it the whole reach again?
+    test: >-
+      I’d begin with a handover that already works. If someone asks for
+      a longer pause, can they change just the wait and keep the approach,
+      the hand position and the return they liked?

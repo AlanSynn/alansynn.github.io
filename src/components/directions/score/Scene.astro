@@ -1,0 +1,757 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import {
+  cycle,
+  firstFrame,
+  height,
+  initial,
+  inks,
+  letters,
+  minimum,
+  pose,
+  samples,
+} from './lettering';
+
+const c = directions.score.copy;
+const lengths = [initial.lift, initial.settle - initial.lift, cycle - initial.settle];
+---
+
+<div class="score">
+  <section class="poster" aria-labelledby="score-title">
+    <div class="intro">
+      <p>
+        {c.intro} <strong>{site.short_name}.</strong> {c.work}
+      </p>
+      <a href="#score-study">
+        {c.down} <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+
+    <h1 id="score-title">
+      <span class="sr">{c.headline}</span>
+      <svg class="greeting" aria-hidden="true" viewBox="0 0 1160 522" preserveAspectRatio="none">
+        <defs>
+          {letters.map(({ d }, i) => (
+            <path id={'score-glyph-' + i} d={d} fill-rule="evenodd" />
+          ))}
+        </defs>
+        {inks.map((ink, layer) => (
+          <g fill={ink}>
+            {letters.map((_, i) => (
+              <use href={'#score-glyph-' + i} transform={pose(i, layer, firstFrame, initial)} />
+            ))}
+          </g>
+        ))}
+      </svg>
+    </h1>
+
+    <div class="transport" role="group" aria-label={c.example}>
+      <button
+        class="play"
+        type="button"
+        hidden
+        aria-label={c.play}
+        data-play={c.play}
+        data-pause={c.pause}
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path class="triangle" d="M6 2.5L22 12L6 21.5Z" />
+          <path class="pause" d="M5 3H10V21H5ZM14 3H19V21H14Z" />
+        </svg>
+      </button>
+      <div
+        class="track"
+        style={`--a:${(initial.lift / cycle) * 100}%;--b:${(initial.settle / cycle) * 100}%;--head:${firstFrame * 100}%;`}
+      >
+        <div class="ticks" aria-hidden="true">
+          <i></i>
+        </div>
+        <div class="beats">
+          {[c.lift, c.hold, c.settle].map((beat, i) => (
+            <div>
+              <span>{beat}</span>
+              <span>
+                <span data-duration>{(lengths[i] / 100).toFixed(2)}</span>
+                {c.unit}
+              </span>
+            </div>
+          ))}
+        </div>
+        {[c.liftEnd, c.settleStart].map((name, i) => (
+          <div
+            class="handle"
+            hidden
+            tabindex="0"
+            role="slider"
+            aria-label={name}
+            aria-describedby="beat-help"
+            aria-valuemin={(i ? initial.lift + minimum : minimum) / 100}
+            aria-valuemax={(i ? cycle - minimum : initial.settle - minimum) / 100}
+            aria-valuenow={(i ? initial.settle : initial.lift) / 100}
+          >
+            <svg
+              width="25"
+              height="19"
+              viewBox="0 0 25 19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              aria-hidden="true"
+            >
+              <path d="M8 5L3 9.5L8 14M17 5L22 9.5L17 14" />
+            </svg>
+          </div>
+        ))}
+      </div>
+      <p id="beat-help" hidden data-normal={c.change} data-short={c.compare} aria-live="polite">
+        {c.change}
+      </p>
+      <div class="actions" hidden>
+        <button class="compare" type="button" data-normal={c.skip} data-short={c.recover}>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M2 6h15l-4-4m5 12H3l4 4" />
+          </svg>
+          <span>{c.skip}</span>
+        </button>
+        <button class="reset" type="button" hidden>
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M3 8a7.3 7.3 0 1 1 .7 6M3 2V8H9" />
+          </svg>
+          {c.reset}
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="study" id="score-study">
+    <div class="argument">
+      <h2>{c.question}</h2>
+      <p>{c.evidence}</p>
+      <p>{c.conviction}</p>
+      <div class="refs">
+        <a href={motionSmith.project}>
+          {c.paper}
+          <span aria-hidden="true">↗</span>
+        </a>
+        <a href="/blog/on-truth-computer-research/">
+          {c.essay}
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+    <figure>
+      <div class="legend">
+        <span>{c.study}</span>
+        <span data-reading data-normal={c.withHold} data-short={c.withoutHold}>
+          {c.withHold}
+        </span>
+      </div>
+      <svg
+        class="exposure"
+        viewBox="0 0 640 318"
+        role="img"
+        aria-label={c.figure}
+        data-normal={c.figure}
+        data-short={c.figureShort}
+      >
+        {samples.map((t) => (
+          <circle cx={32 + t * 576} cy={282 - height(t, initial) * 246} r="28" />
+        ))}
+      </svg>
+      <figcaption>
+        <p>{c.sample}</p>
+        <button hidden type="button" data-remove={c.remove} data-restore={c.restore}>
+          {c.remove}
+        </button>
+      </figcaption>
+    </figure>
+  </section>
+</div>
+
+<script>
+  import { cycle, firstFrame, height, initial, letters, minimum, pose, samples } from './lettering';
+
+  const root = document.querySelector<HTMLElement>('.score')!;
+  const glyphs = [...root.querySelectorAll('.greeting use')];
+  const track = root.querySelector<HTMLElement>('.track')!;
+  const handles = [...track.querySelectorAll<HTMLElement>('.handle')];
+  const durations = track.querySelectorAll('[data-duration]');
+  const play = root.querySelector<HTMLButtonElement>('.play')!;
+  const reset = root.querySelector<HTMLButtonElement>('.reset')!;
+  const compare = root.querySelector<HTMLButtonElement>('.compare')!;
+  const help = root.querySelector<HTMLElement>('#beat-help')!;
+  const toggle = root.querySelector<HTMLButtonElement>('figcaption button')!;
+  const reading = root.querySelector<HTMLElement>('[data-reading]')!;
+  const graph = root.querySelector<SVGElement>('.exposure')!;
+  const dots = graph.querySelectorAll('circle');
+  const timing = { ...initial };
+  let performanceTiming = timing;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let phase = firstFrame;
+  let playing = !reduced.matches;
+  let visible = false;
+  let frame = 0;
+  let previous = 0;
+  let omitHold = false;
+
+  function paint() {
+    glyphs.forEach((glyph, i) =>
+      glyph.setAttribute(
+        'transform',
+        pose(i % letters.length, Math.floor(i / letters.length), phase, performanceTiming),
+      ),
+    );
+    track.style.setProperty('--head', phase * 100 + '%');
+  }
+
+  function tick(time: number) {
+    if (previous) phase = (phase + (time - previous) / (10 * cycle)) % 1;
+    previous = time;
+    paint();
+    frame = requestAnimationFrame(tick);
+  }
+
+  function sync() {
+    cancelAnimationFrame(frame);
+    previous = 0;
+    play.setAttribute('aria-label', (playing ? play.dataset.pause : play.dataset.play)!);
+    play.classList.toggle('running', playing);
+    if (playing && visible && !document.hidden) frame = requestAnimationFrame(tick);
+  }
+
+  function chart() {
+    dots.forEach((dot, i) =>
+      dot.setAttribute('cy', String(282 - height(samples[i], performanceTiming) * 246)),
+    );
+    toggle.textContent = (omitHold ? toggle.dataset.restore : toggle.dataset.remove)!;
+    reading.textContent = (omitHold ? reading.dataset.short : reading.dataset.normal)!;
+    graph.setAttribute('aria-label', (omitHold ? graph.dataset.short : graph.dataset.normal)!);
+    graph.classList.toggle('short', omitHold);
+  }
+
+  function bounds(index: number) {
+    return index === 0
+      ? [minimum, timing.settle - minimum]
+      : [timing.lift + minimum, cycle - minimum];
+  }
+
+  function update() {
+    // Remove the hold without changing the total duration or the ratio of ascent to return.
+    const peak = Math.round((cycle * timing.lift) / (timing.lift + cycle - timing.settle));
+    performanceTiming = omitHold ? { lift: peak, settle: peak } : timing;
+    const { lift, settle } = performanceTiming;
+    track.style.setProperty('--a', (lift / cycle) * 100 + '%');
+    track.style.setProperty('--b', (settle / cycle) * 100 + '%');
+    if (track.classList.contains('comparing') !== omitHold) {
+      track.classList.toggle('comparing', omitHold);
+      compare.querySelector('span')!.textContent = (
+        omitHold ? compare.dataset.short : compare.dataset.normal
+      )!;
+      help.textContent = (omitHold ? help.dataset.short : help.dataset.normal)!;
+    }
+    const lengths = [lift, settle - lift, cycle - settle];
+    lengths.forEach((v, i) => (durations[i].textContent = (v / 100).toFixed(2)));
+    handles.forEach((el, i) => {
+      const [min, max] = bounds(i);
+      el.hidden = omitHold;
+      el.setAttribute('aria-valuemin', String(min / 100));
+      el.setAttribute('aria-valuemax', String(max / 100));
+      el.setAttribute('aria-valuenow', String((i ? timing.settle : timing.lift) / 100));
+    });
+    chart();
+    if (!playing) paint();
+  }
+
+  function edit(index: number, target: number) {
+    const [min, max] = bounds(index);
+    const key = index === 0 ? 'lift' : 'settle';
+    timing[key] = Math.max(min, Math.min(max, Math.round(target)));
+    update();
+  }
+
+  handles.forEach((handle, i) => {
+    handle.addEventListener('keydown', (event) => {
+      const step = event.shiftKey ? 15 : 3;
+      const now = i ? timing.settle : timing.lift;
+      const keys: Record<string, number> = {
+        ArrowLeft: now - step,
+        ArrowDown: now - step,
+        ArrowRight: now + step,
+        ArrowUp: now + step,
+        Home: 0,
+        End: cycle,
+        PageDown: now - 30,
+        PageUp: now + 30,
+      };
+      if (!Object.hasOwn(keys, event.key)) return;
+      event.preventDefault();
+      edit(i, keys[event.key]);
+    });
+  });
+
+  let drag: number | undefined;
+  function position(event: PointerEvent) {
+    const box = track.getBoundingClientRect();
+    return ((event.clientX - box.left) / box.width) * cycle;
+  }
+  track.addEventListener('pointerdown', (event) => {
+    if (omitHold || !event.isPrimary || event.button !== 0) return;
+    const target = position(event);
+    drag = target < (timing.lift + timing.settle) / 2 ? 0 : 1;
+    handles[drag].focus({ preventScroll: true });
+    track.setPointerCapture(event.pointerId);
+    edit(drag, target);
+  });
+  track.addEventListener('pointermove', (event) => {
+    if (drag !== undefined && track.hasPointerCapture(event.pointerId)) edit(drag, position(event));
+  });
+  track.addEventListener('lostpointercapture', () => (drag = undefined));
+  play.addEventListener('click', () => {
+    playing = !playing;
+    sync();
+  });
+  reset.addEventListener('click', () => {
+    Object.assign(timing, initial);
+    phase = firstFrame;
+    omitHold = false;
+    update();
+  });
+  function switchTiming() {
+    omitHold = !omitHold;
+    update();
+  }
+  compare.addEventListener('click', switchTiming);
+  toggle.addEventListener('click', switchTiming);
+  reduced.addEventListener('change', () => {
+    playing = !reduced.matches;
+    sync();
+  });
+  document.addEventListener('visibilitychange', sync);
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  }).observe(root.querySelector('.poster')!);
+  root.querySelectorAll<HTMLElement>('[hidden]').forEach((el) => (el.hidden = false));
+  root.classList.add('ready');
+</script>
+
+<style>
+  .score {
+    --gutter-score: 5.2vw;
+    --plate: #101014;
+    --light: #fafaf4;
+    --neon: #e4ff1a;
+    font-family: var(--font-body);
+    letter-spacing: -0.02em;
+  }
+
+  .score [hidden] {
+    display: none;
+  }
+  .sr {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .score button,
+  .score a {
+    background: none;
+    border: 0;
+    color: inherit;
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    text-decoration: none;
+  }
+  .score :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 5px;
+  }
+  .score a:hover,
+  figcaption button:hover,
+  .poster .reset:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+  .poster {
+    background: var(--plate);
+    color: var(--light);
+    padding: clamp(24px, 4vh, 64px) var(--gutter-score) clamp(26px, 4vh, 68px);
+    min-height: min(calc(100svh - 72px), 76vw);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: clamp(20px, 3svh, 64px);
+  }
+  .intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .intro p {
+    font-size: clamp(1.48rem, 2.12vw, 2.9rem);
+    line-height: 1.1;
+    letter-spacing: -0.04em;
+    text-wrap: balance;
+  }
+  .intro strong {
+    font-weight: 700;
+  }
+  .intro a {
+    font-size: clamp(1.05rem, 1.25vw, 1.4rem);
+    white-space: nowrap;
+  }
+  .intro a span {
+    color: var(--neon);
+    font-size: 1.33em;
+  }
+  #score-title {
+    flex: 1;
+    position: relative;
+    width: 100%;
+    margin: auto;
+    max-height: 49vw;
+    min-height: 28vw;
+  }
+  .greeting {
+    display: block;
+    position: absolute;
+    width: 103%;
+    left: -1.5%;
+    height: 100%;
+    top: 0;
+  }
+  .transport {
+    display: grid;
+    align-items: center;
+    grid-template-columns: auto 1fr auto;
+    column-gap: clamp(26px, 3vw, 50px);
+    row-gap: 6px;
+    font-size: clamp(1rem, 1.15vw, 1.3rem);
+  }
+  .poster .play {
+    justify-content: center;
+    border-radius: 50%;
+    height: clamp(58px, 5vw, 84px);
+    aspect-ratio: 1;
+    color: var(--plate);
+    background: var(--neon);
+    align-self: start;
+  }
+  .play:focus-visible {
+    outline-color: var(--light);
+  }
+  .play:hover {
+    background: var(--light);
+  }
+  .running .triangle,
+  .play:not(.running) .pause {
+    display: none;
+  }
+  .track {
+    position: relative;
+    grid-column: 1 / -1;
+    user-select: none;
+  }
+  .ready .track {
+    grid-column: 2 / -1;
+    touch-action: pan-y;
+    cursor: ew-resize;
+  }
+  .ticks {
+    height: clamp(42px, 3.6vw, 64px);
+    position: relative;
+    background: linear-gradient(
+      to right,
+      #a082ff var(--a),
+      #ff6646 var(--a) var(--b),
+      var(--neon) var(--b)
+    );
+  }
+  .ticks::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(90deg, transparent 0 3px, var(--plate) 3px 7px);
+  }
+  .ticks i {
+    position: absolute;
+    inset: -7px auto -7px var(--head);
+    width: 3px;
+    background: white;
+    box-shadow: 0 0 0 2px var(--plate);
+  }
+  .handle {
+    position: absolute;
+    top: calc(clamp(42px, 3.6vw, 64px) / 2);
+    left: var(--a);
+    width: 44px;
+    height: 48px;
+    border: 2px solid var(--plate);
+    border-radius: 12px;
+    background: var(--light);
+    color: var(--plate);
+    display: grid;
+    place-items: center;
+    transform: translate(-50%, -50%);
+    touch-action: none;
+  }
+  .handle:last-child {
+    left: var(--b);
+  }
+  .handle:hover,
+  .handle:active {
+    background: var(--neon);
+  }
+  .handle:focus-visible {
+    outline-color: var(--light);
+    outline-offset: 3px;
+  }
+  .beats {
+    display: grid;
+    grid-template-columns: var(--a) calc(var(--b) - var(--a)) auto;
+    margin-top: 12px;
+    font-weight: 600;
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+  }
+  .beats > div {
+    display: flex;
+    gap: 0 0.55em;
+    flex-wrap: wrap;
+  }
+  .beats > div > span + span {
+    color: #c2c2cb;
+    font-weight: 400;
+  }
+  .ready .track.comparing {
+    cursor: default;
+  }
+  .comparing .beats > div:nth-child(2) {
+    display: none;
+  }
+  .comparing .beats > div:last-child {
+    grid-column: 3;
+  }
+  .actions {
+    display: flex;
+    gap: clamp(1rem, 2.2vw, 3rem);
+  }
+  .actions .compare {
+    color: var(--neon);
+  }
+  .actions .compare:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+  #beat-help {
+    grid-column: 2;
+    color: #c2c2cb;
+  }
+  .reset {
+    justify-self: end;
+  }
+  .study {
+    background: var(--paper);
+    color: var(--ink);
+    padding: clamp(72px, 8vw, 180px) var(--gutter-score);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 8vw;
+  }
+  .argument h2 {
+    font-size: clamp(3.2rem, 6.18vw, 8.5rem);
+    letter-spacing: -0.078em;
+    font-weight: 650;
+    line-height: 0.95;
+    text-wrap: balance;
+    margin-bottom: 0.48em;
+  }
+  .argument p {
+    max-width: 36em;
+    font-size: clamp(1.2rem, 1.55vw, 1.7rem);
+    line-height: 1.38;
+    margin-top: 0.9em;
+  }
+  .refs {
+    display: flex;
+    align-items: center;
+    gap: 0 1.5em;
+    flex-wrap: wrap;
+    margin-top: 1.5em;
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+  .refs a span {
+    color: var(--action);
+  }
+  figure {
+    color: var(--ink);
+  }
+  .legend,
+  figcaption {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75em;
+    font-size: clamp(1rem, 1.2vw, 1.3rem);
+    line-height: 1.32;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+  }
+  .legend span:first-child {
+    font-weight: 700;
+  }
+  .exposure {
+    display: block;
+    width: 100%;
+    margin: 8% 0;
+    fill: #ff5a36;
+    stroke: var(--ink);
+    stroke-width: 1.75;
+  }
+  .exposure.short {
+    fill: #a082ff;
+  }
+  figcaption p {
+    max-width: 22ch;
+    color: var(--muted);
+  }
+  .score figcaption button {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.26em;
+    text-decoration-thickness: 2px;
+  }
+  .score figcaption button:hover {
+    color: var(--reading-link);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .exposure circle {
+      transition:
+        cy 420ms cubic-bezier(0.2, 0.7, 0.3, 1),
+        fill 300ms;
+    }
+    .play,
+    .handle {
+      transition: background-color 180ms;
+    }
+  }
+  @media (max-width: 880px) {
+    .poster {
+      min-height: min(100svh - 60px, 89vw);
+    }
+    .study {
+      grid-template-columns: 1fr;
+      gap: 4rem;
+    }
+    figure {
+      max-width: 640px;
+    }
+    .intro p {
+      max-width: 23ch;
+    }
+    .intro {
+      align-items: start;
+    }
+  }
+  @media (max-width: 640px) {
+    .score {
+      --gutter-score: 6vw;
+    }
+    .poster {
+      min-height: min(100svh - 60px, 218vw);
+      padding-block: clamp(26px, 4.5svh, 44px) 26px;
+      gap: 26px;
+    }
+    .intro {
+      display: block;
+    }
+    .intro p {
+      font-size: clamp(1.65rem, 7.9vw, 2.5rem);
+      line-height: 1.07;
+      max-width: 20ch;
+    }
+    .intro a {
+      margin-top: 0.5em;
+    }
+    #score-title {
+      min-height: 46vw;
+      max-height: 82vw;
+    }
+    .greeting {
+      width: 107%;
+      left: -3.5%;
+    }
+    .ready .track {
+      grid-column: 1 / -1;
+      grid-row: 2;
+    }
+    .transport {
+      grid-template-columns: 1fr auto;
+      gap: 16px 6px;
+      align-items: center;
+    }
+    .poster .play {
+      grid-column: 1;
+      grid-row: 1;
+      height: 50px;
+      justify-self: start;
+    }
+    .poster .actions {
+      grid-column: 2;
+      grid-row: 1;
+    }
+    #beat-help {
+      grid-column: 1 / -1;
+      grid-row: 3;
+      line-height: 1.25;
+    }
+    .beats > div {
+      flex-direction: column;
+    }
+    .beats > div:nth-child(2) {
+      align-items: center;
+    }
+    .beats > div:last-child {
+      align-items: end;
+    }
+    .argument h2 {
+      font-size: clamp(3rem, 13vw, 5rem);
+    }
+    .study {
+      padding-block: 56px;
+    }
+  }
+  @media (max-width: 350px) {
+    .actions .compare svg {
+      display: none;
+    }
+  }
+</style>

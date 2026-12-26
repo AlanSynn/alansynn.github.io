@@ -1,0 +1,108 @@
+---
+interface Props {
+  id: string;
+  paired?: boolean;
+}
+const { id, paired = false } = Astro.props;
+---
+
+<g data-crane visibility={paired ? 'hidden' : 'visible'}>
+  <g id={id}>
+    <!-- Legs stay planted. The breast, neck, head and wings each pivot on a fold. -->
+    <path d="M522 476L540 575 553 670H546L529 580 502 496Z" fill="#935065" />
+    <path d="M524 487L540 575 553 670H549L535 578Z" fill="#ffd1a3" />
+    <path d="M471 491L457 574 454 670H460L468 577 488 491Z" fill="#c27e7f" />
+    <path d="M468 488L457 574 454 670 450 670 451 574Z" fill="#ffcc9e" />
+    <g data-breast>
+      <path d="M547 433L881 295 671 429 548 482Z" fill="#f59b91" />
+      <path d="M547 433L881 295 653 390Z" fill="#ffe8bc" />
+      <path d="M664 413L881 295 738 404Z" fill="#322442" />
+      <path d="M637 410L871 344 700 446 586 459Z" fill="#4c3551" />
+      <path d="M639 408L871 344 704 413Z" fill="#916177" />
+      <g data-far-wing>
+        <path d="M419 426L519 67 588 414 521 470Z" fill="url(#in-rose)" />
+        <path d="M419 426L519 67 465 387Z" fill="#ffe8bf" />
+        <path d="M480 402L519 67 539 426Z" fill="#ffb7a8" />
+        <path d="M543 362L519 67 588 414Z" fill="#d86575" />
+        <path d="M419 426L519 67 465 387Z" stroke="#fff0db" fill="none" stroke-width="1.6" />
+      </g>
+      <g data-neck>
+        <path d="M431 487L351 356 312 191 359 228 464 396Z" fill="url(#in-ivory)" />
+        <path d="M431 487L351 356 312 191 385 340Z" fill="#fff5d6" />
+        <path d="M431 487L385 340 312 191 464 396Z" fill="url(#in-shadow)" />
+        <path d="M464 396L312 191 359 228Z" fill="#ffb8a9" />
+        <g data-head>
+          <path d="M390 292L310 159 273 159 218 208 247 234 310 215Z" fill="#fff2ce" />
+          <path d="M390 292L310 159 301 209Z" fill="#ffb397" />
+          <path d="M218 208L301 209 310 159Z" fill="#fff9e6" />
+          <path d="M390 292L301 209 247 234 315 230Z" fill="url(#in-rose)" />
+          <path d="M218 208L284 201 323 228 281 219 245 233Z" fill="#211e39" />
+          <path d="M228 204L58 301 245 233Z" fill="#f4a366" />
+          <path d="M228 204L58 301 235 216Z" fill="#ffe8a7" />
+          <path d="M245 233L58 301 237 222Z" fill="#812d48" />
+          <path d="M222 205L269 154 309 159 272 185Z" fill="#ef3354" />
+          <path d="M269 154L309 159 290 174Z" fill="#b41f4d" />
+          <circle cx="263" cy="203" r="9.5" fill="#211e39" />
+          <circle cx="261.5" cy="201" r="3" fill="#fff0bf" />
+        </g>
+      </g>
+      <path d="M365 366L484 317 618 366 734 399 529 547 447 517 400 466Z" fill="url(#in-ivory)" />
+      <path d="M365 366L484 317 549 417Z" fill="#fff9eb" />
+      <path d="M365 366L447 517 400 466Z" fill="#fff4ca" />
+      <path d="M365 366L531 545 447 517Z" fill="#ffceaf" />
+      <path d="M365 366L549 417 529 547Z" fill="url(#in-rose)" />
+      <path d="M529 547L549 417 735 399Z" fill="#a94764" />
+      <path d="M529 547L621 411 735 399Z" fill="#da7280" />
+      <g data-wing>
+        <path d="M461 391L839 113 666 436 541 477Z" fill="url(#in-ivory)" />
+        <path d="M461 391L839 113 550 362Z" fill="#fff9e2" />
+        <path d="M461 391L550 362 541 477Z" fill="#fff4d8" />
+        <path d="M550 362L839 113 541 477Z" fill="url(#in-ivory)" />
+        <path d="M541 477L839 113 646 418Z" fill="url(#in-shadow)" />
+        <path d="M646 418L839 113 666 436Z" fill="#f69586" />
+        <path d="M541 477L646 418 666 436Z" fill="#c26074" />
+        <path
+          d="M541 477L839 113 461 391 550 362 839 113"
+          stroke="#fffceb"
+          fill="none"
+          stroke-width="1.4"
+        />
+      </g>
+    </g>
+  </g>
+  <g mask="url(#in-water-mask)">
+    <use href={`#${id}`} transform="translate(0 1340) scale(1 -1)" />
+  </g>
+  <g fill="none" data-rings>
+    <ellipse
+      cx="504"
+      cy="672"
+      rx="295"
+      ry="31"
+      stroke="#ff949d"
+      opacity=".34"
+      stroke-width="1.6"
+      stroke-dasharray="212 25 155 227 25 118 109 41 99 96"
+    />
+    <ellipse
+      cx="504"
+      cy="671"
+      rx="183"
+      ry="16"
+      stroke="#ffba95"
+      opacity=".6"
+      stroke-width="2"
+      stroke-dasharray="110 24 290 62"
+    />
+    <ellipse
+      cx="504"
+      cy="672"
+      rx="88"
+      ry="6"
+      stroke="#ffe0af"
+      opacity=".82"
+      stroke-width="2.4"
+      stroke-dasharray="40 21 126 10"
+    />
+  </g>
+</g>

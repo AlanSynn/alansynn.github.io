@@ -1,0 +1,33 @@
+name: Living Ink
+summary: I want artists to be able to edit one turn of a motion without losing the rest of the performance.
+gesture: Bend the koi’s path or draw your own.
+accent: '#ff5a36'
+copy:
+  question: Can a line
+  verb: swim?
+  intro: I’m
+  work: I build tools that let artists draw motion, change a single gesture and make it move in the physical world.
+  hint: Drag a blue dot to change one turn.
+  help: Use the arrow keys to move a selected dot. Hold Shift for larger steps.
+  arm: Draw a path
+  cancel: Cancel drawing
+  guide: Draw on the water. Lift to close the loop.
+  short: Try a longer stroke.
+  undo: Undo
+  reset: Reset
+  play: Play
+  pause: Pause
+  bend: Bend
+  fish: A vermilion koi and a blue koi swim through ribbon-like currents. The red fish follows the editable curve.
+  why: What did you keep?
+  paragraph: The hard part of editing a motion is often saying what you like about it. I want an artist to be able to keep a landing, a pause or a look back while changing what happens in between.
+  chart: The same moments, before and after your last edit.
+  explain: Each dot marks the fish’s nose at the same instant in the loop. The blue points show where it was. Orange points show where your edit takes it.
+  try: Try a local edit
+  return: Back to the pond
+  original: Before
+  changed: After
+  download: Save this drawing
+  example: In MotionSmith, I worked with automata makers to turn drawn paths into mechanisms they could build. The question I’m working on next is how to preserve those small, deliberate choices as a drawing becomes an object.
+  project: MotionSmith · CHI 2026
+  essay: What a drawing leaves out

@@ -5,6 +5,7 @@
 // module init (featured-without-selected throws).
 
 import siteRaw from '@content/site.yaml';
+import homeRaw from '@content/home.yaml';
 import cvRaw from '@content/cv.yaml';
 import honorsRaw from '@content/honors.yaml';
 import referencesData from '@content/references.yaml';
@@ -17,6 +18,8 @@ import { z } from 'astro/zod';
 import { getPapers, type Paper, type Author } from './papers';
 import {
   cvSchema,
+  homeSchema,
+  directionSchema,
   siteSchema,
   honorsSchema,
   referencesSchema,
@@ -47,6 +50,29 @@ function parseFile<T>(schema: z.ZodType<T>, data: unknown, file: string): T {
 }
 
 const cv = parseFile(cvSchema, cvRaw, 'cv.yaml');
+
+export const home = parseFile(homeSchema, homeRaw, 'home.yaml');
+const directionFiles = import.meta.glob('../../content/directions/*.yaml', {
+  eager: true,
+  import: 'default',
+});
+export const directions = Object.fromEntries(
+  Object.entries(directionFiles).map(([path, raw]) => {
+    const file = path.split('/').pop()!;
+    const slug = file.slice(0, -5);
+    return [slug, parseFile(directionSchema(slug), raw, `directions/${file}`)] as const;
+  }),
+);
+for (const slug of new Set([...Object.keys(home.questions), ...Object.keys(directions)])) {
+  if (!Object.hasOwn(home.questions, slug) || !Object.hasOwn(directions, slug)) {
+    throw new Error(
+      `[content/home.yaml] Expected both questions.${slug} and content/directions/${slug}.yaml`,
+    );
+  }
+}
+if (home.active !== 'classic' && !Object.hasOwn(directions, home.active)) {
+  throw new Error(`[content/home.yaml] Unknown home design "${home.active}"`);
+}
 
 // entry-visible mirror of lib.typ at default target "". Web = untargeted view:
 // `only:` entries hidden (target-specific), `except:` shown, neither shown.

@@ -1,0 +1,750 @@
+---
+// Volume. The first screen is a drawing on paper. Turned around, it is a solid:
+// the same gesture with time as its depth.
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import { stillPicture } from './still';
+
+const c = directions.volume.copy;
+// Sentences the instrument fills in while it runs.
+const say = Object.fromEntries(
+  Object.entries(c).filter(([key]) =>
+    /^(visitStill|visitMoved|secondsLong|yours|apart|whole|draw|cancel)/.test(key),
+  ),
+);
+---
+
+<section class="vol" data-volume data-say={JSON.stringify(say)}>
+  <div class="stage" data-stage>
+    <div class="still" data-plain set:html={stillPicture()} />
+    <canvas data-canvas tabindex="0" role="application" aria-label={c.stage}></canvas>
+    <p class="note" data-unchanged>
+      {c.drawingSame}
+    </p>
+    <div class="marks">
+      {(['first', 'second'] as const).map((visit, i) => (
+        <button
+          class="mark visit"
+          type="button"
+          data-visit={visit}
+          aria-label={`${c[visit + 'Visit']}. ${c.visitHelp}`}
+        >
+          <i aria-hidden="true">{i + 1}</i>
+          <span class:list={['tag', { before: i === 1 }]} aria-hidden="true">
+            <b>{c[visit + 'Visit']}</b>
+            <span data-state>{c.visitStill}</span>
+          </span>
+        </button>
+      ))}
+      <div
+        class="mark wait"
+        data-wait
+        role="slider"
+        tabindex="0"
+        aria-label={c.pauseHelp}
+        aria-valuemin="0"
+        aria-valuemax="3"
+        aria-valuenow="1.5"
+      >
+        <i aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="currentColor">
+            <path d="M10.5 7.5 4 14l6.5 6.5M17.5 7.5 24 14l-6.5 6.5"></path>
+          </svg>
+        </i>
+        <span class="tag" aria-hidden="true">
+          <b>{c.pauseName}</b>
+          <span class="length">
+            <span data-seconds>1.5</span> {c.seconds}
+          </span>
+        </span>
+      </div>
+    </div>
+    <p class="label">{c.label}</p>
+    <p class="prompt" aria-hidden="true">
+      {c.drawHere}
+    </p>
+    <div class="desk">
+      <button type="button" class="quiet" data-reset hidden>
+        {c.reset}
+      </button>
+      <button type="button" class="quiet" data-apart aria-pressed="false">
+        {c.apart}
+      </button>
+      <label class="turn">
+        <span>{c.turnPaper}</span>
+        <input type="range" min="0" max="90" step="1" value="40" data-turn aria-label={c.turn} />
+        <span>{c.turnSide}</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="story">
+    <div class="step open" data-step="open">
+      <div data-anchor>
+        <h1>
+          <span data-title>
+            {c.title1} <br />
+            {c.title2} <br />
+            {c.title3}
+          </span>
+        </h1>
+        <div class="intro" data-intro>
+          <p>
+            {c.identityLead} {site.short_name}. {c.identity}
+          </p>
+          <div class="actions">
+            <button type="button" class="solid" data-draw>
+              {c.draw}
+            </button>
+            <span class="hint">
+              <svg
+                viewBox="0 0 40 24"
+                width="40"
+                height="24"
+                fill="none"
+                stroke="currentColor"
+                aria-hidden="true"
+              >
+                <path d="M3 7c5 13 29 13 34 0M3 7l-.6 7M3 7l6 3.4M37 7l.6 7M37 7l-6 3.4"></path>
+              </svg>
+              <span class="mouse">{c.drag}</span>
+              <span class="finger">{c.swipe}</span>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="step" data-step="crossing">
+      <div class="text" id="crossing" data-anchor>
+        <h2>{c.crossingTitle}</h2>
+        <p>{c.crossing}</p>
+        <p class="do">{c.crossingDo}</p>
+        <a href="/blog/on-truth-computer-research/">{c.crossingLink}</a>
+      </div>
+    </section>
+
+    <section class="step" data-step="pause">
+      <div class="text" id="pause" data-anchor>
+        <h2>{c.pauseTitle}</h2>
+        <p>{c.pause}</p>
+        <p class="do">{c.pauseDo}</p>
+        <figure>
+          <span class="photo">
+            <img
+              src="/images/motionsmith/motionsmith-case-lu.webp"
+              width="1400"
+              height="555"
+              loading="lazy"
+              alt={c.photoAlt}
+            />
+          </span>
+          <figcaption>
+            {c.photoCredit}
+            <a href={motionSmith.project}>{c.pauseLink}</a>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="step" data-step="yours">
+      <div class="text" id="yours" data-anchor>
+        <h2>{c.yoursTitle}</h2>
+        <p data-yours aria-live="polite">
+          {c.yours}
+        </p>
+        <div class="actions">
+          <button type="button" class="solid" data-draw>
+            {c.draw}
+          </button>
+          <button type="button" class="quiet" data-save hidden>
+            {c.save}
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="step last" data-step="next">
+      <div class="text" id="future" data-anchor>
+        <h2>{c.nextTitle}</h2>
+        <p>{c.next}</p>
+        <p>{c.nextQuestion}</p>
+        <div class="links">
+          <a href={motionSmith.project}>{c.nextPaper}</a>
+          <a href="/blog/when-doing-the-task-is-not-enough/">{c.nextEssay}</a>
+        </div>
+      </div>
+    </section>
+  </div>
+</section>
+
+<script>
+  import { start } from './instrument';
+  start(document.querySelector<HTMLElement>('[data-volume]')!);
+</script>
+
+<style>
+  .vol {
+    --v-paper: #fafafc;
+    --v-ink: #1d1d1f;
+    --v-ghost: #c9c9d4;
+    --v-side: #ffd966;
+    --v-floor: #ff7eb6;
+    --v-front: #0071e3;
+    --v-back: #ff5a36;
+    --v-edge: #ffffff;
+    --v-rest: #ffffff;
+    --stage: 100vh;
+    --stage: 100svh;
+    position: relative;
+    margin-top: calc(-1 * var(--header-height));
+    background: var(--v-paper);
+    color: var(--v-ink);
+  }
+  :global([data-theme='dark']) .vol {
+    --v-paper: #1d1d1f;
+    --v-ink: #f7f6f3;
+    --v-ghost: #55555e;
+    --v-side: #5856d6;
+    --v-floor: #0a7183;
+    --v-front: #ffd966;
+  }
+
+  /* The room stays while the story passes. */
+  .stage {
+    position: sticky;
+    top: 0;
+    height: var(--stage);
+    overflow: hidden;
+  }
+  canvas,
+  .still {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  canvas {
+    touch-action: pan-y;
+    cursor: grab;
+    outline-offset: -7px;
+  }
+  canvas:global(.over) {
+    cursor: move;
+  }
+  canvas:global(.held) {
+    cursor: grabbing;
+  }
+  .still {
+    display: none;
+  }
+  .still :global(svg) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .vol[data-plain] .still {
+    display: block;
+  }
+  .vol[data-plain] canvas {
+    opacity: 0;
+  }
+  .vol:is([data-mode='ready'], [data-mode='drawing']) canvas {
+    touch-action: none;
+    cursor: crosshair;
+  }
+
+  .story {
+    position: relative;
+    margin-top: calc(-1 * var(--stage));
+    pointer-events: none;
+  }
+  .step {
+    min-height: 150svh;
+    padding: 26svh var(--page-edge) 0;
+  }
+  .step.open {
+    min-height: 122svh;
+    padding-top: calc(var(--header-height) + clamp(26px, 7.5svh, 84px));
+  }
+  .step.last {
+    min-height: 100svh;
+  }
+  .text[data-anchor] {
+    scroll-margin-top: 22svh;
+  }
+  h1 span {
+    display: block;
+  }
+  h1 {
+    width: max-content;
+    font: var(--head-weight) clamp(2.9rem, 6.9vw, 7.4rem) / 0.93 var(--title);
+    letter-spacing: -0.058em;
+  }
+  h2 {
+    font: var(--head-weight) clamp(2.15rem, 3.7vw, 3.9rem) / 0.98 var(--title);
+    letter-spacing: -0.05em;
+    text-wrap: balance;
+  }
+  .intro {
+    margin-top: clamp(1.2rem, 2.6svh, 1.9rem);
+    max-width: 25.5rem;
+  }
+  .intro p,
+  .text p {
+    font-size: clamp(1.06rem, 1.32vw, 1.36rem);
+    line-height: 1.4;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+  .text {
+    width: min(27rem, 34vw);
+    pointer-events: auto;
+  }
+  .text p {
+    margin-top: 1.15rem;
+  }
+  .text .do {
+    font-weight: 650;
+  }
+  .text a {
+    display: inline-block;
+    margin-top: 1rem;
+    padding-block: 0.35rem;
+    font-weight: 600;
+    text-underline-offset: 0.22em;
+  }
+  .text a:hover {
+    color: inherit;
+    text-decoration-thickness: 3px;
+  }
+  .links {
+    display: grid;
+    justify-items: start;
+    margin-top: 0.8rem;
+  }
+  .links a {
+    margin-top: 0.2rem;
+  }
+  figure {
+    display: flex;
+    align-items: end;
+    gap: 1rem;
+    margin-top: 1.4rem;
+  }
+  /* The finished piece is the last panel of the published figure. */
+  .photo {
+    position: relative;
+    flex: none;
+    width: 7.6rem;
+    aspect-ratio: 178.7 / 216;
+    overflow: hidden;
+  }
+  .photo img {
+    position: absolute;
+    top: 0;
+    left: -216.2%;
+    width: auto;
+    max-width: none;
+    height: 105.8%;
+  }
+  figcaption {
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .text figcaption a {
+    display: block;
+    width: max-content;
+    margin-top: 0.3rem;
+  }
+
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.7rem 1.4rem;
+    margin-top: 1.5rem;
+    pointer-events: auto;
+  }
+  .solid {
+    min-height: 48px;
+    padding: 0 1.15rem;
+    border: 0;
+    border-radius: 4px;
+    background: var(--v-ink);
+    color: var(--v-paper);
+    font-weight: 650;
+    letter-spacing: -0.01em;
+  }
+  .quiet {
+    min-height: 44px;
+    padding: 0 2px;
+    border: 0;
+    background: none;
+    font-weight: 600;
+    white-space: nowrap;
+    text-decoration: underline;
+    text-decoration-thickness: 1.5px;
+    text-underline-offset: 0.26em;
+  }
+  .solid:hover {
+    background: color-mix(in srgb, var(--v-ink) 84%, var(--v-paper));
+  }
+  .quiet:hover {
+    text-decoration-thickness: 3px;
+  }
+  .vol :focus-visible {
+    outline-color: var(--v-ink);
+  }
+  .hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 600;
+    pointer-events: none;
+  }
+  .hint svg {
+    stroke-width: 2.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .finger {
+    display: none;
+  }
+  .vol:global(.touched) .hint {
+    /* Keep the following chapter under the reader's hand on a narrow screen. */
+    visibility: hidden;
+  }
+  @media (pointer: coarse) {
+    .mouse {
+      display: none;
+    }
+    .finger {
+      display: inline;
+    }
+  }
+
+  .label {
+    position: absolute;
+    top: calc(var(--header-height) + 22px);
+    right: var(--page-edge);
+    font-weight: 600;
+    line-height: 1.2;
+    pointer-events: none;
+  }
+  .prompt {
+    position: absolute;
+    left: 64%;
+    top: 54%;
+    max-width: 16rem;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font: var(--head-weight) clamp(1.3rem, 2vw, 2rem) / 1.12 var(--title);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s;
+  }
+  .vol[data-mode='ready'] .prompt {
+    opacity: 0.62;
+  }
+
+  .desk {
+    position: absolute;
+    right: var(--page-edge);
+    bottom: clamp(14px, 3svh, 30px);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem 1.8rem;
+  }
+  .turn {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-weight: 600;
+  }
+  .turn input {
+    -webkit-appearance: none;
+    appearance: none;
+    width: clamp(120px, 14vw, 230px);
+    height: 44px;
+    margin: 0;
+    background: linear-gradient(currentColor, currentColor) center / 100% 2px no-repeat;
+  }
+  .turn input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--v-ink);
+    box-shadow: 0 0 0 3px var(--v-paper);
+    cursor: grab;
+  }
+  .turn input::-moz-range-track {
+    background: none;
+  }
+  .turn input::-moz-range-thumb {
+    width: 28px;
+    height: 28px;
+    border: 0;
+    border-radius: 50%;
+    background: var(--v-ink);
+    box-shadow: 0 0 0 3px var(--v-paper);
+    cursor: grab;
+  }
+  .vol:is([data-mode='ready'], [data-mode='drawing']) :is(.turn, [data-apart]) {
+    visibility: hidden;
+  }
+
+  .marks {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .mark {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 0;
+    height: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    visibility: hidden;
+    touch-action: none;
+    cursor: grab;
+  }
+  .mark:global(.on) {
+    visibility: visible;
+  }
+  .mark:global(.held) {
+    cursor: grabbing;
+  }
+  .mark:focus-visible {
+    outline: none;
+  }
+  .mark i {
+    position: absolute;
+    left: -23px;
+    top: -23px;
+    width: 46px;
+    height: 46px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--v-ink);
+    color: var(--v-paper);
+    box-shadow: 0 0 0 4px var(--v-paper);
+    font: 700 1.2rem/1 var(--font-body);
+    pointer-events: auto;
+    transition: box-shadow 0.12s;
+  }
+  .mark:hover i,
+  .mark:global(.held) i {
+    box-shadow: 0 0 0 7px var(--v-paper);
+  }
+  .mark:focus-visible i {
+    outline: 3px solid var(--v-ink);
+    outline-offset: 8px;
+  }
+  .wait i svg {
+    stroke-width: 3;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transform: rotate(var(--angle, 0rad));
+  }
+  .tag {
+    position: absolute;
+    top: -1.35em;
+    left: 40px;
+    display: grid;
+    padding: 0.3em 0.6em 0.36em;
+    background: var(--v-paper);
+    color: var(--v-ink);
+    text-align: left;
+    white-space: nowrap;
+    font: 500 1.02rem/1.28 var(--font-body);
+    pointer-events: none;
+    transition: opacity 0.12s;
+  }
+  .tag b {
+    font-weight: 700;
+  }
+  .tag.before {
+    left: auto;
+    right: 40px;
+  }
+  .vol:global(.together) .visit .tag {
+    opacity: 0;
+  }
+  .wait .tag {
+    top: auto;
+    bottom: 34px;
+    left: -8px;
+  }
+  .length {
+    font-size: 2.1rem;
+    font-weight: 650;
+    line-height: 1;
+    letter-spacing: -0.04em;
+    font-variant-numeric: tabular-nums;
+  }
+  .note {
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin: 0 0 0 -7em;
+    width: 14em;
+    text-align: center;
+    font-weight: 650;
+    line-height: 1.25;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+  .note:global(.on) {
+    opacity: 1;
+  }
+
+  @media (max-width: 820px), (max-aspect-ratio: 1/1) {
+    .vol {
+      --stage: max(66svh, 460px);
+    }
+    .stage {
+      z-index: 2;
+    }
+    .step {
+      min-height: 92svh;
+      padding-top: 30px;
+    }
+    .text[data-anchor] {
+      scroll-margin-top: calc(var(--stage) + 1rem);
+    }
+    .step.open {
+      min-height: 0;
+      padding: calc(var(--header-height) + 20px) var(--page-edge) 26svh;
+    }
+    .step.last {
+      min-height: 60svh;
+      padding-bottom: 3rem;
+    }
+    h1 {
+      position: relative;
+      z-index: 3;
+      font-size: clamp(2.55rem, 12.4vw, 5rem);
+      min-height: calc(var(--stage) - var(--header-height) - 20px);
+    }
+    .intro {
+      max-width: 34rem;
+      margin-top: 18px;
+    }
+    .actions {
+      margin-top: 1rem;
+    }
+    .text {
+      width: auto;
+      max-width: 34rem;
+    }
+    .label {
+      width: min-content;
+      top: calc(var(--header-height) + 24px);
+      text-align: right;
+      font-size: 1rem;
+    }
+    .prompt {
+      left: 50%;
+      top: 58%;
+      width: 80%;
+    }
+    .desk {
+      left: var(--page-edge);
+      bottom: 6px;
+      justify-content: space-between;
+      gap: 0 1rem;
+    }
+    .desk [data-reset] {
+      position: absolute;
+      right: 0;
+      bottom: 100%;
+    }
+    .turn {
+      order: -1;
+      min-width: 0;
+      gap: 0.6rem;
+    }
+    .turn input {
+      flex: 0 1 34vw;
+      width: 34vw;
+      min-width: 64px;
+    }
+    .mark i {
+      left: -22px;
+      top: -22px;
+      width: 44px;
+      height: 44px;
+    }
+    .visit .tag {
+      left: -22px;
+      right: auto;
+      top: auto;
+      bottom: 34px;
+    }
+    .visit .tag.before {
+      top: 34px;
+      bottom: auto;
+    }
+    .length {
+      font-size: 1.7rem;
+    }
+  }
+
+  @media (min-width: 600px) and (max-width: 820px), (min-width: 600px) and (max-aspect-ratio: 1/1) {
+    .vol {
+      --stage: 74svh;
+    }
+  }
+
+  @media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+    .label {
+      top: auto;
+      bottom: 62px;
+    }
+  }
+
+  /* Without scripts: a still picture, and on a phone the text starts below it. */
+  :global(.no-js) .still {
+    display: block;
+  }
+  @media (max-width: 820px), (max-aspect-ratio: 1/1) {
+    :global(.no-js) .stage {
+      position: relative;
+    }
+    :global(.no-js) .story {
+      margin-top: 0;
+    }
+    :global(.no-js) .step {
+      min-height: 0;
+      padding-bottom: 2rem;
+    }
+    :global(.no-js) h1 {
+      min-height: 0;
+    }
+    :global(.no-js) .step.open {
+      padding-top: 24px;
+    }
+    :global(.no-js) .still :global(svg) {
+      position: absolute;
+      left: 50%;
+      width: auto;
+      max-width: none;
+      aspect-ratio: 1.6;
+      transform: translateX(-66%);
+    }
+  }
+  :global(.no-js)
+    :is(.stage canvas, .marks, .desk, .actions, .note, .prompt, .label, [data-step='yours']) {
+    display: none;
+  }
+</style>

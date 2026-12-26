@@ -1,0 +1,687 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import { gripPosition, sheet, shades, unfold } from './pleats';
+import Shade from './Shade.astro';
+
+const c = directions.fold.copy;
+---
+
+<div class="paper-study">
+  <section class="atelier" aria-labelledby="fold-title">
+    <div class="fold-copy">
+      <h1 id="fold-title">
+        {c.line1} <em>{c.line2}</em>
+      </h1>
+      <p>
+        {c.intro} <strong>{site.short_name}.</strong> {c.work}
+      </p>
+      <a href="#fold-essay">
+        {c.more}
+        <svg width="18" height="20" viewBox="0 0 18 20" aria-hidden="true">
+          <path d="M9 1v17m-7-7 7 7 7-7" stroke="currentColor" stroke-width="1.5" fill="none" />
+        </svg>
+      </a>
+    </div>
+
+    <figure class="lamp-figure" aria-label={c.illustration}>
+      <div class="paper-lamp">
+        <svg
+          class="cutout"
+          viewBox={`0 0 ${sheet.width} ${sheet.height}`}
+          role="img"
+          aria-label={c.lamp}
+        >
+          <defs>
+            <clipPath id="fold-half">
+              <rect x="0" y="-770" width="830" height="1440" />
+            </clipPath>
+            <radialGradient id="fold-wall">
+              <stop stop-color="#ffad39" stop-opacity=".81" />
+              <stop offset=".45" stop-color="#fa6b15" stop-opacity=".61" />
+              <stop offset=".77" stop-color="#ef4716" stop-opacity=".15" />
+              <stop offset="1" stop-color="#f74913" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="fold-pool">
+              <stop stop-color="#ffac45" stop-opacity=".96" />
+              <stop offset=".41" stop-color="#ff8327" stop-opacity=".68" />
+              <stop offset=".73" stop-color="#f14b14" stop-opacity=".31" />
+              <stop offset="1" stop-color="#f84f13" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="fold-glint">
+              <stop stop-color="#ffef91" stop-opacity=".8" />
+              <stop offset=".62" stop-color="#ffae31" stop-opacity=".3" />
+              <stop offset="1" stop-color="#ffce56" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="fold-silk" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="413">
+              <stop stop-color="#ffb63c" />
+              <stop offset=".18" stop-color="#fff191" />
+              <stop offset=".34" stop-color="#fffede" />
+              <stop offset=".56" stop-color="#fff2a3" />
+              <stop offset=".8" stop-color="#ffba4b" />
+              <stop offset=".925" stop-color="#ff8a2b" />
+              <stop offset="1" stop-color="#fb5c23" />
+            </radialGradient>
+            <radialGradient id="fold-amber" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="413">
+              <stop stop-color="#bb3c06" />
+              <stop offset=".2" stop-color="#fa8611" />
+              <stop offset=".36" stop-color="#ffce4d" />
+              <stop offset=".56" stop-color="#ff9e23" />
+              <stop offset=".8" stop-color="#e94509" />
+              <stop offset="1" stop-color="#902109" />
+            </radialGradient>
+            <radialGradient id="fold-edge" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="413">
+              <stop stop-color="#ffc332" />
+              <stop offset=".5" stop-color="#ffffcf" />
+              <stop offset="1" stop-color="#ffbb5d" />
+            </radialGradient>
+            <linearGradient id="fold-brass">
+              <stop stop-color="#481504" />
+              <stop offset=".15" stop-color="#db7626" />
+              <stop offset=".31" stop-color="#ffde8e" />
+              <stop offset=".47" stop-color="#a75411" />
+              <stop offset=".72" stop-color="#4e1e0d" />
+              <stop offset=".92" stop-color="#ba550b" />
+              <stop offset="1" stop-color="#f9c36c" />
+            </linearGradient>
+            <linearGradient id="fold-button" x2=".65" y2="1">
+              <stop stop-color="#fff3a7" />
+              <stop offset=".19" stop-color="#ecaf4a" />
+              <stop offset=".46" stop-color="#aa551b" />
+              <stop offset=".75" stop-color="#4a1f0d" />
+              <stop offset="1" stop-color="#b15816" />
+            </linearGradient>
+            <linearGradient id="fold-oxidized" x2="0" y2="1">
+              <stop stop-color="#ad501d" />
+              <stop offset=".23" stop-color="#793209" />
+              <stop offset=".8" stop-color="#301612" />
+              <stop offset="1" stop-color="#190d10" />
+            </linearGradient>
+            <radialGradient id="fold-shadow">
+              <stop stop-color="#0e0508" />
+              <stop offset=".64" stop-color="#130710" stop-opacity=".88" />
+              <stop offset="1" stop-color="#1a0c15" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          {shades.map((_, i) => (
+            <Shade index={i} />
+          ))}
+          <g pointer-events="none">
+            <ellipse cx="500" cy="735" rx="250" ry="42" fill="url(#fold-shadow)" />
+            <path d="M314 692H686V716A186 35 0 0 1 314 716Z" fill="#210e0c" />
+            <path d="M314 692H686V706A186 35 0 0 1 314 706Z" fill="url(#fold-brass)" />
+            <ellipse
+              cx="500"
+              cy="692"
+              rx="186"
+              ry="35"
+              fill="url(#fold-oxidized)"
+              stroke="#ef9132"
+              stroke-width="2"
+            />
+            <ellipse
+              cx="500"
+              cy="692"
+              rx="142"
+              ry="24"
+              fill="none"
+              stroke="#fa9b344d"
+              stroke-width="2"
+            />
+            <path d="M453 688V678H547V688A47 13 0 0 1 453 688Z" fill="url(#fold-brass)" />
+            <ellipse cx="500" cy="678" rx="47" ry="12" fill="url(#fold-button)" />
+            <rect x="480" y="445" width="40" height="237" rx="6" fill="url(#fold-brass)" />
+            <rect x="472" y="464" width="56" height="61" rx="7" fill="url(#fold-brass)" />
+            <rect x="471" y="513" width="58" height="5" rx="2" fill="#40130e" />
+            <path d="M500 27V436" stroke="#eb8328" stroke-width="7" />
+            <path d="M498 27V436" stroke="#ffeba2" stroke-width="2" />
+            <circle cx="500" cy="437" r="67" fill="#41120c" stroke="#ffcc64" stroke-width="3" />
+            <circle
+              cx="500"
+              cy="437"
+              r="61"
+              fill="url(#fold-button)"
+              stroke="#db761c"
+              stroke-width="2"
+            />
+            <circle
+              cx="500"
+              cy="437"
+              r="49"
+              fill="url(#fold-oxidized)"
+              stroke="#f8bd57"
+              stroke-width="1.5"
+            />
+            <circle cx="500" cy="437" r="22" fill="#271210" />
+            <circle cx="500" cy="435" r="19" fill="url(#fold-button)" />
+            <path d="M492 443 508 427" stroke="#3f2014" stroke-width="3.6" stroke-linecap="round" />
+          </g>
+        </svg>
+        {shades.map((shade, i) => (
+          <div
+            class="grip"
+            style={gripPosition(unfold(shade.start), shade.direction)}
+            hidden
+            role="slider"
+            tabindex="0"
+            aria-label={i ? c.right : c.left}
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow={shade.start}
+            aria-valuetext={shade.start + ' ' + c.degree}
+            aria-describedby="fold-help"
+          >
+            <svg width="26" height="26" viewBox="0 0 28 28" aria-hidden="true">
+              <path
+                d="M3 14h22M10 7l-7 7 7 7M18 7l7 7-7 7"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              />
+            </svg>
+          </div>
+        ))}
+      </div>
+      <figcaption class="paper-caption" hidden data-degree={c.degree}>
+        <p id="fold-help" data-split={c.drag} data-linked={c.linked} aria-live="polite">
+          {c.drag}
+        </p>
+        <button type="button" data-link={c.link} data-undo={c.undo}>
+          <svg
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path d="M13 5l2-2a4.24 4.24 0 0 1 6 6l-5 5a4.24 4.24 0 0 1-6 0M11 19l-2 2a4.24 4.24 0 0 1-6-6l5-5a4.24 4.24 0 0 1 6 0" />
+          </svg>
+          <span>{c.link}</span>
+        </button>
+      </figcaption>
+    </figure>
+    <svg class="fibre" width="100%" height="100%" aria-hidden="true">
+      <defs>
+        <filter id="fold-grain" x="0" y="0" width="100%" height="100%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency=".74"
+            numOctaves="3"
+            stitchTiles="stitch"
+          />
+          <feColorMatrix type="saturate" values="0" />
+        </filter>
+        <pattern id="fold-linen" width="180" height="180" patternUnits="userSpaceOnUse">
+          <rect width="180" height="180" filter="url(#fold-grain)" />
+        </pattern>
+      </defs>
+      <rect width="100%" height="100%" fill="url(#fold-linen)" />
+    </svg>
+  </section>
+
+  <section id="fold-essay" class="question">
+    <h2>{c.question}</h2>
+    <div class="fold-prose">
+      <details open>
+        <summary>{c.projectLead}</summary>
+        <p>{c.project}</p>
+        <p>{c.bridge}</p>
+        <a href={motionSmith.project}>
+          {c.projectLink} <span aria-hidden="true">↗</span>
+        </a>
+      </details>
+      <details>
+        <summary>{c.essayLead}</summary>
+        <p>{c.essay}</p>
+        <a href="/blog/when-doing-the-task-is-not-enough/">
+          {c.essayLink} <span aria-hidden="true">↗</span>
+        </a>
+      </details>
+    </div>
+  </section>
+</div>
+
+<script>
+  import { gripPosition, unfold, shades, travel, sheet } from './pleats';
+
+  const stage = document.querySelector<HTMLElement>('.paper-lamp')!;
+  const controls = document.querySelector<HTMLElement>('.paper-caption')!;
+  const toggle = controls.querySelector('button')!;
+  const label = toggle.querySelector('span')!;
+  const panels = [...stage.querySelectorAll<SVGGElement>('[data-shade]')];
+  const grips = [...stage.querySelectorAll<HTMLElement>('.grip')];
+  const arcs = stage.querySelectorAll('.arc');
+  const help = controls.querySelector('p')!;
+  let split: number[] | undefined;
+  let lastSide = 1;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)');
+  const values = shades.map((shade) => shade.start);
+  const frames = [0, 0];
+  const targets = [...values];
+  let inView = false;
+  let pristine = true;
+
+  function draw(i: number, value: number) {
+    values[i] = value;
+    const shape = unfold(value);
+    panels[i]
+      .querySelectorAll('[data-outline]')
+      .forEach((el) => el.setAttribute('points', shape.outline));
+    panels[i]
+      .querySelectorAll<SVGElement>('[data-facet]')
+      .forEach((el) => el.setAttribute('points', shape.faces[Number(el.dataset.facet)]));
+    panels[i].querySelector('[data-grooves]')!.setAttribute('opacity', String(shape.contrast));
+    panels[i].querySelectorAll('[data-rail]').forEach((el) => el.setAttribute('d', shape.rail));
+    panels[i].querySelector('[data-wall]')!.setAttribute('rx', String(shape.glow));
+    panels[i].querySelector('[data-pool]')!.setAttribute('rx', String(shape.pool));
+    panels[i].querySelector('[data-falloff]')!.setAttribute('rx', String(shape.pool * 0.87));
+    const grip = grips[i];
+    grip.style.cssText = gripPosition(shape, shades[i].direction);
+    grip.setAttribute('aria-valuenow', String(Math.round(value)));
+    grip.setAttribute('aria-valuetext', Math.round(value) + ' ' + controls.dataset.degree);
+  }
+
+  function edit(i: number, to: number, ease = true) {
+    lastSide = i;
+    move(i, to, ease);
+    if (split) move(1 - i, to, ease);
+  }
+
+  function move(i: number, to: number, ease = true) {
+    cancelAnimationFrame(frames[i]);
+    targets[i] = Math.max(0, Math.min(100, to));
+
+    if (!ease || !inView || reduce.matches) {
+      draw(i, targets[i]);
+      return;
+    }
+    const from = values[i];
+    const start = performance.now();
+    const step = (now: number) => {
+      const t = Math.min(1, Math.max(0, (now - start) / 670));
+      draw(i, from + (targets[i] - from) * (1 - (1 - t) ** 3));
+      if (t < 1) frames[i] = requestAnimationFrame(step);
+    };
+    frames[i] = requestAnimationFrame(step);
+  }
+
+  function angle(event: PointerEvent) {
+    const bounds = stage.getBoundingClientRect();
+    const x = ((event.clientX - bounds.left) * sheet.width) / bounds.width - sheet.x;
+    const y = ((event.clientY - bounds.top) * sheet.height) / bounds.height - sheet.y;
+    return Math.atan2(y, x);
+  }
+
+  function begin(event: PointerEvent, i: number) {
+    if (!event.isPrimary || event.button !== 0) return;
+    pristine = false;
+    edit(i, values[i], false);
+    const grip = grips[i];
+    const start = values[i];
+    const theta = angle(event);
+    let dragged = false;
+    grip.focus({ preventScroll: true });
+    grip.setPointerCapture(event.pointerId);
+    grip.classList.add('held');
+    arcs[i].setAttribute('opacity', '.65');
+    const drag = (e: PointerEvent) => {
+      if (e.pointerId !== event.pointerId) return;
+      if (Math.hypot(e.clientX - event.clientX, e.clientY - event.clientY) > 4) dragged = true;
+      if (!dragged) return;
+      const a = angle(e) - theta;
+      const change = Math.atan2(Math.sin(a), Math.cos(a));
+      edit(i, start + (shades[i].direction * change * 100) / travel, false);
+    };
+    const finish = (e: PointerEvent) => {
+      if (e.pointerId !== event.pointerId) return;
+      grip.removeEventListener('pointermove', drag);
+      grip.removeEventListener('pointerup', finish);
+      grip.removeEventListener('lostpointercapture', finish);
+      grip.classList.remove('held');
+      arcs[i].setAttribute('opacity', '0');
+      if (!dragged && e.type === 'pointerup') edit(i, start >= 50 ? 0 : 100);
+    };
+    grip.addEventListener('pointermove', drag);
+    grip.addEventListener('pointerup', finish);
+    grip.addEventListener('lostpointercapture', finish);
+  }
+
+  grips.forEach((grip, i) => {
+    grip.hidden = false;
+    grip.addEventListener('pointerdown', (e) => begin(e, i));
+    panels[i].addEventListener('pointerdown', (e) => begin(e, i));
+    grip.addEventListener('keydown', (e) => {
+      const v = targets[i];
+      const step = e.shiftKey ? 20 : 5;
+      const keys: Record<string, number> = {
+        ArrowLeft: v - step,
+        ArrowRight: v + step,
+        ArrowDown: v - step,
+        ArrowUp: v + step,
+        PageDown: v - 20,
+        PageUp: v + 20,
+        Home: 0,
+        End: 100,
+        Enter: v >= 50 ? 0 : 100,
+        ' ': v >= 50 ? 0 : 100,
+      };
+      if (!Object.hasOwn(keys, e.key)) return;
+      e.preventDefault();
+      pristine = false;
+      edit(i, keys[e.key], !e.key.startsWith('Arrow'));
+    });
+  });
+
+  controls.hidden = false;
+  toggle.addEventListener('click', () => {
+    pristine = false;
+    if (split) {
+      split.forEach((value, i) => move(i, value));
+      split = undefined;
+    } else {
+      split = [...targets];
+      const match = targets[lastSide];
+      shades.forEach((_, i) => move(i, match));
+    }
+    label.textContent = (split ? toggle.dataset.undo : toggle.dataset.link)!;
+    help.textContent = (split ? help.dataset.linked : help.dataset.split)!;
+  });
+  function settle() {
+    targets.forEach((t, i) => move(i, t, false));
+  }
+  reduce.addEventListener('change', settle);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) settle();
+  });
+  new IntersectionObserver(([entry]) => {
+    inView = entry.isIntersecting;
+    if (!inView) settle();
+    else if (pristine && !reduce.matches) {
+      shades.forEach((shade, i) => {
+        draw(i, shade.start * 0.6);
+        move(i, shade.start);
+      });
+      pristine = false;
+    }
+  }).observe(stage);
+</script>
+
+<style>
+  .paper-study {
+    --note-ink: #ad3516;
+    --warm: #20151a;
+    --auburn: #fff5dc;
+    --vermilion: #ffae65;
+    color: var(--auburn);
+    font-family: var(--font-body);
+  }
+  .atelier {
+    display: grid;
+    position: relative;
+    isolation: isolate;
+    grid-template-columns: 40.5% 59.5%;
+    align-items: center;
+    overflow: clip;
+    background: linear-gradient(112deg, #18151b, var(--warm) 49%, #321c1a);
+    min-height: min(calc(100svh - var(--header-height)), 75vw);
+    padding: max(3vw, 38px) 1.45vw max(3vw, 38px) var(--page-edge);
+  }
+  .fold-copy {
+    z-index: 1;
+    padding-bottom: 2vw;
+  }
+  .fold-copy h1,
+  .question h2 {
+    font-family: var(--font-display);
+    font-weight: 440;
+    letter-spacing: -0.065em;
+    line-height: 1.01;
+    font-size: 5.45vw;
+  }
+  .fold-copy em {
+    display: block;
+    font-weight: 430;
+    color: var(--vermilion);
+  }
+  .fold-copy p {
+    max-width: min(33vw, 36ch);
+    text-wrap: pretty;
+    margin: 1.35em 0 1em;
+    font-size: clamp(1.15rem, 1.5vw, 1.75rem);
+    line-height: 1.45;
+    letter-spacing: -0.018em;
+  }
+  .fold-copy strong {
+    font-weight: 650;
+  }
+  .paper-study a,
+  .paper-caption button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    gap: 0.6em;
+    color: var(--vermilion);
+    font-size: clamp(1.05rem, 1.3vw, 1.48rem);
+    font-weight: 600;
+    line-height: 1.24;
+    text-decoration: none;
+    letter-spacing: -0.02em;
+  }
+  .paper-study a:hover,
+  .paper-caption button:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+  .paper-study :focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 5px;
+  }
+  .fibre {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    mix-blend-mode: soft-light;
+    opacity: 0.38;
+  }
+  .lamp-figure {
+    min-width: 0;
+  }
+  .paper-lamp {
+    position: relative;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .cutout {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .paper-lamp:has(.grip:not([hidden])) :global([data-paper]) {
+    cursor: grab;
+    touch-action: none;
+  }
+  .grip {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    width: clamp(46px, 3.9vw, 68px);
+    aspect-ratio: 1;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px solid #ffd488ad;
+    color: #2e1710;
+    background: #fffaeb;
+    box-shadow: 1px 4px 8px #641e141f;
+    touch-action: none;
+    cursor: grab;
+  }
+  .grip svg {
+    transform: rotate(var(--tilt));
+  }
+  .grip.held,
+  .grip:hover,
+  .grip:focus-visible {
+    color: #fffbe6;
+    background: #431e13;
+  }
+  .grip:focus-visible {
+    outline-color: var(--auburn);
+  }
+  .grip.held {
+    cursor: grabbing;
+  }
+  .paper-caption {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2.4vw;
+    font-size: clamp(1.05rem, 1.22vw, 1.36rem);
+    margin-top: 1.15vw;
+    line-height: 1.33;
+    letter-spacing: -0.015em;
+  }
+  .paper-caption button {
+    background: none;
+    border: 0;
+    padding: 0;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .question {
+    display: grid;
+    align-items: start;
+    grid-template-columns: 0.95fr 1fr;
+    gap: 8vw;
+    background: var(--paper);
+    color: var(--ink);
+    padding: clamp(66px, 9vw, 184px) var(--page-edge);
+  }
+  .question h2 {
+    color: var(--note-ink);
+    font-weight: 400;
+    font-size: 5.95vw;
+    text-wrap: balance;
+  }
+  .fold-prose {
+    border-bottom: 1px solid var(--line);
+  }
+  .fold-prose details {
+    border-top: 1px solid var(--line);
+    padding: 1.15em 0;
+  }
+  .fold-prose summary {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    font: 500 clamp(1.55rem, 2.45vw, 3.1rem)/1.15 var(--font-display);
+    letter-spacing: -0.045em;
+    list-style: none;
+    min-height: 44px;
+    cursor: pointer;
+  }
+  .fold-prose summary::-webkit-details-marker {
+    display: none;
+  }
+  .fold-prose summary::after {
+    content: '';
+    margin-left: auto;
+    border-top: 2px solid;
+    border-right: 2px solid;
+    width: 0.42em;
+    height: 0.42em;
+    transform: translate(-40%, -25%) rotate(135deg);
+  }
+  .fold-prose [open] summary::after {
+    transform: translate(-40%, 15%) rotate(-45deg);
+  }
+  .fold-prose p {
+    margin: 1em 0;
+    max-width: 48ch;
+    line-height: 1.5;
+    font-size: clamp(1.16rem, 1.45vw, 1.56rem);
+    letter-spacing: -0.015em;
+  }
+  .fold-prose a,
+  .fold-prose summary:hover {
+    color: var(--note-ink);
+  }
+  :global(html[data-theme='dark']) .paper-study {
+    --note-ink: #ffb875;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .grip {
+      transition:
+        color 0.2s,
+        background-color 0.2s;
+    }
+    .paper-lamp :global(.arc) {
+      transition: opacity 0.2s;
+    }
+  }
+  @media (max-width: 930px) {
+    .paper-caption {
+      justify-content: space-around;
+    }
+    .paper-caption p {
+      max-width: 18ch;
+    }
+    .question {
+      gap: 4vw;
+    }
+  }
+  @media (max-width: 720px) {
+    .atelier {
+      grid-template-columns: 1fr;
+      grid-template-rows: auto auto;
+      align-content: space-evenly;
+      gap: 22px;
+      padding: 38px 0 25px;
+      min-height: min(100svh - var(--header-height), 230vw);
+    }
+    .fold-copy {
+      padding: 0 6vw;
+    }
+    .fold-copy h1 {
+      font-size: clamp(2.6rem, 11.9vw, 4.8rem);
+    }
+    .fold-copy p {
+      max-width: 39ch;
+      margin-block: 1em 0.48em;
+      font-size: clamp(1.1rem, 3.9vw, 1.32rem);
+      line-height: 1.36;
+    }
+    .lamp-figure {
+      width: min(95%, 520px);
+      margin: auto;
+    }
+    .paper-caption {
+      padding-inline: 3vw;
+      margin-top: 22px;
+      justify-content: space-between;
+    }
+    .paper-caption p {
+      max-width: 19ch;
+    }
+    .question {
+      grid-template-columns: 1fr;
+      gap: 36px;
+      padding-inline: 6vw;
+    }
+    .question h2 {
+      font-size: clamp(3rem, 12vw, 4.8rem);
+    }
+  }
+  @media (max-width: 365px) {
+    .paper-caption {
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+    }
+    .paper-caption p {
+      max-width: none;
+    }
+  }
+</style>

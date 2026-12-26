@@ -1,0 +1,59 @@
+name: A Gesture in the Round
+summary: A tool for motion should keep the order and the waiting, which a drawn line leaves out.
+gesture: Turn the drawing and see what it was hiding.
+accent: '#0071e3'
+copy:
+  title1: A drawing is
+  title2: the shadow
+  title3: of a gesture.
+  identityLead: I’m
+  identity: I work in human-computer interaction and graphics, on tools for drawing, editing and making motion.
+  label: Interactive sketch
+  stage: A drawn gesture, shown as a solid with time as its depth. Drag to turn it, or use the arrow keys.
+  turn: Turn the drawing
+  turnPaper: Paper
+  turnSide: Side
+  apart: Take it apart
+  whole: Put it together
+  draw: Draw your own
+  drawAgain: Draw again
+  drawHere: Draw on the paper. Your pace counts too.
+  cancel: Cancel
+  reset: Start over
+  drag: Drag to turn it
+  swipe: Swipe sideways to turn it
+  crossingTitle: One crossing, two visits
+  crossing: Draw a figure eight and the line crosses itself once. The hand goes through that place twice. An editor that keeps only the line cannot tell which visit you mean.
+  crossingDo: Turned, they stand apart. Take hold of one and move it.
+  crossingLink: Read the essay about this crossing
+  firstVisit: First visit
+  secondVisit: Second visit
+  visitStill: still here
+  visitMoved: moved
+  visitHelp: Drag, or use the arrow keys, to move this visit.
+  pauseTitle: How long is shy?
+  pause: Lu Lyu’s elephant raises a flower, waits, and lets it settle. Lyu chose the mechanism for that rhythm. On paper the wait takes no ink at all.
+  pauseDo: I chose a sample pause for this sketch of her gesture. Pull it and watch the drawing.
+  pauseName: The pause
+  pauseHelp: Length of the pause, in seconds
+  seconds: s
+  secondsLong: seconds
+  drawingSame: The drawing has not changed
+  photoAlt: The finished shy elephant automaton, holding a flower, mounted on a white panel.
+  photoCredit: Shy elephant by Lu Lyu, designed with MotionSmith. CHI 2026.
+  pauseLink: See how it was made
+  yoursTitle: Now yours
+  yours: Draw anything, at the speed you mean it. Then turn it around.
+  yoursTook: 'You took {time} seconds.'
+  yoursNoCrossing: You never crossed your own line.
+  yoursOneCrossing: You crossed your own line once.
+  yoursCrossings: 'You crossed your own line {count} times.'
+  yoursPause: 'Your longest wait was {time} seconds, and the paper does not show it.'
+  yoursNoPause: You never stopped.
+  yoursTooShort: That was too short to turn. Try a longer stroke.
+  save: Save it as an STL
+  nextTitle: What I want to make
+  next: Generating a movement is getting easier. Changing the one part that feels wrong, and keeping everything that already feels right, is still hard. I want tools that hold the whole gesture, so an artist can reach in and move one moment of it.
+  nextQuestion: The question I want to take to robots is the same one. If a machine learns a movement from my hand, can I correct a single moment and trust it with the rest?
+  nextPaper: MotionSmith at CHI 2026
+  nextEssay: When Doing the Task Is Not Enough
