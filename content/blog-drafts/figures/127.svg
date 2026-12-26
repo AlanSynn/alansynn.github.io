@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title">
+<title id="title">Hold the strip against the table with one hand and use the other to lift the end. The two strips bend by different amounts.</title>
+<rect x="0" y="0" width="400" height="240" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="166" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Hold</text>
+<text x="352" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Lift</text>
+<text x="20" y="73" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Strip A</text>
+<rect x="18" y="106" width="205" height="16" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M29 103H222Q305 103 365 45" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M166 69L166 96" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M166 96L162.64 89.86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M166 96L169.36 89.86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M358 78L358 56" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M358 56L361.36 62.14" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M358 56L354.64 62.14" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="20" y="172" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Strip B</text>
+<rect x="18" y="205" width="205" height="16" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M29 202H222Q305 202 365 175" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M166 168L166 195" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M166 195L162.64 188.86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M166 195L169.36 188.86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M358 208L358 186" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M358 186L361.36 192.14" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M358 186L354.64 192.14" stroke="#15171c" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

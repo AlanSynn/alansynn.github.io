@@ -1,21 +1,30 @@
 # The Person Behind the Preference
 
+I would put a small option on a request to have an object repaired.
+
+*Let me be there when you open it.*
+
+Imagine that I have taken an old clock to a repair shop. I would like to see what is inside. If you are going to recommend a repairer to me, it may be helpful to know that. How much would it help you to know why?
+
+| Why the clock matters | What I might ask |
+| --- | --- |
+| I want to learn how it works | Let me open it |
+| It belonged to my father | Let me open it |
+| It belonged to my father | Please open it for me |
+
+There are two difficulties here for anyone trying to infer my preferences. If you know what I did, you may have very little idea of why I did it. If you know why I care about the clock, you may still have a very difficult time predicting what I will do. Perhaps I want to use the same tools my father used. Perhaps the thought of damaging something he cared for makes me unwilling to touch it.
+
+I think it is a very interesting problem for AI to understand enough about a person to offer them the kind of help they want. I also think it would be unfortunate if I had to explain my relationship with my father to a piece of software in order to find a shop with a chair next to the workbench.
+
+There is a simple design decision available to the person making the service. Let the shop tell me whether I can sit there.
+
+A service might learn to predict the request well. I hope it leaves me a way to make it for the very first time. That may be the day my reason for wanting to be there has come into existence.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** P. Knowledge, meaning, and life after common measures | **Candidate tags:** ethics, participatory-design
 
-Two people can want the same action for very different reasons. Someone might choose to repair a family object themselves because they enjoy the craft. Another might value the activity as a way of remaining connected to the person who owned it. A system that predicts the choice accurately may still have little information about the commitments through which either person understands the activity.
-
-Now consider a sibling who pays a skilled repairer to do the work out of fear of damaging the heirloom. We have the reverse problem. The same attachment that brought one person to the workbench has kept the other away.
-
-A system that learns a regular pattern of behavior may have difficulty interpreting a decision that appears to contradict the pattern. The decision may be understandable through a relationship or responsibility the earlier observations did not reveal. Asking for more examples of the original behavior would not necessarily help.
-
-Imagine a person who usually delegates household repairs but wants to restore a particular family object themselves. An assistant could accommodate the request without knowing why the object matters. If it later offers to replace the object, however, a better understanding of the commitment could become relevant. Whether that explanation is needed depends on the decision for which the assistant is providing help.
-
-Of course, people should not have to disclose their reasons whenever they want to make a choice. A useful technology can often accommodate a preference without investigating the person's life. The opportunity is to recognize when an explanation would help support the activity, and when respecting a choice is sufficient.
-
-I would put a small option on the request to have an object repaired. “Let me be there when you open it.” The repairer can honor that choice without a theory of whether the owner is curious, anxious or remembering someone who used to work with the same tools.
-
-A service might learn to predict the request quite well. I hope it leaves me a way to make it for the very first time. That may be the day my reason for wanting to be there has come into existence.
-
-## Editorial source notes
-
 Reading leads: value-sensitive design, autonomy, contextual integrity, and philosophical work on reasons for action. Distinct from 82 (context scope), 19 (preference formation), and 70 (robot correction): focus on reasons and commitments underlying a choice.
+
+</details>

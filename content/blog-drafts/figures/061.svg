@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" role="img" aria-labelledby="title">
+<title id="title">Two cheeks have the same outline, eyes and smile. The lines made by the tool run across one cheek and turn with the smile on the other.</title>
+<rect x="0" y="0" width="400" height="195" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="107" cy="82" r="71" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="80" cy="63" r="4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="134" cy="63" r="4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M76 99 q31 32 62 0" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M52 85 q12 0.0 24 0 M162 85 q-12 0.0 -24 0" stroke="#257de0" stroke-width="1.4" fill="none"/>
+<path d="M52 90 q12 0.0 24 0 M162 90 q-12 0.0 -24 0" stroke="#257de0" stroke-width="1.4" fill="none"/>
+<path d="M52 95 q12 0.0 24 0 M162 95 q-12 0.0 -24 0" stroke="#257de0" stroke-width="1.4" fill="none"/>
+<circle cx="293" cy="82" r="71" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="266" cy="63" r="4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="320" cy="63" r="4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M262 99 q31 32 62 0" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M238 68 q12 7.65 24 17 M348 68 q-12 7.65 -24 17" stroke="#257de0" stroke-width="1.4" fill="none"/>
+<path d="M238 73 q12 7.65 24 17 M348 73 q-12 7.65 -24 17" stroke="#257de0" stroke-width="1.4" fill="none"/>
+<path d="M238 78 q12 7.65 24 17 M348 78 q-12 7.65 -24 17" stroke="#257de0" stroke-width="1.4" fill="none"/>
+<text x="107" y="182" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Across the face</text>
+<text x="293" y="182" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">With the smile</text>
+</g>
+</svg>

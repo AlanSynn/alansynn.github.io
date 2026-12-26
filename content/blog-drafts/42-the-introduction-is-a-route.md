@@ -1,10 +1,10 @@
 # The Introduction Is a Route
 
-**Status:** Long-form editorial manuscript | **Theme:** Writing, explanation, and representation | **Candidate tags:** academia, education
+Try stopping the introduction a sentence before the name of the system appears. Ask a reader what they would try with a pencil. If their idea would work, we owe them an explanation of why we built a machine. If it almost works, their first difficulty may be exactly where the technical explanation belongs.
 
-The introduction of a paper should give a reader a reason to want the next part of the paper. They may begin with little knowledge of the activity the researchers are investigating. A successful introduction establishes enough of that activity to let the reader recognize the problem and understand what the contribution is a response to.
+For a motion sketch the pencil does a very good job of showing me where a flower should go. Turn the sheet over. Where should I put the pivot? At this point I have a reason to read about mechanism synthesis that I did not have when I first picked up the pencil.
 
-This matters especially across disciplines. A graphics researcher, a mechanical engineer, and an HCI researcher may understand an interactive system through quite different concepts. I want to find a place where those readers can begin reasoning together, before the explanation separates into the technical questions appropriate to each of them.
+I like this exercise because a reader can have a better solution than mine before I have had a chance to bias them toward it. That would be an excellent reason to discover that my introduction was missing something. It could also be a fairly serious problem with the rest of the paper.
 
 ## Beginning with the activity
 
@@ -20,21 +20,21 @@ The published MotionSmith paper places the problem in the context of that creati
 
 ## What a contribution is a response to
 
-A paper can be organized around several meaningful starting points. A mathematical paper may begin with a question that has a history in a particular field. A systems paper may begin with a property of a workload that existing architectures do not handle well. A paper on design may begin with a practice whose needs are poorly understood.
-
-In each case, the introduction establishes the relationship between the problem and the proposed contribution. We can help a reader recognize that relationship by making the condition that gives rise to the work sufficiently concrete.
-
 Suppose we introduce a mechanism design tool by saying that existing methods offer limited support for creative intent. The reader may agree with the statement without knowing exactly what support is missing. We can make it more useful by showing a situation in which a person's intention develops through using the tool. A maker sees a candidate mechanism, notices that its movement has a desirable character, and wants to modify the earlier sketch while retaining some properties of the mechanism. We now have an idea of what the workflow should make possible.
 
 The second description can also help us explain the scope of the research. We are investigating a particular relationship between the development of a motion idea and the search for a physical realization. The paper need not establish a complete account of creativity. It needs to tell us what we have learned about that relationship.
 
-The introduction is a useful place to make this boundary visible. The broader purpose explains why the distinction matters. The narrower claim explains what the research can give us reason to believe.
+Here are three possible places to end the first paragraph of an imaginary paper on the same subject. Try to guess from each what I am going to show you in the results.
+
+| Where I leave the reader | What I owe them later |
+| --- | --- |
+| No linkage follows the sketch closely enough | A closer fit |
+| A beautiful motion can't be built | Parts that work together |
+| A maker likes an accident in the simulation | A way to pursue the accident |
+
+I can put the same figure of a mechanical flower under all three introductions. I might even describe exactly the same system. A table of path errors would be quite welcome in the first paper. In the third I have already given a reader a fairly compelling reason to question the importance of the smallest number in the table.
 
 A broad motivation should not silently turn into a broad claim. A paper about one tool may be motivated by the difficulty of creative work and establish something much more specific about revising a motion. I would rather know precisely what the work helps us understand than arrive at the method expecting it to solve every difficulty named in its introduction.
-
-Try stopping the introduction a sentence before the name of the system appears. Ask a reader what they would try with a pencil. If their idea would work, we owe them an explanation of why we built a machine. If it almost works, their first difficulty may be exactly where the technical explanation belongs.
-
-For a motion sketch the pencil does a very good job of showing me where a flower should go. Turn the sheet over. Where should I put the pivot? At this point I have a reason to read about mechanism synthesis that I did not have when I first picked up the pencil.
 
 ## The technical explanation comes at a useful moment
 
@@ -46,11 +46,9 @@ There is an obvious limit to this approach. A paper cannot wait indefinitely to 
 
 We can accommodate these needs without making the prose difficult. The opening can state the kind of problem and the nature of the contribution early. The following paragraphs can establish the relationships that make the contribution consequential. The technical account can become more detailed when the reader has the relevant vocabulary.
 
-This is why I prefer to think about the route through a paper rather than a fixed template for introductions. The appropriate route depends on what the reader is likely to understand already. We need to provide enough information for readers to reach the claim, but avoid asking them to carry details that they cannot yet use.
+I have written [elsewhere](37-the-reader-has-no-context-window.md) about how much a short sentence can ask of a reader. I think there is a related temptation in writing a paper. By the time I sit down to write the introduction, I can explain how every component works. It takes a surprising amount of effort to reconstruct the state of mind in which I had a good reason to build one.
 
 ## A question that survives the introduction
-
-A good introduction should leave a reader with more than the ability to repeat a list of contributions. I would like them to have a question in mind.
 
 For a tool such as MotionSmith, that question could concern how a person develops an idea for a movement while also finding a mechanism that can be fabricated. Someone from HCI might be interested in the person's opportunity to reconsider a design. Someone from graphics might want to know how the motion is represented and edited. Someone from mechanical engineering might be interested in which families of mechanisms the search can realize. The introduction gives these readers a common activity to which their more specialized questions belong.
 
@@ -58,10 +56,17 @@ A different paper may require a different arrangement. An algorithmic advance ca
 
 One test I would use is to ask a reader who has only read the introduction to explain the work to someone else. They should be able to describe the activity, state the problem the researchers decided to investigate, and explain why the proposed change might matter. Their explanation need not reproduce the technical detail that belongs later in the paper.
 
-An introduction has done something valuable when the reader acquires a question of their own about the contribution. The method and results can then become answers to a question the reader understands, rather than information they must assemble into a reason for the paper to exist.
+I would ask one more question when they get to the results. Is there anything they were looking forward to seeing that I forgot to show them?
 
-## Editorial source and claim notes
+It would be rather embarrassing to get all the way through the paper and find that the person with the pencil still has a better way of making the flower. It would be considerably worse if they had given up looking for an answer before I got around to telling them why mine might work.
+
+<details>
+<summary>Editorial source and claim notes</summary>
+
+**Status:** Long-form editorial manuscript | **Theme:** Writing, explanation, and representation | **Candidate tags:** academia, education
 
 Checked public MotionSmith CHI 2026 paper, Introduction, Sections 4.1–4.3 and 5.2.1, available [here](https://alansynn.com/motionsmith/static/pdfs/motionsmith-chi-2026.pdf); public [project](https://alansynn.com/projects/motionsmith/). Full-text extraction was available; PDF page-image calls failed due to file size/cache. Paraphrase the author's published work, not an invented account of drafting the paper. The route metaphor and reader exercise are editorial arguments; no experiment on introductions was conducted. Link to draft 37 as a companion, but avoid reproducing its linguistic findings.
 
 Editorial status: source-checked at the level stated above; author approval, independent human reading, and publication conversion remain pending.
+
+</details>

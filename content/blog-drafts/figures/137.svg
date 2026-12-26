@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="244" viewBox="0 0 400 244" role="img" aria-labelledby="title">
+<title id="title">The first quarter turn takes one second in A and two in B and C. B finishes in four seconds, C in five.</title>
+<rect x="0" y="0" width="400" height="244" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="16" y="15" width="17" height="17" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="44" y="30" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">First 90°</text>
+<rect x="199" y="15" width="17" height="17" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="227" y="30" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Other 270°</text>
+<path d="M50 47L50 201" stroke="#d3d7dd" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M114 47L114 201" stroke="#d3d7dd" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M178 47L178 201" stroke="#d3d7dd" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M242 47L242 201" stroke="#d3d7dd" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M306 47L306 201" stroke="#d3d7dd" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M370 47L370 201" stroke="#d3d7dd" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<text x="50" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">0 s</text>
+<text x="114" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">1 s</text>
+<text x="178" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">2 s</text>
+<text x="242" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">3 s</text>
+<text x="306" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">4 s</text>
+<text x="370" y="224" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">5 s</text>
+<text x="22" y="77" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">A</text>
+<rect x="50" y="55" width="64" height="30" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="114" y="55" width="192" height="30" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="22" y="127" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">B</text>
+<rect x="50" y="105" width="128" height="30" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="178" y="105" width="128" height="30" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="22" y="177" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">C</text>
+<rect x="50" y="155" width="128" height="30" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="178" y="155" width="192" height="30" stroke="#15171c" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

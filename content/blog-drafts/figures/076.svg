@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="164" viewBox="0 0 400 164" role="img" aria-labelledby="title">
+<title id="title">The same instant of release is preceded by three possible histories. First visible slip occurs before lift, at the turn or after contact with a shelf.</title>
+<rect x="0" y="0" width="400" height="164" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="93" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Lift</text>
+<path d="M93 40L93 128" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<text x="182" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Turn</text>
+<path d="M182 40L182 128" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<text x="260" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Shelf</text>
+<path d="M260 40L260 128" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<text x="344" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Drop</text>
+<path d="M344 40L344 128" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M36 53L344 53" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="60" cy="53" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M60 53L344 53" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="344" cy="53" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<path d="M36 87L344 87" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="182" cy="87" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M182 87L344 87" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="344" cy="87" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<path d="M36 121L344 121" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="289" cy="121" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M289 121L344 121" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="344" cy="121" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="102" cy="147" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="117" y="153" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">First visible slip</text>
+</g>
+</svg>

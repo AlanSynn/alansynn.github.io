@@ -1,21 +1,28 @@
 # The Person Who Signs Their Name
 
-**Status:** English working draft | **Theme:** O. Careers, institutions, and the economics of expertise | **Candidate tags:** ethics, sociology-of-science
+I am willing to sign my name to a paper containing a figure I did not draw, measurements I did not personally make and an argument one of my collaborators had to explain to me several times before I understood it.
 
-The name on a report may once have given us a reasonable indication of who performed much of the work of writing it. Increasingly, it can tell us something different: who has agreed to explain the report, answer for its use, and arrange for its correction if the conclusions prove mistaken.
+I would hesitate to sign my name to a report I had written every word of if I were unable to do anything about a mistake I had found in it.
 
-It may still tell us something important. The person could be the one who has undertaken to answer questions about the report, correct it when a mistake is found, and explain why it was used to make a decision. Those obligations are different from the work of composing the document.
+This is one reason I am somewhat puzzled by the reassurance that a human being will always sign off on an analysis produced by AI. I want to know what happens on the day the person whose name goes at the bottom of the page thinks the analysis is wrong.
 
-Machine-assisted production makes the distinction between preparing an account and accepting responsibility for it particularly consequential. A professional may have access to an extraordinary ability to generate analyses. The organization still needs to decide who can authorize their use and what that authorization means.
+| Thursday evening | Friday morning |
+| --- | --- |
+| I find a column missing | Can I get the original data? |
+| The provider needs another day | Can I delay the decision? |
+| The figures change | Who can recall the old report? |
 
-There is a danger in placing someone's name on a process they cannot understand or influence. A nominally responsible person may have too little time or information to carry out the obligations assigned to them. Requiring a signature does not resolve that problem.
-
-A person reviewing a generated analysis may discover that the data needed to verify its central claim are held by another organization. Giving them responsibility for the analysis without arranging access to that evidence makes their role difficult to fulfill. A meaningful commitment requires conditions under which the signatory can investigate and, if necessary, decline to authorize the result.
+Suppose the answer to the first two questions is no. I can still refuse to put my name on the report. If somebody else can sign it ten minutes later without knowing why I declined, the organization has arranged a remarkably efficient way of finding the person least likely to notice a problem.
 
 I would ask an institution that requires a human signature to show me the last report delayed by a refusal to sign. What happened to the deadline? Who paid for a second analysis? Did the next report arrive early enough to permit the same objection?
 
-There may be a long run of excellent reports and no refusals at all. Then try the question in advance. If my name is needed on Friday and I discover a missing column on Thursday night, how do I get Monday? That small piece of the calendar tells me quite a lot about what my name is worth.
+There may be a long run of excellent reports and no refusals at all. Then try the question in advance. If my name is needed on Friday and I discover a missing column on Thursday night, how do I get Monday? That small piece of the calendar tells me a lot about what my name is worth.
 
-## Editorial source notes
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** O. Careers, institutions, and the economics of expertise | **Candidate tags:** ethics, sociology-of-science
 
 Reading leads: research authorship standards, professional accountability, and Elish's moral crumple zone. Distinct from 11: focus on prospective responsibility and authority rather than historical credit.
+
+</details>

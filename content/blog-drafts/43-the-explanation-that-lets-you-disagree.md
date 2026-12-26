@@ -1,19 +1,29 @@
 # The Explanation That Lets You Disagree
 
-**Status:** English working draft | **Theme:** G. Writing, explanation, and representation | **Candidate tags:** philosophy-of-science, computer-science
+The program is slow because the workers are waiting for one another.
 
-An explanation of a slow program becomes useful to an engineer when it suggests something specific to investigate. Saying that the architecture does not scale leaves many possible causes open. A claim that workers contend for the same lock suggests an observable relationship between the number of workers and the time they spend waiting.
-
-We can examine the proposed relationship through the behavior of the system. If workers wait on the same lock, increasing their number may increase waiting rather than throughput. We can inspect that possibility, change the locking behavior, and see what happens. The explanation gives us a way to discover that it was wrong.
-
-If the worker's delay rises with the number of workers, contention remains a plausible explanation. If the delay is unchanged when the lock is removed in a controlled test, another account deserves attention. The observation becomes useful because the explanations lead us to expect different results from a particular intervention.
-
-This is a useful property of scientific writing. A reader should be able to follow an account far enough to identify where they disagree. Perhaps they accept the observations but think the mechanism is different. Perhaps the mechanism seems plausible but they think an assumption will fail in another setting. These disagreements can lead somewhere because the explanation has made its dependencies visible.
+I find this a particularly irritating explanation to receive from an intelligent assistant. I am quite likely to agree with it. I may even have given the assistant a trace showing exactly how long each worker waits. What do either of us know now that we didn't know when I sent the question?
 
 Suppose the lock protects a count of jobs completed. Here is the sentence I would pay an agent to add to the diagnosis. “If I am right, giving each worker its own counter should make the delay much smaller even if we keep the total number of increments fixed.”
 
-Suppose the delay remains. Perhaps the workers are still waiting on the same output file. Perhaps the separate counters sit on the same cache line. My new sentence can be wrong in several ways, which is precisely why it is useful. The next engineer can open the program at a particular line and begin to disagree with me.
+Here is a complication. At the end of every job a worker also writes a line to a shared file. For a small experiment I can keep a separate log for each worker and combine the logs afterward. I can do the same with the counts. Assume all we need is the final count and a record of each job. Which change should I try first?
 
-## Editorial source notes
+| If the delay comes from | Private counters | Private logs |
+| --- | --- | --- |
+| Updating the count | Expect relief | Little change |
+| Waiting on the file | Little change | Expect relief |
+
+I have made rather strong assumptions for the privilege of drawing this table. I am assuming I can change one source of delay without substantially affecting the other. Remove the wait for the counter and I may deliver a great many workers to the file at the same time. Two very good diagnoses might each be followed by a pretty disappointing speedup.
+
+So try both changes together too. Keep an eye on the time spent waiting at each place, and include the time to put the records back together before announcing a victory.
+
+I like the fact that I can have a substantive disagreement with the table before running a single experiment. The original sentence might be true in every case I have described. Its author has bought my agreement at the expense of giving me almost nothing to argue with.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** G. Writing, explanation, and representation | **Candidate tags:** philosophy-of-science, computer-science
 
 Reading leads: mechanistic explanation, interventionist accounts of causality, and performance diagnosis in systems. Expand with a concrete trace and two competing hypotheses; avoid claiming that all useful explanations must be causal.
+
+</details>

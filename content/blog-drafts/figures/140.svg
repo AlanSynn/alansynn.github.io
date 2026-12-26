@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="181" viewBox="0 0 400 181" role="img" aria-labelledby="title">
+<title id="title">Three possible frames. The bird intersects a straight branch, stands higher on it, or pushes the branch down.</title>
+<rect x="0" y="0" width="400" height="181" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="66" y="29" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Collision</text>
+<circle cx="66" cy="109" r="26" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="82" cy="84" r="16" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="86" cy="81" r="2" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M98 80l15 7h-16Z" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M71 103Q38 89 28 114Q57 126 71 103Z" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M59 134L59 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M56 140L64 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M74 134L74 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M71 140L79 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M14 125Q66 125 118 125" stroke="#15171c" stroke-width="4" fill="none"/>
+<text x="199" y="29" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Lift the bird</text>
+<circle cx="199" cy="93" r="26" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="215" cy="68" r="16" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="219" cy="65" r="2" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M231 64l15 7h-16Z" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M204 87Q171 73 161 98Q190 110 204 87Z" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M192 118L192 124" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M189 124L197 124" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M207 118L207 124" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M204 124L212 124" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M147 125Q199 125 251 125" stroke="#15171c" stroke-width="4" fill="none"/>
+<text x="333" y="29" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Bend it</text>
+<circle cx="333" cy="109" r="26" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="349" cy="84" r="16" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="353" cy="81" r="2" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M365 80l15 7h-16Z" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M338 103Q305 89 295 114Q324 126 338 103Z" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M326 134L326 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M323 140L331 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M341 134L341 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M338 140L346 140" stroke="#15171c" stroke-width="2.2" fill="none"/>
+<path d="M281 125Q333 157 385 125" stroke="#15171c" stroke-width="4" fill="none"/>
+</g>
+</svg>

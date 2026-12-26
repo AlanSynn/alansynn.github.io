@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="239" viewBox="0 0 400 239" role="img" aria-labelledby="title">
+<title id="title">After automation four days were spent on investigation. Daily reports then occupied the entire week.</title>
+<rect x="0" y="0" width="400" height="239" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="147" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">M</text>
+<text x="200" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">T</text>
+<text x="253" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">W</text>
+<text x="306" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">T</text>
+<text x="359" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">F</text>
+<text x="16" y="67" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Before</text>
+<text x="16" y="117" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">First month</text>
+<text x="16" y="167" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Later</text>
+<rect x="123" y="43" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="176" y="43" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="229" y="43" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="282" y="43" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="335" y="43" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="123" y="93" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="176" y="93" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="229" y="93" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="282" y="93" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="335" y="93" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="123" y="143" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="176" y="143" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="229" y="143" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="282" y="143" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="335" y="143" width="48" height="34" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="16" y="202" width="16" height="16" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="42" y="216" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Reporting</text>
+<rect x="207" y="202" width="16" height="16" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="232" y="216" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Investigating</text>
+</g>
+</svg>

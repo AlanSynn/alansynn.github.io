@@ -1,19 +1,30 @@
 # When Two Papers Appear to Disagree
 
+I can easily convince myself that two papers are consistent with each other. This is one of the reasons I have some reservations about how I read papers.
+
+Suppose I read that a new interface makes people faster. Later, I read that it makes them slower. I go back to the first paper and find that most of the participants were beginners. Most of the participants in the second study were experienced. Now I have an explanation I can give anyone who asks me about the two papers.
+
+There is one small problem. I have yet to learn how fast any of the beginners were.
+
+Here is a possible set of results. Each entry is the time saved on the same task with the new interface. A negative number means the task took longer. In this example three quarters of the first group and one quarter of the second are beginners.
+
+| Time saved | Study A | Study B |
+| --- | ---: | ---: |
+| Beginners | 6 min | 6 min |
+| Experienced | −6 min | −6 min |
+| **Average** | **3 min** | **−3 min** |
+
+Now replace both entries in the first column above the average with 3, and both in the second with −3. I get exactly the same averages with exactly the same participants. Experience explains none of the difference.
+
+Why am I so willing to accept my first explanation? Partly because I can think of a very good reason for it. A menu that explains every step might save a beginner a trip to the documentation and cost an experienced user several unnecessary clicks. In fact I can imagine designing an interface with an option to skip those steps based on my reading of these two papers.
+
+Before building it, I would ask the authors for the first two rows of the table. If they look like the second version, I have something more interesting to do than add an option to a menu. I have to find out why even the beginners in the second study took longer.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** M. Research as a practice | **Candidate tags:** philosophy-of-science, academia
 
-Two studies of the same interface can report different results because the people in the studies are doing different kinds of work. If an approach helps experienced practitioners and frustrates beginners, we may have an opportunity to understand the practice more precisely. The difference in the results has become a question about the conditions under which the interface is useful.
-
-Sometimes the useful contribution of reading both papers is a better question. Perhaps the method is useful when a person already understands the structure of the task, and less useful while they are learning that structure. The apparent disagreement has identified a condition under which the effect might change.
-
-This is not a reason to explain away every inconsistent result. Researchers can make errors, and studies can genuinely contradict one another. It is important to distinguish a possible explanation of a discrepancy from evidence that the explanation is correct. A subsequent study might need to vary the condition that we believe accounts for the difference.
-
-The next investigation could compare experienced and novice users under a common task while examining how each understands the available operations. If the predicted difference does not appear, the expertise-based explanation deserves reconsideration. This makes a possible reconciliation of two papers into a question that can be investigated.
-
-Here is a result worth hoping for in a follow-up. Novices are faster with the new interface, experienced people are slower with it, and both original groups estimated their own average correctly. A class of beginners and a roomful of professionals would now have excellent reasons to buy different products.
-
-I would give this explanation one chance to fail before repeating it. Ask both teams for the comparison *within* each level of experience they actually observed. If the studies disagree even there, a very satisfying story about the mix of participants has bought us remarkably little.
-
-## Editorial source notes
-
 Reading leads: evidence synthesis, heterogeneous treatment effects, and the expertise reversal effect as a candidate case. Verify the two selected studies and identify whether their claims truly conflict before extending.
+
+</details>

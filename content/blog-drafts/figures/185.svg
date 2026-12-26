@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" role="img" aria-labelledby="title">
+<title id="title">An old pen rounds fast strokes more than slow ones. Repair keeps both corners square. A fixed arc rounds them equally.</title>
+<rect x="0" y="0" width="400" height="195" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="12" y="69" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Slow</text>
+<path d="M102 93V39H170" stroke="#5e646b" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M102 93V45Q102 39 108 39H170" stroke="#1d4e89" stroke-width="3" fill="none"/>
+<path d="M201 93V39H269" stroke="#5e646b" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M201 93V40Q201 39 202 39H269" stroke="#1d4e89" stroke-width="3" fill="none"/>
+<path d="M300 93V39H368" stroke="#5e646b" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M300 93V54Q300 39 315 39H368" stroke="#1d4e89" stroke-width="3" fill="none"/>
+<text x="12" y="155" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Fast</text>
+<path d="M102 179V125H170" stroke="#5e646b" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M102 179V156Q102 125 133 125H170" stroke="#1d4e89" stroke-width="3" fill="none"/>
+<path d="M201 179V125H269" stroke="#5e646b" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M201 179V126Q201 125 202 125H269" stroke="#1d4e89" stroke-width="3" fill="none"/>
+<path d="M300 179V125H368" stroke="#5e646b" stroke-width="1.2" fill="none" stroke-dasharray="3 5"/>
+<path d="M300 179V140Q300 125 315 125H368" stroke="#1d4e89" stroke-width="3" fill="none"/>
+<text x="135" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#15171c">Old pen</text>
+<text x="234" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#15171c">Repaired</text>
+<text x="334" y="24" text-anchor="middle" font-size="16" font-weight="600" fill="#15171c">Fixed arc</text>
+</g>
+</svg>

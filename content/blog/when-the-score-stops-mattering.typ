@@ -12,9 +12,15 @@
   draft: true,
 )
 
-AI will dominate quantified competition. Wherever we can specify a result, evaluate attempts, and use those evaluations to improve the next attempt, I expect machines to take over the work of getting better. This includes difficult research, clever algorithms, and improvements that once required years of specialist judgment. Difficulty can delay the process. It offers a poor claim to permanent ownership.
+I have spent a good part of my life trying to make programs run faster. If I could show you that my program took half as long as yours to do the same work, I had an argument I liked very much. You could dislike my explanation, disagree with the way I wrote the code, and have a fairly low opinion of me. I could still ask you to run it.
 
-The larger consequence will be a collapse in the authority we give to scores. We have used measured achievement to identify expertise, assign credit, select people, and justify differences in how they are treated. When the ability to produce that achievement becomes widely available through machines, the score will say less about the person presenting it. Quantitative research will keep producing useful knowledge. The career bargain built around personally producing the better number will break.
+Suppose tomorrow I give you the tool that helped me do it. By lunch your program is as fast as mine. I would be pleased to put that result in a paper about the tool. I would be considerably less pleased to take it into a conversation about my salary.
+
+That is the difficulty I want to write about. The more successful I am at making my expertise available to other people, the less convincing my favorite argument about the value of my own work becomes.
+
+I expect AI to dominate quantified competition. Wherever we can specify a result, evaluate attempts, and use those evaluations to improve the next attempt, I expect machines to take over the work of getting better. This includes difficult research, clever algorithms, and improvements that once required years of specialist judgment. Difficulty can delay the process. It offers a poor claim to permanent ownership.
+
+My more controversial prediction is that the authority we give to a winning score will collapse. We use measured achievement to select people, assign credit and justify differences in how we treat them. I think that arrangement will break well before we run out of useful things to measure.
 
 This is a prediction about the next decade, written in November 2026. Its sharpest deadline concerns work whose evaluation and repeated trials are already affordable, or become affordable within that period. I am more confident in the technical premise than in the social conclusion. Machines may become better at the work well before institutions change how they distribute rewards. I expect these two changes to move at different speeds. The second will expose disagreements about value that common scores have allowed us to leave unresolved.
 
@@ -52,9 +58,18 @@ This extends beyond incremental engineering. Large improvements, surprising math
 
 == 3. Useful results, disappearing expertise
 
-A research result can retain its scientific value while the person needed to produce it becomes less scarce. This distinction matters for understanding the collapse I expect. A faster kernel still saves time. A better mathematical construction still changes what is known. The labor required to obtain a result, the price paid for that labor, the credit given to the person presenting it, and the prestige of the venue publishing it can move in different directions.
+Let me go back to the two programs. This time I am the person who has to decide how much to pay the two engineers.
 
 Imagine a small software company comparing two developers. One spent ten years learning to diagnose performance problems. The other can now use an agent that finds and repairs the same problems. If the systems they deliver perform equally well, the company has less reason to pay for the history of effort behind the first developer's answer. The experienced developer may have other abilities. Those abilities now need to justify the difference. The old performance advantage can no longer do that work.
+
+#blogimg(
+  "/content/blog/when-the-score-stops-mattering/two-programs.svg",
+  alt: "An imagined comparison. One program starts at 80 milliseconds and the other at 40. After both engineers get the tool, both take 40.",
+  caption: [The specialist’s program is as fast as it ever was. What disappeared was the difference I could use to argue for a raise. The times are illustrative.],
+  width: 330pt,
+)
+
+Now suppose the specialist made the tool. For a while the bottom half of the drawing is a rather good argument for paying that person more. Hire one specialist and ten other people do better work. I would make that argument myself. It becomes much harder to make the next time I change jobs, if every engineer at the new company already has a copy. A widely adopted research contribution can follow me on my CV and be waiting for me on my replacement's laptop.
 
 There is limited experimental evidence for one step in this process. Noy and Zhang studied 453 professionals completing short writing tasks. Access to ChatGPT improved the assessed quality of their work and narrowed differences between participants. This was a study of bounded writing tasks rather than a study of careers or social standing. Still, it illustrates how an output score can lose some of its ability to distinguish individual producers. #link("https://doi.org/10.1126/science.adh2586")[\[5\]]
 
@@ -64,7 +79,7 @@ Ranked competition can always become more difficult. If everyone scores 90, the 
 
 Chess is an obvious and important objection. Human tournaments, ratings, prizes, and admiration have survived machines becoming better players. FIDE restricts outside assistance, and the Candidates Tournament still uses scores to select a human challenger. #link("https://handbook.fide.com/chapter/E012023")[\[6\]] Society can value human performance in its own right and preserve it. Exams, degrees, and professional qualifications can also maintain boundaries around permitted tools.
 
-The difference lies in what an institution is trying to buy. A chess tournament offers a contest between people under agreed constraints. A data center purchases useful scheduling. Its operator has a direct reason to adopt the better method. Research combines two purposes: discovering useful knowledge and distributing standing among researchers. As those purposes separate, institutions will need to explain why they retain human-only competition. The existence of a score will become a weaker justification for the broader privileges attached to winning.
+The difference lies in what an institution is trying to buy. A chess tournament offers a contest between people under agreed constraints. A data center purchases useful scheduling. Its operator has a direct reason to adopt the better method. In research we want to discover useful knowledge and we also use it to distribute standing among researchers. As those purposes separate, institutions will need to explain why they retain human-only competition. The existence of a score will become a weaker justification for the broader privileges attached to winning.
 
 I expect the separation to appear first in work where tools are permitted and results are easy to check. Hiring and paper reviewing will then face questions of attribution. What exactly does this result tell us about this applicant or author? Admissions and professional qualifications may move more slowly because they allocate scarce opportunities and have institutional backing. Their continued existence would hardly surprise me. What I expect to weaken is their ability to make a high rank look like a person's general superiority.
 
@@ -73,6 +88,8 @@ Ownership can push in the opposite direction. If the strongest models, datasets,
 This is the social risk facing the many people who have made a place for themselves through education, practice, and reliable work. They may lose bargaining power before alternative institutions are ready. Selection will continue. As common performance stops distinguishing people, capital, access, trust, relationships, visibility, and cultural standing may gain influence. The collapse of a quantitative value system could leave behind a more openly unequal society.
 
 == 4. What we have put inside objective numbers
+
+Why spend so much time defending a way of evaluating people I think we will lose? Because I am quite attached to the protection it gave me in the first paragraph of this essay. If you can decide against me without ever running my program, I would very much like to know what you are going to put in its place.
 
 Here I use objectivity to mean a representation that several subjective judgments have stabilized within a shared system of communication. It is collective subjectivity organized through procedures. The way it is organized matters. Someone chooses the categories, questions, weights, admissible evidence, and whose judgment counts. A common representation can become reliable while retaining the history of those choices.
 
@@ -158,6 +175,13 @@ I can imagine fooling myself about this second prediction quite easily. A hiring
 
 So I want to follow the people who lose a decision. Consider two applicants with access to the same tools. One has the faster program on the announced workload. The other has found a class of requests the workload leaves out, shown that the ordering reverses there, and made a persuasive case that the missing requests matter. What happens to the second applicant? Does the committee hire them, add their requests to next year's test, or do both? The second response alone would be a victory for measurement. It would leave the power of a leaderboard to allocate jobs largely intact.
 
+#blogimg(
+  "/content/blog/when-the-score-stops-mattering/two-workloads.svg",
+  alt: "A finishes first on the announced workload. B finishes first on omitted requests. The choice of workload changes the result.",
+  caption: [An imagined hiring decision. Even if B wins the job, was it for discovering the missing requests or for having the faster program on them?],
+  width: 330pt,
+)
+
 Even hiring the second applicant once would tell me little. They might simply have won an unannounced contest on a workload the employer already cared about. A stronger sign would be a repeated willingness to give people authority over which comparisons deserve to exist, including when their own entries lose on the accepted measure. This is where the social part of my forecast takes a risk that a prediction about faster code can avoid.
 
 By 2036 I expect more research and production organized around particular bodies, materials, places and shared practices. Some of the work of discovering these differences will itself become cheap. The unresolved question for my own career is who will get paid to pursue a difference once it has been discovered.
@@ -166,7 +190,9 @@ A competing future could preserve all these differences while automating much of
 
 For people outside the small group that owns frontier models and infrastructure, the remaining space may be considerably narrower than familiar advice suggests. Studying harder, polishing a skill, and learning another tool may buy time while the same machinery approaches the next target. A niche can be deeply meaningful and offer no salary. Human relationships can be cherished while institutions that pay for them have their budgets cut. An economy has no obligation to replace positions whose reasons for existing it has undermined.
 
-The future I expect contains abundant measurable achievement and the collapse of its authority as a general certificate of human worth. The research bargain that turns a better shared score into evidence of exceptional personal merit will break. A wider range of experiences, communities, and incompatible values will become visible, along with harsher conflicts over ownership and access. Scores will continue to organize machines and bounded contests. The social order that asked people to earn their place by becoming the better-scoring machine will lose its claim on them.
+There is something I would miss about being able to say, “Run my program.” It was an invitation I could extend to somebody who had no particular reason to listen to me. I still expect the machine to win that contest. I still expect the score to lose much of its authority as a certificate of human worth.
+
+What I cannot tell the next person in my position is how to get a hearing. It would be a peculiar outcome if, by making it possible for almost anybody to produce an excellent answer, we made it necessary to know somebody before anyone would look at it.
 
 == References
 

@@ -1,21 +1,32 @@
 # Feedback Is Free. Revision Is Not.
 
-**Status:** editorial draft / argument development | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, computer-science, academia
-
-A student can receive excellent feedback on a piece of writing without developing the ability to improve the next piece of writing. The feedback might identify every weak argument and suggest a more convincing structure. If the student accepts the changes, the document improves. What the student has learned remains a separate question.
-
-Suppose a teacher points out that two paragraphs reach a conclusion before introducing the evidence needed for it. The student can ask a system to reorganize the paragraphs. They could also try to explain why the original order made the argument difficult to follow. The second activity gives them a way to recognize a similar problem in another piece of writing.
-
-The useful distinction concerns how feedback becomes part of a learner's understanding. A comment has value partly through the decisions the learner can make with it. Receiving more comments can create more opportunities to learn. It can also overwhelm someone who has little idea which problem to investigate first.
-
-A later task can help us examine what has been learned. If the student recognizes the need to introduce evidence earlier in a new essay, we have one indication that the earlier feedback became useful understanding. If they can only reproduce the suggested revision, the intervention may still have improved the document, but it has given us less evidence of transfer.
-
-A capable tutor could help the learner identify a manageable revision, examine the difference it makes, and reconsider the original explanation. It could demonstrate an improved version when that example gives the learner a useful way to understand the problem. In another setting, it might be appropriate to give the student a finished revision so they can continue with a larger project.
-
 Try returning a paper with just one question in the margin. “Which sentence would you have to withdraw if the second paragraph disappeared?” Give the writer ten minutes to move, replace or defend that paragraph. Then let them read the rest of the comments.
 
 The interesting record for me is the version that exists just before the remaining advice arrives. It shows what one piece of feedback set in motion, including changes the teacher never proposed. If the student has a good reason to leave the paragraph alone, I want that reason in the record too.
 
-## Source plan
+I am interested in what happens if the author has a perfectly good answer and the teacher is wrong. Here is a little paper I might give a student. All the numbers are made up.
+
+| Paragraph | Its entire contribution |
+| --- | --- |
+| 1 | We tried the new method on ten objects. |
+| 2 | Two of them broke. |
+| 3 | The method worked on all eight objects we measured. |
+
+I can delete the second paragraph and defend every remaining sentence. I can also imagine a fairly substantial change in the reader's opinion of the method. My question in the margin has done a rather poor job of identifying the reason I need the second paragraph.
+
+A revision I would be delighted to receive is a note from the student asking me which sentence the *reader* might now be tempted to write about the work. Perhaps the method is reliable. Perhaps it improves on one that only works nine times out of ten. We haven't even settled whether the method broke the objects or the objects arrived broken.
+
+There is a modest assumption behind the exercise. I think there is educational value in finding out that a proposed improvement to a piece of writing depends on what we were trying to say. I would like the student to have a reason to argue with the next excellent revision an assistant supplies.
+
+A capable tutor could help the learner identify a manageable revision, examine the difference it makes, and reconsider the original explanation. It could demonstrate an improved version when that example gives the learner a useful way to understand the problem. In another setting, it might be appropriate to give the student a finished revision so they can continue with a larger project.
+
+In the next paper I might give the student the results on all ten objects and ask them to choose which eight photographs to show. I am much more interested in whether they have any questions about that assignment than in whether they remember my comment in the margin.
+
+<details>
+<summary>Source plan</summary>
+
+**Status:** editorial draft / argument development | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, computer-science, academia
 
 Reading leads: Hattie and Timperley's The Power of Feedback, formative assessment, self-regulated learning, and cognitive apprenticeship. Checked related evidence: [Liang et al. on automated manuscript feedback](https://arxiv.org/abs/2310.01783) (a research-feedback study, not proof of student learning); [Collins and Kapur on cognitive apprenticeship](https://doi.org/10.1017/9781108888295.010).
+
+</details>

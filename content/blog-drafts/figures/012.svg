@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="224" viewBox="0 0 400 224" role="img" aria-labelledby="title">
+<title id="title">The dot lies exactly on the path. At the requested instant it should be a quarter turn farther along.</title>
+<rect x="0" y="0" width="400" height="224" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="102" cy="112" r="60" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="298" cy="112" r="60" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<path d="M298 52L358 112" stroke="#257de0" stroke-width="3" fill="none"/>
+<circle cx="102" cy="52" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<circle cx="298" cy="52" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<circle cx="358" cy="112" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="102" y="25" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Nearest point</text>
+<text x="298" y="25" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Same time</text>
+<text x="102" y="209" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">No error</text>
+<text x="298" y="209" text-anchor="middle" font-size="17" font-weight="400" fill="#1d4e89">One chord away</text>
+</g>
+</svg>

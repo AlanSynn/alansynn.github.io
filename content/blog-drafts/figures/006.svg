@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-labelledby="title">
+<title id="title">A rigid arm can hit both outer targets on a line. Its circular path misses the middle one.</title>
+<rect x="0" y="0" width="400" height="220" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 164 A130 130 0 0 1 330 164" stroke="#257de0" stroke-width="2.5" fill="none" stroke-dasharray="5 4"/>
+<path d="M26 86L374 86" stroke="#5e646b" stroke-width="1.3" fill="none"/>
+<path d="M200 164L304 86" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M200 164L96 86" stroke="#5e646b" stroke-width="1.5" fill="none"/>
+<path d="M200 164L200 34" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<circle cx="200" cy="164" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="96" cy="86" r="5" stroke="#15171c" stroke-width="1.7" fill="#257de0"/>
+<circle cx="304" cy="86" r="5" stroke="#15171c" stroke-width="1.7" fill="#257de0"/>
+<circle cx="200" cy="86" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="200" cy="34" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="200" y="198" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Fixed pivot</text>
+<text x="75" y="70" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Hit</text>
+<text x="323" y="70" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Hit</text>
+<text x="232" y="69" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Miss</text>
+<text x="200" y="20" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Path of the tip</text>
+</g>
+</svg>

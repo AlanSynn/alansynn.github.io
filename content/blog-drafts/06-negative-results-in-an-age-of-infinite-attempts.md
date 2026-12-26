@@ -1,23 +1,30 @@
 # Negative Results in an Age of Infinite Attempts
 
-**Status:** editorial draft / argument development | **Theme:** Evidence after the scoreboard | **Candidate tags:** academia, sociology-of-science, ai
+If I tell you that I have tried a million ways of making a machine and none of them worked, how much work have I saved you?
 
-An unsuccessful experiment can save the next researcher a great deal of work. But a collection of unsuccessful experiments can also be almost impossible to use. The difference matters in a research environment where machines can attempt many more ideas than a person could investigate manually.
+I am afraid one reasonable answer is almost none. I can imagine reading a very complete report of the million attempts and still wondering whether the next one is worth trying. This seems like a rather urgent problem for a community that expects machines to conduct a growing fraction of its experiments.
 
 Suppose an agent evaluates a large family of mechanism designs. Most cannot realize the desired motion. Some fail because two parts intersect. Others fail because the search did not find a suitable configuration within the time budget. A third group may belong to a mechanism family that cannot produce a required property under the specified geometric constraints. A log containing the score of every attempt would make all three look like unsuccessful candidates.
 
-These failures have different consequences for a later inquiry. Knowing that an implementation ran out of time may help someone improve the search. Knowing why a class of mechanisms cannot satisfy a constraint could let a researcher avoid an entire family of unproductive attempts. We should preserve enough of the investigation to distinguish those possibilities.
+Take the simplest version of the last case. I have a rigid arm rotating in a plane about a fixed pivot. I want the tip to visit three different marks along a straight line. I can put the pivot anywhere I like before the movement begins.
 
-A useful record might identify the geometry that caused an intersection, the budget at which a search was stopped, and the assumptions used to establish a genuine limitation. These are different descriptions because the next researcher would use them differently. A timestamped list of low scores cannot, on its own, distinguish an inadequate search from an impossible design.
+![A rigid arm can hit both outer targets on a line. Its circular path misses the middle one.](figures/006.svg)
+
+Once I choose a length and a pivot, I have drawn a circle. A straight line can cross it in at most two places. In the drawing I have been quite generous with my choice of arm. I got both ends of the line exactly right. I can move the pivot and miss by less in the middle, but I can never get all three marks exactly right.
+
+That word *exactly* bothers me. It is doing much of the work of the argument. If I am making a small moving figure, I might be quite willing to let the tip miss by a millimeter. In fact, if I keep the two outside marks on the circle and move the pivot far enough away along the perpendicular bisector, the arc between the marks becomes as flat as I like. Now the size of the box in which I have to fit the machine matters a great deal.
+
+I have gone from a reason to stop searching to a reason to ask the maker for two dimensions. How big can the mechanism be? How far can it miss? The proof has lost none of its value in the process.
 
 This also matters when reading a positive result. If an agent has searched a large number of variants, the winning one may have benefited from the specific conditions of the evaluator. Recording which alternatives were investigated, and under what conditions, helps another researcher decide what the result gives them reason to believe. A subsequent experiment may need to examine the discovered relation independently.
 
-There is a practical limit to how much failed work can be reported. Recording every intermediate result can bury useful observations. Selective reporting can be misleading in the other direction. The useful level of detail depends on what the failure establishes, the range of alternatives actually explored, and the decisions a later researcher could reasonably make on the basis of it.
-
-Here is a negative result I could build on. With the pivot fixed in this hole, the tip of a rigid arm stays on a circle. Three distinct collinear targets cannot all lie on that circle. I can stop trying arm lengths immediately. Move the pivot during the stroke, or let the arm change length, and I have a reason to start again.
-
 A million failed searches might be what led someone to draw the circle. The drawing is the part I would put on the first page. It tells me exactly which expense I can avoid and which change would make spending the money sensible again.
 
-## Source plan
+<details>
+<summary>Source plan</summary>
+
+**Status:** editorial draft / argument development | **Theme:** Evidence after the scoreboard | **Candidate tags:** academia, sociology-of-science, ai
 
 Reading leads: publication bias, registered reports, experiment tracking, and research on adaptive data analysis. Use [AlphaEvolve](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/) as a checked example of repeated automated candidate evaluation, not proof of publication bias. Contrast with essay 03: the question there is discovery history; here it is the informational value of discarded attempts.
+
+</details>

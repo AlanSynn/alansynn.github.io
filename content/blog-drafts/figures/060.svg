@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="169" viewBox="0 0 400 169" role="img" aria-labelledby="title">
+<title id="title">Both diameters can reach 5.1 mm. The shaft range from 4.9 to 5.1 touches the hole range from 5.1 to 5.3 at a single value.</title>
+<rect x="0" y="0" width="400" height="169" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M52 23L52 123" stroke="#d3d7dd" stroke-width="1.4" fill="none"/>
+<text x="52" y="145" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">4.9</text>
+<path d="M126 23L126 123" stroke="#d3d7dd" stroke-width="1.4" fill="none"/>
+<text x="126" y="145" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5.0</text>
+<path d="M200 23L200 123" stroke="#d3d7dd" stroke-width="1.4" fill="none"/>
+<text x="200" y="145" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5.1</text>
+<path d="M274 23L274 123" stroke="#d3d7dd" stroke-width="1.4" fill="none"/>
+<text x="274" y="145" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5.2</text>
+<path d="M348 23L348 123" stroke="#d3d7dd" stroke-width="1.4" fill="none"/>
+<text x="348" y="145" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5.3</text>
+<path d="M52 43L200 43" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M200 102L348 102" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M200 43L200 102" stroke="#15171c" stroke-width="1.8" fill="none" stroke-dasharray="3 4"/>
+<circle cx="52" cy="43" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="200" cy="43" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="200" cy="102" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="348" cy="102" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="126" y="29" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Shaft</text>
+<text x="274" y="88" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Hole</text>
+<text x="366" y="145" text-anchor="start" font-size="15" font-weight="400" fill="#15171c">mm</text>
+</g>
+</svg>

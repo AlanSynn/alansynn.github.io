@@ -2,6 +2,20 @@
 
 ## December 26, 2026
 
+### Reading the argument in a drawing
+
+The revision from `b1579ef` covers all 188 numbered essays. The manuscripts contain 102 new SVG diagrams, 85 Markdown tables and one existing research figure from MotionSmith. Source notes and status now follow each essay in a disclosure. The numbers in made-up examples illustrate a calculation. They carry no claim of participant data.
+
+Three editorial decisions illustrate the range.
+
+- In [37](37-the-reader-has-no-context-window.md) a pronoun makes a promise so vague that the author has to supply a flower and a turning head before a reader can draw a counterexample.
+- In [90](90-the-workload-that-the-benchmark-forgot.md) a million executions can save 940 seconds or cost nearly 60 million. The two workloads differ in how often the compiler gets to reuse its work.
+- In [188](188-what-i-want-the-next-machine-to-make-difficult.md) the documented elephant and imagined performances have different evidentiary roles. The pause chart exposes a change in speed that complicates the author’s interpretation.
+
+The existing [unlisted essay](../blog/when-the-score-stops-mattering.typ) keeps its publication settings. Its two new figures concern the value of a specialist and a hiring choice that changes with the workload. The examples are hypothetical. The November research leads below remain leads. The revisions do not constitute a fresh review of every source or the author’s endorsement of every position.
+
+### Earlier work on the collection
+
 [Essays 137–188](INDEX-137-188.md) are new Markdown manuscripts. Each includes a question or argument developed in prose and a note distinguishing analytic examples, forecasts, proposed work and documented sources. See the individual notes for assumptions and limits.
 
 The first 136 essays retain their IDs, filenames and source notes. The revisions develop worked cases, challenge alternatives and replace broad conclusions with more specific consequences. In 06 a circle rules out a family of mechanisms. In 98 the same four ablation results support two different allocations of credit. In 136 the dates of a hiring change and a technical change become separate evidence about a forecast.

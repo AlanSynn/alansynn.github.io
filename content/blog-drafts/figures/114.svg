@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 400 165" role="img" aria-labelledby="title">
+<title id="title">The pupil shades three of four parts correctly. Identifying the written fraction is a second question.</title>
+<rect x="0" y="0" width="400" height="165" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="50" y="22" width="75" height="41" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="125" y="22" width="75" height="41" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="200" y="22" width="75" height="41" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="275" y="22" width="75" height="41" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M125 24L125 61" stroke="#ffffff" stroke-width="1" fill="none"/>
+<path d="M200 24L200 61" stroke="#ffffff" stroke-width="1" fill="none"/>
+<text x="82" y="103" text-anchor="middle" font-size="20" font-weight="600" fill="#15171c">3 / 4</text>
+<text x="200" y="103" text-anchor="middle" font-size="20" font-weight="600" fill="#15171c">4 / 3</text>
+<text x="318" y="103" text-anchor="middle" font-size="20" font-weight="600" fill="#15171c">1 / 4</text>
+<text x="200" y="142" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Which fraction did you shade?</text>
+</g>
+</svg>

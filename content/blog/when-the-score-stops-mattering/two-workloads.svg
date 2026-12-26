@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="269" viewBox="0 0 400 269">
+<title>A finishes first on the announced workload. B finishes first on omitted requests. The choice of workload changes the result.</title>
+<rect x="0" y="0" width="400" height="269" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Libertinus Serif, serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="8" y="26" text-anchor="start" font-size="19" font-weight="600" fill="#15171c">The announced test</text>
+<text x="8" y="63" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Applicant A</text>
+<rect x="125" y="53" width="86" height="10" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="8" y="93" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Applicant B</text>
+<rect x="125" y="83" width="137" height="10" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="8" y="138" text-anchor="start" font-size="19" font-weight="600" fill="#15171c">Requests left out of the test</text>
+<text x="8" y="175" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Applicant A</text>
+<rect x="125" y="165" width="216" height="10" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="8" y="205" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Applicant B</text>
+<rect x="125" y="195" width="88" height="10" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M125 230L376 230" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M376 230L369.86 233.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M376 230L369.86 226.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="250" y="254" text-anchor="middle" font-size="16" font-weight="400" fill="#5e646b">More time per request</text>
+</g>
+</svg>

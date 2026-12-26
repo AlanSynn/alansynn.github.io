@@ -1,23 +1,28 @@
 # When the Answer Arrives Before Curiosity
 
+I have a hard time imagining a more irritating AI tutor than one that knows the answer to my question and insists that I become a little more curious before it tells me.
+
+I also think there will be questions I never get around to asking because I have such a good tutor.
+
+Consider these two wheels. The small circle is where I put the axle.
+
+![Two circular wheels with the hole drilled at different distances from the center.](figures/111.svg)
+
+If a bicycle has the wheel on the right, the axle will go up and down even on a perfectly flat road. Perhaps you knew that before I told you. How far up and down will it go? Would it go up and down twice as far if I made the wheel twice as big?
+
+I told you the answer to the first question because I wanted to ask you the second one.
+
+Now imagine that you were watching a little bicycle move across a table and trying to figure out why it was bobbing up and down. You might suspect the wheel was oval. Hold it up to the other wheel. The outlines match. What else could be different? This time I may have spoiled an investigation by showing you my picture.
+
+I think it would be a mistake to try to solve this problem by finding the optimal length of time for a tutor to wait. I would like to be able to ask a tutor for help with *one part* of my question and keep the rest of it to myself. I might ask it to find me another wheel of exactly the same shape.
+
+As for the second question, mark the center of the moving wheel. Its height above the road stays constant. The axle moves from as far above that mark as the hole is off center to just as far below. When I asked you about doubling the size of the wheel, did you double the distance between the hole and the center too?
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** N. Learning, teaching, and shared practice | **Candidate tags:** education, philosophy-of-science
 
-An explanation can arrive before the learner has had a chance to develop the question that would make it useful. A moving sculpture offers a simple example. Someone can ask how it works and receive a correct description immediately, or they can examine its parts and begin to wonder why one part moves when another turns.
-
-An explanation can help a learner notice a relationship that they would otherwise miss. Its timing can also change the activity. A person who has just formed a question may enjoy investigating several possible answers. Receiving the solution immediately can bring that particular investigation to an end.
-
-There are several ways a tutor could respond. It could answer directly, suggest a way to observe the mechanism, ask the learner what they think will happen next, or provide a hint about one part. Each can be useful depending on what the learner wants and what they already understand.
-
-A tutor could first ask whether the learner wants an explanation or a chance to investigate the mechanism. If the learner chooses to investigate, the tutor could suggest an observation that distinguishes two plausible accounts. The decision about when to supply an answer can then follow the activity the learner has chosen, rather than a fixed policy of delaying help.
-
-The sequence of encounters matters because curiosity can develop during the investigation. A good educational system may need to recognize when someone wants information and when they want a chance to investigate. It may also help them become curious about something they had not noticed.
-
-I would be careful about turning curiosity into a reason to withhold information. A learner who is frustrated or working toward another goal may benefit greatly from a direct explanation. The choice belongs to the educational purpose and the person's situation.
-
-Imagine a child watching a wheel wobble. A tutor could explain the off-center hole. It could also put a second wheel on the table, identical except for the hole, and ask which one the child wants to keep for the clown's bicycle.
-
-The second move risks replacing a perfectly good question about how the wheel works with a question about clowns. I would watch what the child reaches for. If they are already holding the wheel up to the light and pointing at its center, the clearest explanation I have may finally be right on time.
-
-## Editorial source notes
-
 Reading leads: inquiry learning, information-gap accounts of curiosity (Loewenstein, 1994), and research on guided discovery. Compare types of assistance in a specified task; do not assume that delay improves learning.
+
+</details>

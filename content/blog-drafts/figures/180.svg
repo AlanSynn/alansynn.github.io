@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="195" viewBox="0 0 400 195" role="img" aria-labelledby="title">
+<title id="title">A pause spanning a quarter of a wheel lasts one second at four seconds per revolution and half a second at twice the speed.</title>
+<rect x="0" y="0" width="400" height="195" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="70" cy="92" r="53" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<path d="M70 92V39A53 53 0 0 1 123 92Z" stroke="#1d4e89" stroke-width="1.6" fill="#f5f6f8"/>
+<path d="M70 39A53 53 0 0 1 123 92" stroke="#1d4e89" stroke-width="6" fill="none"/>
+<text x="70" y="174" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">¼ turn</text>
+<text x="155" y="52" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">4 s per turn</text>
+<path d="M156 72L364.0 72" stroke="#5e646b" stroke-width="2" fill="none"/>
+<rect x="156" y="66" width="52.0" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="156" y="98" text-anchor="start" font-size="16" font-weight="400" fill="#15171c">1 s pause</text>
+<text x="155" y="116" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">2 s per turn</text>
+<path d="M156 136L260.0 136" stroke="#5e646b" stroke-width="2" fill="none"/>
+<rect x="156" y="130" width="26.0" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="156" y="162" text-anchor="start" font-size="16" font-weight="400" fill="#15171c">½ s pause</text>
+</g>
+</svg>

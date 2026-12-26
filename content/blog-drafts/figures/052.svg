@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-labelledby="title">
+<title id="title">Each row shows a wheel at zero, one quarter and one second. Only the middle column distinguishes rest from one steady turn in either direction.</title>
+<rect x="0" y="0" width="400" height="250" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="206" y="6" width="92" height="236" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="152" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0 s</text>
+<text x="9" y="74" text-anchor="start" font-size="14.4" font-weight="400" fill="#15171c">Still</text>
+<circle cx="152" cy="68" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M152 68L152 49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="152" cy="49" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<text x="9" y="142" text-anchor="start" font-size="14.4" font-weight="400" fill="#15171c">Clockwise</text>
+<circle cx="152" cy="136" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M152 136L152 117" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="152" cy="117" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<text x="9" y="210" text-anchor="start" font-size="14.4" font-weight="400" fill="#15171c">Counterclockwise</text>
+<circle cx="152" cy="204" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M152 204L152 185" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="152" cy="185" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<text x="252" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">¼ s</text>
+<circle cx="252" cy="68" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M252 68L252 49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="252" cy="49" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<circle cx="252" cy="136" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M252 136L271 136" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="271" cy="136" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<circle cx="252" cy="204" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M252 204L233 204" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="233" cy="204" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<text x="352" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 s</text>
+<circle cx="352" cy="68" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M352 68L352 49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="352" cy="49" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<circle cx="352" cy="136" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M352 136L352 117" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="352" cy="117" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<circle cx="352" cy="204" r="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M352 204L352 185" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="352" cy="185" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+</g>
+</svg>

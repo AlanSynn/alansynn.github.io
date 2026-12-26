@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="184" viewBox="0 0 400 184" role="img" aria-labelledby="title">
+<title id="title">At 20 cm per second the mark moves 1 cm before the image arrives, 1 during the decision, and 2 more before motion begins.</title>
+<rect x="0" y="0" width="400" height="184" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="77" width="86" height="43" stroke="none" stroke-width="1.7" fill="#5e646b"/>
+<rect x="110" y="77" width="86" height="43" stroke="none" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="196" y="77" width="172" height="43" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="67" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Delivery</text>
+<text x="67" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#5e646b">50 ms</text>
+<text x="67" y="105" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">1 cm</text>
+<text x="153" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Decision</text>
+<text x="153" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#5e646b">50 ms</text>
+<text x="153" y="105" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">1 cm</text>
+<text x="282" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Mechanism</text>
+<text x="282" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#5e646b">100 ms</text>
+<text x="282" y="105" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2 cm</text>
+<path d="M24 136L368 136" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M368 136L361.86 139.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M368 136L361.86 132.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="196" y="165" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">200 ms from exposure to motion</text>
+</g>
+</svg>

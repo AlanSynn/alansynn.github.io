@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="189" viewBox="0 0 400 189" role="img" aria-labelledby="title">
+<title id="title">A design set aside during project A becomes the starting point of project B.</title>
+<rect x="0" y="0" width="400" height="189" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="27" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">March</text>
+<text x="370" y="27" text-anchor="end" font-size="17" font-weight="600" fill="#15171c">October</text>
+<path d="M31 62L365 62" stroke="#5e646b" stroke-width="1.4" fill="none" stroke-dasharray="4 5"/>
+<path d="M31 62L145 62" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M301 62L365 62" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="87" cy="62" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="301" cy="62" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="87" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Set aside</text>
+<text x="301" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Reopen</text>
+<path d="M87 107V116Q87 137 110 137H275Q301 137 301 116V109" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M301 116L301 106" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M301 106L304.36 112.14" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M301 106L297.64 112.14" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="194" y="169" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">One file, two projects</text>
+</g>
+</svg>

@@ -1,21 +1,30 @@
 # The Robot That Learned from a Human Correction
 
-**Status:** English working draft | **Theme:** J. Robotics, control, and situated intelligence | **Candidate tags:** robotics, ai, participatory-design
+On Monday I move a vase away from the edge of the table because I want to spread out a newspaper. My robot sees me do it. On Tuesday there is no newspaper. On Wednesday I get the paper out again. On Thursday I put the vase back at the edge myself.
 
-When a person moves an object that a robot has just placed, the robot can record a new position. The movement may also express a lasting preference, a temporary need, or a constraint that applies to other objects. Learning from the correction requires some way to distinguish those possibilities.
+Suppose the robot sets the table each morning. Even if it remembers the exact position of the vase on Monday, I can think of three different arrangements I might see at breakfast on Tuesday.
 
-Perhaps the object was placed too close to the edge. Perhaps it belonged beside another object. Perhaps the person needed space for an activity that had not begun yet. In all three cases, they might move the object to nearly the same place. A robot that treats the final position as the target could learn a useful behavior while missing the relation that led to the correction.
+| What it learned on Monday | Where it puts the vase on Tuesday | On Wednesday |
+| --- | --- | --- |
+| I like the new spot | New spot | New spot |
+| Keep it away from the edge | Farther in | Farther in |
+| Leave room for the paper | No change needed | Out of the way |
 
-Correction is thus an interaction through which the intended scope of a change can become clearer. A person may communicate the reason through a gesture, a second example, a brief explanation, or another correction later. The robot may be able to infer a relevant constraint from the surrounding situation. Sometimes asking a small question could prevent the wrong generalization.
+The agreement on Monday is much more impressive than it deserves to be. Even on Wednesday I might happily read the paper beside a vase placed for either of the first two reasons. The robot has very little reason to revise its understanding. Each of us may come away from that interaction quite pleased with the other.
+
+Thursday is a little harder. When I put it back at the edge, have I given a second demonstration? Have I changed my mind? Or am I simply trying to reach something behind the flowers?
 
 We should also allow for the possibility that a person does not want to teach the robot anything. They may simply want the object moved this once. A learning system that turns every correction into a lasting rule can make an ordinary interaction unexpectedly consequential.
 
-The robot might respond to a correction by preserving the changed position for the current task while leaving the general placement policy unchanged. If a similar correction recurs, it could ask whether the person wants a new rule. This gives the user a way to introduce a temporary exception without having to explain every aspect of the preference in advance.
-
-Here is a rather exacting test for an assistant that claims to learn from my corrections. Today I move a vase away from the edge because I want to spread out a newspaper. Tomorrow there is no newspaper. On Wednesday I get the paper out again. On Thursday I put the vase back at the edge myself.
+Suppose I could point to the newspaper before moving the vase. “I need this much room.” For the engineer that sentence is frustratingly incomplete. It says nothing about where the vase should go or whether this is likely to happen again. As the person who wants to read, I find it quite precise. For now, I am willing to let the robot decide where to put the flowers.
 
 By Friday I should be able to ask what arrangement the robot is preparing for and undo an inference without undoing the tidying. I resent having to live with a theory of my habits merely because I once wanted to read the paper.
 
-## Editorial source notes
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** J. Robotics, control, and situated intelligence | **Candidate tags:** robotics, ai, participatory-design
 
 Reading leads: interactive robot learning, learning from corrections, inverse reinforcement learning, and mixed-initiative clarification. Study correction scope in a documented interface; distinguish demonstrations of a task from one-off requests.
+
+</details>

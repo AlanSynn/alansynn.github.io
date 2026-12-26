@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="242" viewBox="0 0 400 242" role="img" aria-labelledby="title">
+<title id="title">The door starts moving at the left. The bell needs less travel to ring after a snag.</title>
+<rect x="0" y="0" width="400" height="242" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="14" y="39" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Designed delay</text>
+<path d="M14 68L382 68" stroke="#5e646b" stroke-width="1.2" fill="none"/>
+<rect x="14" y="63" width="100" height="10" stroke="#257de0" stroke-width="1.7" fill="#257de0"/>
+<circle cx="114" cy="68" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="114" y="94" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Bell</text>
+<path d="M114 48L114 77" stroke="#15171c" stroke-width="1.4" fill="none" stroke-dasharray="3 4"/>
+<text x="14" y="144" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">After a snag</text>
+<path d="M14 173L382 173" stroke="#5e646b" stroke-width="1.2" fill="none"/>
+<rect x="14" y="168" width="61" height="10" stroke="#257de0" stroke-width="1.7" fill="#257de0"/>
+<circle cx="75" cy="173" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="75" y="199" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Bell</text>
+<path d="M114 153L114 182" stroke="#15171c" stroke-width="1.4" fill="none" stroke-dasharray="3 4"/>
+<path d="M114 111L114 150" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="384" y="225" text-anchor="end" font-size="14.4" font-weight="400" fill="#5e646b">Distance pulled →</text>
+</g>
+</svg>

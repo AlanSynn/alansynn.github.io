@@ -1,21 +1,30 @@
 # The Price of a Narrow Skill
 
-**Status:** English working draft | **Theme:** O. Careers, institutions, and the economics of expertise | **Candidate tags:** career-advice, sociology-of-science
+I expect AI to make it possible for a great many more people to do unusually specialized work. I have less confidence that they will be able to do it for a living.
 
-A skill can be rare because it is extraordinarily difficult to acquire or because very few people need it. As common forms of production become cheaper, the second condition will matter in a growing number of activities. We may find many valuable niches whose economic possibilities are quite different.
-
-Falling production costs change this relation between the size of a community and the viability of a project. As many common capabilities become less expensive, smaller communities of interest may become easier to serve. Someone could build a tool for a practice that would never have supported the cost of conventional software development.
-
-Whether that practice can support a livelihood is a different question. A small group may care deeply about a particular experience while being unable to pay much for it. A useful tool may be produced as a shared resource rather than as a business. Another small community might have enough demand to support a specialist.
-
-Suppose a small community needs a tool only occasionally. Reducing the cost of building it may make the project possible without creating enough recurring demand to support its developer. A shared service or contributions from several related communities could change the arrangement. The existence of demand and its capacity to finance ongoing work are different questions.
-
-The opportunity created by cheaper production is therefore partly an opportunity to change the organization of work. A person could serve several related communities, maintain a common tool used by many practitioners, or contribute to a practice alongside another form of employment. Different arrangements can sustain different kinds of knowledge.
+There are two very different reasons why you might be the only person in the world who knows how to do something. It may be extraordinarily difficult. It may also be that nobody else has had a good reason to learn.
 
 Imagine a hundred people each willing to pay twenty dollars a year to keep a particular drawing tool alive. That is two thousand dollars before a single expense. Cutting the cost of delivering a copy almost to zero can make this a very nice way to support a weekend project. It still leaves two thousand dollars.
 
-Now let fifty such communities share the same troublesome file reader. A person who maintains that reader may have a better chance of earning a living than the person who invented the feature that brought any one of the communities together. An economy full of beautiful niches can be quite an ordinary place to look for work.
+Here is the calculation I would do before quitting my job. Assume that everyone pays and that there are no expenses. How many people like these would I have to find to bring in a hundred thousand dollars a year?
 
-## Editorial source notes
+| People | Each pays per year | Total |
+| ---: | ---: | ---: |
+| 100 | $20 | $2,000 |
+| 5,000 | $20 | $100,000 |
+| 100 | $1,000 | $100,000 |
+
+Now suppose I really do know something about drawing that is useful to exactly a hundred people. The second row is a strange ambition for me to have. I have to become useful to forty-nine hundred people who draw differently. A very successful business could come out of this effort with very little time left to spend on what made the tool unusual.
+
+I find the last row more interesting. If each of the hundred people makes a living doing this kind of drawing, I might be able to save them several thousand dollars' worth of work. If they meet on weekends for the pleasure of doing it, I could easily destroy much of the value of our activity by figuring out how to get it over with quickly.
+
+I am optimistic about the weekend project. I think we will get to see a great deal of work whose existence used to depend on someone's ability to persuade four thousand nine hundred strangers to be interested in it.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** O. Careers, institutions, and the economics of expertise | **Candidate tags:** career-advice, sociology-of-science
 
 Reading leads: economics of specialization, market thickness, professional communities, and long-tail production. Avoid unsupported income predictions; explore a concrete community and the costs of maintaining its tools. Distinct from 124, which concerns shared infrastructure.
+
+</details>

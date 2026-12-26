@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="249" viewBox="0 0 400 249" role="img" aria-labelledby="title">
+<title id="title">Matching holes within each stack. Exchanging one plate leaves two offset pairs of holes.</title>
+<rect x="0" y="0" width="400" height="249" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="16" y="53" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Pair A</text>
+<rect x="126" y="24" width="242" height="48" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="166" cy="48" r="8" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<circle cx="302" cy="48" r="8" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<text x="16" y="121" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Pair B</text>
+<rect x="126" y="92" width="242" height="48" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="180" cy="116" r="8" stroke="#f47230" stroke-width="2.5" fill="none"/>
+<circle cx="316" cy="116" r="8" stroke="#f47230" stroke-width="2.5" fill="none"/>
+<text x="16" y="209" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">A over B</text>
+<rect x="126" y="180" width="242" height="48" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="180" cy="204" r="8" stroke="#f47230" stroke-width="3" fill="none"/>
+<circle cx="166" cy="204" r="8" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<circle cx="316" cy="204" r="8" stroke="#f47230" stroke-width="3" fill="none"/>
+<circle cx="302" cy="204" r="8" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<path d="M14 159L384 159" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+</g>
+</svg>

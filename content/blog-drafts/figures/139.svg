@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="252" viewBox="0 0 400 252" role="img" aria-labelledby="title">
+<title id="title">For a four-second cycle, a sunrise that takes three seconds leaves just one second for the return.</title>
+<rect x="0" y="0" width="400" height="252" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="294" y="39" width="82" height="153" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="170" y="24" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Up in 3 seconds</text>
+<text x="337" y="24" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">1 down</text>
+<path d="M48 39L48 192" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M48 192L376 192" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M48 39L294 39" stroke="#d3d7dd" stroke-width="1.6" fill="none" stroke-dasharray="5 4"/>
+<path d="M294 39L294 192" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+<path d="M48 192L294 39L376 192" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="23" y="48" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">10</text>
+<text x="23" y="69" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">cm</text>
+<text x="23" y="196" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0</text>
+<text x="48" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0 s</text>
+<text x="130" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 s</text>
+<text x="212" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2 s</text>
+<text x="294" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">3 s</text>
+<text x="376" y="223" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">4 s</text>
+</g>
+</svg>

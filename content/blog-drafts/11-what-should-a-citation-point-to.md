@@ -1,23 +1,37 @@
 # What Should a Citation Point To?
 
-**Status:** editorial draft / argument development | **Theme:** The institutions of knowledge | **Candidate tags:** academia, sociology-of-science
+Consider a flattering sentence to find in somebody else's paper.
 
-When I follow a citation in a research paper, I may be looking for several different things. I might want to find the person who introduced an idea, examine the experiment that established a result, or obtain the implementation I need for my own work. A reference to a paper often serves all of these purposes reasonably well. I expect the purposes to diverge as research becomes more automated.
+> We use the method of Synn et al.
 
-Consider a method developed by a team using a pretrained model, an existing evaluator, and a search procedure produced with an agent. The team finds a result that was previously unknown. One researcher recognizes a useful constraint, another develops the evaluation, and the agent examines many candidate methods. A later researcher might reproduce the result with a different model and implementation.
+I get a citation. What did they use?
 
-What should that later researcher cite? The original paper is the natural place to establish the history of the discovery. The actual evidence for a claim might reside in an experiment whose materials have been released separately. The particular model and version used in the reproduction may be important to someone who wants to repeat it. The identities of the people responsible for the original discovery are yet another part of the account.
+Say our team used a pretrained model, an existing evaluator, and a search procedure produced with an agent. We find a result that was previously unknown. One researcher recognizes a useful constraint, another develops the evaluation, and the agent examines many candidate methods. A later researcher might reproduce the result with a different model and implementation.
+
+For simplicity, say the second group reimplemented the algorithm from our paper, used a model released by a third group, and borrowed the script we used to evaluate ours. They discover an error in that script.
+
+| What I want to know | Where I would look |
+| --- | --- |
+| Who proposed the algorithm? | Our paper and its predecessors |
+| Which result could change? | Runs that used that script |
+| Who found the error? | The second group's report |
+| Who fixed it for everyone? | The patch and its history |
+
+Now try doing the second search using the first reference. Some groups who cited us wrote their own evaluators. Others took the script from a later repository and have no reason to know who we are. A very diligent author could have cited every work that influenced their thinking and left me unable to reach the people who have to rerun their experiments.
+
+I expect this to become a bigger problem as agents build systems out of other systems. I also expect the technical part of keeping track of what actually ran to become much easier. An agent can leave a remarkably detailed record of dependencies. I would like it to.
 
 A conventional reference is useful precisely because it gives us a reasonably stable way to locate knowledge within a large literature. It need not describe every dependency or computation. But its simplicity becomes a problem when we interpret counts of references as though they were a complete representation of the people whose abilities made the work possible.
 
-For example, a later paper might cite the original article for the definition of an operation and identify the actual software release used to evaluate it. The two references give readers different routes into the research. Adding a detailed contributor record would address a third question. Treating those records as complementary can make attribution clearer without turning a citation into an accounting exercise.
+There is another reason for keeping these records separate. Suppose the second group first notices the problem because a student looks at two motions with identical scores and insists that one of them is obviously wrong. She convinces the group to spend a week finding out why. Her name can be absent from every file in the dependency chain.
 
-We can improve the situation without demanding an exhaustive history of every operation. Give the reader a route from the claim to the evidence, identify the artifacts required to examine it, and describe the particular contributions that changed the course of the investigation. The appropriate level of detail depends on whether we are establishing priority, enabling verification, or recognizing a person.
+I would find it rather strange to invite her to put her name on a patch in order to establish that she contributed something. In writing about the discovery I can tell you what she saw, why the rest of us missed it, and what she persuaded us to do. I wish we were as ambitious about the precision of that sentence as we are about identifying the exact version of the software.
 
-Try the following small edit to a paper. Cover up a citation and write what you hope to find at the other end. “The first person to suggest this idea.” “The exact weights I need to run the example.” “The paragraph that supports this sentence.”
+<details>
+<summary>Source plan</summary>
 
-If I have written all three beside a single link, I have probably given a reader some detective work. A paper can survive the disappearance of a software release as a historical reference. It cannot download the missing weights for me.
-
-## Source plan
+**Status:** editorial draft / argument development | **Theme:** The institutions of knowledge | **Candidate tags:** academia, sociology-of-science
 
 Reading leads: data and software citation principles, the CRediT contributor taxonomy, Robert Merton on scientific priority, and scholarly work on the Matthew effect. Verify the standards' current terms and actual deployment. Distinct from Reproduction After the Agent: this essay is about reference and credit, not independent corroboration.
+
+</details>

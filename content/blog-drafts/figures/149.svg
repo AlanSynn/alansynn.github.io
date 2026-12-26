@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-labelledby="title">
+<title id="title">The straight driver fits when seated. The shelf blocks the same driver before its tip can enter the narrow well.</title>
+<rect x="0" y="0" width="400" height="268" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="23" y="58" width="154" height="10" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M36 204 V150 H94 V214 H106 V150 H164 V204" stroke="#5e646b" stroke-width="2" fill="none"/>
+<rect x="95" y="207" width="10" height="7" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="97" y="131" width="6" height="76" stroke="#257de0" stroke-width="2" fill="#ffffff"/>
+<rect x="90" y="84" width="20" height="47" stroke="#257de0" stroke-width="2" fill="#ffffff"/>
+<text x="100" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Already inside</text>
+<rect x="219" y="58" width="154" height="10" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M232 204 V150 H290 V214 H302 V150 H360 V204" stroke="#5e646b" stroke-width="2" fill="none"/>
+<rect x="291" y="207" width="10" height="7" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="293" y="69" width="6" height="76" stroke="#257de0" stroke-width="2" fill="#ffffff"/>
+<rect x="286" y="22" width="20" height="47" stroke="#257de0" stroke-width="2" fill="#ffffff"/>
+<text x="296" y="248" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Entering the well</text>
+<path d="M268 54L280 74 M280 54L268 74" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M322 98L322 135" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M322 135L318.64 128.86" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M322 135L325.36 128.86" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

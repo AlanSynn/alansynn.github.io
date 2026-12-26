@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="172" viewBox="0 0 400 172" role="img" aria-labelledby="title">
+<title id="title">Along one turn of the crank the knock falls at mark six. The door starts to open at mark seven in one version and mark ten in the other.</title>
+<rect x="0" y="0" width="400" height="172" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="200" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Knock</text>
+<path d="M200 33L200 114" stroke="#5e646b" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<path d="M32 61L368 61" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M32 57L32 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M60 57L60 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M88 57L88 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M116 57L116 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M144 57L144 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M172 57L172 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M200 57L200 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M228 57L228 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M256 57L256 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M284 57L284 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M312 57L312 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M340 57L340 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M368 57L368 65" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="200" cy="61" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<circle cx="228" cy="61" r="7" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="240" y="49" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Opens</text>
+<path d="M32 114L368 114" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M32 110L32 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M60 110L60 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M88 110L88 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M116 110L116 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M144 110L144 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M172 110L172 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M200 110L200 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M228 110L228 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M256 110L256 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M284 110L284 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M312 110L312 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M340 110L340 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M368 110L368 118" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="200" cy="114" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<circle cx="312" cy="114" r="7" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="324" y="102" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Opens</text>
+<text x="32" y="143" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0</text>
+<text x="116" y="143" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">3</text>
+<text x="200" y="143" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">6</text>
+<text x="228" y="143" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">7</text>
+<text x="312" y="143" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">10</text>
+<text x="368" y="143" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">12</text>
+</g>
+</svg>

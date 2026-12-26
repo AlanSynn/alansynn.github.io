@@ -1,21 +1,30 @@
 # Confidence Has an Address
 
-**Status:** English working draft | **Theme:** P. Knowledge, meaning, and life after common measures | **Candidate tags:** uncertainty, philosophy-of-science
+I am confident that AI will dominate quantified competition. I am less confident about how many programmers a company will employ ten years from now. I don't think these are particularly inconsistent positions.
 
-I can be quite confident in a prediction about automated program optimization and much less confident in a prediction about what will happen to the institutions that employ programmers. These judgments rely on different kinds of evidence and different conditions. Treating them as one general confidence about AI conceals the distinction.
+Take the example of making a program faster. If I can cheaply generate a candidate, check that it works and measure how long it takes, I can use the result of one attempt to decide what to try next. This is a very good arrangement for a computer. I expect it to become a very poor arrangement for establishing that I am an exceptionally talented individual.
 
-A claim about a technology often expands into several claims about the world in which it will be used. A researcher may say they are confident that robots will become much more capable, and then appear to offer a similarly confident view of what will happen to employment. The two predictions involve different conditions and different kinds of evidence.
+How many programmers do I think a company will need?
 
-A useful expression of confidence identifies the claim to which it belongs. I can expect substantial progress in automated optimization while remaining unsure how quickly institutions will change their ways of recognizing research contributions. One forecast may have a relatively clear mechanism. The other depends partly on choices people and organizations have yet to make.
+| Prediction | What could change my mind? |
+| --- | --- |
+| A machine wins on speed | Checking correctness costs more than the search can afford |
+| Winning loses its prestige | Only a handful of people can afford the search |
+| A company needs fewer people | It decides to build much more software |
 
-This matters in evaluating other people's arguments as well. A person who is confident about an observed phenomenon may be much less certain about its explanation. Someone who is confident about an explanation under a stated set of assumptions may have little basis for applying it to another setting. We learn more from locating the uncertainty than from giving the entire account one level of confidence.
+I have some ability to investigate the first question by myself this afternoon. The second depends on who else gets to run the program. To answer the third I would like to know how many projects the company has been turning down because they were too expensive.
 
-It is also possible to have different reasons for revising related predictions. A new technical capability might change the expected speed of automation, while evidence about hiring practices changes the expected institutional response. Specifying these dependencies allows us to update the relevant part of the argument without pretending that every kind of evidence bears on every conclusion.
-
-Suppose I predict that agents will write most of a company's code and that the company will employ fewer programmers. A year later the first thing has happened. Hiring has doubled.
+Suppose I predict that agents will write most of a company's code and that the company will employ fewer programmers. A year later the first thing has happened. The number of programmers on its payroll has doubled.
 
 I owe the reader two accounts. How much work did the company decide to undertake? What new obligations came with the generated software? If I cannot say what assumptions I made about demand and upkeep, I have very little right to treat the first half of my forecast as evidence of how close I came on the second.
 
-## Editorial source notes
+This is why I am reluctant to put a single number on how optimistic I am about AI. The value we attach to a score as a measure of individual distinction could collapse even in a world in which a great many more people make a living writing software.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** P. Knowledge, meaning, and life after common measures | **Candidate tags:** uncertainty, philosophy-of-science
 
 Reading leads: epistemic uncertainty, calibration, and forecasting practice. Develop two linked predictions with different evidence and distinct failure conditions. Related to the score essay but applicable to reasoning beyond AI.
+
+</details>

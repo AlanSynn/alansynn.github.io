@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="241" viewBox="0 0 400 241" role="img" aria-labelledby="title">
+<title id="title">Predicted contacts alternate left, right and left. An extra sound follows the right foot in the proposed recording.</title>
+<rect x="0" y="0" width="400" height="241" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="18" y="32" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Expected contacts</text>
+<path d="M20 84L380 84" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M41 84L41 55" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="41" y="107" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">L</text>
+<path d="M188 84L188 55" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="188" y="107" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">R</text>
+<path d="M335 84L335 55" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="335" y="107" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">L</text>
+<text x="18" y="144" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">What I hear</text>
+<path d="M20 196L380 196" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M41 196L41 167" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="41" y="219" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">L</text>
+<path d="M188 196L188 167" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="188" y="219" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">R</text>
+<path d="M335 196L335 167" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="335" y="219" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">L</text>
+<path d="M221 196L221 167" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="229" y="219" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">?</text>
+</g>
+</svg>

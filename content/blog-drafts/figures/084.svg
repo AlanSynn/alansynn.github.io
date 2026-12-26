@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="155" viewBox="0 0 400 155" role="img" aria-labelledby="title">
+<title id="title">Four moments in order. The participant selects the paragraph, copies it, submits the form and sees confirmation.</title>
+<rect x="0" y="0" width="400" height="155" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="21" y="31" width="60" height="78" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="51" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Select</text>
+<rect x="26" y="41" width="50" height="36" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M30 48L73 48" stroke="#ffffff" stroke-width="1.3" fill="none"/>
+<path d="M30 56L62 56" stroke="#ffffff" stroke-width="1.3" fill="none"/>
+<path d="M30 64L73 64" stroke="#ffffff" stroke-width="1.3" fill="none"/>
+<path d="M30 72L62 72" stroke="#ffffff" stroke-width="1.3" fill="none"/>
+<rect x="120" y="31" width="60" height="78" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="150" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Copy</text>
+<path d="M129 48L172 48" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<path d="M129 56L161 56" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<path d="M129 64L172 64" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<path d="M129 72L161 72" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<rect x="146" y="56" width="31" height="42" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="154" y="52" width="15" height="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="219" y="31" width="60" height="78" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="249" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Submit</text>
+<path d="M228 48L271 48" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<path d="M228 56L260 56" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<path d="M228 64L271 64" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<path d="M228 72L260 72" stroke="#15171c" stroke-width="1.3" fill="none"/>
+<rect x="227" y="85" width="43" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="318" y="31" width="60" height="78" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="348" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Saved</text>
+<path d="M332 68l10 10l20 -22" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M90 70L111 70" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M111 70L104.86 73.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M111 70L104.86 66.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M189 70L210 70" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M210 70L203.86 73.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M210 70L203.86 66.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M288 70L309 70" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M309 70L302.86 73.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M309 70L302.86 66.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

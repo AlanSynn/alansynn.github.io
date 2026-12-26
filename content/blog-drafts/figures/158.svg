@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="207" viewBox="0 0 400 207" role="img" aria-labelledby="title">
+<title id="title">A reader sees faces before stacking, sequence during stacking and position at pickup. The dashed spans require the earlier observation to remain valid.</title>
+<rect x="0" y="0" width="400" height="207" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="142" y="27" text-anchor="middle" font-size="15" font-weight="600" fill="#15171c">Face up</text>
+<text x="239" y="27" text-anchor="middle" font-size="15" font-weight="600" fill="#15171c">Stacked</text>
+<text x="345" y="27" text-anchor="middle" font-size="15" font-weight="600" fill="#15171c">At pickup</text>
+<text x="8" y="68" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Printing</text>
+<path d="M110 63L380 63" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M112 63L187 63" stroke="#1d4e89" stroke-width="9" fill="none"/>
+<path d="M193 63L345 63" stroke="#15171c" stroke-width="1.6" fill="none" stroke-dasharray="4 5"/>
+<circle cx="345" cy="63" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="8" y="110" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Order</text>
+<path d="M110 105L380 105" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M216 105L262 105" stroke="#1d4e89" stroke-width="9" fill="none"/>
+<path d="M268 105L345 105" stroke="#15171c" stroke-width="1.6" fill="none" stroke-dasharray="4 5"/>
+<circle cx="345" cy="105" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="8" y="152" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Position</text>
+<path d="M110 147L380 147" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M309 147L380 147" stroke="#1d4e89" stroke-width="9" fill="none"/>
+<path d="M26 186L48 186" stroke="#1d4e89" stroke-width="8" fill="none"/>
+<text x="57" y="192" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Observed</text>
+<path d="M184 186L218 186" stroke="#15171c" stroke-width="1.6" fill="none" stroke-dasharray="4 5"/>
+<text x="229" y="192" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Carried forward</text>
+</g>
+</svg>

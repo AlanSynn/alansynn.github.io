@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title">
+<title id="title">The five poses of a bow are identical. Read the top row in one second and stretch the bottom row over eight.</title>
+<rect x="0" y="0" width="400" height="240" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="12" y="29" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">A quick bow</text>
+<path d="M29 96L61 96" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M45 96L45 78" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(45 78) rotate(0)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="45" y="116" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">0</text>
+<path d="M106 96L138 96" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M122 96L122 78" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(122 78) rotate(28)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="122" y="116" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">¼</text>
+<path d="M183 96L215 96" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M199 96L199 78" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(199 78) rotate(57)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="199" y="116" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">½</text>
+<path d="M260 96L292 96" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M276 96L276 78" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(276 78) rotate(28)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="276" y="116" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">¾</text>
+<path d="M337 96L369 96" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M353 96L353 78" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(353 78) rotate(0)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="353" y="116" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">1 s</text>
+<text x="12" y="137" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">A slow bow</text>
+<path d="M29 204L61 204" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M45 204L45 186" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(45 186) rotate(0)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="45" y="224" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">0</text>
+<path d="M106 204L138 204" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M122 204L122 186" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(122 186) rotate(28)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="122" y="224" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">2</text>
+<path d="M183 204L215 204" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M199 204L199 186" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(199 186) rotate(57)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="199" y="224" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">4</text>
+<path d="M260 204L292 204" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M276 204L276 186" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(276 186) rotate(28)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="276" y="224" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">6</text>
+<path d="M337 204L369 204" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M353 204L353 186" stroke="#15171c" stroke-width="3" fill="none"/>
+<g transform="translate(353 186) rotate(0)"><path d="M0 0L0 -24" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M0 -16L12 -10" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="0" cy="-30" r="8" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="4" cy="-31" r="1.4" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g><text x="353" y="224" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">8 s</text>
+</g>
+</svg>

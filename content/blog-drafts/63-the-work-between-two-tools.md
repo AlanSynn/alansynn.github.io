@@ -1,21 +1,28 @@
 # The Work Between Two Tools
 
-**Status:** English working draft | **Theme:** I. Craft, mechanisms, and fabrication | **Candidate tags:** computer-science, participatory-design
+How would you show me that two design programs work well together?
 
-When a design moves between two tools, the information the next tool receives may differ from the information the maker used to develop it. A file can preserve the shape of a part and lose the relation that was supposed to remain stable while the shape changes. The later stage of the work then depends on recovering something the earlier tool already knew.
+I imagine one of us would draw a part in the first program, export it, open it in the second and check the dimensions. We might even bring it back and put the two drawings on top of each other. If the outlines agree closely enough, I would be quite comfortable sending the part to be cut.
 
-A file export normally carries a representation of the design. It may not carry the intentions and relationships that were useful while the design was being edited. A fabrication program might receive a set of surfaces but lose the information that two holes were meant to stay aligned. The maker then has to remember that relationship while preparing the object.
+I would be a little more careful about sending it to a colleague.
 
-Following a project across its transitions can reveal what is difficult about the overall workflow. What does the next tool need to know? What can the person reconstruct easily? Which decisions become difficult to revisit once they cross the boundary? These questions help explain why an apparently small export feature can matter so much in practice.
+![Initially two holes coincide in projection. Moving the front hole to the right gives two possible results. The back hole follows, or stays in its original position.](figures/063.svg)
+
+Imagine two plates on top of each other, with a pin through them. My colleague needs to move the pin a little to the right. In my drawing the holes share a center. Move one and the other follows. I have sent over a file that describes two circles, each with a very precisely specified center.
+
+It would be reasonable to suggest that the second program look for concentric circles and restore the relationship. Now imagine that one plate is a drilling template. I have lined up a guide hole with an existing hole in the plate to show my colleague their relative sizes. The entire purpose of the next edit is to position the guide where we want to drill the second hole. An overly helpful inference could move a feature in the drawing of a plate we already own.
 
 There are good reasons for tools to use different representations. A manufacturing machine does not need every feature of an artist's drawing program. A compact exchange format can make collaboration and reuse easier. The design problem is to preserve the relationships that matter to the next activity without requiring all tools to share the same internal model.
 
-Consider a circular hole constrained to remain concentric with a shaft. A mesh can preserve the shape of the hole at the moment of export. It need not preserve the relationship as something the next tool can maintain when the shaft changes. A successful transfer for fabrication can therefore be an unsuccessful transfer for editing.
+For the colleague moving the pin I would send along a particularly small example of the work I expect us to do together. Move the pin two millimeters and show me what else moves. We can have a useful conversation about those two pictures even if neither of us knows the name the other program gives to the constraint.
 
-Here is the round trip I would demonstrate at a conference. Export the part, open it in the other tool and move the center of the circle. Bring it home. Ask the first program to change the diameter.
+A perfect overlay tells me a great deal about whether we can make the same thing today. Much of what I put into a design while working on it is my understanding of how it can change tomorrow. It takes at least one edit to begin to see how much of that arrived.
 
-A misplaced center is easy to see. A missing rule about concentricity can hide until the next edit. A perfect overlay of the two files before moving anything is a remarkably weak receipt for the information a maker thought they had sent.
+<details>
+<summary>Editorial source notes</summary>
 
-## Editorial source notes
+**Status:** English working draft | **Theme:** I. Craft, mechanisms, and fabrication | **Candidate tags:** computer-science, participatory-design
 
 Reading leads: CAD interoperability, geometry exchange formats, provenance, and end-to-end fabrication workflows. Inspect a specific STEP/STL/SVG transition with known lost properties. Distinct from 25: focus on handoffs and continuity across tools.
+
+</details>

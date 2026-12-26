@@ -1,21 +1,28 @@
 # A Limit Is Part of the Result
 
-**Status:** English working draft | **Theme:** M. Research as a practice | **Candidate tags:** computer-science, philosophy-of-science
-
-A mechanism synthesis paper might show that reducing the number of moving parts makes a particular range of motion difficult to achieve. The authors could treat that observation as a limitation of their method. I would also like to understand it as a possible contribution: it tells us something about the relationship between the mechanism's construction and its movement.
-
-A maker choosing a mechanism needs to understand the range of conditions under which the choice makes sense. If reducing the number of parts requires accepting a particular loss of motion fidelity, the relationship itself can inform another design. It tells the maker when one family of mechanisms is useful and when another family deserves consideration.
-
-This kind of knowledge can survive a particular implementation. Another method may achieve better performance within the same constraints, or it may reveal a way of changing the constraints. Knowing the original relation helps us understand what the new method has accomplished.
-
-There are different kinds of limits. A mathematical bound, a physical constraint, a failure observed under certain conditions, and a region that researchers did not investigate provide different evidence. We should describe which kind of limit we found rather than presenting every unobserved possibility as a proven impossibility.
-
-A mathematical limit can be useful because it identifies assumptions under which no alternative implementation can remove the constraint. An empirical frontier may instead reveal a trade-off for the methods and resources we examined. Both can guide another researcher. Only the first justifies an impossibility claim under its stated assumptions.
-
 Imagine a reviewer showing me a beautifully simple mechanism that beats the bound in my paper. Then I notice the table. The device leans on a guide cut into the tabletop, and my count included every guide the designer had to supply.
 
-I could insist on counting the table and defend the result. I would also want a photograph for my next talk. In a workshop where the guide already exists, the reviewer has found a very useful way to escape the cost that made my result interesting.
+The first question I would have to answer is a slightly embarrassing one. What was I hoping to accomplish by counting the parts?
 
-## Editorial source notes
+Suppose I want a small block to slide back and forth in a straight line. For simplicity, I can put two rails on a table. Let's count the parts I would have to bring to the workshop with me.
+
+![A slider can move between two rails or in a groove already cut into a table.](figures/101.svg)
+
+If I want you to be able to build the same thing at home, I should probably send you the rails. If I want thirty students to make thirty different things at thirty identical workbenches that already have a groove, it would be rather silly to make the students install sixty rails. The number of moving parts, incidentally, is one in either case.
+
+Which of these problems did my reviewer solve?
+
+There is a temptation in computer science to describe the difficulty of a problem in terms of how well the best program we wrote to solve it did. If my program fails to find a mechanism with fewer than five parts, even after days of computation, I might be very reluctant to spend my afternoon looking for one by hand. I would still be interested in a paper by someone who did.
+
+A proof that four parts are insufficient would change my mind about looking. I think the assumptions of such a proof would be particularly interesting to someone who makes things. Each condition I have to impose to make my argument work is a condition a designer might consider changing.
+
+If the table must be flat, for instance, I can ask why. I may have been trying very hard to simplify a mechanism because it is expensive to make a hundred of them. I can afford to make a complicated table if I only have to make it once.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** M. Research as a practice | **Candidate tags:** computer-science, philosophy-of-science
 
 Reading leads: Pareto trade-offs, robustness regions, mechanism synthesis, and formal bounds. Use a documented trade-off with a specified scope; do not confuse observed saturation with an impossibility result.
+
+</details>

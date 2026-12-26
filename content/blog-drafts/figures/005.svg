@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-labelledby="title">
+<title id="title">Five readings. The fourth falls inside the minimum distance to the wall.</title>
+<rect x="0" y="0" width="400" height="220" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="200" y="24" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Distance from the wall</text>
+<rect x="40" y="46" width="320" height="76" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M40 46L360 46" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M64 48L64 157" stroke="#d3d7dd" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<circle cx="64" cy="157" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="64" y="201" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1</text>
+<path d="M132 48L132 140" stroke="#d3d7dd" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<circle cx="132" cy="140" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="132" y="201" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2</text>
+<path d="M200 48L200 152" stroke="#d3d7dd" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<circle cx="200" cy="152" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="200" y="201" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">3</text>
+<path d="M268 48L268 87" stroke="#d3d7dd" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<circle cx="268" cy="87" r="6" stroke="#15171c" stroke-width="1.7" fill="#f47230"/>
+<text x="268" y="201" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">4</text>
+<path d="M336 48L336 161" stroke="#d3d7dd" stroke-width="1.7" fill="none" stroke-dasharray="3 4"/>
+<circle cx="336" cy="161" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="336" y="201" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5</text>
+<path d="M40 122L360 122" stroke="#5e646b" stroke-width="1.7" fill="none" stroke-dasharray="6 5"/>
+<rect x="43" y="96" width="76" height="20" fill="#f5f6f8"/>
+<text x="47" y="112" text-anchor="start" font-size="15" font-weight="600" fill="#5e646b">Minimum</text>
+<text x="43" y="201" text-anchor="end" font-size="15" font-weight="400" fill="#5e646b">Trial</text>
+</g>
+</svg>

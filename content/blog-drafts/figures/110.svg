@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="156" viewBox="0 0 400 156" role="img" aria-labelledby="title">
+<title id="title">The file has a pin on the left, the student moved it to the middle, and the next idea is to try the right.</title>
+<rect x="0" y="0" width="400" height="156" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="69" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Saved</text>
+<rect x="22" y="65" width="94" height="37" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="43" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="69" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="95" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="69" y="134" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Left</text>
+<text x="200" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Built</text>
+<rect x="153" y="65" width="94" height="37" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="174" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="200" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="226" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="200" y="134" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Middle</text>
+<text x="331" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Try next</text>
+<rect x="284" y="65" width="94" height="37" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="305" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="331" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="357" cy="83" r="7" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="331" y="134" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Right</text>
+</g>
+</svg>

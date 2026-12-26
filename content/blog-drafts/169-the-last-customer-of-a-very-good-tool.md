@@ -1,7 +1,5 @@
 # The Last Customer of a Very Good Tool
 
-**Status:** English essay draft | **Theme:** U. Who gets the next turn | **Candidate tags:** sociology-of-science, computer-science
-
 I can imagine a design tool I would be proud to make and nervous to sell by the month. It would help a person build one machine they had wanted to make for years. At the end they could take home the drawings, the machine and enough understanding to make the next one without me.
 
 A customer who cancels after a month might have had an unusually good time.
@@ -12,7 +10,16 @@ The difficulty gets more interesting when a person can leave parts of a tool beh
 
 ## Four things to look for after a cancellation
 
-With permission, ask to see the next object. Look for a part carried over from the first, a method used again on different parts, a choice the artist can now explain, and a place where the old tool has become a nuisance. Those four observations would lead me to quite different decisions about what to build next.
+With permission, ask to see the next object. There are at least four reasons to linger over the differences.
+
+| In the next object | What I would want to know |
+| --- | --- |
+| The same cutout | Was the template reusable? |
+| A new linkage | Did the checking method travel? |
+| A deliberate asymmetry | Can the maker predict its effect? |
+| A penciled correction | Which default got in the way? |
+
+Take the penciled correction. I might be looking at an artist patiently compensating for my software's tendency to leave too little room for a fastener. I might also be looking at the first time the artist deliberately let two parts rub to slow one of them down. In the first case I owe somebody a fix. In the second I would like to sit down and learn how they did it. Counting how often the original template survived intact could put both in the failure column.
 
 Former customers with another object to show are a very favorable sample. Some people stopped because they got nowhere. Ask about the last unfinished piece too. Offer a way to answer without producing a portfolio. The person with a box of useless parts has already paid quite a lot to teach the developer something.
 
@@ -20,6 +27,11 @@ I think there is a business question hiding inside the research one. If leaving 
 
 My favorite renewal notice would come from the next person through the door, carrying a drawing the last customer had taught them to make.
 
-## Editorial source and claim notes
+<details>
+<summary>Editorial source and claim notes</summary>
+
+**Status:** English essay draft | **Theme:** U. Who gets the next turn | **Candidate tags:** sociology-of-science, computer-science
 
 Hypothetical product and incentive analysis. No retention figures or claims about actual makers. Follow-up observations could document continued use of a technique without establishing the tool caused it.
+
+</details>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="246" viewBox="0 0 400 246" role="img" aria-labelledby="title">
+<title id="title">One pin fits both holes on the left wheel. The inner hole on the right wheel is too small.</title>
+<rect x="0" y="0" width="400" height="246" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="100" cy="90" r="64" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="100" cy="90" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="119" cy="90" r="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="147" cy="90" r="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="100" cy="185" r="7" stroke="#257de0" stroke-width="1.7" fill="#257de0"/>
+<text x="100" y="226" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Either position</text>
+<path d="M107 171L145 105" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M145 105L144.84 112.0" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M145 105L139.03 108.65" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M100 171L118 105" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M118 105L119.62 111.81" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M118 105L113.15 110.04" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<circle cx="300" cy="90" r="64" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="300" cy="90" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="319" cy="90" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="347" cy="90" r="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="300" cy="185" r="7" stroke="#257de0" stroke-width="1.7" fill="#257de0"/>
+<text x="300" y="226" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Only the outer one</text>
+<path d="M307 171L345 105" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M345 105L344.84 112.0" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<path d="M345 105L339.03 108.65" stroke="#257de0" stroke-width="1.7" fill="none"/>
+<text x="200" y="191" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Same pin</text>
+</g>
+</svg>

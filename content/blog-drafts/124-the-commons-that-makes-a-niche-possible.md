@@ -1,21 +1,28 @@
 # The Commons That Makes a Niche Possible
 
-**Status:** English working draft | **Theme:** O. Careers, institutions, and the economics of expertise | **Candidate tags:** sociology-of-science, computer-science, ethics
+One reason I expect a great many specialized creative tools to become possible is that the person who makes one will have to write very little of the software it uses. I think the difficulty of keeping such a tool around for a long time will have a great deal to do with who writes the rest of it.
 
-A niche can survive because much of the infrastructure it needs is shared with other niches. A small community might maintain a very particular design tool while relying on a common file format, libraries, and fabrication equipment. It can pursue its own activity without reproducing the entire technological world on which the activity depends.
+Take a file format shared by two drawing programs. In one program I draw a line by specifying two endpoints. In the other I often need to make a line out of two smaller pieces.
 
-Inexpensive computation could make more of these arrangements viable. A person can use a general tool to build something for a specific practice. If the practice shares some of the costs of maintaining its infrastructure with other communities, its small size need not make the project impossible.
+![One unbroken line and two lines meeting at the center leave identical marks. Moving an endpoint reveals the difference.](figures/124.svg)
 
-The interesting question is which parts of the arrangement need to remain common. A standard file format may let people exchange objects among specialized programs. A shared fabrication service may make it possible for a community to produce unusual parts. Each community can develop different values and still benefit from some of the same infrastructure.
+A reasonable improvement to a file reader would be to join adjacent straight segments that lie on the same line. This might make a very complicated drawing smaller. Print the result and put it on top of the original. Every mark is in the right place.
+
+I have just lost a joint.
+
+If you make illustrations and I make little moving figures we could have used the same reader very happily for years before either of us realized that we disagreed about what it means for a drawing to survive a trip between two programs.
+
+There is a technical solution. Preserve the pieces and let the person making the illustration decide whether to join them. But someone has to discover that this matters, persuade the people who maintain the reader to do the extra work and keep an example around to check that the joint survives the next improvement.
 
 Those resources have costs. Someone must maintain them, make decisions about changes, and respond when users have conflicting needs. A provider that initially supports many small communities may later find it profitable to favor the ones that generate the most revenue.
 
-The interests of communities can diverge when a shared tool needs to change. A revision that makes one form of work easier might make another community's artifacts difficult to use. Preserving compatibility, supporting a transition, or allowing a community to maintain an alternative are different arrangements for distributing that cost. The shared infrastructure becomes part of the conditions under which their distinct practices can survive.
+I think one of the most valuable things a very small community could contribute to a very large software project is a rather insignificant drawing of two lines. If its members can get that drawing included in the tests everyone runs before changing the reader, they have acquired a small say in the future of a program they could never have afforded to build.
 
-Suppose three small communities share a file format. One wants to add a feature that will make its own drawings much easier to edit. The others have shelves of old designs that still need to open. Their disagreement is now over who will pay to maintain a reader for yesterday's files.
+<details>
+<summary>Editorial source notes</summary>
 
-This is the meeting I would like to attend before forecasting a flowering of small creative communities. Can the group that wants to move quickly afford to carry the old reader? Can the others leave with their drawings intact? A common foundation can support a surprising variety of futures if the people who built on it can afford to disagree.
-
-## Editorial source notes
+**Status:** English working draft | **Theme:** O. Careers, institutions, and the economics of expertise | **Candidate tags:** sociology-of-science, computer-science, ethics
 
 Reading leads: Elinor Ostrom on commons governance, open-source infrastructure and public goods, platform governance. Distinct from 119: investigate institutional arrangements that distribute the fixed costs of sustaining diverse activities.
+
+</details>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="208" viewBox="0 0 400 208" role="img" aria-labelledby="title">
+<title id="title">One curve at the shoulder divides the drawing into two movable pieces.</title>
+<rect x="0" y="0" width="400" height="208" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="65" cy="73" r="20" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M44 187V117Q44 102 65 102H128A10 10 0 0 1 128 122H86V187Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="84" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">First drawing</text>
+<circle cx="271" cy="73" r="20" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M250 187V117Q250 102 271 102H334A10 10 0 0 1 334 122H292V187Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M292 102Q275 112 292 122" stroke="#15171c" stroke-width="3" fill="none"/>
+<text x="290" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Program input</text>
+<path d="M160 112L214 112" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M214 112L207.86 115.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M214 112L207.86 108.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

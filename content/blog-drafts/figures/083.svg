@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="205" viewBox="0 0 400 205" role="img" aria-labelledby="title">
+<title id="title">Three enrollment methods all follow the decision to enroll everyone. The branch for continuing without the service leaves the tree one decision earlier.</title>
+<rect x="0" y="0" width="400" height="205" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="23" y="96" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Offer</text>
+<text x="23" y="116" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">service</text>
+<path d="M86 101H110V57H136 M110 101V162H136" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="148" y="63" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Enroll all</text>
+<text x="148" y="168" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Keep an alternative</text>
+<path d="M225 57H260V21H285 M260 57H285 M260 57V93H285" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="298" y="27" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Online</text>
+<text x="298" y="63" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">By mail</text>
+<text x="298" y="99" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">In person</text>
+<circle cx="110" cy="101" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+</g>
+</svg>

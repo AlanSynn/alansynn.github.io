@@ -1,6 +1,6 @@
 # Who Gets to Be a Beginner?
 
-**Status:** Long-form editorial manuscript | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, career-advice, sociology-of-science
+Imagine a firm that stops hiring beginners and instead pays a premium for engineers with three years of experience. For a while it can look like a wonderfully successful experiment in automation. It is buying the graduates of somebody else's apprenticeship.
 
 A profession can continue to need experts while losing the work through which people used to become experts. This is a risk I find particularly important as AI becomes capable of performing much of the work given to beginners.
 
@@ -10,9 +10,7 @@ An engineer might begin by fixing a small problem in a larger system. In doing s
 
 Suppose a person joins a software team. They are given a relatively small task in a system that has been developed over many years. The task is useful because something in the system needs to change. It also gives the person a reason to understand the code, the tests, and the circumstances in which the change will be used.
 
-They might receive comments from a more experienced colleague. The colleague points out something that a tutorial on the programming language would have had little reason to explain: another component relies on the current behavior, and changing it could affect people elsewhere in the organization. The new engineer learns something about the system through being responsible for a small part of it.
-
-There are similar arrangements in other fields. Someone preparing equipment for an experiment may learn how the equipment is used. A designer working on a small component may encounter the larger practice in which the component will be used. A person doing a relatively simple task can acquire knowledge about the more complicated work surrounding it.
+A colleague reviewing the change may have a very good reason to turn it down. Another group relies on the current behavior. The new engineer gets to find the group, understand what they are doing, and negotiate the change. A rather large amount of professional education can be smuggled into the cost of a very small bug fix.
 
 Of course, much entry-level work is a poor educational experience. A beginner can spend a great deal of time performing a repetitive task without acquiring a useful understanding of the field. The fact that someone receives payment for an activity does not mean the activity is a good way to learn.
 
@@ -28,11 +26,15 @@ The change also removes an occasion for a person to enter the practice. The orga
 
 An individual firm might reasonably rely on experienced hires rather than pay for training whose benefits could eventually accrue to another employer. If many firms make the same decision, however, the supply of experienced people can become harder to replenish. That possibility is a reason to examine the arrangements that distribute the cost of apprenticeship across institutions. It is a mechanism to investigate, rather than a consequence established by the employment evidence alone.
 
-I find the distinction between the demand for labor and the reproduction of expertise particularly important here. An organization can reduce its demand for the activities that beginners perform without reducing its desire to work with experienced people. In the short term, it can draw on a supply of people who learned under earlier arrangements.
+Here is a way of missing this problem in the accounts of both companies. Assume one engineer changes jobs after three years.
 
-The consequences of that decision might become more apparent several years later. If other organizations have made similar choices, there could be fewer people with experience of the work that remains difficult or consequential. A field might expect someone to arrive with an understanding that it provides fewer opportunities to acquire.
+| During the first three years | Company A | Company B |
+| --- | --- | --- |
+| Pays a beginner | Yes | No |
+| Pays for guidance | Yes | No |
+| Employs that engineer in year four | No | Yes |
 
-This is a possible mechanism, rather than a forecast we can establish by examining the capability of a particular model. The organization can develop new forms of training. New technologies can also create work that offers beginners a useful way into the profession. We need to examine whether those arrangements actually develop.
+This could be an excellent investment for A. It had the benefit of three years of increasingly capable work. I am interested in what happens to that calculation when it can get the same work done for very little money on the first day.
 
 There is already some evidence that gives us a reason to investigate the question. In the August 2026 revision of [Canaries in the Coal Mine?](https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf), Brynjolfsson, Chandar, and Chen report a widening relative employment gap among U.S. workers aged 22 to 25 in occupations more exposed to AI. They find that differences in hiring contribute substantially to the pattern. They also report no evidence of widespread economy-wide displacement in the data they analyze.
 
@@ -48,11 +50,7 @@ There is another part of apprenticeship that deserves attention. A person needs 
 
 An assistant can simulate many of those conditions. It can also help organize a real opportunity to participate. Whether an institution gives a beginner access to that opportunity is a different question. A person can have excellent instruction available and little access to the people, equipment, or decisions through which they would develop a particular professional understanding.
 
-This is an important distinction for thinking about the claim that education will become inexpensive. The instructional component may become remarkably accessible. We may still need arrangements that give people time to learn, provide relevant experiences, and allow them to develop relationships within a practice.
-
-Imagine a firm that stops hiring beginners and instead pays a premium for engineers with three years of experience. For a while it can look like a wonderfully successful experiment in automation. It is buying the graduates of somebody else's apprenticeship.
-
-The interesting year is the one in which the last cohort trained under the old arrangement has moved on. I would look for the firms still willing to hire somebody for their first six months, and then follow where those people work in month thirty-seven. A company can be very good at replacing entry-level work and still have no idea how to replace entry into the profession.
+I can think of a particularly encouraging possibility. It could become so inexpensive for a beginner to build a useful system that they can find their own first customers. They could have considerably more opportunity to learn from the consequences of their decisions than I would have given them as a junior engineer. I would be interested in how many of the people taking that route can afford the time between writing the software and getting paid.
 
 ## Who carries the cost?
 
@@ -62,14 +60,19 @@ One possible response is for organizations to establish deliberate apprenticeshi
 
 All of those arrangements require resources. The distribution of those resources will influence who gets to develop expertise. A person who can afford to spend a year learning without receiving an income has different opportunities from someone who needs to support themselves while they learn.
 
-I expect this difference to become more important if many conventional entry-level activities disappear. The ability to learn may become much more widely available in one sense, while the opportunity to establish oneself within a profession becomes more dependent on the circumstances of one's life.
-
 The prediction should be tested through the routes people actually take into a profession. I would look at whether new forms of paid work, mentorship, and shared learning give a broad population useful opportunities to develop expertise. If those arrangements emerge, the loss of a particular entry-level task need not leave a lasting gap.
 
-The broader concern is who can afford the time and conditions required to become knowledgeable. A society can give almost everyone access to a remarkable tutor and reserve the experience of becoming a professional for people who can finance it themselves. Preventing that outcome requires an arrangement for learning, rather than another assurance about the future value of expertise.
+One very good piece of news for a profession would be that an enormous number of people can now teach themselves to do the work. I am sufficiently optimistic about this that I am reluctant to defend the old entry-level jobs on educational grounds.
 
-## Editorial source and claim notes
+But I would still follow the beginner for thirty-seven months. I would like to know when somebody first trusted them with a consequential decision, who was available to help when it went wrong, and what they lived on until then.
+
+<details>
+<summary>Editorial source and claim notes</summary>
+
+**Status:** Long-form editorial manuscript | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, career-advice, sociology-of-science
 
 Checked Collins and Kapur, Cambridge Handbook of the Learning Sciences (2022), chapter summary on guided situated activity and cognitive apprenticeship. Checked Brynjolfsson, Chandar and Chen, August 2026 working-paper PDF abstract and first-page image; payroll sample through June 2026, relative gap among young workers in exposed occupations, reduced hiring, no broad displacement finding, descriptive design with stated caveats. The apprenticeship-pipeline mechanism is the essay's inference, not the employment paper's measured long-term outcome. No claim about a specific employer or the author's own employment history.
 
 Editorial status: source-checked at the level stated above; author approval, independent human reading, and publication conversion remain pending.
+
+</details>

@@ -129,6 +129,14 @@ Use first person where it establishes a judgment, an experience, a change of bel
 
 Do not replace a difficult sentence with a vague easy sentence. Establish the relationships in the order the reader needs them. Read the passage in context to determine whether an explanation repeats something the reader already knows or introduces something that is not yet intelligible.
 
+### Seeing the argument
+
+Give the reader something they can judge before the writer explains the consequence. In [38](38-a-diagram-can-change-the-question.md) they can trace a midpoint. In [153](153-the-robot-should-miss-me-when-i-leave.md) they can choose a controller for one person and check whether the group result agrees. In [57](57-what-the-sketch-was-trying-to-say.md) the published photograph makes it possible to inspect the artist’s choice directly. The right visual depends on the question.
+
+Show what stays fixed and what the reader can vary. Keep units close to values, distinguish a sketch from a measurement, and name any condition the drawing quietly assumes. If a figure admits a second interpretation, consider what would change for the author if that reading were right. Let the next paragraph take up that difficulty.
+
+Keep drawings beside the manuscripts in `figures/`, using the three-digit manuscript ID. Give the image a useful text alternative. In a small comparison, ordinary Markdown rows keep the values available to readers who enlarge or copy text. Check the text and the visual together at phone width. Place working status and source notes in the final disclosure so that the first thing a reader encounters is the essay.
+
 ## 4. Establish evidence before stating a result
 
 The [source verification ledger](SOURCE-AUDIT.md) distinguishes inspected passages, abstracts or records, project reports, and unresolved links. A source is not verified simply because it has a plausible title, DOI, or URL. Neither a source-level check nor a fluent summary certifies every claim that might be made from that source.

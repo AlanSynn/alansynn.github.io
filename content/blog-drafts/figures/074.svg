@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="222" viewBox="0 0 400 222" role="img" aria-labelledby="title">
+<title id="title">At two wrist positions a pointer aims right and then up. Doubling its length adds the same distance along two different directions.</title>
+<rect x="0" y="0" width="400" height="222" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="52" cy="162" r="11" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<path d="M52 162L125 162" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="125" cy="162" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M125 162L198 162" stroke="#257de0" stroke-width="3" fill="none" stroke-dasharray="3 5"/>
+<circle cx="198" cy="162" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="52" y="195" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Wrist</text>
+<circle cx="292" cy="162" r="11" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<path d="M292 162L292 89" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="292" cy="89" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M292 89L292 16" stroke="#257de0" stroke-width="3" fill="none" stroke-dasharray="3 5"/>
+<circle cx="292" cy="16" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="292" y="195" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Wrist</text>
+<text x="165" y="145" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5 cm</text>
+<text x="306" y="58" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">5 cm</text>
+<text x="112" y="59" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Short tip</text>
+<circle cx="92" cy="53" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="112" y="84" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Long tip</text>
+<circle cx="92" cy="78" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+</g>
+</svg>

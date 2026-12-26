@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="222" viewBox="0 0 400 222" role="img" aria-labelledby="title">
+<title id="title">Both films show the left drawer followed by the right drawer. Only the placement of the cup changes.</title>
+<rect x="0" y="0" width="400" height="222" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="104" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">First</text>
+<text x="214" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Second</text>
+<text x="326" y="25" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">End</text>
+<text x="22" y="85" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">A</text>
+<text x="22" y="171" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">B</text>
+<rect x="62" y="51" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="62" y="137" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="108" y="51" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="108" y="137" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="172" y="51" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="172" y="137" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="218" y="51" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="218" y="137" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="282" y="51" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="282" y="137" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="328" y="51" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="328" y="137" width="38" height="53" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="62" y="51" width="38" height="53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="62" y="137" width="38" height="53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="218" y="51" width="38" height="53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="218" y="137" width="38" height="53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M120 77L134 77" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M120 163L134 163" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M184 77L198 77" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M184 163L198 163" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M294 77L308 77" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M294 163L308 163" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M340 77L354 77" stroke="#5e646b" stroke-width="3" fill="none"/>
+<path d="M340 163L354 163" stroke="#5e646b" stroke-width="3" fill="none"/>
+<circle cx="80" cy="77" r="11" stroke="#1d4e89" stroke-width="3" fill="#ffffff"/>
+<path d="M91 73q13 4 0 9" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<circle cx="236" cy="163" r="11" stroke="#1d4e89" stroke-width="3" fill="#ffffff"/>
+<path d="M247 159q13 4 0 9" stroke="#1d4e89" stroke-width="2" fill="none"/>
+</g>
+</svg>

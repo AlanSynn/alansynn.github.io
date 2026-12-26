@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="216" viewBox="0 0 400 216" role="img" aria-labelledby="title">
+<title id="title">Both conventions report a positive vertical coordinate. The same quarter turn ends on opposite sides of the wheel.</title>
+<rect x="0" y="0" width="400" height="216" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="100" cy="105" r="56" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<path d="M44 105L156 105" stroke="#5e646b" stroke-width="1" fill="none"/>
+<path d="M100 105L100 33" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M100 33L103.36 39.14" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M100 33L96.64 39.14" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="156" cy="105" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="100" cy="49" r="5" stroke="#15171c" stroke-width="1.7" fill="#257de0"/>
+<path d="M150 105 A50 50 0 0 0 110 56" stroke="#257de0" stroke-width="2" fill="none"/>
+<text x="100" y="23" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Up is positive</text>
+<text x="100" y="202" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Intended</text>
+<text x="166" y="159" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Start</text>
+<circle cx="300" cy="105" r="56" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<path d="M244 105L356 105" stroke="#5e646b" stroke-width="1" fill="none"/>
+<path d="M300 105L300 177" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M300 177L296.64 170.86" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M300 177L303.36 170.86" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<circle cx="356" cy="105" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="300" cy="161" r="5" stroke="#15171c" stroke-width="1.7" fill="#257de0"/>
+<path d="M350 105 A50 50 0 0 1 310 154" stroke="#257de0" stroke-width="2" fill="none"/>
+<text x="300" y="23" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Down is positive</text>
+<text x="300" y="202" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Reflected</text>
+<text x="366" y="159" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Start</text>
+<path d="M200 20L200 199" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+</g>
+</svg>

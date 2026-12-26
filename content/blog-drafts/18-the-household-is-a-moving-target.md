@@ -1,21 +1,31 @@
 # The Household Is a Moving Target
 
-**Status:** editorial draft / argument development | **Theme:** Embodied intelligence | **Candidate tags:** robotics, participatory-design, ai
-
-A household is an environment whose rules change as people live in it. A robot might learn where everything belongs and still encounter a disagreement about where something should go today. The difficulty lies partly in the changing social arrangement through which the objects acquire their purposes.
-
-Consider a household with a shared table. On most days the residents want the table to be clear. On one afternoon a child has left an unfinished project on it. Moving the pieces into their usual storage positions might make the robot's activity look successful according to its earlier experience. It could also destroy an arrangement that the child needs to preserve.
-
-A robot that can recognize a new arrangement of objects has acquired an important technical capability. It may also learn from the residents' behavior that the usual rule has an exception. But some changes concern the authority to determine what should happen. One resident wants the project left alone; another needs space for dinner. Knowing each person's preference does not automatically establish whose instruction should govern the next action.
-
-The conflict could recur even if the robot knew every resident's preferences perfectly. The table is a shared resource, and two legitimate activities may need it at the same time. A system can help arrange a temporary exception or ask for a decision. The authority to establish the rule belongs to the household's arrangement rather than the accuracy of a preference prediction.
-
-This is one reason to distinguish generalization to a new physical environment from adaptation to a shared social practice. Stronger models can learn a great deal from repeated use, and many changes in a household will be easy to accommodate. A useful arrangement may also need ways for people to specify which activities have priority, how long an instruction applies, and how another resident can challenge it.
-
 Imagine that the table has to be cleared every evening except while a puzzle is in progress. On Tuesday the puzzle is finished. On Wednesday it is still there. Someone wants to show a visitor on Saturday.
 
 Recognizing the last piece would solve a rather impressive vision problem. It would also make Wednesday the first day the robot was especially likely to do the wrong thing. A little card that says when the table is available again could be a better household invention. Its author gets to change Saturday to Sunday without retraining anything.
 
-## Source plan
+There is, of course, a fairly obvious problem with my invention. I would like to write “Sunday” on the card. You would like to eat dinner.
+
+| Day | What happened to the puzzle | What happened to the table |
+| --- | --- | --- |
+| Tuesday | Finished | Reserved |
+| Wednesday | No change | Needed for dinner |
+| Friday | No change | Visitor postponed |
+| Saturday | No change | Up for discussion |
+
+The last three days happen to be the part of the problem that interests me. Substantial progress in recognizing objects, activities and even the intentions of individual people could leave us with exactly this conversation.
+
+I have some sympathy for the objection that a sufficiently intelligent robot could solve this. It might suggest sliding the whole puzzle onto a board and putting the board on a shelf. That is an excellent solution. It takes a disagreement about the relative importance of dinner and a child's project and turns it into a reasonably difficult manipulation problem. I hope it can solve that one too.
+
+But give the robot one more job. The next time two people want to use the same table, whose project gets moved? If it learns from the last episode, it may continually move the belongings of the person who agreed to accommodate the other one.
+
+Here a remarkably accurate prediction about who is likely to give in can make an excellent household assistant rather unpleasant to live with. I am less interested in teaching the robot a fair way of dividing up my table than in how our family can tell it that the very successful solution we came up with on Wednesday has expired.
+
+<details>
+<summary>Source plan</summary>
+
+**Status:** editorial draft / argument development | **Theme:** Embodied intelligence | **Candidate tags:** robotics, participatory-design, ai
 
 Checked leads: [Physical Intelligence, Open-World Generalization](https://www.pi.website/blog/pi05) (project account, for the technical contrast); [Suchman, Human-Machine Reconfigurations](https://www.si.edu/object/siris_sil_1053515) (bibliographic record). Investigate longitudinal domestic robot studies. Unlike the guide-dog example, the focus is multiple people and evolving shared rules.
+
+</details>

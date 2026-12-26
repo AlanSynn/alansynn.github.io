@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="239" viewBox="0 0 400 239" role="img" aria-labelledby="title">
+<title id="title">The actor faces the camera. The red chair is on the actor’s left and the blue chair is on the camera’s left.</title>
+<rect x="0" y="0" width="400" height="239" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="40" y="78" width="46" height="46" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<rect x="314" y="78" width="46" height="46" stroke="#15171c" stroke-width="1.7" fill="#f47230"/>
+<circle cx="200" cy="101" r="25" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M193 124L200 136L207 124" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="200" y="62" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Actor</text>
+<text x="64" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Blue</text>
+<text x="337" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Red</text>
+<path d="M231 102L302 102" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M302 102L295.86 105.36" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M302 102L295.86 98.64" stroke="#15171c" stroke-width="2" fill="none"/>
+<text x="268" y="91" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Left</text>
+<rect x="179" y="179" width="42" height="24" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M186 179L178 166H222L214 179Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M168 190L95 190" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M95 190L101.14 186.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M95 190L101.14 193.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="132" y="181" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Left</text>
+<text x="200" y="227" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Camera</text>
+</g>
+</svg>

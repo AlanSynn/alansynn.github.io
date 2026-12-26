@@ -1,21 +1,26 @@
 # The Frame Between Two Frames
 
-**Status:** English working draft | **Theme:** H. Graphics, vision, and perception | **Candidate tags:** computer-science, philosophy-of-science
-
-A video can preserve the positions of an object at several moments while leaving its movement between those moments uncertain. A wheel that appears to rotate backward in a recording illustrates the problem: the observed sequence is compatible with more than one actual motion.
-
-The ambiguity extends to generated and reconstructed motion. A sequence of accurate frames does not always tell us how the world moved between the frames. A method may match all the observations while assuming a different trajectory, contact event, or velocity profile from the one that produced them.
-
-The ambiguity becomes relevant when an animation is used as more than a video. Suppose someone wants to slow it down, render it at a different frame rate, or design a mechanism that realizes the depicted movement. The intermediate states now matter. A representation that only supports a sequence of attractive observations may not provide enough structure for these operations.
-
-The ability to render additional frames is not by itself evidence of a recovered trajectory. Several continuous motions can agree with the observed samples. More observations, known constraints, or a prior about plausible movement can reduce that ambiguity. Each provides a different reason for accepting the resulting interpolation.
-
-There are several ways to address this problem. We can sample more frequently, introduce knowledge about possible motion, observe additional signals, or allow several explanations of the observed sequence. Each changes what we can reasonably claim about the result. A plausible interpolation should remain distinguishable from a recovered physical trajectory.
-
 A wheel with one mark at the top is photographed once a second. The mark is at the top in every picture. It could be standing still. It could be making one full turn per second, forward or backward. An interpolator that draws the least movement can get every observed frame right and eliminate the machine's entire performance.
 
-One photograph a quarter of a second after the first would separate those three particular stories, assuming steady rotation. It would leave plenty of others. I like the economy of that extra exposure. It is a request for evidence about a particular disagreement, made before we spend time inventing the rest of the film.
+When I say the wheel could be doing several things, I mean that even a perfectly sharp photograph, with the location of the mark measured exactly, leaves all three possibilities open. A better estimate of that location is a solution to a different problem.
 
-## Editorial source notes
+![Each row shows a wheel at zero, one quarter and one second. Only the middle column distinguishes rest from one steady turn in either direction.](figures/052.svg)
+
+The center column is the photograph I would ask for. A little care with the timing matters here. Imagine that the camera is improved so that it now takes two pictures per second. Halfway through a revolution the mark is at the bottom in both directions. I can tell that something has happened and still be unable to tell which way the wheel turned. At a quarter second I can.
+
+Of course, I have given myself an unusually convenient set of alternatives. A wheel making five steady turns per second in the same direction also makes a quarter turn, plus a whole turn, by the time of the new photograph. I would need a reason to rule out that speed. A motor specification, a longer exposure that records a streak, or another measurement could give me one. Each would be doing some of the work I might otherwise attribute to the interpolation algorithm.
+
+## What would I count as a good frame?
+
+If I were making a film I could choose a direction for its effect on the scene. A beautiful invented frame is a perfectly respectable thing to want from computer graphics. If I were using the same film to teach somebody how to assemble a mechanism, a very convincing frame of the wheel turning the wrong way could be worse than an empty space.
+
+In both cases I can ask a model to slow down the recording. I think that short request contains an extraordinarily important decision. At what point in making the film did I give the model permission to direct the machine?
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** H. Graphics, vision, and perception | **Candidate tags:** computer-science, philosophy-of-science
 
 Reading leads: temporal sampling and aliasing, motion blur, optical flow, and continuous-time scene representations. Demonstrate the ambiguity with a synthetic rotating pattern rather than a fabricated experimental result.
+
+</details>

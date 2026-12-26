@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="174" viewBox="0 0 400 174" role="img" aria-labelledby="title">
+<title id="title">A square divided diagonally before an edit. Pulling one end of the diagonal moves both triangles if the vertex is shared and opens a gap if the corners are separate.</title>
+<rect x="0" y="0" width="400" height="174" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="66" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Before</text>
+<path d="M21 152l90 -90V152Z" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="111" cy="62" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M21 152l90 -90L21 62Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="111" cy="62" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<text x="198" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Shared</text>
+<path d="M153 152l90 -116V152Z" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="243" cy="36" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M153 152l90 -116L153 62Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="243" cy="36" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M228 59L228 39" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+<path d="M228 39L231.36 45.14" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+<path d="M228 39L224.64 45.14" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+<text x="330" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Separate</text>
+<path d="M285 152l90 -90V152Z" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="375" cy="62" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M285 152l90 -116L285 62Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="375" cy="36" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M360 59L360 39" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+<path d="M360 39L363.36 45.14" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+<path d="M360 39L356.64 45.14" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+</g>
+</svg>

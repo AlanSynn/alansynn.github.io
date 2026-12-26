@@ -2,13 +2,21 @@
 
 **188 unpublished English essays.** The manuscripts live outside the Astro blog collection. This public repository has no private review area.
 
-Start with [the new collection of 52 essays](INDEX-137-188.md), including six suggested first reads and three paths through the earlier manuscripts. The numbers are stable editorial IDs. They do not imply a publication order.
+For a first reading, try three different ways into the collection.
+
+- In [What the Sketch Was Trying to Say](57-what-the-sketch-was-trying-to-say.md), look at the elephant’s leg, then find the flower. Which part of the first sketch would you score?
+- In [A Diagram Can Change the Question](38-a-diagram-can-change-the-question.md), trace the point between two moving dots. What changed when the two paths stayed the same?
+- In [The Robot Should Miss Me When I Leave](153-the-robot-should-miss-me-when-i-leave.md), choose a partner for Bo before you add up the two teams’ times.
+
+Each essay includes an illustration or a comparison in the body. Expand the note at the end for its status, sources and open questions.
+
+Browse [the new collection of 52 essays](INDEX-137-188.md), including six suggested first reads and three paths through the earlier manuscripts. The numbers are stable editorial IDs. They do not imply a publication order.
 
 - **01–36** appear below, from evidence and automation to the education of beginners.
 - **[37–136](INDEX-037-136.md)** cover ten topics from research writing to the future of work.
 - **[137–188](INDEX-137-188.md)** develop seven new groups of arguments about motion, fabrication, robots, AI, institutions, education and evidence.
 
-The first 136 include 20 longer manuscripts and 116 shorter drafts. Their bodies were revised again in December. The new collection contains independent essays with source and claim notes. All await editorial review.
+The first 136 include 20 longer manuscripts and 116 shorter drafts. The December revision covers every manuscript. The new collection contains independent essays with source and claim notes. All await author review.
 
 ## Editorial navigation
 

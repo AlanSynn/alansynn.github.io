@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="226" viewBox="0 0 400 226" role="img" aria-labelledby="title">
+<title id="title">On an eight-beat wheel the two pins can be four beats apart or just two beats apart.</title>
+<rect x="0" y="0" width="400" height="226" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="102" cy="104" r="68" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="102" cy="104" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M102 20L102 43" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="102.0" cy="36.0" r="6" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="150.08" cy="55.92" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="170.0" cy="104.0" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="150.08" cy="152.08" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="102.0" cy="172.0" r="6" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="53.92" cy="152.08" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="34.0" cy="104.0" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="53.92" cy="55.92" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="102" y="139" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">1 turn</text>
+<circle cx="299" cy="104" r="68" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="299" cy="104" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M299 20L299 43" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="299.0" cy="36.0" r="6" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="347.08" cy="55.92" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="367.0" cy="104.0" r="6" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="347.08" cy="152.08" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="299.0" cy="172.0" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="250.92" cy="152.08" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="231.0" cy="104.0" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="250.92" cy="55.92" r="3" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="299" y="139" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">1 turn</text>
+<text x="102" y="202" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Evenly spaced</text>
+<text x="299" y="202" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Two, then wait</text>
+</g>
+</svg>

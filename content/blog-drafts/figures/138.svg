@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="343" viewBox="0 0 400 343" role="img" aria-labelledby="title">
+<title id="title">The director delays the bow beyond the offered hand, then extends the hand until the bow has begun.</title>
+<rect x="0" y="0" width="400" height="343" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="14" y="26" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">First take</text>
+<text x="15" y="65" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Hand</text>
+<text x="15" y="98" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Bow</text>
+<path d="M82 60L383 60" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M82 92L383 92" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M96 60L219 60" stroke="#15171c" stroke-width="8" fill="none"/>
+<path d="M166 92L234 92" stroke="#15171c" stroke-width="8" fill="none"/>
+<path d="M166 45L166 106" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<text x="14" y="135" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Bow delayed twelve frames</text>
+<text x="15" y="174" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Hand</text>
+<text x="15" y="207" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Bow</text>
+<path d="M82 169L383 169" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M82 201L383 201" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M96 169L219 169" stroke="#15171c" stroke-width="8" fill="none"/>
+<path d="M274 201L342 201" stroke="#15171c" stroke-width="8" fill="none"/>
+<path d="M274 154L274 215" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+<text x="14" y="244" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Hand waits for the bow</text>
+<text x="15" y="283" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Hand</text>
+<text x="15" y="316" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Bow</text>
+<path d="M82 278L383 278" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M82 310L383 310" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M96 278L309 278" stroke="#15171c" stroke-width="8" fill="none"/>
+<path d="M274 310L342 310" stroke="#15171c" stroke-width="8" fill="none"/>
+<path d="M274 263L274 324" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="182" viewBox="0 0 400 182" role="img" aria-labelledby="title">
+<title id="title">A slider can move between two rails or in a groove already cut into a table.</title>
+<rect x="0" y="0" width="400" height="182" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="100" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Separate rails</text>
+<rect x="16" y="57" width="168" height="79" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="25" y="73" width="150" height="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="25" y="112" width="150" height="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<rect x="54" y="81" width="31" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M94 96L151 96" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M151 96L144.86 99.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M151 96L144.86 92.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="100" y="164" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">3 new parts</text>
+<text x="300" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Groove in table</text>
+<rect x="216" y="57" width="168" height="79" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="216" y="81" width="168" height="31" stroke="#5e646b" stroke-width="1.7" fill="#d3d7dd"/>
+<rect x="254" y="81" width="31" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M294 96L351 96" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M351 96L344.86 99.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M351 96L344.86 92.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="300" y="164" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 new part</text>
+</g>
+</svg>

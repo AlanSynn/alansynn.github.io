@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230" role="img" aria-labelledby="title">
+<title id="title">Four frames from the same cycle. Starting one frame later reveals the eyes immediately instead of an empty window.</title>
+<rect x="0" y="0" width="400" height="230" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="21" y="43" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M22 92L94 92" stroke="#15171c" stroke-width="4" fill="none"/>
+<rect x="115" y="43" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M116 92L188 92" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="138" cy="75" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="165" cy="75" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="138" cy="75" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="165" cy="75" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="209" y="43" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M210 92L282 92" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="232" cy="75" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="259" cy="75" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="232" cy="75" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="259" cy="75" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="303" y="43" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M304 92L376 92" stroke="#15171c" stroke-width="4" fill="none"/>
+<text x="21" y="27" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">An empty window</text>
+<rect x="21" y="151" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M22 200L94 200" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="44" cy="183" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="71" cy="183" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="44" cy="183" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="71" cy="183" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="115" y="151" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M116 200L188 200" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="138" cy="183" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="165" cy="183" r="10" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="138" cy="183" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="165" cy="183" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="209" y="151" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M210 200L282 200" stroke="#15171c" stroke-width="4" fill="none"/>
+<rect x="303" y="151" width="74" height="64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M304 200L376 200" stroke="#15171c" stroke-width="4" fill="none"/>
+<text x="21" y="139" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">One frame later</text>
+</g>
+</svg>

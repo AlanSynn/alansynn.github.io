@@ -1,23 +1,30 @@
 # When an Optimization Becomes an Interface
 
+Before rewriting a service to make it faster, I would try a slightly mischievous experiment on the old one. When two results are ready together and the written rules permit either order, reverse the usual choice for a test client. Find out who complains before committing to a new implementation.
+
+Here is a little client I would expect to pass a great many tests against the old service. It sends two pictures to be resized, receives the results and lays them out on a page in the order they come back. The old service processes a batch together and returns the results in the order it received them.
+
+| On the page | Left, before repair | Right, after repair |
+| --- | --- | --- |
+| Sent to the service | Broken joint | Repaired joint |
+| Returned in order | Broken joint | Repaired joint |
+| Smaller file first | Repaired joint | Broken joint |
+
+Suppose the repaired joint happens to be the smaller file. I have introduced a streaming implementation, made the first picture available considerably sooner and produced a rather unflattering account of the repair.
+
+It would be easy for me, as the person responsible for the service, to point out that the client was wrong all along. I might even be able to find the paragraph in the documentation that says so. As the person responsible for the article, I would still like to know how many of my illustrations I need to check.
+
+It is a little sobering to imagine giving an agent a test suite that insists on exactly one answer for each request and verifies the contents of every picture it gets back. The client can fail spectacularly while the service passes every test.
+
+I would look for the first version of the client that attached a caption *before* it had reason to know which picture it was looking at. That is where I would like to try my small experiment in reversing the order. If the client can preserve the association when either picture arrives first, I can begin to imagine retiring the old implementation.
+
+There is a less expensive promise the service could make. Give each request a number and return that number with the picture. The page can put the first result on the right while it waits for the one on the left. Once the client knows how to do that, I finally get to show the reader a picture sooner.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** L. Software, systems, and engineering judgment | **Candidate tags:** computer-science, philosophy-of-science
 
-An optimization can become difficult to remove because other programs have learned to depend on the behavior it introduced. Suppose a service groups requests to improve throughput and its clients begin to rely on the resulting order of responses. A faster implementation that changes the order may break a relationship that was never intended to be part of the interface.
+Reading leads: Hyrum's Law, API compatibility, batching and queueing, and dependency management. Use a documented example of clients relying on unintended behavior; the switch from batched delivery to streaming is hypothetical.
 
-The optimization has become part of the behavior other programs encounter. Removing it may now change the behavior of the surrounding system even if the new implementation offers better performance in isolation.
-
-A dependency of this kind can develop even when the behavior was never specified as part of the interface. A particular ordering, delay, or error response may begin as an accidental property. Once clients rely on it, the property can be difficult to change. An engineer needs to distinguish the promises the system deliberately makes from behavior that its users have learned to expect.
-
-Agents that optimize existing systems will encounter this history. A change may improve the intended benchmark and disrupt a behavior that was never documented as part of the interface. Discovering and testing those dependencies will be an important part of the improvement process.
-
-A useful migration test might exercise clients that relied on the previous ordering and examine whether the new implementation preserves the operations those clients need. If that ordering was accidental, the service might reasonably choose a different contract. It would still need a way to identify the dependencies and give the affected clients a supported transition.
-
-One response is to define contracts more precisely. Another is to change interfaces gradually and help clients move to a new arrangement. Each requires a way to learn what the system has become in practice.
-
-I would run the old service with a mischievous change. When two results are ready together and the written rules permit either order, reverse the usual choice for a test client. Find out who complains before committing to a new implementation.
-
-The first complaint is a good place to begin writing the next version of the contract. Some clients may be quite happy to accept a sequence number instead of a particular arrival order. The old batching trick can retire once somebody else has agreed to carry its unintended promise.
-
-## Editorial source notes
-
-Reading leads: Hyrum's Law, API compatibility, batching and queueing, and dependency management. Use a documented example of clients relying on unintended behavior; the batching example is hypothetical.
+</details>

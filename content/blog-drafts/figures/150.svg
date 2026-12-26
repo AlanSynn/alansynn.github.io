@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="208" viewBox="0 0 400 208" role="img" aria-labelledby="title">
+<title id="title">A bird cut from a sheet and the opening left behind. The edge mark stays with the scrap.</title>
+<rect x="0" y="0" width="400" height="208" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="14" y="22" width="174" height="135" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M26 22L55 22" stroke="#257de0" stroke-width="5" fill="none"/>
+<g transform="translate(101 89) rotate(-25)"><path d="M-55 8 L-34 8 Q-16 -8 -4 -36 L5 -38 L1 -12 Q15 -12 23 -23 Q31 -34 40 -22 L55 -18 L40 -13 Q36 14 11 16 L-3 33 L-9 15 L-32 12 L-53 21 L-46 13Z" stroke="#5e646b" stroke-width="2" fill="#ffffff"/>
+</g><g transform="translate(299 89)"><path d="M-55 8 L-34 8 Q-16 -8 -4 -36 L5 -38 L1 -12 Q15 -12 23 -23 Q31 -34 40 -22 L55 -18 L40 -13 Q36 14 11 16 L-3 33 L-9 15 L-32 12 L-53 21 L-46 13Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+</g><text x="101" y="188" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Offcut</text>
+<text x="299" y="188" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Kept piece</text>
+</g>
+</svg>

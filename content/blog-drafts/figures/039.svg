@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="198" viewBox="0 0 400 198" role="img" aria-labelledby="title">
+<title id="title">A bracket around the delivery ends before someone opens the door. A bracket around the round trip includes the help.</title>
+<rect x="0" y="0" width="400" height="198" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M45 59v-9H145v9" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="95" y="34" text-anchor="middle" font-size="17" font-weight="600" fill="#1d4e89">Delivery only</text>
+<path d="M45 142v9H345v-9" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="195" y="177" text-anchor="middle" font-size="17" font-weight="600" fill="#1d4e89">Round trip</text>
+<path d="M30 101L378 101" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M378 101L371.86 104.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M378 101L371.86 97.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="45" y="85" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Leave</text>
+<circle cx="45" cy="101" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="145" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Deliver</text>
+<circle cx="145" cy="101" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="245" y="85" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Door held</text>
+<circle cx="245" cy="101" r="5" stroke="#257de0" stroke-width="1.7" fill="#257de0"/>
+<text x="345" y="131" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Return</text>
+<circle cx="345" cy="101" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+</g>
+</svg>

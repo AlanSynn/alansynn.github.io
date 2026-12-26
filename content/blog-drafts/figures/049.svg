@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="169" viewBox="0 0 400 169" role="img" aria-labelledby="title">
+<title id="title">The same closed cabinet seen from the front, then two possible rear views, one with a solid back and one with access for a cable.</title>
+<rect x="0" y="0" width="400" height="169" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="63" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Front</text>
+<rect x="15" y="48" width="96" height="86" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M22 134v10h9v-10 M95 134v10h9v-10" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M63 48L63 134" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="55" cy="90" r="2" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="71" cy="90" r="2" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="200" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Solid back</text>
+<rect x="152" y="48" width="96" height="86" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M159 134v10h9v-10 M232 134v10h9v-10" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M164 49L164 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<path d="M176 49L176 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<path d="M188 49L188 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<path d="M200 49L200 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<path d="M212 49L212 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<path d="M224 49L224 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<path d="M236 49L236 133" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="337" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Open back</text>
+<rect x="289" y="48" width="96" height="86" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M296 134v10h9v-10 M369 134v10h9v-10" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="297" y="57" width="80" height="66" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M297 94h29 q18 0 18 16v20q0 26 27 26h15" stroke="#257de0" stroke-width="3" fill="none"/>
+</g>
+</svg>

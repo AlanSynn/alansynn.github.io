@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="197" viewBox="0 0 400 197" role="img" aria-labelledby="title">
+<title id="title">Waiting for A then B takes two seconds. Queuing for one second then waiting for A and B together also takes two seconds.</title>
+<rect x="0" y="0" width="400" height="197" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="68" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0 s</text>
+<path d="M68 39L68 171" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<text x="220" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 s</text>
+<path d="M220 39L220 171" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<text x="372" y="27" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2 s</text>
+<path d="M372 39L372 171" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<text x="17" y="71" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">1</text>
+<text x="17" y="128" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">2</text>
+<rect x="68" y="46" width="152" height="30" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="144" y="67" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">A</text>
+<rect x="220" y="46" width="152" height="30" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="296" y="67" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="68" y="105" width="152" height="30" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="144" y="126" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Queue</text>
+<rect x="220" y="105" width="152" height="30" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="296" y="126" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">A</text>
+<rect x="220" y="135" width="152" height="30" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="296" y="156" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+</g>
+</svg>

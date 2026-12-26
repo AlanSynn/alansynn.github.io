@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="183" viewBox="0 0 400 183" role="img" aria-labelledby="title">
+<title id="title">One unbroken line and two lines meeting at the center leave identical marks. Moving an endpoint reveals the difference.</title>
+<rect x="0" y="0" width="400" height="183" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="149" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">On paper</text>
+<text x="309" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Lift the end</text>
+<text x="14" y="82" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">One</text>
+<text x="14" y="144" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Two</text>
+<path d="M90 77L205 77" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M90 139L205 139" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M252 77L367 48" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M252 139L309 139" stroke="#15171c" stroke-width="4" fill="none"/>
+<path d="M309 139L367 110" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="309" cy="139" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="367" cy="48" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="367" cy="110" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+</g>
+</svg>

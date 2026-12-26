@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-labelledby="title">
+<title id="title">A teacher sees Tuesday and Thursday practice and a visible break on Wednesday. A single submitted performance has no such gap.</title>
+<rect x="0" y="0" width="400" height="210" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="20" y="27" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">A record of the week</text>
+<text x="25" y="102" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Tuesday</text>
+<text x="151" y="102" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Wednesday</text>
+<text x="294" y="102" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Thursday</text>
+<rect x="15" y="43" width="110" height="30" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="145" y="43" width="110" height="30" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="275" y="43" width="110" height="30" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M22 58l17 -10l9 13l20 -4l18 9l30 -5 M282 60l18 -6l24 7l12 -8l18 10l23 -6" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="20" y="152" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Only the take I submit</text>
+<rect x="15" y="165" width="110" height="30" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M22 180l15 -8l10 13l17 -4l13 8l37 -6" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="144" y="187" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">One performance</text>
+</g>
+</svg>

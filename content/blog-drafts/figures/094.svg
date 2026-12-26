@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="165" viewBox="0 0 400 165" role="img" aria-labelledby="title">
+<title id="title">The first view identifies two red blocks to move. A new view reveals another red block under a bridge. Applying the exception to the enlarged set leaves that support in place.</title>
+<rect x="0" y="0" width="400" height="165" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="65" width="37" height="42" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="42.5" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">A</text>
+<rect x="76" y="65" width="37" height="42" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="94.5" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="207" y="65" width="37" height="42" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="225.5" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">A</text>
+<rect x="259" y="65" width="37" height="42" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="277.5" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="302" y="36" width="79" height="29" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="341" y="56" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Bridge</text>
+<rect x="323" y="65" width="37" height="42" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="341.5" y="92" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">C</text>
+<path d="M129 86L192 86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M192 86L185.86 89.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M192 86L185.86 82.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M14 108L172 108" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M198 108L385 108" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="90" y="140" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Move A, B</text>
+<text x="299" y="140" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Move A, B. Keep C.</text>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="254" viewBox="0 0 400 254" role="img" aria-labelledby="title">
+<title id="title">Two identical fronts can belong to separate drawers sliding out or to one hinged panel turning to the side. The top views show the different paths.</title>
+<rect x="0" y="0" width="400" height="254" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="39" y="16" width="128" height="88" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M39 60L167 60" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M89 37L117 37" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M89 80L117 80" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M39 143L167 143" stroke="#15171c" stroke-width="5" fill="none"/>
+<rect x="233" y="16" width="128" height="88" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M233 60L361 60" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M283 37L311 37" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M283 80L311 80" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M233 143L361 143" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M39 201L167 201" stroke="#257de0" stroke-width="2" fill="none" stroke-dasharray="3 5"/>
+<path d="M103 148L103 195" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M103 195L99.64 188.86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M103 195L106.36 188.86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="233" cy="143" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M233 143L334 222" stroke="#257de0" stroke-width="2" fill="none" stroke-dasharray="3 5"/>
+<path d="M361 144 Q361 181 335 219 l1 -8 M335 219 l8 -4" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="103" y="241" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Two drawers</text>
+<text x="285" y="241" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">One door</text>
+</g>
+</svg>

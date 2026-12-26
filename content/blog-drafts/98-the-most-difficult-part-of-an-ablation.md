@@ -1,45 +1,39 @@
 # The Most Difficult Part of an Ablation
 
-**Status:** Long-form editorial manuscript | **Theme:** M. Research as a practice | **Candidate tags:** computer-science, philosophy-of-science
+There is a version of an experiment I would find very satisfying as an author and rather disappointing as a reader. I spend a year developing a method. I take my favorite part out. The result gets worse.
 
-When removing a component of a method lowers its performance, we have learned something about the complete method as implemented. We may know considerably less about why the component is useful or whether a different design could supply the same capability. An ablation becomes particularly informative when its comparison is chosen to distinguish between accounts of how the method works.
+I know why I am pleased. A year of work has made a difference. But suppose someone wants to spend the next year building on the paper. Which part of my idea should they keep?
 
-The problem is easiest to recognize when two components were designed to work together. Their individual contributions may depend on the way the other component has been constructed or trained.
+In computer science we often call an experiment in which we remove part of a system an *ablation*. For me the most difficult decision in an ablation is how good a system I am willing to build without my favorite idea.
 
 ## A system that needs both of its parts
 
 Imagine a method for creating a three-dimensional object from a collection of observations. One component constructs an intermediate representation. Another component uses that representation to refine the object.
 
-Suppose the complete method performs very well. Removing the first component gives the second component a kind of input it was not designed to process. The resulting method performs considerably worse. Removing the second component also hurts performance because the first component was not designed to produce the final result.
+Suppose the complete method performs very well. Removing the first component gives the second component a kind of input it was not designed to process. The resulting method performs worse. Removing the second component also hurts performance because the first component was not designed to produce the final result.
 
 We now have evidence that both components matter to the system as implemented. We do not yet know whether the first component provides a particularly useful representation compared with other plausible representations. We also do not know whether a different arrangement could realize the same relationship with fewer components.
 
 Those are different questions. One concerns the dependence of the complete system on its parts. Another concerns the merit of a proposed way of organizing the problem. An ablation designed to address the first question may tell us very little about the second.
 
-This matters when a paper explains the contribution of a component in conceptual terms. The authors may have introduced a representation because they believed it would make a particular property easier to manipulate. An ablation that simply removes the representation could be a reasonable starting point. To investigate the explanation, we might need another representation that supports a comparable operation while lacking the specific property the authors consider important.
+If the claim is that the intermediate representation makes it easier to change a particular property, I would try to give the other method a way of changing it too. This makes the comparison harder to win. It also gives me a chance to find out whether the representation I spent a year on was necessary.
 
-A useful comparison depends on understanding what the proposed component is supposed to make possible.
+## The twenty points we gained
 
-## The contribution of a component can depend on another component
+Take a smaller example in which the parts really are optional. Here are four invented scores for a task where higher is better. Read across each row to see what happens when we add A.
 
-Consider two optional components, A and B. Suppose we have a task score for which higher values are better. The following values are invented to illustrate an experimental design, not taken from a paper.
-
-| Configuration | Score |
-|---|---:|
-| Neither A nor B | 70 |
-| A only | 72 |
-| B only | 74 |
-| A and B | 90 |
+| Model | Without A | With A |
+| --- | ---: | ---: |
+| Without B | 70 | 72 |
+| With B | 74 | 90 |
 
 If we remove A from the complete system, the score decreases by 16 points. Removing B decreases it by 18 points. Both comparisons are accurate.
 
 Now examine what happens when the other component is absent. Adding A to the system without B improves the score by two points. Adding B to the system without A improves the score by four points. The effect of either component is much larger when the other is present.
 
-We can describe the interaction as a difference between two changes. The improvement from adding A with B present is 16 points; the improvement without B is two points. Their difference is 14 points. Equivalently, the total improvement from adding both components exceeds the sum of their individual improvements by 14 points.
+We can describe the interaction as a difference between two changes. The improvement from adding A with B present is 16 points. Without B it is two points. Their difference is 14 points. Equivalently, the total improvement from adding both components exceeds the sum of their individual improvements by 14 points.
 
-For this illustrative score and these four configurations, the interaction tells us something important about the system. The benefit of combining the components is not adequately described by assigning each an independent amount of improvement.
-
-In a real experiment, we would also want to understand the uncertainty of the observations. Training can be stochastic, and scores can vary with the chosen data or workload. One observation in each condition is not enough to estimate variability reliably. The numerical example establishes how the comparisons relate to one another; it does not establish a statistical finding.
+In a real experiment, we would also want to understand the uncertainty of the observations. Training can be stochastic, and scores can vary with the chosen data or workload. One observation in each condition is not enough to estimate variability reliably. The numerical example establishes how the comparisons relate to one another. We still need the experiments.
 
 The [NIST Engineering Statistics Handbook](https://itl.nist.gov/div898/handbook/pri/section3/pri333.htm) provides a useful introduction to factorial designs, in which factor settings are combined systematically. Its [discussion of experimental models](https://itl.nist.gov/div898/handbook/pri/section4/pri43.htm) also describes the treatment of interaction terms. The idea is valuable here because it gives us a language for distinguishing the effect of a component from the effect of a relationship among components.
 
@@ -63,38 +57,37 @@ Retraining introduces other questions. Should we give the alternative the same n
 
 There is a further distinction between comparing architectures and comparing the best procedures a team could develop around them. Giving both versions the same tuning budget makes one comparison intelligible. Allowing each version to use the training strategy suited to it makes another comparison intelligible. A paper should explain which conclusion its intervention is intended to support.
 
-I think it helps to make these decisions explicit before treating the observed difference as evidence for a particular explanation. We should understand what was changed, what was allowed to adapt, and what remained fixed. The meaning of the result depends on those choices.
-
-## An ablation that examines an explanation
+## What would persuade me to give up my own explanation?
 
 Imagine that a paper proposes a representation of motion in which path and timing can be changed separately. The authors believe this is useful because an artist may want to preserve the spatial shape of a motion while developing a different expressive rhythm.
 
-A comparison with a system that has no motion representation could establish that the complete tool is more useful for the selected task. It would give us relatively little reason to identify separate control of path and timing as the explanation.
+I could spend the afternoon trying to change the timing of a gesture in an editor that gives me no way to change anything at all. My failure would be very poor evidence for the particular value of separating path and timing.
 
-We could instead construct an alternative that supports motion editing but does not expose that separation in the same way. Then we might ask people to perform a particular operation, such as changing the timing of a gesture while retaining its path. We could examine the resulting trajectories and observe how the people investigate their alternatives.
+Give me an editor in which I can move a keyframe in time and also accidentally move it in space. Give me another in which I can lock the path. Play back the results. Did the shape survive? How many times did I have to repair a movement I had already decided to keep?
 
-There are several kinds of evidence in this proposed comparison. A geometric measurement could tell us whether the path actually remained stable. A timing measurement could describe what the person changed. Observing the activity could help us understand whether the separation made the desired operation easier to recognize and perform.
+Now let me draw a new gesture. I might find that I *want* to lift the hand a little higher when it moves more slowly. A system that does exceptionally well at my first task might make this second change unnecessarily difficult.
 
-The comparison should follow the explanation rather than require every possible observation. If the claim is about exact geometric invariance, we need evidence that establishes that property. If the claim is about what a maker can understand and control, we need an evaluation of the relevant authoring activity.
+There is a distinction here that I care about as a researcher working on motion. I may have a good reason to establish that a property can be held fixed. If I want to argue that this is what makes a tool useful to an artist, the artist has to have an opportunity to want something else.
 
-The example is hypothetical. I use it because it shows why the most difficult part of constructing an ablation can be deciding what the alternative needs to preserve.
-
-## More experiments, clearer questions
+## The row I care about
 
 As it becomes easier for agents to implement alternative systems and run evaluations, we may see ablation tables with many more rows. That could be a welcome change. Researchers could examine interactions and alternatives that were previously too costly to investigate.
 
-A large table can be useful when its comparisons help us distinguish competing explanations of the method. It can be less useful when it merely demonstrates that many changes lower a particular score. We would still need to determine which changes address the explanation that gives the work its significance.
-
 There is also a risk in searching many comparisons and selecting those that tell the most convincing story. A result discovered through exploration can be important, but the evidence should reflect the process through which it was found. A later investigation may be needed to establish that the relationship holds beyond the observations that suggested it.
 
-A particularly valuable ablation can give another researcher a reason to design a different system. It might reveal that two components need to be developed together, that a costly representation is unnecessary under another condition, or that an apparent explanation of the result is incomplete.
+Of all the rows we might add, I keep coming back to the one in which someone made a serious attempt to be successful without my idea. Suppose they succeeded. If both editors now preserve a path beautifully, I have lost a reason to recommend my particular implementation. I may have learned something more useful about what the next editor ought to let a person do.
 
-That is what I would like a reader to carry away from the table. The change in the score is evidence about a particular intervention. Understanding the relationship that the intervention was designed to examine can make the observation useful well beyond the implementation in which it was obtained.
+I would still be disappointed. There is a year of my life in that implementation. But that is also why I would like to know before I spend another one.
 
-## Editorial source and claim notes
+<details>
+<summary>Editorial source and claim notes</summary>
+
+**Status:** Long-form editorial manuscript | **Theme:** M. Research as a practice | **Candidate tags:** computer-science, philosophy-of-science
 
 - NIST Engineering Statistics Handbook §5.3.3.3, [Full factorial designs](https://itl.nist.gov/div898/handbook/pri/section3/pri333.htm), and §5.4.3, [How to model DOE data](https://itl.nist.gov/div898/handbook/pri/section4/pri43.htm), relevant passages inspected. These support the general description of factorial settings and interactions, not a universal prescription for model ablations.
 - Four scores are invented, not experimental results. Arithmetic checked: (90−74)−(72−70)=14; equivalent (90−70)−[(72−70)+(74−70)]=14. The scale matters to the interaction interpretation; no significance inference.
 - Allocating the twenty-point gain equally across the two orders gives A (2 + 16)/2 = 9 and B (18 + 4)/2 = 11. Equal weighting is a choice in the example.
 - The motion-authoring experiment and model cases are hypothetical. A later empirical illustration may use an actual published ablation after confirming its claim and conditions, but no fabricated paper is introduced here.
 - Distinct from 04 (comparison contract), 43 (explanatory disagreement), and 102 (method boundaries). Author approval and independent human reading remain pending.
+
+</details>

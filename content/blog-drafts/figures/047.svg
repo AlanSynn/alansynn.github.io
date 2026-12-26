@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="306" viewBox="0 0 400 306" role="img" aria-labelledby="title">
+<title id="title">Slide the striped card sideways. Through an opening the pattern shifts. A patch painted on the surface stays put.</title>
+<rect x="0" y="0" width="400" height="306" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="103" y="25" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Open handle</text>
+<text x="297" y="25" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Painted patch</text>
+<rect x="93" y="49" width="80" height="80" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<rect x="96" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="111" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="126" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="141" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="156" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<path d="M95 64h26 a25 25 0 0 1 0 50h-26" stroke="#15171c" stroke-width="11" fill="none"/>
+<path d="M95 64h26 a25 25 0 0 1 0 50h-26" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M27 45h76v64q0 24 -24 24h-28q-24 0 -24 -24Z" stroke="#15171c" stroke-width="2" fill="#ffffff"/>
+<rect x="93" y="187" width="80" height="80" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<rect x="103" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="118" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="133" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="148" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="163" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<path d="M95 202h26 a25 25 0 0 1 0 50h-26" stroke="#15171c" stroke-width="11" fill="none"/>
+<path d="M95 202h26 a25 25 0 0 1 0 50h-26" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M27 183h76v64q0 24 -24 24h-28q-24 0 -24 -24Z" stroke="#15171c" stroke-width="2" fill="#ffffff"/>
+<rect x="287" y="49" width="80" height="80" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<rect x="290" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="305" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="320" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="335" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="350" y="49" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="297" y="59" width="25" height="60" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="315" cy="89" r="25" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="305" y="65" width="7" height="48" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="320" y="65" width="7" height="48" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="335" y="80" width="7" height="18" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<path d="M289 64h26 a25 25 0 0 1 0 50h-26" stroke="#15171c" stroke-width="11" fill="none"/>
+<path d="M289 64h26 a25 25 0 0 1 0 50h-26" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M221 45h76v64q0 24 -24 24h-28q-24 0 -24 -24Z" stroke="#15171c" stroke-width="2" fill="#ffffff"/>
+<rect x="287" y="187" width="80" height="80" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<rect x="297" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="312" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="327" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="342" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="357" y="187" width="7" height="80" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="297" y="197" width="25" height="60" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="315" cy="227" r="25" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="305" y="203" width="7" height="48" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="320" y="203" width="7" height="48" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<rect x="335" y="218" width="7" height="18" stroke="none" stroke-width="1.7" fill="#257de0"/>
+<path d="M289 202h26 a25 25 0 0 1 0 50h-26" stroke="#15171c" stroke-width="11" fill="none"/>
+<path d="M289 202h26 a25 25 0 0 1 0 50h-26" stroke="#ffffff" stroke-width="7" fill="none"/>
+<path d="M221 183h76v64q0 24 -24 24h-28q-24 0 -24 -24Z" stroke="#15171c" stroke-width="2" fill="#ffffff"/>
+<path d="M106 158L169 158" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M169 158L162.86 161.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M169 158L162.86 154.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M300 158L363 158" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M363 158L356.86 161.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M363 158L356.86 154.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="103" y="298" text-anchor="middle" font-size="17" font-weight="400" fill="#1d4e89">Stripes move</text>
+<text x="297" y="298" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Patch stays</text>
+</g>
+</svg>

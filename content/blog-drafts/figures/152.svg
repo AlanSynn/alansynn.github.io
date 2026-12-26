@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="196" viewBox="0 0 400 196" role="img" aria-labelledby="title">
+<title id="title">Section through the same cam surface. Only the small roller reaches the bottom of the groove.</title>
+<rect x="0" y="0" width="400" height="196" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M16 96 h63 v42 h42 V96 h63" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="100" cy="126" r="12" stroke="#257de0" stroke-width="2.6" fill="none"/>
+<circle cx="100" cy="126" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="100" y="174" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Small wheel</text>
+<path d="M216 96 h63 v42 h42 V96 h63" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="300" cy="55" r="46" stroke="#257de0" stroke-width="2.6" fill="none"/>
+<circle cx="300" cy="55" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="300" y="174" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Large wheel</text>
+</g>
+</svg>

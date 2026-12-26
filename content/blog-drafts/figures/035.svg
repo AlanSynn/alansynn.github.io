@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="213" viewBox="0 0 400 213" role="img" aria-labelledby="title">
+<title id="title">A pendulum starting and ending on the left crosses the center twice in one round trip.</title>
+<rect x="0" y="0" width="400" height="213" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M37 28L71 28" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M54 28L54 106" stroke="#d3d7dd" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M54 28L23 99" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="23" cy="99" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M110 28L144 28" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M127 28L127 106" stroke="#d3d7dd" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M127 28L127 106" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="127" cy="106" r="7" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M183 28L217 28" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M200 28L200 106" stroke="#d3d7dd" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M200 28L231 99" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="231" cy="99" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M256 28L290 28" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M273 28L273 106" stroke="#d3d7dd" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M273 28L273 106" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="273" cy="106" r="7" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M329 28L363 28" stroke="#15171c" stroke-width="3" fill="none"/>
+<path d="M346 28L346 106" stroke="#d3d7dd" stroke-width="1" fill="none" stroke-dasharray="3 5"/>
+<path d="M346 28L315 99" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<circle cx="315" cy="99" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="54" y="139" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Start</text>
+<text x="127" y="139" text-anchor="middle" font-size="17" font-weight="600" fill="#1d4e89">1</text>
+<text x="200" y="139" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Turn</text>
+<text x="273" y="139" text-anchor="middle" font-size="17" font-weight="600" fill="#1d4e89">2</text>
+<text x="346" y="139" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Back</text>
+<path d="M54 155v8H346v-8" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="200" y="191" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 round trip, 2 center crossings</text>
+</g>
+</svg>

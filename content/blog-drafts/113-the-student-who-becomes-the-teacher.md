@@ -1,21 +1,28 @@
 # The Student Who Becomes the Teacher
 
+I want to follow two students when an AI tutor comes into a classroom. The first is the student who had to wait twenty minutes for someone to come help them. The other is the student who, in the absence of a tutor, would have gone over to help.
+
+What has the second student lost?
+
+Suppose I am that student. I know which way two gears turn when I turn one of them. I can tell you confidently what will happen if you add a third. Each gear turns in the direction opposite to the one next to it.
+
+![Each pair in a straight line can turn in opposite directions. A closed triangle would require the third gear to turn both ways.](figures/113.svg)
+
+I meant for you to put the third gear where I put it on the left. You have put it on the right, where the third gear touches both of the others.
+
+Let's assume all the teeth engage and the centers stay fixed. Following my instructions from the first gear, you need to turn the third gear counterclockwise. Following them from the second, you have to turn it clockwise. You might have a very good question for me about which of the two instructions you should follow.
+
+It turns out I knew something about how the gears turn *if they can turn*. You have just taught me something about when they can turn at all. In fact, I can now give you a reason why you will have the same difficulty if you close a loop of five gears.
+
+I doubt I would be happy with a school that made me wait twenty minutes to learn something so that another student might have an interesting experience teaching it to me. Both of us should have access to the tutor.
+
+But if I were designing the activity I would be reluctant to give each of us our own copy of the gears and our own tutor and send us off to work independently. You managed to ask me a question I might never have thought to ask by misunderstanding where I wanted you to put a gear.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** N. Learning, teaching, and shared practice | **Candidate tags:** education, participatory-design
 
-Explaining a mechanism to another person can reveal something the explainer has not understood. A student who knows why a pair of gears turns in opposite directions may find that they cannot yet explain what happens when a third gear is added. A friend's question creates a new problem to investigate.
-
-Preparing an explanation gives the student a different occasion to learn. Someone has to organize an account in a way another person can use. The other person may bring a different question to the activity, or reveal that a distinction the first person took for granted needs to be explained.
-
-A classroom making activity can offer many occasions for this exchange. One learner understands the digital tool. Another has figured out how to assemble a joint. A third has discovered a useful way to plan the movement. When those learners help one another, their partial understandings become resources for the group.
-
-AI can offer a helpful explanation at any of these moments. It may reduce the time students spend waiting for an expert. An educational design might also preserve opportunities for students to discover that they have something worth explaining to someone else. The social and intellectual consequences of that experience deserve attention.
-
-We should not assume that every learner is ready to teach a particular idea. Incorrect explanations can spread, and some students can be asked to carry an unfair share of the work. Guidance and opportunities to check an explanation remain important.
-
-Here is a small reversal for a lesson on gears. After the first child explains which way the last gear will turn, invite the listener to make the smallest change that would make the explanation fail. Let the first child decide whether to repair the machine or repair the explanation.
-
-Somebody may move a gear just far enough that the teeth no longer meet. It is quite a good objection to an explanation in which every wheel simply turns the opposite way from its neighbor. The student who knew the answer has received a lesson from the one who was supposed to be learning it.
-
-## Editorial source notes
-
 Reading leads: learning by teaching, peer instruction, peer tutoring, and collaborative constructionism. Investigate a study that separates benefits to the explainer from benefits to the recipient; avoid generalizing from a single anecdote.
+
+</details>

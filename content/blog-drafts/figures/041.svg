@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="290" viewBox="0 0 400 290" role="img" aria-labelledby="title">
+<title id="title">Mean scores rise from 4 to 6. Returning students fall from 6 to 5 and 2 to 1. New students score 8 and 10.</title>
+<rect x="0" y="0" width="400" height="290" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="106" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Average</text>
+<text x="299" y="26" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Individuals</text>
+<text x="29" y="244" text-anchor="end" font-size="16" font-weight="400" fill="#5e646b">0</text>
+<path d="M39 238L365 238" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="29" y="208" text-anchor="end" font-size="16" font-weight="400" fill="#5e646b">2</text>
+<path d="M39 202L365 202" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="29" y="172" text-anchor="end" font-size="16" font-weight="400" fill="#5e646b">4</text>
+<path d="M39 166L365 166" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="29" y="136" text-anchor="end" font-size="16" font-weight="400" fill="#5e646b">6</text>
+<path d="M39 130L365 130" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="29" y="100" text-anchor="end" font-size="16" font-weight="400" fill="#5e646b">8</text>
+<path d="M39 94L292 94" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="29" y="64" text-anchor="end" font-size="16" font-weight="400" fill="#5e646b">10</text>
+<path d="M39 58L292 58" stroke="#d3d7dd" stroke-width="1" fill="none"/>
+<text x="54" y="267" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Mon</text>
+<text x="158" y="267" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Fri</text>
+<text x="247" y="267" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Mon</text>
+<text x="351" y="267" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Fri</text>
+<path d="M54 166L158 130" stroke="#1d4e89" stroke-width="2.2" fill="none"/>
+<circle cx="54" cy="166" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<circle cx="158" cy="130" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<path d="M247 130L351 148" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="247" cy="130" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="351" cy="148" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M247 202L351 220" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="247" cy="202" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="351" cy="220" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="351" cy="94" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="335" y="99" text-anchor="end" font-size="16" font-weight="400" fill="#1d4e89">New</text>
+<circle cx="351" cy="58" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="335" y="63" text-anchor="end" font-size="16" font-weight="400" fill="#1d4e89">New</text>
+</g>
+</svg>

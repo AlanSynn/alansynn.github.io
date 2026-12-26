@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="277" viewBox="0 0 400 277" role="img" aria-labelledby="title">
+<title id="title">Two people lean back. Only the rope changes. In the second drawing it sags, raising the question of what keeps the people upright.</title>
+<rect x="0" y="0" width="400" height="277" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M58 61L82 96L97 117 M82 96L73 118 M66 72L108 68" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="54" cy="49" r="10" stroke="#15171c" stroke-width="2" fill="#f5f6f8"/>
+<path d="M342 61L318 96L303 117 M318 96L327 118 M334 72L292 68" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="346" cy="49" r="10" stroke="#15171c" stroke-width="2" fill="#f5f6f8"/>
+<path d="M38 119L362 119" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M108 68H292" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<text x="200" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">A straight line</text>
+<path d="M58 199L82 234L97 255 M82 234L73 256 M66 210L108 206" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="54" cy="187" r="10" stroke="#15171c" stroke-width="2" fill="#f5f6f8"/>
+<path d="M342 199L318 234L303 255 M318 234L327 256 M334 210L292 206" stroke="#15171c" stroke-width="3" fill="none"/>
+<circle cx="346" cy="187" r="10" stroke="#15171c" stroke-width="2" fill="#f5f6f8"/>
+<path d="M38 257L362 257" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M108 206Q200 286 292 206" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<text x="200" y="165" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">The same hands</text>
+</g>
+</svg>

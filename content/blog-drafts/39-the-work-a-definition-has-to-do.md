@@ -1,21 +1,28 @@
 # The Work a Definition Has to Do
 
-**Status:** English working draft | **Theme:** G. Writing, explanation, and representation | **Candidate tags:** philosophy-of-science, computer-science
+I like definitions that can settle the fate of an awkward minute of film. A robot leaves its station alone, crosses a room and delivers a package. Just before it returns, someone props a door open. Draw a bracket around the delivery and the claim may stand. Draw it around the round trip and the authors owe us an account of the door.
 
-When a paper says that a robot is autonomous, I want to know what the statement gives me a reason to expect. Perhaps the robot can finish an assigned task without a person continually controlling it. Perhaps it can also reconsider the task when the environment changes. Both descriptions can be useful; they imply different observations.
+![A bracket around the delivery ends before someone opens the door. A bracket around the round trip includes the help.](figures/039.svg)
 
-A definition helps when it tells us what we should expect to observe. If autonomy means that a robot can finish a task without an operator, we can examine when assistance is required. If it includes the ability to reconsider the task, we need evidence of another kind. A shared word does little to resolve this difference unless the paper also explains the behavior it refers to.
+My favorite objection to this example is that the person may have been holding the door open anyway. Somebody else was about to come through. For all I know the robot could have opened it by itself.
+
+This objection is a considerable improvement over a disagreement about whether a robot is autonomous. We have managed to arrive at three claims about a particular trip.
+
+The robot delivered a package without anybody operating it. It made the round trip without anybody doing anything to help it. It would have made the round trip if the door had stayed shut. I can imagine the first and third being true and the second being false. I can also imagine an entirely accidental favor making the third false while the first two remain true.
 
 Examples and consequences can help establish these boundaries. A definition of a design space becomes clearer when we can see a design that belongs to it and one that does not. A definition of a usable mechanism becomes clearer when we know which changes would make the mechanism unusable. The boundary gives the term a purpose.
 
-For instance, two researchers may agree that a robot completed a task without intervention. They can still disagree about whether the robot could determine when intervention was necessary. The apparent disagreement about autonomy becomes easier to examine when each person identifies the additional observation their definition requires.
+I am sympathetic to the researcher who objects that a delivery robot shouldn't have to operate doors. By all means give the building automatic doors. I will happily study how well the robot works in that building. I would be interested in the cost of putting the same system to work in mine.
 
-There are cases where established terminology should be preserved. Replacing precise technical terms with everyday synonyms can make an argument less accurate. The challenge is to introduce the term when the reader has enough of the underlying idea to recognize it.
-
-I like definitions that can settle the fate of an awkward minute of film. A robot leaves its station alone, crosses a room and delivers a package. Just before it returns, someone props a door open. Draw a bracket around the delivery and the claim may stand. Draw it around the round trip and the authors owe us an account of the door.
+What I find objectionable is how easy it is to lose the door in the course of writing a paper. The authors define autonomy carefully, bracket the delivery correctly, and report excellent results. Somebody reading the abstract imagines an unattended service running all afternoon.
 
 A reader who disagrees with the bracket now knows where to start a second experiment. Leave the door alone and keep the camera running.
 
-## Editorial source notes
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** G. Writing, explanation, and representation | **Candidate tags:** philosophy-of-science, computer-science
 
 Reading leads: Carnap on explication; Jacobs and Wallach, Measurement and Fairness (2021). Compare the operational definitions of autonomy in two actual robotics papers before extending this draft.
+
+</details>

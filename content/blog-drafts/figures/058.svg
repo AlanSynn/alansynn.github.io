@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="179" viewBox="0 0 400 179" role="img" aria-labelledby="title">
+<title id="title">The hole for the pivot still gives us a center. At the nose of the cam, a dotted outline shows how much wood might have worn away.</title>
+<rect x="0" y="0" width="400" height="179" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M50 103 Q51 25 136 32 Q196 38 229 77 Q246 105 198 136 Q150 164 94 157 Q52 151 50 103 Z" stroke="#15171c" stroke-width="2" fill="#f5f6f8"/>
+<circle cx="115" cy="95" r="14" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="115" y="133" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Pivot</text>
+<path d="M158 37 Q280 34 277 86 Q274 136 177 146" stroke="#257de0" stroke-width="2" fill="none" stroke-dasharray="4 5"/>
+<text x="292" y="30" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Lost edge</text>
+<path d="M301 42L275 63" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M275 63L277.67 56.53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M275 63L281.89 61.75" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M284 133L237 109" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M237 109L244.0 108.8" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M237 109L240.94 114.78" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="311" y="154" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Worn edge</text>
+</g>
+</svg>

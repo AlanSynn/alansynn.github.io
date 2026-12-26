@@ -1,21 +1,26 @@
 # The Test That Should Survive the Code
 
-**Status:** English working draft | **Theme:** L. Software, systems, and engineering judgment | **Candidate tags:** computer-science, philosophy-of-science
-
-A regression test can outlive the implementation it was written to test. If it establishes that a saved document can be recovered, it may remain useful through several different designs of the storage system. A test tied to an internal operation of the first implementation may have a different lifespan.
-
-Some tests describe behavior that a user relies on. Others describe the internal arrangement of the old implementation. A change to that arrangement may be entirely appropriate. A test that treats it as a requirement can prevent useful changes.
-
-Frequent software revision gives us more occasions to examine the distinction. A good regression test expresses a relationship the system should continue to satisfy, even when the mechanism used to produce it changes. If a program stores a user's work, a test of whether that work can be recovered matters across many implementations. A test of whether a particular helper function was called may matter only while the current architecture is in place.
-
-There are also cases in which testing an internal property is essential. A security boundary or a real-time constraint may depend on how the program works, not only on the visible output. The question is which property the test is intended to establish.
-
-A performance test, for example, may preserve a bound on allocation or response time that would disappear from a test of the visible output alone. Its usefulness comes from a consequential requirement, not from its knowledge of the current implementation. The engineer should be able to explain why a later implementation must satisfy that property.
-
 Imagine a test that insists a program read a file exactly once. The next implementation reads it twice and finishes sooner. Before deleting the test, I want to know what a second read used to cost.
 
-If the file was merely large, the new measurements may settle the matter. If the second read could return a new price after the customer had already accepted the first one, the test had been guarding something quite a bit more valuable than time. Write down the price the customer should pay. Then let the next programmer decide how often to read.
+Here is one reason I might have cared. In a ticket machine, the program reads a price, shows it to me and waits while I decide. After I accept, it reads the file again to decide what to charge me. I can run this test a thousand times against a file that never changes and come away convinced that the second read is harmless.
 
-## Editorial source notes
+| What happens while I decide | Price I accept | Second read |
+| --- | --- | --- |
+| Nothing | 20 | 20 |
+| A new price takes effect | 20 | 25 |
+| Another buyer takes the last seat | 20 | Sold out |
+
+In the second row I might want a test that checks that the machine charges the amount I accepted. In the third I would want to know when it reserved my seat. If the answer is that it never did, I would much prefer a machine that checked again before taking my money.
+
+What should survive a rewrite of this program? Even “charge the price the customer saw” leaves a fairly important question open. We could agree to honor that price for five minutes. We could require a new confirmation whenever the price changes. Either way I can write down a sequence of events that should cause the test to fail.
+
+I might keep the test that counts the reads for as long as the current implementation depends on reading once. But I would put beside it a test in which somebody changes the file while I am making up my mind. When the day comes to throw the old code away, I would like the next programmer to inherit at least one indecisive customer and a very inconvenient moment for a price change.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** L. Software, systems, and engineering judgment | **Candidate tags:** computer-science, philosophy-of-science
 
 Reading leads: behavioral testing, specification refinement, regression suites, and metamorphic testing. Provide a real example of an implementation-specific test and a behavioral contract. Distinct from 88: focus on preserving valid commitments across replacement.
+
+</details>

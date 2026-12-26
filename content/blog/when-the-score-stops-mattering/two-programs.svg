@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="280" viewBox="0 0 400 280">
+<title>An imagined comparison. One program starts at 80 milliseconds and the other at 40. After both engineers get the tool, both take 40.</title>
+<rect x="0" y="0" width="400" height="280" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Libertinus Serif, serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="8" y="27" text-anchor="start" font-size="19" font-weight="600" fill="#15171c">Before sharing the tool</text>
+<text x="8" y="66" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">New hire</text>
+<rect x="113" y="55" width="249" height="12" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="371" y="67" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">80</text>
+<text x="8" y="98" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Specialist</text>
+<rect x="113" y="87" width="130" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="252" y="99" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">40</text>
+<path d="M113 46L113 108" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="8" y="149" text-anchor="start" font-size="19" font-weight="600" fill="#15171c">After sharing the tool</text>
+<text x="8" y="188" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">New hire</text>
+<rect x="113" y="177" width="130" height="12" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="252" y="189" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">40</text>
+<text x="8" y="220" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Specialist</text>
+<rect x="113" y="209" width="130" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="252" y="221" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">40</text>
+<path d="M113 168L113 230" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="8" y="266" text-anchor="start" font-size="16" font-weight="400" fill="#5e646b">Time per request in milliseconds. Lower is faster.</text>
+</g>
+</svg>

@@ -1,24 +1,18 @@
 # Who Owns the Experiment?
 
-**Status:** Long-form editorial manuscript | **Theme:** The institutions of knowledge | **Candidate tags:** sociology-of-science, academia, ai
+A very revealing privilege is the right to interrupt a run. Suppose the first image in a sequence shows a phenomenon I had never seen. Can I spend my remaining time looking at it from another angle? Or have I purchased a hundred views from positions I had to specify last Tuesday?
 
-If AI makes scientific ideas inexpensive, access to the instruments that can test them will become a more consequential form of power. A researcher may have a convincing account of a material, an excellent proposed experiment, and software capable of conducting it. They may still lack the equipment through which they could obtain evidence.
+Those arrangements could give two researchers the same number of images at the same price. One has the freedom to discover a question during the experiment and pursue it before the object is taken away. I would ask about that interval when a facility publishes its access statistics.
 
-I expect the costs of these activities to fall at different rates. Agents can help researchers formulate and implement many ideas. The equipment, environments, permissions, and other arrangements through which those ideas encounter the world determine how many can become investigations. The distribution of those arrangements will shape both who gets to do research and which questions they can afford to ask.
+I am interested in this because I expect much of what I do as a researcher to become extraordinarily inexpensive. Give an agent the ability to design a controller, implement it, and revise it in response to an observation. How much does my research accelerate? I have a fairly embarrassing answer if I only get to see what my robot did on Tuesday of next week.
 
-## The point at which an idea reaches an instrument
+## What we bought
 
 A useful example is [Autonomous chemical research with large language models](https://www.nature.com/articles/s41586-023-06792-0), published by Boiko and colleagues in 2023. Their Coscientist system combines a language model with tools for gathering information, executing code, and controlling experimental equipment. The work investigates several kinds of tasks, including the planning and execution of chemical experiments and the use of existing experimental data in an optimization problem.
 
-The importance of the example for this discussion is the connection between the model's ability to formulate an action and the infrastructure through which that action can take place. A model that provides instructions for an experiment supplies a useful capability. A model connected to appropriately prepared equipment can participate in a different activity: obtaining new evidence.
-
-That difference matters when we talk about making research accessible. Giving many people a model with excellent scientific knowledge can make many activities easier. It does not necessarily give those people the same opportunity to determine whether an account of a physical phenomenon is correct.
+I find myself reading that paper twice. Once I am quite excited about how much a system can do. Then I try to figure out what I would have to give someone else for them to be able to do it too. I can imagine making the software available to every student in the world. Consider the additional work involved in making the experiments available to the same students.
 
 A laboratory needs equipment, materials, maintenance, and people or systems capable of ensuring that operations are conducted appropriately. It has to decide which experiments may be performed, how failures will be handled, and how the resulting information can be used. An autonomous experimental system may reduce the amount of labor required for some of those operations. It still exists within an arrangement that makes the experiments possible.
-
-This is a familiar problem in science. There have long been questions that could be investigated by only a small number of institutions. I think automation may change the relative importance of those arrangements in several fields at once.
-
-## The scientist who can afford to try again
 
 Consider two groups investigating the same question about a robotic system. Each group has access to capable software for designing controllers. One group has several robots, a prepared environment, and a way to conduct and record many trials. The other has one robot that needs to be shared among several projects.
 
@@ -26,21 +20,19 @@ The groups may be equally capable of describing interesting approaches. Their op
 
 The difference becomes more consequential when an agent can propose and revise candidates very quickly. A laboratory able to execute many useful experiments can take advantage of the agent's capacity to explore. The other laboratory may have to leave much of that capacity unused.
 
-We can think of this as a relationship between intellectual and experimental resources. A useful experiment requires some combination of a proposal, an appropriate intervention, an observation, and an account of what the observation means. Reducing the cost of one part can make the conditions governing the other parts much more visible.
+There is a more subtle inequality even if we give the groups identical robots and exactly the same amount of time.
 
-This will not happen uniformly. Simulators can provide useful substitutes for some physical experiments. Equipment can become less expensive, and robotic systems can make better use of a limited number of trials. Shared facilities can give several groups access to instruments that none could maintain alone. These changes could substantially broaden the range of people able to investigate difficult questions.
+| Each gets 100 pictures | Booked in advance | Under local control |
+| --- | --- | --- |
+| Picture 1 | A seam appears | A seam appears |
+| Picture 2 | Next on the list | Look behind it |
+| Pictures 3 to 100 | Already specified | Depends on picture 2 |
 
-There is also a difference between offering a fixed collection of experiments as a service and allowing another researcher to configure a new investigation. The first can make an established comparison inexpensive. The second gives that researcher a way to challenge the assumptions behind the comparison. Broadening the availability of trials need not broaden the availability of that second capability.
+The right column also describes what I would like to give my agent. In fact, the more capable I think it is at devising a good second experiment, the more interested I am in who gets that column.
 
-The distribution of the ability to experiment is therefore something worth observing. We should know whether new tools are making useful trials more accessible to many people or allowing a few institutions to conduct vastly more trials.
-
-## What does the owner get to decide?
-
-Ownership of an experimental environment can carry influence beyond deciding who may use it. The people operating the environment choose which properties it can measure, which interventions it supports, and what it records about the outcomes.
+## Which experiments get cheap?
 
 Imagine a facility for testing robots that is organized around reliably moving objects from one place to another. A researcher interested in that behavior can conduct an impressive range of experiments. Another researcher might want to examine how a person experiences sharing space with a robot. They may need a different environment, different observations, and procedures for involving people in the research.
-
-The first facility can be exceptionally capable without supporting the questions of the second researcher. Its organization expresses a set of decisions about the kinds of inquiry for which it should provide infrastructure.
 
 As research automation improves, those decisions may have greater consequences. An institution can make it inexpensive to investigate a question for which it has prepared an evaluator and an experimental environment. It can leave other questions comparatively expensive to explore. The range of possible inquiries will depend partly on what someone has chosen to make easy.
 
@@ -48,26 +40,21 @@ Another form of influence concerns access to the evidence. A research group may 
 
 There is no requirement that every institution make all of its infrastructure available to everyone. Some experiments require careful restrictions, and maintaining equipment is expensive. The question is how a field organizes opportunities for independent inquiry when some of its most consequential observations depend on facilities that few people can access.
 
-A very revealing privilege is the right to interrupt a run. Suppose the first image in a sequence shows a phenomenon I had never seen. Can I spend my remaining time looking at it from another angle? Or have I purchased a hundred views from positions I had to specify last Tuesday?
-
-Those arrangements could give two researchers the same number of images at the same price. One has the freedom to discover a question during the experiment and pursue it before the object is taken away. I would ask about that interval when a facility publishes its access statistics.
-
-## A more open arrangement is possible
+There is an appealing technical response to all this. Put the agent at the facility. Allow the researcher to specify a procedure for what to do as a function of what it sees. A facility can support considerable freedom without giving me physical access to the lab. I could even get a better look at the seam than I could have arranged in person.
 
 I can imagine a much more encouraging direction for the same technological development. An automated laboratory may make the use of scientific instruments considerably less dependent on being physically present with someone who knows how to operate them. Several universities and communities could share experimental services. Small groups could have opportunities to examine questions that would previously have required building a laboratory of their own.
 
-Software for designing experiments could also make such facilities easier to use for people with less experience. They would still need appropriate guidance and safeguards. They could gain a useful way to investigate an idea without acquiring every technical ability involved in the operation of the equipment.
+The interesting part of operating such a facility would be responding to the first researcher who wants to see behind the object when all the cameras face the front. This is an unreasonable request under a perfectly reasonable service agreement. It could also be the beginning of a line of research the designers had no reason to anticipate.
 
-The scientific benefit would be particularly large if the facilities preserved meaningful opportunities to challenge results and pursue new questions. Researchers would need to know the conditions under which the instruments operate, what their observations represent, and which modifications they can request. Shared access to a fixed set of benchmark experiments would provide a different opportunity from access to a flexible environment that supports independent inquiry.
+I would like to know how often a request of this kind from a student at another university changes what the instrument can do. At that point I think we have begun to share a laboratory.
 
-We should examine which of these arrangements develops. I would look for evidence about the price and availability of trials, who controls the choice of experiments, and whether researchers outside the institutions that own the strongest systems can obtain new evidence through them.
+<details>
+<summary>Editorial source and claim notes</summary>
 
-An institution can offer thousands of inexpensive trials without giving researchers much freedom to choose what those trials investigate. Shared access becomes scientifically more consequential when people can introduce new questions, examine the assumptions of the instrument, and challenge the conclusions obtained with it.
-
-If we want automated research to broaden the distribution of scientific opportunity, we should look beyond who has access to an intelligent assistant. Look at who can turn an unexpected idea into an observation that others can examine. That is where a great deal of the freedom to investigate a problem resides.
-
-## Editorial source and claim notes
+**Status:** Long-form editorial manuscript | **Theme:** The institutions of knowledge | **Candidate tags:** sociology-of-science, academia, ai
 
 Checked Boiko et al., Nature 2023, article abstract and description of six tasks. The paper includes hardware-linked experiments and optimization with previously collected data; do not imply all six tasks are novel physical experiments or general scientific autonomy. Robotics facilities are hypothetical. Access, agenda-setting and concentration are forecasts conditional on resource distribution; shared facilities are a counter-scenario. Distinct from draft 14 (irreversible trials) and 117 (individual access and complementary resources).
 
 Editorial status: source-checked at the level stated above; author approval, independent human reading, and publication conversion remain pending.
+
+</details>

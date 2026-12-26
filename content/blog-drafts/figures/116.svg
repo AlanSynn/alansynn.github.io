@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="252" viewBox="0 0 400 252" role="img" aria-labelledby="title">
+<title id="title">One picture made of a sky layer and a tree layer and a flattened copy can look identical.</title>
+<rect x="0" y="0" width="400" height="252" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="99" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Two layers</text>
+<text x="299" y="28" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">One picture</text>
+<rect x="36" y="50" width="126" height="76" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="96" y="89" width="6" height="29" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M74 97l25 -41l25 41Z" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<rect x="36" y="154" width="126" height="76" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M78 187 h-17a9 9 0 0 1 0 -18a17 17 0 0 1 33 0a9 9 0 0 1 0 18Z" stroke="#15171c" stroke-width="1.7" fill="#d3d7dd"/>
+<rect x="236" y="102" width="126" height="76" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M278 135 h-17a9 9 0 0 1 0 -18a17 17 0 0 1 33 0a9 9 0 0 1 0 18Z" stroke="#15171c" stroke-width="1.7" fill="#d3d7dd"/>
+<rect x="296" y="141" width="6" height="29" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M274 149l25 -41l25 41Z" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="99" y="152" text-anchor="middle" font-size="21" font-weight="400" fill="#15171c">+</text>
+<text x="199" y="144" text-anchor="middle" font-size="21" font-weight="400" fill="#15171c">=</text>
+</g>
+</svg>

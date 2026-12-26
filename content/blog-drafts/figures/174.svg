@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="157" viewBox="0 0 400 157" role="img" aria-labelledby="title">
+<title id="title">Plans travel twice. The leftover parts go only to the second workshop. Who can supply the third?</title>
+<rect x="0" y="0" width="400" height="157" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="49" y="43" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">First</text>
+<text x="200" y="43" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Second</text>
+<text x="351" y="43" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Third</text>
+<path d="M18 79L49 56L80 79V117H18Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="38" y="92" width="22" height="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M169 79L200 56L231 79V117H169Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="189" y="92" width="22" height="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M320 79L351 56L382 79V117H320Z" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="340" y="92" width="22" height="25" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M91 82L158 82" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M158 82L151.86 85.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M158 82L151.86 78.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="124" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Plans</text>
+<path d="M242 82L309 82" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M309 82L302.86 85.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M309 82L302.86 78.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="275" y="72" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Plans</text>
+<path d="M91 112L158 112" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M158 112L151.86 115.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M158 112L151.86 108.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="125" y="137" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Spare parts</text>
+<path d="M242 112L309 112" stroke="#5e646b" stroke-width="1.6" fill="none" stroke-dasharray="3 5"/>
+<text x="276" y="137" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">From where?</text>
+</g>
+</svg>

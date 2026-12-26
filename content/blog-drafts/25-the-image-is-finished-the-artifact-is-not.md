@@ -1,16 +1,14 @@
 # The Image Is Finished. The Artifact Is Not.
 
-**Status:** Long-form editorial manuscript | **Theme:** Graphics, fabrication, and making | **Candidate tags:** computer-science, philosophy-of-science, ai
+The first thing I want to do with a beautifully generated dining chair is make five copies. Now shorten the legs of just one. Then ask them to change the shape of the back on all six. The first request rewards the ability to separate a copy. The second rewards the ability to keep an old relationship alive through that separation.
 
-Two images of a chair can look identical while being useful for very different things. Suppose one was rendered from a model whose dimensions and geometric relationships are editable. The other was generated as an image. If we ask the designer to make the chair wider while preserving the proportions of the legs, the distinction becomes consequential.
+![Six chairs. Only one gets shorter legs. All backs then become rounded, including the one on the shorter chair.](figures/025.svg)
 
-In one workflow the designer can modify a dimension and inspect the effect on the connected parts. In another, the designer might request a new image and discover that some properties have changed unexpectedly. These are hypothetical workflows; a capable generative editor could eventually make the second operation very reliable as well. The comparison matters because the designer has another task to perform after obtaining the image.
+A file that offers a choice between six independent objects and six identical instances can be maddening here. I want to know which relationships between the chairs I can still name after my first exception. That seems to me a more discriminating description of the artifact than the number of parameters in the file.
 
-Graphics research can create an excellent visual result. It can also produce an artifact that carries useful relationships forward into later work. To evaluate the latter contribution, we need to understand which changes the artifact supports.
+I am interested in this problem partly because of how uninteresting it is to look at. If I show you the last frame of the figure in a graphics paper, you have very little reason to be impressed. I can draw it with almost anything. The interesting part is what I need to say to get from one row to the next.
 
 ## An image is an observation of something
-
-A rendering is often the way we encounter the result of a graphics method. We see a scene, a character, or the surface of an object. The image allows us to examine properties of the result without having to work directly with the data structures that produced it.
 
 Sometimes the image is exactly what we need. A person making a poster may only want a particular composition. If a generative system produces it, and the person has no intention of changing it, producing a more elaborate representation may have little value.
 
@@ -20,7 +18,7 @@ In another activity, the image is one observation of a working artifact. A perso
 
 The paper also evaluates visual results. Its comparison includes quantitative preference judgments and CLIP scores. These measurements give the authors evidence concerning the compared outputs. A separate part of the contribution is that the proposed representation supports operations that some comparison methods do not provide in the same form. A person can change the lighting in a scene while keeping the generated object at a particular point in its development.
 
-For someone trying to use such an object in another scene, that distinction could be quite consequential. They may care about a render from a particular viewpoint. They may also care about what happens when they move the viewpoint or change the illumination. Evaluating the first image does not establish the answer to all those subsequent questions.
+I like the question “Can we see the same rose tomorrow?” It has at least two readings. Come back tomorrow and show me the flower exactly as it was when I left. Or let a day go by in the life of the flower and show me what happened to it. A representation of an evolving object gives me a particularly satisfying way of distinguishing those requests. Now I can ask for the two observations from the same viewpoint.
 
 ## What should remain the same?
 
@@ -36,25 +34,17 @@ This does not mean that all relevant relationships are simple to encode. A perso
 
 A generative editor might become exceptionally good at inferring the properties the person wants to keep. It may produce a revised image or scene that satisfies the request more conveniently than a traditional authoring tool. In many cases that is precisely the form of assistance the person needs.
 
-The question remains useful even in that future. We need some way to understand which properties the editing process preserves, which ones it may change, and how the person can investigate the result. Whether the operation is implemented through explicit parameters or a learned system, the artifact is useful because of the changes a person can make to it.
-
 ## Work that has to survive the next decision
 
 Imagine that two designers are collaborating on a mechanism. One is interested in the motion of a figure, and the other is preparing parts that can be fabricated. The first designer decides to change the motion. The second has already made a number of decisions about the placement of components.
 
 A system that produces a new, plausible mechanism after each change may be very good at solving the individual generation problem. But if each generation discards the fabrication decisions the second designer has made, it will create work for the group. They need to understand how the next result relates to the object on which they have already worked.
 
-A representation of the artifact can carry some of those earlier decisions forward. The mechanism's relationships may remain explicit while the motion changes. The person can see which parts are affected, and the system can help identify places where the new request conflicts with an existing constraint.
+Here it is quite possible to agree to preserve something that makes the new motion impossible. I want the software to be able to tell me that. If I have to choose between lengthening a link and moving a shaft, a hole that my colleague drilled yesterday gives me a very good reason to prefer one solution. There is no way to infer that preference from the geometry of the two proposals.
 
 There will be situations where maintaining those relationships is more expensive than making a new artifact. If the original decisions are no longer useful, starting over may be a very good choice. A designer should be able to decide whether to preserve an earlier design, revise it, or discard it.
 
 What I would like to investigate is the cost of preserving something through change. It matters when a representation is passed between people, when a project extends over several days, or when an object is incorporated into a larger design. These are ordinary conditions of creative work that may not be visible in an evaluation of the first generated result.
-
-A useful authoring tool can make the relevant relationships accessible without forcing the person to understand every internal detail of the representation. An animator may not need to know how a motion is stored. They may need to understand that changing the length of a gesture will affect its relationship to another event. The design of the operation should make that distinction intelligible.
-
-I would give the chair a second job. Make a dining set of six and ask the designer to shorten the legs of just one. Then ask them to change the shape of the back on all six. The first request rewards the ability to separate a copy. The second rewards the ability to keep an old relationship alive through that separation.
-
-A file that offers a choice between six independent objects and six identical instances can be maddening here. I want to know which relationships between the chairs I can still name after my first exception. That seems to me a more discriminating description of the artifact than the number of parameters in the file.
 
 ## Evaluating what happens afterward
 
@@ -66,12 +56,17 @@ For some tasks, the evaluation can have a precise numerical definition. We can t
 
 A useful evaluation would describe why the selected operations matter. There is no general reason to require every generated image to support arbitrary geometric editing. Nor is there a reason to reject regeneration when a person can reliably obtain the result they want through another request. The intended activity should determine the meaning of the comparison.
 
-The next request to change the chair provides evidence that was unavailable when we first looked at the images. It reveals whether the designer can revise one part of the object without having to recover decisions they have already made. In a continuing project, preserving those decisions can be as consequential as producing the first result.
+One final complication. I can produce all three rows in my picture using six completely unrelated chairs, if I know in advance what the requests are going to be. At the end of the demonstration, pick one of the backs and ask the designer how many other chairs will change when they change it again.
 
-A graphics method can contribute a new object to a scene. It can also contribute a useful way of continuing to work on that object. I would like evaluations to give readers a way to recognize the difference.
+I would be very happy to see that question in the discussion of a beautiful rendering. I think it would give some exceptionally good graphics work a chance to be appreciated for what is missing from the picture.
 
-## Editorial source and claim notes
+<details>
+<summary>Editorial source and claim notes</summary>
+
+**Status:** Long-form editorial manuscript | **Theme:** Graphics, fabrication, and making | **Candidate tags:** computer-science, philosophy-of-science, ai
 
 - Geng et al., Birth and Death of a Rose, CVPR 2025, arXiv:2412.05278v2, §3 and §6.2; paper and public CVF figure checked. Use the stated time/view/illumination operations and the actual comparison scope. No claim of physically unique intrinsics, general geometry-editing support, or a completed authoring study is made.
 - All chair, animator and mechanism collaboration examples are hypothetical. The evaluation procedures are proposed experiments, not completed evaluations.
 - Separate this artifact-lifecycle argument from 01 (evidence for a phenomenon), 29 (authoring vocabulary), 53 (lighting/material decomposition), 56 (geometric structure), and 63 (representation transfer). Author approval and independent human reading remain pending.
+
+</details>

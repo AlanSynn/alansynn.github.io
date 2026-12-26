@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230" role="img" aria-labelledby="title">
+<title id="title">A majority prefers the library to the theater, the theater to the workshop, and the workshop to the library.</title>
+<rect x="0" y="0" width="400" height="230" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="200" y="30" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Library</text>
+<text x="72" y="207" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Theater</text>
+<text x="329" y="207" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Workshop</text>
+<path d="M175 44L73 180" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M73 180L74.0 173.07" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M73 180L79.37 177.1" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M129 201L258 201" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M258 201L251.86 204.36" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M258 201L251.86 197.64" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M325 180L225 44" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M225 44L231.34 46.96" stroke="#15171c" stroke-width="2" fill="none"/>
+<path d="M225 44L225.94 50.94" stroke="#15171c" stroke-width="2" fill="none"/>
+<text x="82" y="105" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2 to 1</text>
+<text x="202" y="188" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2 to 1</text>
+<text x="320" y="105" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2 to 1</text>
+<text x="200" y="132" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Beats</text>
+</g>
+</svg>

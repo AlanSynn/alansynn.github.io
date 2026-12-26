@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="253" viewBox="0 0 400 253" role="img" aria-labelledby="title">
+<title id="title">Muting the hint leaves the same answer at four seconds. In the unrecorded exchange where no hint was given, we do not know whether or when an answer arrives.</title>
+<rect x="0" y="0" width="400" height="253" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="10" y="34" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">In the room</text>
+<path d="M33 56L367 56" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<rect x="197" y="48" width="113" height="16" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="251" y="85" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Hint</text>
+<circle cx="361" cy="56" r="7" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="360" y="85" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Answer</text>
+<circle cx="33" cy="56" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="33" y="85" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">0 s</text>
+<text x="10" y="110" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">After editing</text>
+<path d="M33 132L367 132" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<circle cx="361" cy="132" r="7" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="360" y="161" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Answer</text>
+<circle cx="33" cy="132" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="33" y="161" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">0 s</text>
+<text x="10" y="186" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">If the teacher waits</text>
+<path d="M33 208L367 208" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M197 208L361 208" stroke="#5e646b" stroke-width="1.6" fill="none" stroke-dasharray="5 5"/>
+<text x="361" y="214" text-anchor="middle" font-size="22" font-weight="600" fill="#15171c">?</text>
+<circle cx="33" cy="208" r="5" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="33" y="237" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">0 s</text>
+</g>
+</svg>

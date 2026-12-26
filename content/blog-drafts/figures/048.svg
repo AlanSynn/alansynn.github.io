@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="191" viewBox="0 0 400 191" role="img" aria-labelledby="title">
+<title id="title">Two small gray squares appear against dark and light fields. Both squares use RGB 126, 132, 140.</title>
+<rect x="0" y="0" width="400" height="191" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="19" y="10" width="181" height="171" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<rect x="200" y="10" width="181" height="171" stroke="none" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="80" y="66" width="59" height="59" stroke="none" stroke-width="1.7" fill="#7e848c"/>
+<rect x="261" y="66" width="59" height="59" stroke="none" stroke-width="1.7" fill="#7e848c"/>
+</g>
+</svg>

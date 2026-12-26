@@ -1,19 +1,24 @@
 # What a Research Figure Can Claim
 
+Both of the students who took my test twice did worse on Friday. The class average went up by two points. Which graph should I put in the paper?
+
+![Mean scores rise from 4 to 6. Returning students fall from 6 to 5 and 2 to 1. New students score 8 and 10.](figures/041.svg)
+
+I made up a very small class so you can check the arithmetic. Monday's scores were 2 and 6. On Friday the same two students got 1 and 5, and two new students got 8 and 10. I am quite happy with both averages.
+
+Now cover the right half of the figure with your hand. I have managed to draw an improvement from Monday to Friday that nobody in the class can remember experiencing.
+
+If I am trying to decide how difficult an exercise to bring next week, I may be quite interested in the people who are now in the room. There is a perfectly good reason to include the two new students. I would be considerably more suspicious of a sentence about how much students learned during the week. Even the decline among the returning students gives me very little reason by itself to blame what I taught on Wednesday.
+
+I think I have a fairly strong obligation to the person who looks at a graph before reading the paper. I can put an extremely precise qualification about attendance in the caption. I can also make the reader walk past two descending lines on the way to the conclusion that my teaching helped.
+
+Here I would put the right half in the paper. I can add the two means if I need them. There is a pleasing little test of whether I have made the choice well. Erase the two students who returned. If you are left with a line describing how somebody changed, whose line is it?
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** G. Writing, explanation, and representation | **Candidate tags:** computer-science, philosophy-of-science
 
-A rising line in a figure can make us feel that something has improved before we know what the line represents. We still need to understand which observations were made, what the axes describe, and how the values were combined. A figure offers an interpretation of a result as well as a way to display it.
-
-A useful research figure helps the reader reconstruct the comparison. If several methods were tested on the same tasks, we should know whether the averages were computed over comparable cases. If one curve begins at a higher value, we should know whether the methods started from the same conditions. A line connecting points can make a trend look continuous even when the experiment observed only a few settings.
-
-These details matter because readers often encounter the visual evidence before the full argument. An author can make an important pattern clear through the choice of axes and grouping. The same choices can make a limitation difficult to notice. It is possible to plot every measurement correctly and still lead a reader toward a conclusion that the data do not support.
-
-Suppose the plotted mean rises while observations for one subset decline. Grouping the results differently may reveal a relationship that the original figure obscured. Neither figure is necessarily incorrect. The choice depends on whether the claim concerns the average outcome or the behavior of the method under particular conditions.
-
-Imagine a graph with a dot at four on Monday and a dot at six on Friday. Draw the line between them. Now learn that the two dots describe different students.
-
-The averages may be precisely right. The line has made it wonderfully easy to invent a child who learned two units during the week. I would try drawing the trajectories of returning students lightly behind it and putting the newcomers in a separate strip. If nobody returned, leave the space between Monday and Friday empty. It is doing useful explanatory work.
-
-## Editorial source notes
-
 Reading leads: William Cleveland, The Elements of Graphing Data; Edward Tufte, The Visual Display of Quantitative Information; Jessica Hullman and colleagues on uncertainty visualization. Develop two visualizations of the same hypothetical data and show how each supports a different reading.
+
+</details>

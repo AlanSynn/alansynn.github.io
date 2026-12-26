@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214" viewBox="0 0 400 214" role="img" aria-labelledby="title">
+<title id="title">Top view at first contact and after a squeeze. The closer fingers dent both sides of a paper cup.</title>
+<rect x="0" y="0" width="400" height="214" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="102" y="29" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">First contact</text>
+<text x="298" y="29" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">More pressure</text>
+<circle cx="102" cy="107" r="52" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="298" cy="107" r="52" stroke="#d3d7dd" stroke-width="1.7" fill="#ffffff"/>
+<path d="M298 55 C340 55 355 66 332 107 C355 148 340 159 298 159 C256 159 241 148 264 107 C241 66 256 55 298 55 Z" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<rect x="27" y="93" width="23" height="28" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="154" y="93" width="23" height="28" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="241" y="93" width="23" height="28" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="332" y="93" width="23" height="28" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M225 107L253 107" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<path d="M253 107L246.86 110.36" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<path d="M253 107L246.86 103.64" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<path d="M371 107L343 107" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<path d="M343 107L349.14 103.64" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<path d="M343 107L349.14 110.36" stroke="#257de0" stroke-width="2.5" fill="none"/>
+<text x="102" y="194" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Rigid model fits</text>
+<text x="298" y="194" text-anchor="middle" font-size="17" font-weight="400" fill="#1d4e89">Rim gives way</text>
+</g>
+</svg>

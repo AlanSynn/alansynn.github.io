@@ -1,21 +1,26 @@
 # A Mechanism You Can Repair
 
+Suppose I bring you an old wooden automaton to repair. I have lost the drawings, but I can give you the part that needs replacing. In some ways you are in a much better position. You have the actual piece the maker fitted to this particular machine, including all the little adjustments that never made it into the drawing.
+
+There is one place where I would be quite reluctant to trust it.
+
+![The hole for the pivot still gives us a center. At the nose of the cam, a dotted outline shows how much wood might have worn away.](figures/058.svg)
+
+Imagine that a figure used to lift its hat. A piece of wood turning beneath a rod determined how high the hat went. The edge has worn down and the figure now touches the brim. I can make a beautiful copy of the part and reproduce the failure quite accurately.
+
+If I were designing a system that generates mechanisms, I would probably begin by trying to make them simpler to fabricate. Can I get the same movement with fewer parts? Can I cut them all from one sheet? Can I make each one easy to remove? Even if I succeeded, I would still have left the next maker with a surprisingly difficult question. How high did the hat go?
+
+Before I cut the first part I could ask the program to do one more thing. Trace the outline of the cam on the inside of the frame, pivot and all. You can lay the old part over the tracing and see the profile the machine has slowly been wearing away.
+
+This takes an extra pass over the wood and contributes nothing to its first performance. I can imagine it being the simplest part of the entire design to justify ten years later.
+
+There is a judgment here that I would like to leave with the maker. Perhaps they have come to like the rather understated greeting. I would be very happy if they chose to keep it. I would be a little sad if, for want of that tracing, no one who came after them even knew there was a choice.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** I. Craft, mechanisms, and fabrication | **Candidate tags:** computer-science, participatory-design
 
-Counting the parts of a mechanism can tell us something about its construction. A three-part mechanism may nevertheless be difficult for its owner to repair if one of the parts requires specialized equipment. A five-part mechanism made from familiar components may give that person a much simpler way to keep the object working.
-
-These two mechanisms give us several reasons to call a construction simple. It is worth asking what simplicity allows someone to do. A mechanism may be simple to fabricate, simple to assemble, simple to understand, or simple to repair. These properties often travel together, but they need not do so.
-
-The distinction matters when a design system generates mechanisms. It can count components and estimate the dimensions of each. Those are useful properties for comparing candidates. If the person will be constructing the object by hand, the relationship between the components and the maker's available tools may matter more. A mechanism that requires careful alignment once may be easier to maintain than one requiring repeated adjustment.
-
-A repairable design has to be understood relative to the person who will maintain it. A sealed assembly may be more reliable in ordinary operation, while a collection of familiar parts may be easier to repair after a particular failure. Comparing the designs requires us to consider both the kinds of failures likely to occur and the resources available when they do.
-
-Consider an automaton in which a wooden piece wears out after repeated use. A maker who understands how the piece participates in the motion can inspect the problem and make a replacement. A more compact mechanism could make that process much harder. The first design has given the maker a capability that remains after the software is gone.
-
-Ask the maker to replace the worn piece without looking at the original drawing. The piece itself might be an excellent template, except at the one edge that wore away. Put a second, unused copy of that profile on the inside of the frame and a repairer has a record of the dimension the machine is slowly forgetting.
-
-This adds material to the mechanism and contributes nothing to its first performance. I can imagine it being the simplest part of the entire design to justify ten years later.
-
-## Editorial source notes
-
 Reading leads: MotionSmith on mechanism families and fabrication constraints, design for assembly, repairability, and modular mechanical systems. Compare two actual mechanisms that trade part count against repair effort. Distinct from 28: the focus is the structure of the mechanism, not the researcher's ongoing maintenance obligation.
+
+</details>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="243" viewBox="0 0 400 243" role="img" aria-labelledby="title">
+<title id="title">Each cell stands for ten questions. The assistants each miss ten, but the top pair disagree on twenty and the bottom pair agree on all one hundred.</title>
+<rect x="0" y="0" width="400" height="243" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="10" y="24" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Different mistakes</text>
+<text x="13" y="62" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">A</text>
+<rect x="37" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="72" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="107" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="142" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="177" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="212" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="247" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="282" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="317" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="352" y="47" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M360 51L372 63" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<path d="M360 63L372 51" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<text x="13" y="89" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="37" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="72" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="107" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="142" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="177" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="212" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="247" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="282" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="317" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M325 78L337 90" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<path d="M325 90L337 78" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<rect x="352" y="74" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="10" y="125" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">The same mistakes</text>
+<text x="13" y="163" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">A</text>
+<rect x="37" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="72" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="107" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="142" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="177" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="212" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="247" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="282" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="317" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="352" y="148" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M360 152L372 164" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<path d="M360 164L372 152" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<text x="13" y="190" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="37" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="72" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="107" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="142" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="177" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="212" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="247" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="282" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="317" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<rect x="352" y="175" width="28" height="20" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M360 179L372 191" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<path d="M360 191L372 179" stroke="#1d4e89" stroke-width="2.6" fill="none"/>
+<text x="200" y="228" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">Each crossed box holds ten wrong answers.</text>
+</g>
+</svg>

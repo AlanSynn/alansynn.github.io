@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="254" viewBox="0 0 400 254" role="img" aria-labelledby="title">
+<title id="title">A shallow push disappears under a deeper push in a model that retains only maximum depth.</title>
+<rect x="0" y="0" width="400" height="254" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="12" y="32" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Two touches</text>
+<path d="M14 68L210 68" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M14 68 H43 l20 20 l20 -20 H115 l36 43 l36 -43 h23" stroke="#257de0" stroke-width="3" fill="none"/>
+<path d="M228 80L260 80" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M260 80L253.86 83.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M260 80L253.86 76.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M275 68 H300 q27 86 54 0 H386" stroke="#15171c" stroke-width="2" fill="none"/>
+<text x="12" y="134" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">One touch</text>
+<path d="M14 170L210 170" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<path d="M14 170 H43 h40 H115 l36 43 l36 -43 h23" stroke="#257de0" stroke-width="3" fill="none"/>
+<path d="M228 182L260 182" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M260 182L253.86 185.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M260 182L253.86 178.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M275 170 H300 q27 86 54 0 H386" stroke="#15171c" stroke-width="2" fill="none"/>
+<text x="110" y="242" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Depth over time</text>
+<text x="328" y="242" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Final imprint</text>
+</g>
+</svg>

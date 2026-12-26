@@ -1,21 +1,32 @@
 # What Makes a Research Question Small Enough?
 
+How does AI change the way people make things?
+
+I could probably spend the rest of my Ph.D. trying to make this question small enough to answer. I could also make it very small in an afternoon. Show one group of people four drawings at a time, show another group the same drawings one at a time, and measure how quickly they choose their favorite.
+
+I like the second question. I know how to start working on it. What worries me is how easily I could finish answering it and forget why I had wanted to ask the first one.
+
+## What did I give up to make the question answerable?
+
+Suppose the drawings are of a mechanical bird. The maker likes the body of one bird and the curve of a wing in a drawing they otherwise dislike. Seeing the two together gives them an idea. They want to draw a fifth bird.
+
+| What I ask the maker to do | Where I would stop observing |
+| --- | --- |
+| Choose a drawing | When they point to the first bird |
+| Explain the choice | When they point to the other wing |
+| Keep working | When I can see what they do with the wing |
+
+The first experiment can end just before the event that made me interested in creative tools. Worse, if I tell the maker at the beginning that the task is to select one of four birds, I may have given them a very good reason to ignore the wing.
+
+I can still ask a small question. What happens to a part of an alternative after someone rejects the whole thing? I can follow that particular curve into the next drawing. Perhaps the maker tries it, discovers why it will not fit, and goes back to the original. It would be easy to count that as the same choice.
+
+There is a cost to following the curve. I can no longer assume that everybody spent the afternoon solving the same problem. If I am studying how people come to want something different from what they originally wanted, that difference is precisely what I need to be able to see.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** M. Research as a practice | **Candidate tags:** academia, philosophy-of-science
 
-A research question becomes useful when we can identify what a possible answer would teach us. Asking how people can work creatively with AI describes a valuable area of inquiry. It leaves open many relations among the people, the tools, and the activities. We need to find a distinction within that area that the project can actually investigate.
-
-One approach is to specify a relationship we want to examine. For example, we could ask whether people revise their creative goals differently when they see several alternatives at once rather than one alternative after another. This question has a smaller world. It also gives us more concrete things to investigate.
-
-The scope of a question determines what can count as an answer. A small question does not necessarily produce a small contribution. If it reveals a relationship that people have misunderstood, the result may give other researchers a better way to approach a much larger problem. Conversely, a broad question can lead to a narrow experiment whose result is difficult to interpret.
-
-There is a danger in making questions too small. We can isolate a variable so carefully that we remove the circumstances under which it mattered. Research sometimes needs to follow a problem across several activities before a meaningful distinction becomes apparent.
-
-If the distinction concerns how a maker develops an intention, removing the opportunity to revise the goal might make the experiment easy to control while eliminating the phenomenon of interest. A narrower question is useful when it preserves the conditions under which the relationship can actually appear.
-
-I would go into the first session with an embarrassingly small question. When somebody changes their favorite drawing, can they show me what they are now looking for that they were perfectly happy to do without ten minutes ago?
-
-A maker might point to the curve of a wing in a rejected drawing. I now have something to look for in the next revision. Do they try to put that curve into a different bird? The question is small enough to follow with a pencil and large enough to make me reconsider what a menu of alternatives is for.
-
-## Editorial source notes
-
 Reading leads: question formulation in scientific inquiry, design research, and the distinction between internal and external validity. Develop the example as a hypothetical study with two plausible outcomes, not an invented finding.
+
+</details>

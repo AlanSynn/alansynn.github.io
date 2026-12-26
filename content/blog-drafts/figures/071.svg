@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="293" viewBox="0 0 400 293" role="img" aria-labelledby="title">
+<title id="title">A cup travels up and over a box. Without the box the same arc and a much lower arc both lead to the pouring position.</title>
+<rect x="0" y="0" width="400" height="293" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 64 L36 95 H66 L70 64" stroke="#15171c" stroke-width="1.8" fill="#f5f6f8"/>
+<path d="M324 79 L328 125 H357 L361 79" stroke="#15171c" stroke-width="1.8" fill="#f5f6f8"/>
+<path d="M51 95 C108 6 207 -2 301 65" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="301" cy="65" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M20 125L375 125" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="132" y="56" width="78" height="69" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="171" y="96" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Box</text>
+<path d="M32 211 L36 242 H66 L70 211" stroke="#15171c" stroke-width="1.8" fill="#f5f6f8"/>
+<path d="M324 226 L328 272 H357 L361 226" stroke="#15171c" stroke-width="1.8" fill="#f5f6f8"/>
+<path d="M51 242 C108 153 207 145 301 212" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="301" cy="212" r="4" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M20 272L375 272" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M51 242 Q162 247 298 213" stroke="#257de0" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+</g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="223" viewBox="0 0 400 223" role="img" aria-labelledby="title">
+<title id="title">A shorter handle fits inside the case but gives the hand less leverage.</title>
+<rect x="0" y="0" width="400" height="223" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="100" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Working version</text>
+<rect x="20" y="56" width="160" height="117" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M100 60L100 169" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M24 114L176 114" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<circle cx="100" cy="114" r="32" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M100 114L166 114" stroke="#15171c" stroke-width="6" fill="none"/>
+<circle cx="100" cy="114" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="166" cy="114" r="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="100" cy="114" r="66" stroke="#15171c" stroke-width="1.6" fill="none"/>
+<text x="300" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Next version</text>
+<rect x="220" y="56" width="160" height="117" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M300 60L300 169" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<path d="M224 114L376 114" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="4 3"/>
+<circle cx="300" cy="114" r="32" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M300 114L340 114" stroke="#15171c" stroke-width="6" fill="none"/>
+<circle cx="300" cy="114" r="7" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="340" cy="114" r="8" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="300" cy="114" r="40" stroke="#15171c" stroke-width="1.6" fill="none"/>
+<text x="200" y="206" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">The circle is the path of the handle.</text>
+</g>
+</svg>

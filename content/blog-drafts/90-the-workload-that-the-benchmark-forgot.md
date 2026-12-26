@@ -1,19 +1,30 @@
 # The Workload That the Benchmark Forgot
 
+Would you spend a minute compiling a program to save a millisecond every time you run it?
+
+If I am going to run the same program a million times, I buy a thousand seconds for the price of sixty. Now let a research agent generate a million small programs and run each one once. Both workloads contain a million executions. Only the first can afford to spend a minute compiling each program in the hope of saving a millisecond on each run.
+
+| A million executions | One program | A million programs |
+| --- | --- | --- |
+| Extra time compiling | 60 s | 60,000,000 s |
+| Time saved running | 1,000 s | 1,000 s |
+| Net time saved | 940 s | −59,999,000 s |
+
+I am adding up computation time here. Some of those jobs could run in parallel, and a compiler that recognized how similar the programs were might have a great deal of work it could reuse. If you have a good method for doing that, the rightmost column suddenly becomes a rather interesting research opportunity.
+
+What would have made it difficult to see the opportunity in the first place?
+
+Imagine we collected the original benchmark from a lab in which compilation actually did take a minute. Faced with that wait, I might write one fairly general program and give it a different set of parameters each time I wanted to try something. You could collect a year of perfectly accurate measurements from my machine and find an overwhelming preference for running the same executable many times.
+
+Now give me a compiler that can start running a small program almost immediately. Some of the parameters may turn back into programs. An agent doing the experiments on my behalf might find it easier to generate another program than to understand the arguments of the first one.
+
+I would keep the original workload to find out how much we helped people doing the work we observed. I would be a little wary of using it to decide how much further to take an idea. The operations we see very little of can include the ones we have done an exceptionally good job of discouraging.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** L. Software, systems, and engineering judgment | **Candidate tags:** computer-science, philosophy-of-science
 
-A benchmark can become less representative of a workload because the system it helped improve has become useful for something new. A storage system that makes an expensive operation inexpensive may encourage people to perform that operation much more frequently. Its success can change the distribution of work against which the original method was evaluated.
-
-Workload selection is therefore one of the most consequential choices in systems research. It decides which patterns of activity the method will encounter and which improvements the evaluation can reveal. A useful benchmark is a representation of some work people want a system to perform.
-
-The benchmark has to be reconsidered when the workload itself changes. An efficient operation can become common because the system makes it inexpensive. People may begin to perform activities that were once too costly to attempt. A benchmark based on older usage may no longer describe the work that the new system will support.
-
-A system that reduces the cost of generating a temporary program could encourage a workload consisting of many short executions rather than a few long-lived applications. Optimizing for the original workload might then miss the cost of preparing and starting those programs. This is a conditional example of how a capability could change the importance of different system operations.
-
-Imagine a compiler tuned for programs that will run a million times. A research agent generates a million small programs and runs each one once. Both workloads contain a million executions. Only the first can afford to spend a minute compiling each program in the hope of saving a millisecond on each run.
-
-Even those numbers tell us something worth checking. A million milliseconds is a thousand seconds. In the first workload the minute can pay for itself many times over. In the second the agent has spent sixty seconds to buy a thousandth of one. I want to know how often an executable gets a second performance.
-
-## Editorial source notes
-
 Reading leads: workload characterization, trace-driven evaluation, SPEC benchmark methodology, and studies of code-agent workloads. The change in workload is a forecast; verify it using traces if extending the article. Distinct from 04: focus on how workloads evolve after deployment.
+
+</details>

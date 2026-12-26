@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="196" viewBox="0 0 400 196" role="img" aria-labelledby="title">
+<title id="title">A glance away after six parts may send me back to the beginning. A mark under the fifth part leaves only one to recount.</title>
+<rect x="0" y="0" width="400" height="196" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="12" y="24" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Loose parts</text>
+<circle cx="38" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="74" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="110" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="146" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="182" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="218" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="254" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="290" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="326" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="362" cy="48" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M236 36L236 63" stroke="#f47230" stroke-width="2" fill="none"/>
+<text x="236" y="28" text-anchor="middle" font-size="15" font-weight="600" fill="#1d4e89">Look left</text>
+<path d="M229 77L30 77" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M30 77L36.14 73.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M30 77L36.14 80.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<text x="12" y="121" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">With a tally</text>
+<circle cx="38" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="74" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="110" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="146" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="182" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="218" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="254" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="290" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="326" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="362" cy="145" r="9" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M236 133L236 160" stroke="#f47230" stroke-width="2" fill="none"/>
+<text x="236" y="125" text-anchor="middle" font-size="15" font-weight="600" fill="#1d4e89">Look left</text>
+<path d="M171 164l7 6 13 -14" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M229 174L200 174" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M200 174L206.14 170.64" stroke="#1d4e89" stroke-width="2" fill="none"/>
+<path d="M200 174L206.14 177.36" stroke="#1d4e89" stroke-width="2" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="265" viewBox="0 0 400 265" role="img" aria-labelledby="title">
+<title id="title">Two proposed gestures of equal duration. In A the flower waits short of reach. In B it waits within reach. Both take the same time coming back.</title>
+<rect x="0" y="0" width="400" height="265" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="13" y="24" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">How far the flower has traveled</text>
+<text x="380" y="24" text-anchor="end" font-size="15" font-weight="400" fill="#5e646b">Time →</text>
+<text x="13" y="61" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">A</text>
+<path d="M41 127L378 127" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M41 57L378 57" stroke="#5e646b" stroke-width="1.3" fill="none" stroke-dasharray="3 5"/>
+<text x="378" y="47" text-anchor="end" font-size="15" font-weight="400" fill="#5e646b">Within reach</text>
+<path d="M41 127L113 86H189L278 57L375 127" stroke="#15171c" stroke-width="2.1" fill="none"/>
+<path d="M113 86L189 86" stroke="#1d4e89" stroke-width="5" fill="none"/>
+<text x="151" y="75" text-anchor="middle" font-size="16" font-weight="600" fill="#1d4e89">Wait</text>
+<text x="13" y="178" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">B</text>
+<path d="M41 244L378 244" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<path d="M41 174L378 174" stroke="#5e646b" stroke-width="1.3" fill="none" stroke-dasharray="3 5"/>
+<text x="378" y="164" text-anchor="end" font-size="15" font-weight="400" fill="#5e646b">Within reach</text>
+<path d="M41 244L202 174H278L375 244" stroke="#15171c" stroke-width="2.1" fill="none"/>
+<path d="M202 174L278 174" stroke="#1d4e89" stroke-width="5" fill="none"/>
+<text x="240" y="163" text-anchor="middle" font-size="16" font-weight="600" fill="#1d4e89">Wait</text>
+</g>
+</svg>

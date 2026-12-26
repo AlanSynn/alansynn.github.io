@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="183" viewBox="0 0 400 183" role="img" aria-labelledby="title">
+<title id="title">In the original import the final name appears before the file is complete. A reader arriving between those events sees a partial file. Replaying with a completed file removes the interval.</title>
+<rect x="0" y="0" width="400" height="183" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="15" y="68" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Original</text>
+<path d="M106 63L376 63" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M376 63L369.86 66.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M376 63L369.86 59.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="15" y="136" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Replay</text>
+<path d="M106 131L376 131" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M376 131L369.86 134.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M376 131L369.86 127.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="132" y="54" width="185" height="18" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="132" y="43" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Named</text>
+<text x="317" y="43" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Complete</text>
+<text x="132" y="163" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Complete file</text>
+<path d="M220 52L220 74" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="220" cy="63" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="220" y="43" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Read</text>
+<path d="M220 120L220 142" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="220" cy="131" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="220" y="111" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Read</text>
+<circle cx="132" cy="131" r="4" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+</g>
+</svg>

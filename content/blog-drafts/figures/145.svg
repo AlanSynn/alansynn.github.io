@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="174" viewBox="0 0 400 174" role="img" aria-labelledby="title">
+<title id="title">The second link can pass through the first before its ends are joined.</title>
+<rect x="0" y="0" width="400" height="174" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="66" cy="86" r="40" stroke="#257de0" stroke-width="5" fill="none"/>
+<circle cx="118" cy="86" r="40" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M85.11 50.86A40 40 0 0 1 97.75 61.67" stroke="#ffffff" stroke-width="11" fill="none"/>
+<path d="M85.11 50.86A40 40 0 0 1 97.75 61.67" stroke="#257de0" stroke-width="5" fill="none"/>
+<path d="M98.89 121.14A40 40 0 0 1 86.25 110.33" stroke="#ffffff" stroke-width="11" fill="none"/>
+<path d="M98.89 121.14A40 40 0 0 1 86.25 110.33" stroke="#15171c" stroke-width="5" fill="none"/>
+<rect x="150" y="55" width="17" height="62" stroke="none" stroke-width="0" fill="#ffffff"/>
+<circle cx="274" cy="86" r="40" stroke="#257de0" stroke-width="5" fill="none"/>
+<circle cx="326" cy="86" r="40" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M293.11 50.86A40 40 0 0 1 305.75 61.67" stroke="#ffffff" stroke-width="11" fill="none"/>
+<path d="M293.11 50.86A40 40 0 0 1 305.75 61.67" stroke="#257de0" stroke-width="5" fill="none"/>
+<path d="M306.89 121.14A40 40 0 0 1 294.25 110.33" stroke="#ffffff" stroke-width="11" fill="none"/>
+<path d="M306.89 121.14A40 40 0 0 1 294.25 110.33" stroke="#15171c" stroke-width="5" fill="none"/>
+<path d="M170 86L207 86" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M207 86L200.86 89.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M207 86L200.86 82.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="88" y="155" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Thread the wire</text>
+<text x="300" y="155" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Close the link</text>
+</g>
+</svg>

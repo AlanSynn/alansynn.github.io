@@ -1,23 +1,36 @@
 # The Interface That Becomes an Institution
 
-**Status:** editorial draft / argument development | **Theme:** HCI, institutions, and value | **Candidate tags:** computer-science, participatory-design, sociology-of-science
+I order a piece of equipment for my lab. On Tuesday a box arrives. In the meantime my assistant has done something sufficiently impressive that I have no idea what the purchasing procedure is.
 
-When a person uses an agent to accomplish an organizational task, the agent may do more than operate an interface. It may carry out decisions that used to belong to different people. Understanding the resulting system requires an account of where those decisions acquire their authority.
+This seems to me a very reasonable ambition for an interface.
 
 Consider an assistant that helps someone purchase equipment for a laboratory. The assistant finds a suitable item, identifies a source of funding, and prepares the information needed for approval. A useful agent can remove a great deal of routine work from the process. There are also rules about who is allowed to spend the money, which funds can be used, and what should happen when a request falls outside the usual procedure.
 
-A conventional form can make some of those arrangements visible. A person might see that a request needs another approval or that a particular kind of purchase requires additional information. An agent can make the sequence much easier to navigate. If it simply reports a successful result, however, the person may have little understanding of the decisions the system made on their behalf.
+Try making a purchase one unit over a spending limit. Ask for the reason it failed. Then ask what would happen if the request were split in two. There is a world of difference between a tool that can explain an exception, one that can file for it, and one that quietly restructures the purchase to avoid it.
 
-That can matter when someone wants to challenge a decision. Suppose a request is refused because an agent has classified it in a way that makes it ineligible for a particular fund. A useful interface would give the person some means of understanding the classification, correcting a misunderstanding, or requesting a different decision from someone with the relevant authority.
+| What the budget office sees | What it can learn |
+| --- | --- |
+| One exception requested | The limit affected this project |
+| One exception approved | A reason to depart from the rule |
+| Two ordinary purchases | Perhaps nothing at all |
 
-An exception can reveal the boundaries of delegation. If a purchase exceeds an authorized limit, the agent may be able to prepare the justification and route it to a person with the appropriate authority. Allowing the agent to choose an item and allowing it to spend the money are separate decisions. An intelligible interface should preserve that distinction.
+I am interested in the third row even if both purchases are permitted. The agent might quite legitimately substitute two less expensive components I can assemble myself. It gets me what I need and saves everybody the trouble of discussing an exception.
+
+What if it does this for every lab at the university?
+
+The purchasing office has evidence that the spending limit is appropriate. Very few people ask to exceed it. Somewhere else in the university quite a few graduate students are putting things together. Perhaps the equipment is cheap enough that this is an excellent arrangement. I would at least like to count the afternoons.
 
 It would be tiring to expose every internal decision during a routine activity. Part of the value of delegation is that a person can proceed without having to understand the entire procedure. But a system should make consequential decisions intelligible when their legitimacy or accuracy needs to be examined.
 
-Try making a purchase one unit over a spending limit. Ask for the reason it failed. Then ask what would happen if the request were split in two. There is a world of difference between a tool that can explain an exception, one that can file for it, and one that quietly restructures the purchase to avoid it.
+I would keep one more piece of information about these purchases. When the agent changes what I asked for to satisfy a rule, retain the original request alongside the order, subject to the same restrictions on who can see it. I can think of an interesting use for that information the next time somebody wants to revise the rule.
 
-From the buyer's point of view all three conversations might end with a box arriving on Tuesday. I would inspect the record available to the person responsible for the budget. Can they even tell that a question about an exception arose? An organization can lose the opportunity to reconsider a bad rule by becoming extremely good at living around it.
+Let the assistant do the purchasing again under the proposed limit. Show us which boxes would arrive on Tuesday. Invite the people who have been spending Wednesday assembling them.
 
-## Source plan
+<details>
+<summary>Source plan</summary>
+
+**Status:** editorial draft / argument development | **Theme:** HCI, institutions, and value | **Candidate tags:** computer-science, participatory-design, sociology-of-science
 
 Reading leads: organizational routines, CSCW studies of articulation work, situated action, and accountable agent systems. Checked conceptual source: [Suchman, Human-Machine Reconfigurations](https://www.si.edu/object/siris_sil_1053515) (catalogue). Investigate an actual documented workflow before making claims about institutional changes.
+
+</details>

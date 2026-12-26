@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="169" viewBox="0 0 400 169" role="img" aria-labelledby="title">
+<title id="title">Two hands trace the same straight path. The marks in one row are evenly spaced. In the other the hand covers half the distance in the last quarter second.</title>
+<rect x="0" y="0" width="400" height="169" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M28 50L372 50" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="28" y="30" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Uniform motion</text>
+<circle cx="28" cy="50" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="114" cy="50" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="200" cy="50" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="286" cy="50" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="372" cy="50" r="5" stroke="#1d4e89" stroke-width="2" fill="#257de0"/>
+<text x="28" y="75" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0 s</text>
+<text x="372" y="75" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 s</text>
+<path d="M28 132L372 132" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="28" y="112" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Faster near the end</text>
+<circle cx="28" cy="132" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="62" cy="132" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="114" cy="132" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="200" cy="132" r="5" stroke="#1d4e89" stroke-width="2" fill="#ffffff"/>
+<circle cx="372" cy="132" r="5" stroke="#1d4e89" stroke-width="2" fill="#257de0"/>
+<text x="28" y="157" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">0 s</text>
+<text x="372" y="157" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1 s</text>
+</g>
+</svg>

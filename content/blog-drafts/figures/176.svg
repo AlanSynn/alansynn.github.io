@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="175" viewBox="0 0 400 175" role="img" aria-labelledby="title">
+<title id="title">An exploded view of the paper bird. A small replaceable rectangle between the decorated body and the wing takes the wear of new holes.</title>
+<rect x="0" y="0" width="400" height="175" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M32 105L12 71L46 81C66 31 116 37 134 65L161 76L135 85C119 144 59 134 32 105Z" stroke="#15171c" stroke-width="2" fill="#f5f6f8"/>
+<circle cx="115" cy="66" r="3" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<path d="M41 89Q66 104 90 85Q106 82 114 94" stroke="#5e646b" stroke-width="1.7" fill="none" stroke-dasharray="4 4"/>
+<rect x="195" y="69" width="58" height="39" stroke="#1d4e89" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="224" cy="89" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M288 89Q311 44 387 69Q347 87 345 111Q306 132 288 89Z" stroke="#15171c" stroke-width="1.8" fill="#ffffff"/>
+<circle cx="304" cy="89" r="6" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<path d="M185 89L144 89" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M144 89L150.14 85.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M144 89L150.14 92.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M281 89L262 89" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M262 89L268.14 85.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M262 89L268.14 92.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M224 113L224 134" stroke="#1d4e89" stroke-width="1.7" fill="none"/>
+<text x="82" y="156" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Keep the face</text>
+<text x="224" y="156" text-anchor="middle" font-size="17" font-weight="600" fill="#1d4e89">Replace this</text>
+<text x="336" y="156" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Try a wing</text>
+<text x="195" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">Three pieces of cardboard</text>
+</g>
+</svg>

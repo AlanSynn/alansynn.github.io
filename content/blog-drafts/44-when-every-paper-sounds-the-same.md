@@ -1,21 +1,29 @@
 # When Every Paper Sounds the Same
 
+Take the sentence “We returned to the workshop after the owner objected to our description.” It would be quite easy to turn this into “We conducted two rounds of validation.” We still seem to have been there twice. The power of a person in the workshop to send the authors back to work has disappeared.
+
+What's particularly unfortunate about this edit is that the sentence I started with is a little embarrassing for the authors. We misunderstood somebody's work badly enough to be sent back. A considerable amount of the value of the paper to me might reside in finding out how that happened.
+
+Here is a pair of imaginary edits I would be quite tempted to accept if I were reading quickly before a deadline.
+
+| Before | After |
+| --- | --- |
+| The owner objected to our description. | We solicited further feedback. |
+| The bound holds for every input of length *n*. | The method performs well across input sizes. |
+
+In the first case the editor has promoted me to the person who took the initiative. In the second I have lost a theorem and acquired what sounds suspiciously like an experiment. My paper may read a good deal more like your paper now. Neither of us has been particularly well served by the exchange.
+
+I have considerable sympathy for somebody who wants a paper to sound like other papers in a field. It takes an unreasonable amount of work to discover how a community expects to be addressed. A system that can help a researcher do this in a second language has a very good reason to exist.
+
+What I worry about is the possibility that fluency makes a change of argument unusually hard for the author to notice. I know perfectly well that the owner objected. When I read “further feedback” I remember the objection. You have to get the story from the page.
+
+I would like a writing assistant to be quite aggressive about editing my prose. Give me the idiomatic sentence. Then, for each of the two versions, tell me who could call me wrong and what they would have to show me. I suspect some of the most important differences in the ways we write about research would become visible in the answers.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** G. Writing, explanation, and representation | **Candidate tags:** academia, sociology-of-science
 
-A theory paper and an account of a participatory design study can both be clear while sounding quite different. Each field has developed ways of writing that help readers recognize the kind of evidence being offered. I worry that some of those differences may become less visible when an AI editor gives every paper the same kind of polished prose.
-
-Research prose carries information about how a field reasons. The words used to describe a proof, the language used to report an observation of a participant, and the terms used to characterize a computational workload give readers expectations about what has been established. A familiar writing convention can help a community recognize the type of claim being made.
-
-For example, a mathematical claim can be false because one allowed case violates a stated guarantee. An account of a participant's activity can remain useful without representing every possible experience. Editing both into language about an approach being generally effective could obscure the distinction between the propositions being supported.
-
-A language model that makes papers sound consistently fluent could improve access for authors and readers. It could also favor a narrow set of rhetorical patterns. A tentative interpretation might become a confident conclusion. A particular observation might be turned into a generalized design principle. Even if none of the reported facts changes, the relation between the evidence and the claim can change.
-
-Take the sentence “We returned to the workshop after the owner objected to our description.” It would be quite easy to turn this into “We conducted two rounds of validation.” The visit count survives. The power of a person in the workshop to send the authors back to work has disappeared.
-
-Now try the reverse mistake. Replace “for every input of length n” with “across a wide range of input sizes.” What used to be a promise I could break with one input has become an account of an impressive afternoon of testing.
-
-I would like a writing assistant to notice when its tidiest sentence has just changed who can call the author wrong.
-
-## Editorial source notes
-
 Reading leads: [Reinhart et al., Do LLMs write like humans? Variation in grammatical and rhetorical styles](https://doi.org/10.1073/pnas.2422455122), and [Clark et al.](https://arxiv.org/abs/2610.29162). Inspect the studies before claiming convergence over time; the essay's forecast about disciplinary styles is an inference, not a reported result.
+
+</details>

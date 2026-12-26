@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="241" viewBox="0 0 400 241" role="img" aria-labelledby="title">
+<title id="title">A single dark band can be entirely paint, entirely shadow, or a combination. Moving the lamp leaves one fixed stripe, one shifted stripe, or two lighter stripes.</title>
+<rect x="0" y="0" width="400" height="241" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="175" y="22" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Original</text>
+<text x="321" y="22" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Lamp moved</text>
+<text x="9" y="71" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Paint</text>
+<rect x="120" y="40" width="110" height="49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="266" y="40" width="110" height="49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="141" y="41" width="23" height="47" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<rect x="287" y="41" width="23" height="47" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<text x="9" y="139" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Shadow</text>
+<rect x="120" y="108" width="110" height="49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="266" y="108" width="110" height="49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="141" y="109" width="23" height="47" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<rect x="333" y="109" width="23" height="47" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<text x="9" y="207" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Both</text>
+<rect x="120" y="176" width="110" height="49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="266" y="176" width="110" height="49" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="141" y="177" width="23" height="47" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<rect x="287" y="177" width="23" height="47" stroke="none" stroke-width="1.7" fill="#5e646b"/>
+<rect x="333" y="177" width="23" height="47" stroke="none" stroke-width="1.7" fill="#5e646b"/>
+</g>
+</svg>

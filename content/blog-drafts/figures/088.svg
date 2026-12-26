@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="182" viewBox="0 0 400 182" role="img" aria-labelledby="title">
+<title id="title">One edit reads the appointment at nine and writes it back for ten. Cancellation falls between the two operations. The customer sees confirmation before the record reappears.</title>
+<rect x="0" y="0" width="400" height="182" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="15" y="59" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Edit</text>
+<path d="M90 53L374 53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M374 53L367.86 56.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M374 53L367.86 49.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="15" y="123" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">Cancel</text>
+<path d="M90 117L374 117" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M374 117L367.86 120.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M374 117L367.86 113.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M132 53L326 53" stroke="#15171c" stroke-width="4" fill="none"/>
+<circle cx="132" cy="53" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="132" y="30" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Read 9:00</text>
+<circle cx="326" cy="53" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="326" y="30" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Write 10:00</text>
+<circle cx="226" cy="117" r="5" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<text x="226" y="152" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Cancellation confirmed</text>
+<path d="M226 55L226 109" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="3 4"/>
+</g>
+</svg>

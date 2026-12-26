@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="175" viewBox="0 0 400 175" role="img" aria-labelledby="title">
+<title id="title">Eight occupied minutes give eight loads in all three schedules. Alternating A and B gives a shorter wait than four consecutive visits each. In the last schedule B never gets a turn.</title>
+<rect x="0" y="0" width="400" height="175" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="39" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">1</text>
+<text x="85" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">2</text>
+<text x="131" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">3</text>
+<text x="177" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">4</text>
+<text x="223" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">5</text>
+<text x="269" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">6</text>
+<text x="315" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">7</text>
+<text x="361" y="26" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">8</text>
+<rect x="20" y="37" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="39" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="66" y="37" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="85" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="112" y="37" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="131" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="158" y="37" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="177" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="204" y="37" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="223" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="250" y="37" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="269" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="296" y="37" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="315" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="342" y="37" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="361" y="59" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="20" y="82" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="39" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="66" y="82" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="85" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="112" y="82" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="131" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="158" y="82" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="177" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="204" y="82" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="223" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="250" y="82" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="269" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="296" y="82" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="315" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="342" y="82" width="38" height="31" stroke="#15171c" stroke-width="1.7" fill="#ffffff"/>
+<text x="361" y="104" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">B</text>
+<rect x="20" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="39" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="66" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="85" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="112" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="131" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="158" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="177" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="204" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="223" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="250" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="269" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="296" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="315" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+<rect x="342" y="127" width="38" height="31" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="361" y="149" text-anchor="middle" font-size="17" font-weight="400" fill="#ffffff">A</text>
+</g>
+</svg>

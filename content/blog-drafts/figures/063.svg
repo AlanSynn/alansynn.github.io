@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="254" viewBox="0 0 400 254" role="img" aria-labelledby="title">
+<title id="title">Initially two holes coincide in projection. Moving the front hole to the right gives two possible results. The back hole follows, or stays in its original position.</title>
+<rect x="0" y="0" width="400" height="254" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="134" y="16" width="132" height="56" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="183" cy="44" r="11" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="183" cy="44" r="19" stroke="#257de0" stroke-width="2" fill="none"/>
+<path d="M180 44L186 44" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M183 41L183 47" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M190 43L234 43" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M234 43L227.86 46.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M234 43L227.86 39.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M167 84L116 128" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M116 128L118.46 121.45" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M116 128L122.84 126.53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M233 84L284 128" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M284 128L277.16 126.53" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M284 128L281.54 121.45" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="39" y="141" width="132" height="56" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="124" cy="169" r="11" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="124" cy="169" r="19" stroke="#257de0" stroke-width="2" fill="none"/>
+<path d="M121 169L127 169" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M124 166L124 172" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<rect x="229" y="141" width="132" height="56" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<circle cx="278" cy="169" r="11" stroke="#1d4e89" stroke-width="1.7" fill="#e5f0fd"/>
+<circle cx="314" cy="169" r="19" stroke="#257de0" stroke-width="2" fill="none"/>
+<path d="M275 169L281 169" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M278 166L278 172" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="105" y="225" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Move both holes</text>
+<text x="295" y="225" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Move just one</text>
+</g>
+</svg>

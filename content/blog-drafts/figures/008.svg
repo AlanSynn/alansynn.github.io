@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240" role="img" aria-labelledby="title">
+<title id="title">Write and read cost 6 units on the older machine and 3 on the newer one. Recomputing costs 10 and 1.</title>
+<rect x="0" y="0" width="400" height="240" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="163" y="28" text-anchor="middle" font-size="16" font-weight="400" fill="#1d4e89">Write and read</text>
+<text x="310" y="28" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">Compute again</text>
+<rect x="78" y="16" width="16" height="12" stroke="none" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="232" y="16" width="16" height="12" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<text x="12" y="73" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Older</text>
+<rect x="97" y="45" width="144" height="22" stroke="none" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="97" y="71" width="240" height="22" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<text x="247" y="62" text-anchor="start" font-size="17" font-weight="400" fill="#1d4e89">6</text>
+<text x="343" y="88" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">10</text>
+<text x="12" y="146" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Newer</text>
+<rect x="97" y="118" width="72" height="22" stroke="none" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="97" y="144" width="24" height="22" stroke="none" stroke-width="1.7" fill="#15171c"/>
+<text x="175" y="135" text-anchor="start" font-size="17" font-weight="400" fill="#1d4e89">3</text>
+<text x="127" y="161" text-anchor="start" font-size="17" font-weight="400" fill="#15171c">1</text>
+<path d="M97 184L337 184" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<text x="97" y="209" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">0</text>
+<text x="145" y="209" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">2</text>
+<text x="193" y="209" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">4</text>
+<text x="241" y="209" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">6</text>
+<text x="289" y="209" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">8</text>
+<text x="337" y="209" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">10</text>
+<text x="217" y="232" text-anchor="middle" font-size="16" font-weight="400" fill="#15171c">Additional time</text>
+</g>
+</svg>

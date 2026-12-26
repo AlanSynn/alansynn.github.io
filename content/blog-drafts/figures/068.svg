@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="169" viewBox="0 0 400 169" role="img" aria-labelledby="title">
+<title id="title">Three schematic shelf maps shrink from the area a fingertip can reach, to positions allowing a level retrieval, to positions where there is also room to deal with a second plate.</title>
+<rect x="0" y="0" width="400" height="169" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="19" y="20" width="108" height="86" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M22 106 Q22 28 73 28 Q124 28 124 106Z" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="73" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Touch</text>
+<rect x="146" y="20" width="108" height="86" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M162 106 Q162 51 200 51 Q238 51 238 106Z" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="200" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Bring back</text>
+<rect x="273" y="20" width="108" height="86" stroke="#5e646b" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M304 106 Q304 70 327 70 Q350 70 350 106Z" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="327" y="135" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Unstack</text>
+</g>
+</svg>

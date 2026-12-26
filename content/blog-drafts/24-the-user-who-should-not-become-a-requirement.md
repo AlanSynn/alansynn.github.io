@@ -1,10 +1,10 @@
 # The User Who Should Not Become a Requirement
 
-**Status:** Long-form editorial manuscript | **Theme:** HCI, institutions, and value | **Candidate tags:** participatory-design, philosophy-of-science, sociology-of-science
+Imagine a person who keeps a second calendar because they do not want coworkers to know how uncertain a plan still is. I can turn that observation into a requirement for a tentative status and add it by Friday.
 
-A good account of people's lives can change our understanding of what needs to be designed, including whether a system should be designed at all. I am concerned about the expectation that qualitative research must turn that understanding into a list of useful features.
+The person might have wanted the freedom to think about a trip without having to announce that they were thinking about one. “Tentative” is an excellent description of the plan and quite a consequential disclosure. What I learned about the calendar might be a reason to leave one part of their working life entirely outside my product.
 
-Imagine a shared workshop with a schedule for using its equipment. Members often exchange reserved periods. One gives up time to help a beginner, another accommodates a member who needs to finish a project. An efficient scheduling tool might make those exchanges easier. Before building it, I would like to understand what the existing exchanges do for the people involved. They may be occasions through which members recognize one another's circumstances and maintain a relationship. A system that changes the exchanges could change more of the practice than the schedule.
+I find this mistake particularly easy to imagine making myself. Being able to build a system gives me a fairly strong incentive to understand a person's behavior as an account of the system I ought to build. I can even describe that as listening to the person.
 
 ## When understanding is expected to produce a feature
 
@@ -14,11 +14,19 @@ It is easy to understand how the expectation developed. HCI involves the creatio
 
 The difficulty lies in treating that connection as the main evidence that the inquiry was valuable. An ethnography can change our understanding of an activity, including the categories through which we understand it. That change may matter to the design of many systems. It may also give us a reason to question the project through which the study was originally motivated.
 
-Consider the workshop again. We might observe that members frequently exchange reserved periods. It would be reasonable to develop a feature through which they can do so. If we understand the exchanges only as adjustments to a schedule, however, we may miss their significance as part of a social arrangement.
+## The person who didn't get an hour
 
-Perhaps members have developed a way to recognize one another's circumstances. A person who needs more time can explain why, and others can decide what they are willing to do. The informal exchange can become an occasion through which people maintain a relationship. A more efficient scheduling system may change the occasions on which those relationships develop.
+Imagine a shared workshop with a schedule for using its equipment. Members often exchange reserved periods. One gives up time to help a beginner, another accommodates a member who needs to finish a project. An efficient scheduling tool might make those exchanges easier. Before building it, I would like to understand what the existing exchanges do for the people involved. They may be occasions through which members recognize one another's circumstances and maintain a relationship. A system that changes the exchanges could change more of the practice than the schedule.
 
-These are possible interpretations of a hypothetical practice. We would need to investigate the actual workshop to determine whether they are useful. The important point is that the interpretations can lead us toward substantially different questions about the proposed technology.
+Here are some entries missing from my hypothetical workshop's scheduling database. All three yield the same record. A member with a reservation for Thursday gives it to another member.
+
+| Why Thursday changed hands | What to look for next |
+| --- | --- |
+| A favor among friends | Does the favor come back? |
+| A senior member insisted | Can a newcomer say no? |
+| A lesson for a beginner | Who was there on Thursday? |
+
+It would be a fairly serious mistake to design all three workshops around my rather appealing story about relationships. The person I would be particularly interested in finding is the beginner who wanted to use the machine and never managed to get an hour on it. An extraordinarily detailed account of how the regular members help one another can be right about all of them and wrong about the workshop.
 
 ## The person we met and the person in the specification
 
@@ -32,14 +40,6 @@ An account of the practice can preserve these different positions. A list of req
 
 That distinction is helpful when evaluating a paper. A finding can be analytically interesting even if I disagree with the design recommendation that follows from it. Perhaps the authors have identified an important feature of a practice and chosen one way to respond. Other researchers may develop a different response that follows from the same understanding.
 
-We can ask whether a design recommendation follows from the analysis, and also whether it requires additional assumptions. A finding that workshop members value discretion might support private requests, negotiated exchanges, or leaving the existing arrangement alone. Deciding among those responses requires a further account of the consequences of each design.
-
-If we require the findings to justify one particular system, we can make it difficult to preserve that possibility. The inquiry may become a story about why the proposed features were necessary, and the parts of people's lives that suggest another interpretation may become harder to see.
-
-Imagine a person who keeps a second calendar because they do not want coworkers to know how uncertain a plan still is. I can turn that observation into a requirement for a tentative status and add it by Friday.
-
-The person might have wanted the freedom to think about a trip without having to announce that they were thinking about one. “Tentative” is an excellent description of the plan and quite a consequential disclosure. What I learned about the calendar might be a reason to leave one part of their working life entirely outside my product.
-
 ## What changes when implementing the features becomes cheap?
 
 A team can already use language models to help summarize interviews and develop candidate designs. As the ability to generate software improves, it will be increasingly feasible to turn those designs into working prototypes. We could gather many proposed requirements, produce several versions of a system, and investigate how well they perform.
@@ -47,8 +47,6 @@ A team can already use language models to help summarize interviews and develop 
 I welcome much of this capability. It could give small research teams a way to investigate design possibilities they previously could not afford to realize. It could also help people affected by a system examine more alternatives before deciding how the system should work.
 
 At the same time, a quick movement from an account of people's lives to a working design can conceal a misunderstanding. The scheduling system might be remarkably easy to use while changing a relationship that mattered to the members of the workshop. A set of positive usability results may give the project little reason to return to its original interpretation of the practice.
-
-This is an important difference between producing a solution and developing an account through which a situation becomes more intelligible. The second activity can reveal why the first is headed in the wrong direction. It can also show why two solutions that seem to serve the same purpose have different consequences for the people involved.
 
 I expect AI to participate in both activities. It may become very good at analyzing accounts, suggesting interpretations, and helping researchers examine alternative explanations. I do not see the future of qualitative research as a matter of protecting a particular procedure from automation. I see an opportunity to reconsider what kind of knowledge the procedure is trying to produce.
 
@@ -58,14 +56,17 @@ An ethnographic or qualitative account should be open to criticism. The author n
 
 We can ask difficult questions about such a contribution without requiring it to produce a list of features. Does the account help us understand something that was previously difficult to recognize? Does it explain how the different parts of a practice are related? Can we see the distinction the authors want us to notice in the material they present? What would make us reconsider their interpretation?
 
-Some work will be primarily concerned with developing a design. In that setting, it is reasonable to examine how the design follows from the investigation and what happens when people use it. Other work can have a different purpose. A study may make it possible for several researchers to investigate different aspects of the same phenomenon.
+I could ask the authors of the workshop study what they would build. I could also ask how they found out who counted as a member, and whether there was anyone whose absence from the calendar changed their account of the place. I think I would learn considerably more about the quality of their research from the second answer.
 
-When implementation becomes inexpensive, a field can pursue a great many responses to the same qualitative finding. Some researchers may develop a new scheduling system. Others may reconsider the rules of the workshop or decide to leave an existing arrangement alone. The account has scientific value if it helps these people understand the practice more precisely, including why their decisions differ.
+There is a pleasing symmetry to these two calendars. In one case somebody deliberately kept a part of their life out of the record. In the other, someone may have wanted very much to get in. I would be reluctant to insist on a more complete calendar until I knew which person I was talking to.
 
-A study of someone's life can give us a better question than the one through which we originally approached them. We should recognize that contribution before requiring the person to become a set of requirements for a system.
+<details>
+<summary>Editorial source and claim notes</summary>
 
-## Editorial source and claim notes
+**Status:** Long-form editorial manuscript | **Theme:** HCI, institutions, and value | **Candidate tags:** participatory-design, philosophy-of-science, sociology-of-science
 
 Checked Dourish, CHI 2006, first-page abstract and introduction (author-hosted PDF and page image): critique of design implications as the dominant criterion for ethnographic contribution. All workshop cases are hypothetical and no field study is claimed. The distinction among observation, interpretation and design decision is an editorial development. Unlike 19, focus on evaluating the knowledge produced by inquiry. An extensive ethnographic example could strengthen a later version, but is not represented as already observed.
 
 Editorial status: source-checked at the level stated above; author approval, independent human reading, and publication conversion remain pending.
+
+</details>

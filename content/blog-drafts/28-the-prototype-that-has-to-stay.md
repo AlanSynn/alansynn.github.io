@@ -1,25 +1,36 @@
 # The Prototype That Has to Stay
 
-**Status:** editorial draft / argument development | **Theme:** Graphics, fabrication, and making | **Candidate tags:** participatory-design, sociology-of-science, ethics
+If my lab were lending a prototype to a group of people who might come to depend on it, I would schedule the first day without the research team while the research team is still on salary. Let someone else open the room, find the files, start the device and deal with an ordinary interruption. Ask them to keep a list of the moments when they wanted to call us. Be available if needed.
 
-A research prototype acquires a different significance when someone begins to depend on it. The researchers may regard the prototype as a means of investigating an idea. The person using it may have incorporated it into work that will continue long after the study ends.
+The reason I would spend research money on this day is that our availability can make a remarkable number of quite different prototypes look equally good. I would include my own presence in an account of how the system works.
 
 Suppose a small organization adopts a fabricated device developed during a research collaboration. The device performs a useful task. Its users gradually develop ways of organizing their work around it. When a part breaks a year later, they discover that the design is difficult to modify and that the people who understood it have moved on.
 
-The original research may have produced useful knowledge. It has also created a practical dependency. The value of the artifact to the organization now depends on arrangements that were not necessarily part of the original experiment: access to the design, availability of replacement parts, knowledge of the mechanism, and someone with the ability to repair it.
+Here is a small part of what might have been in the room during the successful demonstration.
 
-This distinction matters when making a working prototype becomes inexpensive. A group can generate many objects and tools without establishing the conditions under which the people receiving them can continue to use them. An initial demonstration can make those conditions relatively easy to overlook because the original builders are still available to help.
+| What we left behind | What went home with us |
+| --- | --- |
+| Three printed parts | Which one was the final revision |
+| The design files | How we compensated for a loose fit |
+| A list of suppliers | What we substituted last time |
+
+I can get some of the right column into the left in an afternoon. For some of it the organization might reasonably prefer to have a person around. If the device saves two hours a week but requires the only person who knows how to fix it to be available every morning, somebody has a decision to make about the value of those two hours.
 
 Not every research prototype needs to become a maintained product. A clearly bounded exploratory study can give everyone good reasons to understand that an artifact will be withdrawn. The obligation changes when the researchers encourage reliance or make commitments that give the people involved a reason to expect continued access.
 
+There is a more awkward case in which I tell everybody the truth at the outset. The study will end on Friday and the prototype will be removed. By Thursday my collaborators have used it to make things I am immensely proud to put in a paper. They would like to continue. In fact their next project depends on it.
+
+I could be quite entitled to take the machine home. I think I would owe the reader of the paper an explanation if I subsequently claimed to have given this group a new capability.
+
 One way to make the obligation intelligible is to agree in advance on who will own the design files, obtain spare parts, and decide whether the device should remain in use. If continued support cannot be provided, a transition plan may be appropriate. These decisions should reflect the reliance the project has encouraged, rather than treating every experimental prototype as a commercial product.
-
-A useful evaluation of a deployed prototype might therefore continue after the first demonstration. Can another person identify a problem and obtain what they need to address it? Can the organization change the artifact when its circumstances change? Is there an agreed way to retire the system if maintaining it ceases to make sense?
-
-I would schedule the first day without the research team while the research team is still on salary. Let someone else open the room, find the files, start the device and deal with an ordinary interruption. Ask them to keep a list of the moments when they wanted to call us. Be available if needed.
 
 A missing password or an unlabeled cable can be a small discovery on that day. The same discovery six months later may be the last thing anybody learns from the prototype.
 
-## Source plan
+<details>
+<summary>Source plan</summary>
+
+**Status:** editorial draft / argument development | **Theme:** Graphics, fabrication, and making | **Candidate tags:** participatory-design, sociology-of-science, ethics
 
 Reading leads: design for repair, maintenance studies in HCI and STS, sustainable HCI, open hardware documentation, and community-led fabrication. Checked related source: [Hidden Technical Debt in Machine Learning Systems](https://research.google/pubs/hidden-technical-debt-in-machine-learning-systems/), for the general distinction between an initial implementation and its ongoing dependencies. Distinct from Industry and Academia Ask Different Things of Research: focus on a specific transfer of maintenance responsibility for physical artifacts.
+
+</details>

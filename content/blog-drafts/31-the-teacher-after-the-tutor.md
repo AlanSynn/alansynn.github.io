@@ -1,10 +1,10 @@
 # The Teacher After the Tutor
 
-**Status:** Long-form editorial manuscript | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, sociology-of-science, ethics
+Consider a teacher who promised a quiet child a turn to lead a group next week. On Monday a new student arrives, the groups change size and the plan becomes inconvenient. An assistant with perfect memory could remind everyone about the promise. I want to know who is expected to rearrange Monday.
 
-My bet about the future of schools is that AI will become better at much of the work of tutoring, while human teachers will remain central to the sustained educational relationships of children. I do not expect the role of a teacher to survive because humans will continue to explain mathematics or correct exercises better than machines. I expect it to survive because of the kind of social institution a school is.
+I am rather optimistic about what the assistant will be able to do by then. It can see the class list, come up with a better arrangement, notice another child it has overlooked in the process, and explain the whole thing to me with considerably more patience than I deserve.
 
-A tutor that can explain a concept in several ways, recognize difficulties, and provide appropriate practice would be an excellent resource for a classroom. Giving every student access to such a tutor could transform how knowledge is acquired. It would also allow us to see more clearly the other purposes for which children and adults spend their time together at school.
+I still expect that child to have a teacher. I have a harder time explaining why than I do explaining my confidence in the assistant.
 
 ## It is possible for the tutor to win
 
@@ -18,9 +18,17 @@ The result may change the organization of schools. A teacher could spend less ti
 
 That is one possible organization of education after tutoring becomes abundant. Other organizations are possible. A school could use the system to reduce the number of teachers and leave a smaller group of adults responsible for supervision. It could also move much of the students' activity outside the classroom. The improvement in instruction does not tell us which of these arrangements the school should choose.
 
-## What happens over the course of a school day?
+## The classroom we can afford
 
-Consider a child in a classroom with other children. They need to learn how to perform some mathematical operations. They also encounter someone who approaches a problem very differently from the way they do. They have opportunities to explain something to a friend, participate in an unfamiliar activity, and work with a group on a problem that none of them knows how to solve.
+Here are three uses of exactly the same technical improvement. Let a tutor do in half an hour what took an hour of each child's time in class.
+
+| What we do with the other half hour | What the child gets |
+| --- | --- |
+| Another lesson | More physics |
+| A group project with the teacher | Practice working with other children |
+| Have the teacher meet a second class | Less time with that teacher |
+
+There are circumstances in which I would be very glad of the third arrangement. I might be a child in the second class.
 
 There are difficult moments as well. A child is excluded from a group. Two students disagree about something they have made together. Someone refuses to participate in an activity the others regard as important. These situations are part of the education of the children, even when they have little to do with the knowledge an examination will ask them to demonstrate.
 
@@ -30,13 +38,9 @@ A system can become excellent at helping a student understand another person's p
 
 Gert Biesta gives a useful account of the different purposes of education in [Good Education in an Age of Measurement](https://www.stir.ac.uk/research/hub/publication/892564). He distinguishes the development of knowledge and skills, participation in existing social and cultural arrangements, and the development of the learner as a subject. His argument helps us ask what a school should be doing rather than treating the measurement of outcomes as sufficient to decide its purposes.
 
-I am interested in the consequences of that distinction when the technical work of tutoring becomes easier. If a school can provide students with excellent instruction through an AI system, it acquires more freedom to decide what students should do together and what kinds of relationships should organize their education.
-
-Those decisions deserve to remain visible. Improving the amount of knowledge children acquire is a valuable achievement. It does not by itself determine the kind of community in which we want them to acquire that knowledge.
+I suspect an important part of our disagreement about schools will concern what to do with half hours like this one. We will be able to accumulate an impressive amount of evidence about the first thirty minutes in the course of deciding what to do with the next thirty.
 
 ## A teacher is someone to whom a child can return
-
-Suppose a child has been having difficulty participating in class. An intelligent system may be able to recognize a pattern in the child's behavior and suggest an appropriate activity. A teacher may also recognize the pattern. Both could help the child in many circumstances.
 
 There is another question about the relationship. The child may have encountered the teacher through many activities. They may understand why the teacher makes certain decisions, know what they can expect when they ask for help, and have opportunities to explain a problem that the teacher has misunderstood. The teacher can take responsibility for a judgment and reconsider it in light of what the child says or does.
 
@@ -45,10 +49,6 @@ Machines may become capable of supporting relationships with many of these chara
 My bet is that many societies will continue to place a human adult at the center of the sustained educational relationship in primary and secondary schools. I expect children to have teachers who know them through a range of experiences and who participate in decisions about their education. The adult's role may become quite different from the one we currently associate with delivering a lesson.
 
 There are some reasons to expect this arrangement. Parents and schools may want someone within their community to take responsibility for how a child is treated. They may want an adult who can participate in the school's social life and explain a difficult decision in relation to that child's circumstances. A teacher may also help students engage with people and practices outside the conditions selected by a personalized tutor.
-
-These reasons concern the institution of education. They do not follow automatically from a benchmark comparing teaching performance.
-
-Consider a teacher who promised a quiet child a turn to lead a group next week. On Monday a new student arrives, the groups change size and the plan becomes inconvenient. An assistant with perfect memory could remind everyone about the promise. I want to know who is expected to rearrange Monday.
 
 There are several defensible decisions here, including asking the child whether they still want the turn. The revealing part comes afterward. Whom can the child approach to say that last week's agreement was broken? A school could retain a human face in every classroom and move the power to answer that complaint somewhere a child can never go.
 
@@ -62,12 +62,17 @@ We should therefore examine what happens in schools rather than simply count whe
 
 If the answers become largely negative, the educational bet will have failed in an important sense. A teacher whose name remains attached to a group of students but who seldom has an opportunity to know them is a different kind of institution from the one I expect.
 
-The question of who should be a child's teacher will become more visible as the work of providing instruction becomes less closely attached to the role. I would judge the result through the relationships children actually have with the adults who are responsible for them, rather than through the job titles a school retains.
+There is a reason I chose a rather small promise. I think the teacher I am talking about will have a great deal of discretion over fairly ordinary aspects of the life of a class. On many Mondays nobody besides the two people involved will ever know a decision was made.
 
-An excellent AI tutor gives a society a new possibility for teaching a child a subject. What the society does with that possibility tells us something about what it understands education to be.
+If you wanted evidence against my prediction, I would pay a great deal of attention to a school in which the child takes the complaint straight to their tutor, gets a satisfactory resolution and prefers to do it that way next time. I am quite willing to lose this bet. It will take a different experiment from winning at teaching physics.
 
-## Editorial source and claim notes
+<details>
+<summary>Editorial source and claim notes</summary>
+
+**Status:** Long-form editorial manuscript | **Theme:** Education and the next generation of expertise | **Candidate tags:** education, sociology-of-science, ethics
 
 Checked Kestin et al., Scientific Reports 2025, methods/results (194 eligible undergraduates, crossover of two physics lessons, immediate post-tests and reported time; not primary/secondary schooling or long-term social development). Checked Biesta (2009) institutional abstract, DOI 10.1007/s11092-008-9064-9: qualification, socialisation, subjectification. The human homeroom-teacher prediction and its failure conditions are the author's stated thesis, not empirical conclusions of either paper. No invented observations about children or teacher policies. Distinct from 32 (productive difficulty) and 35 (common curriculum).
 
 Editorial status: source-checked at the level stated above; author approval, independent human reading, and publication conversion remain pending.
+
+</details>

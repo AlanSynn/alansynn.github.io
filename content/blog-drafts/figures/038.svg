@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="239" viewBox="0 0 400 239" role="img" aria-labelledby="title">
+<title id="title">Two points on opposite sides of a circle have a fixed midpoint. At a 120° separation it traces the smaller blue circle.</title>
+<rect x="0" y="0" width="400" height="239" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="103" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">180° apart</text>
+<circle cx="103" cy="128" r="78" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<text x="297" y="27" text-anchor="middle" font-size="17" font-weight="600" fill="#15171c">120° apart</text>
+<circle cx="297" cy="128" r="78" stroke="#5e646b" stroke-width="1.7" fill="#ffffff"/>
+<circle cx="297" cy="128" r="39" stroke="#1d4e89" stroke-width="2.2" fill="none"/>
+<path d="M103 50L103 206" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="103" cy="50" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="103" cy="206" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="103" cy="128" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M336 60.45L336 195.55" stroke="#15171c" stroke-width="2" fill="none"/>
+<circle cx="336" cy="60.45" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="336" cy="195.55" r="5" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<circle cx="336" cy="128" r="6" stroke="#1d4e89" stroke-width="1.7" fill="#257de0"/>
+<path d="M297 128L336 60.45" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+<path d="M297 128L330 128" stroke="#5e646b" stroke-width="1.5" fill="none" stroke-dasharray="4 4"/>
+<circle cx="297" cy="128" r="2" stroke="#15171c" stroke-width="1.7" fill="#15171c"/>
+<text x="103" y="230" text-anchor="middle" font-size="17" font-weight="400" fill="#1d4e89">Fixed center</text>
+<text x="297" y="230" text-anchor="middle" font-size="17" font-weight="400" fill="#1d4e89">Half the radius</text>
+</g>
+</svg>

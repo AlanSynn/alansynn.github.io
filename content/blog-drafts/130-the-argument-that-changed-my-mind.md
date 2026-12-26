@@ -1,21 +1,30 @@
 # The Argument That Changed My Mind
 
+If you gave me a program for making an animation and I could change the timing of every movement in it, I would probably tell you that I had a great deal of freedom. Now suppose that before I can see a single frame of the animation, I have to tell the program how long every movement should take.
+
+I am less enthusiastic about my freedom.
+
+Here is a disagreement I can imagine having with another researcher. I would like the artist to have control over timing. My colleague thinks we are asking a beginner to make a rather large number of decisions they are in a very poor position to make. Which one of us would like to remove the timing controls?
+
+| What the program asks | Can I see it first? | Can I revise it? |
+| --- | --- | --- |
+| Specify every duration | No | Yes |
+| Accept its timing | Yes | No |
+| Change what bothers me | Yes | Yes |
+
+It seems easy to agree on the last row. Now let me change one thing. Every time the artist draws a new movement, the computer revises all the durations in order to make the motion look natural.
+
+I might be happy to hide the timing controls until the artist asks for them. My colleague might be the first person to object. If the timing of a movement I finished yesterday has changed, how am I supposed to know that I should go looking for a control today?
+
+I like the possibility of trading sides on this question. I can defend my original belief that an artist should be able to change the timing and discover that I was wrong about what I had to build to give them that ability. There is an operation in the third row that I took completely for granted.
+
+I have to be able to tell what changed. If I have a week left to work on the program, I might spend it on being able to play yesterday's animation alongside today's.
+
+<details>
+<summary>Editorial source notes</summary>
+
 **Status:** English working draft | **Theme:** P. Knowledge, meaning, and life after common measures | **Candidate tags:** humility, philosophy-of-science
 
-The most useful criticism of a belief sometimes helps me understand the condition I had overlooked when forming it. I may retain much of the evidence and reasoning that led to my position, while reconsidering a relation between them. That change can be more interesting than deciding who had won the argument.
-
-Imagine two researchers disagreeing about an interface. One argues that it gives users more freedom. The other worries that it makes people responsible for decisions they do not understand. Each may have a good account of the part of the experience they are considering. Their disagreement can help them discover that they were using freedom to describe two different relationships.
-
-If one researcher changes their mind, it need not mean that they accept every part of the other's account. They may recognize a condition missing from their original explanation. They may leave the discussion with a more specific belief and a clearer way to investigate it.
-
-The disagreement can become more useful if they identify a situation in which their accounts lead to different judgments. A person might be able to choose among many operations while having little understanding of their consequences. Examining that situation can help both researchers see why their original claims appeared to conflict, even if they still disagree about the appropriate design.
-
-I find this a valuable way to think about criticism. The purpose of a good argument is partly to expose the assumptions connecting observations to conclusions. A person can reconsider one assumption without having to reject every part of the work that depended on it.
-
-Imagine sitting down together to remove one of the controls. The researcher who cares about freedom agrees immediately, provided people can still get to the underlying setting when they need it. The one worried about responsibility objects. The automatic choice can now change without anybody noticing.
-
-I like the moment when two people trade sides on a particular design. I have learned that what one person wanted was a way back into a decision and what the other feared was being held responsible for a decision made out of sight. I have a much better chance of drawing the next version after that conversation.
-
-## Editorial source notes
-
 Reading leads: reflective equilibrium, philosophy of scientific reasoning, and argumentation. The researchers are hypothetical. Distinct from existing participatory-design essay: focus on revising a belief and retaining what was learned, not negotiating conflicting values.
+
+</details>

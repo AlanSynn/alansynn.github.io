@@ -1,19 +1,28 @@
 # The Expert Who Makes the Tool Look Bad
 
-**Status:** English working draft | **Theme:** K. Interaction, delegation, and responsibility | **Candidate tags:** participatory-design, education
-
-An interface can look unnecessarily complicated when an experienced practitioner uses it. The steps that were supposed to guide the work may interrupt a sequence of decisions the person already knows how to make. An observation of this kind can expose assumptions about the task that were difficult to recognize while designing the tool.
-
-This can be uncomfortable for a researcher who wants to demonstrate the advantages of a system. It can also be one of the most useful parts of studying experienced practitioners. The expert has developed ways of working around the constraints of their activity. A new tool reveals some of those ways when it fails to support them.
-
-The same feature can be valuable to someone who is learning. A guided sequence of operations may make a complicated activity approachable, while requiring an expert to repeat decisions they have already made. We should understand the relation between the design and a user's developed practice before treating one workflow as universally desirable.
-
-One useful comparison would let the expert use the new workflow and then ask which established operation became difficult to express. If the expert can accomplish the same operation after a small change in practice, the issue may concern learning the interface. If the representation cannot express a relationship central to the work, the design itself deserves reconsideration.
-
-An expert exports a drawing the instant our editor opens. The novice stays inside the editor and produces a lovely page. On a measure of engagement with our tool the novice wins by an afternoon.
+An expert opens our drawing program, immediately exports the file and leaves. The novice stays inside the editor and produces a lovely page. On a measure of engagement with our tool the novice wins by an afternoon.
 
 Follow the exported file. Perhaps the expert is about to use a familiar shortcut. Perhaps the drawing has to fit a shop template our editor cannot read. In the second case I want a copy of the template before I redesign a single control. The expert has just shown us where our account of the job ended.
 
-## Editorial source notes
+Suppose the template arrives. It has an outline of the page and a pair of small crosses at opposite corners. A sheet with matching crosses goes through a second machine after it leaves the printer. The drawing has to land in the right place on that sheet.
+
+| What I change in the editor | What I ask the expert to try |
+| --- | --- |
+| Add a shortcut | Finish the drawing faster |
+| Import the template | Line up the first sheet |
+| Keep the marks fixed while editing | Change the drawing and run a second sheet |
+
+For the third test I would let the novice try too. It is possible that the person who looked wonderfully successful in my original study has produced a page the shop cannot use. The expert made the difficulty visible by leaving early. The novice may have had no way of discovering it.
+
+I might decide to put a short explanation of those crosses in the editor. It would be interesting if the expert's difficulty led to a feature that was useful almost exclusively to beginners. The person who showed me what I had left out may already have everything they need in another program.
+
+I find it uncomfortable how easily I can improve an evaluation by choosing the part of a person's work that ends just before the difficult thing happens. If a drawing is going to be printed, I want to see at least one sheet come out of the second machine. At that point I might be much more interested in making the export take five seconds than in persuading anybody to stay.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** K. Interaction, delegation, and responsibility | **Candidate tags:** participatory-design, education
 
 Reading leads: expertise reversal in instruction, expert workflows in creative tools, and MotionSmith's participatory approach. Choose a concrete case with evidence of an established practice rather than inventing a participant quote.
+
+</details>

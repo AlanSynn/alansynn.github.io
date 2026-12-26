@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="227" viewBox="0 0 400 227" role="img" aria-labelledby="title">
+<title id="title">Three blinks per eye in both examples. Only in the top row are the eyes closed at the same time.</title>
+<rect x="0" y="0" width="400" height="227" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="9" y="29" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">Together</text>
+<text x="9" y="63" text-anchor="start" font-size="15" font-weight="400" fill="#15171c">Left</text>
+<path d="M76 59L381 59" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<rect x="90" y="53" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="189" y="53" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="288" y="53" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="9" y="88" text-anchor="start" font-size="15" font-weight="400" fill="#15171c">Right</text>
+<path d="M76 84L381 84" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<rect x="90" y="78" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="189" y="78" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="288" y="78" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="9" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">One lid lags</text>
+<text x="9" y="152" text-anchor="start" font-size="15" font-weight="400" fill="#15171c">Left</text>
+<path d="M76 148L381 148" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<rect x="90" y="142" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="189" y="142" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="288" y="142" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="9" y="177" text-anchor="start" font-size="15" font-weight="400" fill="#15171c">Right</text>
+<path d="M76 173L381 173" stroke="#d3d7dd" stroke-width="1.7" fill="none"/>
+<rect x="133" y="167" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="232" y="167" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="331" y="167" width="22" height="12" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<rect x="12" y="204" width="22" height="11" stroke="#1d4e89" stroke-width="1.7" fill="#1d4e89"/>
+<text x="46" y="216" text-anchor="start" font-size="15" font-weight="400" fill="#15171c">Lid closed</text>
+<path d="M210 209L380 209" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M380 209L373.86 212.36" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<path d="M380 209L373.86 205.64" stroke="#15171c" stroke-width="1.7" fill="none"/>
+<text x="293" y="202" text-anchor="middle" font-size="15" font-weight="400" fill="#15171c">Time</text>
+</g>
+</svg>

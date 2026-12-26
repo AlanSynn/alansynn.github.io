@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="159" viewBox="0 0 400 159" role="img" aria-labelledby="title">
+<title id="title">Two views show the same block at the same height above a reference line. The shadow meets its base on the left and is visibly separated on the right.</title>
+<rect x="0" y="0" width="400" height="159" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M10 108L390 108" stroke="#5e646b" stroke-width="1" fill="none" stroke-dasharray="3 3"/>
+<path d="M60 108h80l33 14h-80z" stroke="#5e646b" stroke-width="1" fill="#5e646b"/>
+<path d="M260 132h80l33 14h-80z" stroke="#5e646b" stroke-width="1" fill="#5e646b"/>
+<path d="M60 54h80v54h-80z M60 54l25 -16h80l-25 16 M165 38v54l-25 16" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M260 54h80v54h-80z M260 54l25 -16h80l-25 16 M365 38v54l-25 16" stroke="#15171c" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="100" y="23" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Contact cue</text>
+<text x="300" y="23" text-anchor="middle" font-size="17" font-weight="400" fill="#15171c">Displaced cue</text>
+</g>
+</svg>

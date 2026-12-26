@@ -1,21 +1,28 @@
 # The Shadow That Belongs to the Viewer
 
-**Status:** English working draft | **Theme:** H. Graphics, vision, and perception | **Candidate tags:** computer-science, robotics
+Suppose I am trying to place a virtual machine on a real workbench. I have measured the height of the bench carefully. The bottom of the machine is exactly where I meant to put it. A person looking through the display reaches for a control and lowers it a little farther.
 
-A virtual object can appear to float above a table even when the system places its geometry at the correct height. A shadow can help the viewer recognize where the object meets the surface. The information a renderer presents and the information its geometric representation contains are different parts of an interactive system.
+One response I recognize in myself as a systems builder is to go back and check the measurement. I still would. But imagine that I can also get the person to raise the machine by changing the position of its shadow. What have I just calibrated?
 
-This is an interesting property of visual cues. They can communicate a relationship that is already present in the numerical description of a scene. The computer may know the position of the object with great accuracy. The person looking at the scene needs evidence of that position through the image.
+![Two views show the same block at the same height above a reference line. The shadow meets its base on the left and is visibly separated on the right.](figures/054.svg)
 
-The distinction matters for interactive environments. Consider a system that lets someone place a virtual mechanism onto a physical workbench. It must estimate the location of the bench, render the mechanism, and present information that lets the user understand how the two are related. A small rendering choice can make an accurate estimate difficult to interpret or make an inaccurate estimate appear convincing.
+The drawing leaves the reference line visible so that we can inspect the two positions. In a study I would be interested in what a viewer does when they have to infer that relationship for themselves.
 
-There are two plausible reasons a person might make a correct placement: the estimated geometry may be accurate, or the visual cues may make the intended relation easy to infer despite uncertainty. A study could vary the cues while keeping the geometry fixed. That would help establish which contribution the renderer has made.
+## Where would you stop?
 
-A useful visual representation must therefore be evaluated partly through the decisions people make with it. Do they recognize where contact occurs? Can they notice a misalignment? Does the cue remain useful when the lighting or viewpoint changes? Perceptual realism and correct physical registration both matter, but they are distinct achievements.
+Let somebody turn a small wheel to lower the object until it appears to rest on the bench. Vary the shadow while keeping the mapping between the wheel and the object fixed. Record the gap at which the person stops, including its sign. An object left above the table and an object pushed through it could have the same absolute error. A consistent change in the direction of the error would give me a reason to look closely at the cue.
 
-Give a viewer a little wheel that adjusts the height of the virtual object. Ask them to lower it until it just touches the table. Repeat with the shadow displaced and keep the actual geometry in the file. The distance between the chosen stopping place and the table is now an interesting measurement.
+I would also want trials with no shadow and a separate measurement of the actual surface. It is possible to help somebody compensate for an error in our estimate of the bench by supplying a second error in the picture. A beautiful improvement in the placement score could disappear when we fix the first one.
 
 If viewers learn to compensate after a few attempts, I would keep the first attempt in a separate column. A shadow can be a poor guide to a stranger and a perfectly serviceable convention for a person who has learned where to stop.
 
-## Editorial source notes
+What I find interesting here is the distance between the two meanings of *on the table*. One can be settled by inspecting the coordinates in the file. To understand the other, I need to know what we allowed somebody to see before we asked them to stop.
+
+<details>
+<summary>Editorial source notes</summary>
+
+**Status:** English working draft | **Theme:** H. Graphics, vision, and perception | **Candidate tags:** computer-science, robotics
 
 Reading leads: perceptual studies of cast shadows and depth, augmented reality registration, and visualization of spatial uncertainty. Use a controlled comparison of contact cues and distinguish visual plausibility from alignment accuracy.
+
+</details>

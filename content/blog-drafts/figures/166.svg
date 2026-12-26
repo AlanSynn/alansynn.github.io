@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="196" viewBox="0 0 400 196" role="img" aria-labelledby="title">
+<title id="title">The finished square is the same. With a preview after each stroke the artist has already seen three possible places to change course.</title>
+<rect x="0" y="0" width="400" height="196" stroke="none" stroke-width="0" fill="#ffffff"/>
+<g font-family="Hanken Grotesk, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="12" y="30" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">One preview after four strokes</text>
+<rect x="27" y="41" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="54" y="71" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">wait</text>
+<path d="M87 66L114 66" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M114 66L107.86 69.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M114 66L107.86 62.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="123" y="41" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="150" y="71" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">wait</text>
+<path d="M183 66L210 66" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M210 66L203.86 69.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M210 66L203.86 62.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="219" y="41" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<text x="246" y="71" text-anchor="middle" font-size="15" font-weight="400" fill="#5e646b">wait</text>
+<path d="M279 66L306 66" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M306 66L299.86 69.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M306 66L299.86 62.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="315" y="41" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M326 80L326 52" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M326 52L358 52" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M358 52L358 80" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M358 80L326 80" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<text x="12" y="118" text-anchor="start" font-size="17" font-weight="600" fill="#15171c">A preview after every stroke</text>
+<rect x="27" y="129" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M38 168L38 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M87 154L114 154" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M114 154L107.86 157.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M114 154L107.86 150.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="123" y="129" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M134 168L134 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M134 140L166 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M183 154L210 154" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M210 154L203.86 157.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M210 154L203.86 150.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="219" y="129" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M230 168L230 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M230 140L262 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M262 140L262 168" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M279 154L306 154" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M306 154L299.86 157.36" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<path d="M306 154L299.86 150.64" stroke="#5e646b" stroke-width="1.7" fill="none"/>
+<rect x="315" y="129" width="54" height="50" stroke="#d3d7dd" stroke-width="1.7" fill="#f5f6f8"/>
+<path d="M326 168L326 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M326 140L358 140" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M358 140L358 168" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+<path d="M358 168L326 168" stroke="#1d4e89" stroke-width="2.5" fill="none"/>
+</g>
+</svg>
