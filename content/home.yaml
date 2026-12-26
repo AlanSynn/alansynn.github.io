@@ -3,8 +3,72 @@ active: classic
 field: HCI & Computer Graphics
 shortField: HCI & Graphics
 gallery:
-  title: Ten ways into my work
-  intro: Open a homepage to try it. Select two to compare them side by side.
+  title: Five beliefs in motion
+  intro: Try all 20 interactive homepages. Select any two to compare.
+  archive: The first ten
+  archiveIntro: These are the experiments I started with. Each one opens a complete homepage.
+beliefs:
+  - id: qualities
+    label: Beyond a score
+    title: I love what I can’t put into words.
+    text: >-
+      I can measure how closely a machine follows a drawing. I can also watch
+      it miss the line, catch for a moment and do something beautiful.
+      I want to make room for the qualities a score leaves out.
+    reading:
+      label: How one drawing changes meaning across fields
+      href: /blog/on-truth-computer-research/
+    studies: [equal, after]
+    related: [studio]
+  - id: gestures
+    label: Gesture
+    title: Some things need a gesture.
+    text: >-
+      Hold out your hand. Draw it back just as someone reaches for it.
+      Try writing down everything that passed between you.
+      I believe motion is an essential part of how we speak to one another.
+    reading:
+      label: How Lu Lyu made an elephant look shy
+      href: /projects/motionsmith/#cases
+    studies: [duet, signal]
+    related: [volume, score, intentions]
+  - id: creativity
+    label: Creativity
+    title: Everyone should be able to make motion.
+    text: >-
+      Every field needs creativity. I call the instant an idea lights up
+      a blink. I want anyone to be able to make the movement they just
+      imagined while they can still feel it in their hands.
+    reading:
+      label: From a hand-drawn path to a moving mechanism
+      href: /projects/motionsmith/#system
+    studies: [spark, puppet]
+    related: [ink, linkage]
+  - id: reality
+    label: In the world
+    title: What I draw has to work in the world.
+    text: >-
+      I want to take a motion from a simulation to the workbench, then
+      bring the weight, friction and surprises of the thing I built back
+      into the simulation. Each trip should change the next drawing.
+    reading:
+      label: How we connected physical blocks to code in Tangible-MakeCode
+      href: '#yu2025tangible'
+    studies: [proof, return]
+    related: [reel]
+  - id: people
+    label: Human senses
+    title: I’ll keep starting with people.
+    text: >-
+      Even an intelligence far greater than mine wouldn’t have my eyes,
+      my visual system or my history of looking. You and I can look at
+      the same thing and take in different information. That’s why I
+      want the people I design for to show me what they see.
+    reading:
+      label: What I missed when I tried to design for someone else
+      href: /blog/what-my-best-answer-could-not-see/
+    studies: [glance, beside]
+    related: [type, lesson, fold]
 bio: >-
   I work at the intersection of human–computer interaction and computer
   graphics. I build tools for drawing and fabricating motion, and study how
@@ -19,8 +83,8 @@ essays:
   - what-my-best-answer-could-not-see
   - when-the-field-moves-2-domain-specialty-value
 
-# The order here is also the order of the homepage gallery. These are proposed
-# research questions, distinct from the results described in the publications.
+# This order gives each design its number. The gallery opens with the pairs above.
+# These are proposals for research, separate from published results.
 questions:
   ink:
     belief: >-
@@ -132,3 +196,126 @@ questions:
       I’d begin with a handover that already works. If someone asks for
       a longer pause, can they change just the wait and keep the approach,
       the hand position and the return they liked?
+  equal:
+    belief: >-
+      When two motions tie on a measure I trust, I get curious about the
+      one a person keeps. I’d like their choice to change what my tool
+      offers next, even if they can’t tell me why.
+    essay: what-my-best-answer-could-not-see
+    question: Does the movement you chose still feel right in a different body?
+    test: >-
+      I’d ask animators to choose a rhythm for a ribbon. Then I’d put the
+      same two rhythms on an articulated figure, trade their positions
+      and see whether the choice followed the timing. I’d invite them to
+      change whatever got lost in the transfer.
+  after:
+    belief: >-
+      I want “keep that bit” to be a useful instruction. A small stretch
+      of a performance can tell another artist what I’m trying to protect
+      before I can explain it.
+    essay: when-doing-the-task-is-not-enough
+    question: How much of a motion do I need to show you to say what matters?
+    test: >-
+      One person would pick a moment. A second would revise the flight
+      with a still, a short loop or a written note as their guide. I’d
+      ask the first person to point out exactly where the quality they
+      cared about survived or disappeared.
+  duet:
+    belief: >-
+      A character can ask a question by reaching out. I want to help an
+      animator compose the part that’s harder to draw in advance, when
+      the question is still open and a partner can say yes or no.
+    essay: what-my-best-answer-could-not-see
+    question: When does reaching for a hand become an invitation?
+    test: >-
+      I’d let pairs trade the lead in a short dance. In some takes the
+      other dancer could respond to a half-finished reach. In others the
+      same response would play at a fixed time. I’d ask each partner
+      where they felt free to join, withdraw or take the lead.
+  signal:
+    belief: >-
+      I’d like to be able to send a gesture as casually as I send a line
+      of text. A pause in the middle of a wave belongs to the person who
+      sent it. I want it to reach the other person intact.
+    essay: when-doing-the-task-is-not-enough
+    question: What gets through when a gesture leaves the hand that made it?
+    test: >-
+      I’d have one person send a gesture to a friend. I’d replay the
+      path with its original timing and at a steady speed, in a different
+      order for each pair. I’d let the friend answer in motion before
+      either of them put the exchange into words.
+  spark:
+    belief: >-
+      I want a quick, imperfect move to be enough to start making
+      something. As the tool adds more of its own motion, I want the
+      person who sparked it to be able to find their hand in the result.
+    essay: you-do-not-need-to-know-the-future
+    question: At what point does a tool’s help obscure the gesture that started it?
+    test: >-
+      I’d ask first-time animators to make a flower with one stroke, then
+      change how many times it repeats. Could they pick their own flower
+      out of a group, find the original stroke and deliberately change
+      one thing about the way it opens?
+  puppet:
+    belief: >-
+      A good idea sometimes arrives in the middle of play. I want the
+      person who just made the whole room laugh to be able to keep that
+      take, even if they never thought to press Record.
+    essay: you-do-not-need-to-know-the-future
+    question: Can someone discover a performance after they’ve made it?
+    test: >-
+      I’d give pairs a puppet to play with. One version would ask them to
+      start a recording, another would let them keep the last few seconds
+      after a gesture. I’d watch which moments they wanted to keep,
+      which they could recover and which they’d prefer to erase.
+  proof:
+    belief: >-
+      I like the point where a movement leaves the screen and someone
+      else takes over. In a folded print, a passerby sets the pace just
+      by walking across the room.
+    essay: on-truth-computer-research
+    question: How can I preview a motion that depends on where someone walks?
+    test: >-
+      I’d ask people to design a two-frame gesture for a hallway and
+      predict where each image will appear. We’d hang their folded
+      prints, mark the actual transitions on the floor and bring those
+      marks back to the editor for a second design.
+  return:
+    belief: >-
+      Making a prototype is a way to ask the world a question. I want
+      the answer to come back into the design tool in a form I can use
+      on the very next try.
+    essay: what-will-change-first-in-robotics
+    question: If two objects swing in time, will they stay in time on shorter strings?
+    test: >-
+      I’d hang one key and a bunch of keys about 15 cm below their
+      supports, then adjust the strings until they swung together.
+      A model that knows only the beat would expect them to stay in time
+      if I shortened both strings by the same amount. If their rhythms
+      diverged, what else could a maker show the model about the way
+      each object hangs?
+  glance:
+    belief: >-
+      A system can find every edge in a picture and still have to ask
+      which one caught your eye. I want to make that question easy to
+      ask and give each person a way to answer for themselves.
+    essay: what-my-best-answer-could-not-see
+    question: Can two people share a first impression without steering each other?
+    test: >-
+      I’d give pairs a series of unfamiliar prints. Sometimes the first
+      mark would be visible to the second viewer. Sometimes it would
+      stay hidden. I’d compare where they pointed and listen for details
+      that only came up when they could look independently.
+  beside:
+    belief: >-
+      I can put a camera wherever I want in a graphics program. A
+      visitor in a room lives with the view they have. I want designers
+      to see the consequences of that difference while they can still
+      change the room.
+    essay: on-truth-computer-research
+    question: Would two people design a different room if they could trade views?
+    test: >-
+      I’d ask pairs at different eye heights to arrange a small installation.
+      Some could switch between their views as they worked. After building
+      it, each visitor would describe what they could see, then show the
+      other person one change they still wanted.

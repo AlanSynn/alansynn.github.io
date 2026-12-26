@@ -8,6 +8,27 @@ const panes = dialog.querySelector<HTMLElement>('.panes')!;
 const selectors = Array.from(panes.querySelectorAll('select'));
 const jump = dialog.querySelector<HTMLSelectElement>('.jump select')!;
 const phone = window.matchMedia('(max-width:850px)');
+const viewButton = document.querySelector<HTMLButtonElement>('.view')!;
+function showMode() {
+  const overview = new URLSearchParams(location.search).get('view') === 'all';
+  document.documentElement.classList.toggle('overview', overview);
+  const label = overview ? 'Browse by belief' : 'Show all designs in a compact grid';
+  viewButton.title = label;
+  viewButton.setAttribute('aria-label', label);
+}
+function pairURL() {
+  return (
+    (document.documentElement.classList.contains('overview') ? '?view=all&' : '?') +
+    'compare=' +
+    selected.join(',')
+  );
+}
+viewButton.addEventListener('click', () => {
+  const overview = document.documentElement.classList.contains('overview');
+  history.pushState(null, '', overview ? location.pathname : '?view=all');
+  showMode();
+  window.scrollTo({ top: 0, behavior: 'instant' });
+});
 const key = 'direction-comparison';
 let selected: string[] = [];
 let section = 'top';
@@ -47,10 +68,26 @@ function resize() {
     const compact = panes.dataset.size === 'phone';
     const w = compact ? 390 : Math.max(1200, width);
     const scale = Math.min(width / w, 1);
-    iframe.style.width = w + 'px';
-    iframe.style.height =
-      (compact ? Math.min(844, Math.ceil(height / scale)) : Math.ceil(height / scale)) + 'px';
+    const h = Math.min(compact ? 844 : Math.ceil((w * 2) / 3), Math.ceil(height / scale));
     iframe.style.transform = 'scale(' + scale + ')';
+    if (iframe.style.width === w + 'px' && iframe.style.height === h + 'px') continue;
+    // When both pages are aligned, keep that alignment as the text reflows.
+    // Leave a visitor's manual scroll alone if they have since moved on.
+    const doc = iframe.contentDocument;
+    const target = doc?.getElementById(section);
+    const rect = target?.getBoundingClientRect();
+    if (
+      doc &&
+      rect &&
+      (Math.abs(rect.top) < 1 ||
+        (section === 'contact' && rect.bottom <= doc.documentElement.clientHeight + 1))
+    ) {
+      // The two browsing contexts have independent rendering cycles. Wait
+      // for the child to update its viewport units before restoring the jump.
+      doc.defaultView?.addEventListener('resize', () => moveToSection(iframe), { once: true });
+    }
+    iframe.style.width = w + 'px';
+    iframe.style.height = h + 'px';
   }
 }
 const groupButtons = dialog.querySelectorAll<HTMLButtonElement>('.sizes button,.switch button');
@@ -146,7 +183,7 @@ selectors.forEach((select, i) =>
     if (slug === selected[1 - i]) selected.reverse();
     else selected[i] = slug;
     updateFrames();
-    history.replaceState(history.state, '', '?compare=' + selected.join(','));
+    history.replaceState(history.state, '', pairURL());
   }),
 );
 function openPair() {
@@ -159,10 +196,21 @@ function openPair() {
 }
 compare.addEventListener('click', () => {
   if (selected.length !== 2) return;
-  history.pushState({ fromGallery: true }, '', '?compare=' + selected.join(','));
+  history.pushState({ fromGallery: true }, '', pairURL());
   openPair();
 });
+for (const shortcut of document.querySelectorAll<HTMLAnchorElement>('a[data-pair]')) {
+  shortcut.addEventListener('click', (e) => {
+    if (e.button !== 0 || e.ctrlKey || e.altKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    selected = readSelection(new URL(shortcut.href).searchParams.get('compare'));
+    history.pushState({ fromGallery: true }, '', shortcut.href);
+    openPair();
+  });
+}
 dialog.addEventListener('close', () => {
+  // close fires asynchronously. A quick Forward can reopen the pair first.
+  if (dialog.open) return;
   for (const frame of panes.querySelectorAll('iframe')) {
     const blank = frame.cloneNode(false) as HTMLIFrameElement;
     blank.removeAttribute('src');
@@ -170,10 +218,15 @@ dialog.addEventListener('close', () => {
   }
   if (new URLSearchParams(location.search).has('compare')) {
     if (history.state?.fromGallery) history.back();
-    else history.replaceState(null, '', location.pathname);
+    else {
+      const url = new URL(location.href);
+      url.searchParams.delete('compare');
+      history.replaceState(null, '', url);
+    }
   }
 });
 function route() {
+  showMode();
   const pair = readSelection(new URLSearchParams(location.search).get('compare'));
   if (pair.length === 2) {
     selected = pair;

@@ -1,0 +1,85 @@
+name: A Wave in Passing
+summary: I want a motion I draw to work in a room, with no screen and nothing to plug in.
+gesture: Move past a folded sheet of paper and it waves.
+accent: '#ff5a36'
+copy:
+  title1: Motion
+  title2: shouldn’t
+  title3: need a
+  title4: screen.
+  intro: I’m
+  stance: >-
+    I work in HCI and computer graphics. This hand is printed on one sheet of
+    paper, folded like a fan. It waves when somebody walks past.
+  spec: One sheet of {size}, 23 folds. No scissors, no glue.
+  stage: A waving hand on a folded sheet of paper. Use the left and right arrow keys to walk past it.
+  fromLeft: From the left. The hand leans left.
+  ahead: Straight ahead. You can see both hands at once.
+  fromRight: From the right. The hand leans right.
+  move: Move past it.
+  swipe: Swipe past it.
+  print: Print the sheet
+  unfold: Unfold it
+  fold: Fold it
+  flat: Flat, it’s two pictures cut into strips.
+  draw: Draw on it
+  drawLeft: Draw what people see as they arrive.
+  drawRight: Now draw what they see as they leave.
+  drewLeft: Only the folds facing you took the ink.
+  drewRight: Walk back and the first drawing is still there.
+  toRight: Walk right
+  toLeft: Walk left
+  undo: Undo
+  blank: Blank sheet
+  hand: Bring back the hand
+  done: Done
+  printTitle: A wave in passing
+  print1: Print page 1 on {size}, in color, at 100%.
+  print2: >-
+    Fold it back and forth like a fan. At a long tick, fold the paper away
+    from you. At a short tick, fold it toward you.
+  print3: Squeeze the folds until the picture is a perfect square. Every fold is now a right angle.
+  print4: Tape it up at eye level, near a door. Then walk past.
+  print5: >-
+    To check the folds, stand four steps back and walk sideways. One hand
+    should be gone after four steps. If it takes more, squeeze a little.
+  printLong: long tick
+  printShort: short tick
+  printCheck: This line should measure 100 mm. If it doesn’t, print again at 100%.
+  printFrom: alansynn.com/directions/proof/
+  checkTitle1: Four steps back,
+  checkTitle2: four steps across.
+  make1: Print it on
+  or: or
+  make2: >-
+    , fold it back and forth at the ticks, and squeeze it until the picture is
+    a perfect square. Tape it up by a door.
+  count: >-
+    Then check it without a ruler. Stand four steps back, walk sideways, and
+    count until one hand is gone. It doesn’t matter how long your steps are.
+  grip: How wide the folded sheet is. Use the arrow keys to squeeze it or let it out.
+  shoes: Your shoes, four steps from the sheet. Use the left and right arrow keys to walk.
+  back: 4 steps
+  steps: '{n} steps'
+  left: '{n} steps to the left.'
+  right: '{n} steps to the right.'
+  middle: Straight ahead.
+  both: You can see both hands.
+  one: Only one hand is left.
+  folded: '{mm} millimeters wide. One hand is gone after {n} steps.'
+  square: >-
+    This one is square, so every fold is a right angle and one hand is gone
+    after four steps. If yours took more or fewer, put the shoes there.
+  wide: Gone after {n} steps? Then your sheet is about {mm} mm wide. Squeeze it by {by} mm.
+  narrow: Gone after {n} steps? Then your sheet is about {mm} mm wide. Let it out by {by} mm.
+  pulled: At {mm} mm wide, one hand is gone after {n} steps.
+  fixed: >-
+    Now every fold is a right angle, so one hand should be gone after four
+    steps. Walk it again and see if the paper agrees.
+  here: Mine was gone here
+  squeeze: Squeeze it
+  letOut: Let it out
+  believe: If my numbers and your paper disagree, believe the paper.
+  mechanism: In MotionSmith, a sketched motion becomes cams, gears and linkages. Here the only moving part is whoever walks past.
+  project: See MotionSmith
+  paper: Read the paper

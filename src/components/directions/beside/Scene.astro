@@ -1,0 +1,784 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import Gallery from './Gallery.astro';
+import { discs, start } from './projection';
+
+const c = directions.beside.copy;
+const labels = {
+  high: c.high,
+  level: c.level,
+  low: c.low,
+  unit: c.unit,
+  lower: c.lower,
+  higher: c.higher,
+  keep: c.keep,
+  next: c.next,
+  pair: c.pair,
+  second: c.second,
+  saved: c.saved,
+  drag: c.drag,
+};
+const plan = discs.filter((d) => d.i <= 4);
+---
+
+<section class="beside" data-beside data-text={JSON.stringify(labels)} aria-labelledby="bs-title">
+  <div class="room">
+    <div class="intro">
+      <h1 id="bs-title">
+        {c.heading} <br />
+        <em>{c.end}</em>
+      </h1>
+      <p>
+        {c.intro} <strong>{site.short_name}.</strong> {c.stance}
+      </p>
+    </div>
+    <figure class="gallery" data-gallery aria-label={c.description}>
+      <Gallery />
+      <figcaption>
+        <svg
+          viewBox="0 0 20 26"
+          width="19"
+          height="24"
+          stroke="currentColor"
+          stroke-width="1.9"
+          fill="none"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M10 2v22M4 8l6-6 6 6M4 18l6 6 6-6" />
+        </svg>
+        <span>{c.drag}</span>
+      </figcaption>
+    </figure>
+    <div class="controls">
+      <div class="height">
+        <label for="bs-height">{c.rail}</label>
+        <output for="bs-height">
+          {start} {c.unit}
+        </output>
+        <button type="button" data-reset aria-label={c.reset} title={c.reset}>
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.9"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 10a8.3 8.3 0 1 1 2 8M4 4v6h6" />
+          </svg>
+        </button>
+      </div>
+      <div class="range">
+        <input
+          type="range"
+          id="bs-height"
+          value={start}
+          min="100"
+          max="180"
+          step="1"
+          aria-describedby="bs-position"
+        />
+      </div>
+      <div class="actions">
+        <button type="button" class="change" data-lift>
+          <span>{c.higher}</span>
+          <svg
+            width="23"
+            height="23"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M12 21V4M4 12l8-8 8 8" />
+          </svg>
+        </button>
+        <button type="button" class="keep" data-keep>
+          {c.keep}
+        </button>
+      </div>
+      <div class="comparison" hidden>
+        {[c.one, c.two].map((label, i) => (
+          <button type="button" data-return={i}>
+            {label} <span></span>
+          </button>
+        ))}
+      </div>
+      <p class="visually-hidden" id="bs-position">
+        {c.low}
+      </p>
+      <p class="visually-hidden" data-live aria-live="polite"></p>
+      <noscript>
+        {c.description} {c.low}
+      </noscript>
+    </div>
+  </div>
+  <details class="unpack">
+    <summary>
+      <h2>{c.question}</h2>
+      <span class="solve">
+        <span>{c.open}</span>
+        <span>{c.close}</span>
+        <svg
+          viewBox="0 0 24 24"
+          width="23"
+          height="23"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <path d="M3 12h18M12 3v18" />
+        </svg>
+      </span>
+    </summary>
+    <div class="explain">
+      <div class="diagram">
+        <svg viewBox="0 0 604 176" aria-label={c.model} role="img">
+          <path
+            d="M1 146H600M1 76H600"
+            stroke="#f5eee0"
+            stroke-width="1.8"
+            stroke-dasharray="4 4"
+            opacity=".55"
+          />
+          <path
+            d={`M65 96L${65 + plan[0].z * 50} 76M65 96L${65 + plan[plan.length - 1].z * 50} 76`}
+            stroke="#ffcf59"
+            fill="none"
+            stroke-width="1.8"
+            data-sight
+          />
+          {plan.map(({ z, r, color, i }) => (
+            <g transform={`translate(${65 + z * 50} 76)`}>
+              <path d={`M0 -71V${-r * 50}`} stroke="#efefe8" stroke-width="1" opacity=".7" />
+              <rect x="-4" y={-r * 50} width="8" height={100 * r} rx="2" fill={color} />
+              {i !== 4 && (
+                <rect
+                  x="0"
+                  y={-r * 50}
+                  width="4"
+                  height={100 * r}
+                  fill={discs.find((d) => d.i === 8 - i)?.color}
+                />
+              )}
+              <circle r="2.6" fill="#fff" />
+            </g>
+          ))}
+          <g data-eye transform="translate(48 96)">
+            <path d="M-23 0Q0 -22 23 0Q0 22 -23 0Z" fill="#f6f4eb" />
+            <circle cx="7" r="10" fill="#292e32" />
+            <circle cx="9" cy="-3" r="3" fill="#f6f4eb" />
+          </g>
+          <path d="M20 145H597" stroke="#f4ede3" stroke-width="2" />
+        </svg>
+      </div>
+      <div>
+        <p>{c.proof}</p>
+        <button type="button" data-level>
+          {c.equal} <span aria-hidden="true">↗</span>
+        </button>
+      </div>
+    </div>
+  </details>
+  <div class="point">
+    <p>{c.handoff}</p>
+    <div>
+      <a href={motionSmith.project}>
+        {c.project} <span aria-hidden="true">↗</span>
+      </a>
+      <a href="/blog/on-truth-computer-research/">
+        {c.essay} <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { view, eye, start, discs, type Plane } from './projection';
+  const section = document.querySelector<HTMLElement>('[data-beside]')!;
+  const text: Record<string, string> = JSON.parse(section.dataset.text!);
+  const gallery = section.querySelector<HTMLElement>('[data-gallery]')!;
+  const planes = [...gallery.querySelectorAll<SVGElement>('[data-projection]')].map((node) => ({
+    node,
+    matrix: node.dataset.projection!.split(' ').map(Number) as Plane,
+  }));
+  const slider = section.querySelector<HTMLInputElement>('#bs-height')!;
+  const output = section.querySelector<HTMLOutputElement>('output')!;
+  const caption = gallery.querySelector('figcaption span')!;
+  const position = section.querySelector('#bs-position')!;
+  const live = section.querySelector('[data-live]')!;
+  const up = section.querySelector<HTMLButtonElement>('[data-lift]')!;
+  const upLabel = up.querySelector('span')!;
+  const keep = section.querySelector<HTMLButtonElement>('[data-keep]')!;
+  const savedGroup = section.querySelector<HTMLElement>('.comparison')!;
+  const savedButtons = [...section.querySelectorAll<HTMLButtonElement>('[data-return]')];
+  const sideEye = section.querySelector('[data-eye]')!;
+  const sight = section.querySelector('[data-sight]')!;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const saved: number[] = [];
+  let height = start;
+  let goal = start;
+  let frame = 0;
+  const unit = (value: number) => `${Math.round(value)} ${text.unit}`;
+
+  function draw(value: number) {
+    height = value;
+    for (const { node, matrix } of planes) node.setAttribute('transform', view(matrix, value));
+    slider.valueAsNumber = Math.round(value);
+    const v = slider.valueAsNumber;
+    output.value = unit(v);
+    const reading = v === eye * 100 ? text.level : v > eye * 100 ? text.high : text.low;
+    slider.setAttribute('aria-valuetext', unit(v));
+    position.textContent = reading;
+    upLabel.textContent = v > eye * 100 ? text.lower : text.higher;
+    up.classList.toggle('down', v > eye * 100);
+    savedButtons.forEach((button, i) =>
+      button.setAttribute('aria-pressed', String(saved[i] === v)),
+    );
+    const y = 146 - value / 2;
+    sideEye.setAttribute('transform', `translate(48 ${y})`);
+    sight.setAttribute(
+      'd',
+      `M65 ${y}L${65 + discs[0].z * 50} 76M65 ${y}L${65 + discs[discs.length - 1].z * 50} 76`,
+    );
+  }
+
+  function go(destination: number, animate = true) {
+    cancelAnimationFrame(frame);
+    goal = Math.min(180, Math.max(100, destination));
+    if (!animate || reduced.matches || height === goal) {
+      draw(goal);
+      if (animate) live.textContent = position.textContent;
+      frame = 0;
+      return;
+    }
+    const from = height;
+    const begin = performance.now();
+    const move = (now: number) => {
+      const t = Math.min(1, Math.max(0, (now - begin) / 1120));
+      draw(from + (goal - from) * (0.5 - 0.5 * Math.cos(t * Math.PI)));
+      frame = t < 1 ? requestAnimationFrame(move) : 0;
+      if (t === 1) live.textContent = position.textContent;
+    };
+    move(begin);
+  }
+  slider.addEventListener('input', () => go(slider.valueAsNumber, false));
+  up.addEventListener('click', () => go(goal > eye * 100 ? start : 180));
+  let drag: { id: number; startY: number; height: number } | undefined;
+  gallery.addEventListener('pointerdown', (e) => {
+    if (!e.isPrimary || e.button !== 0) return;
+    go(height, false);
+    drag = { id: e.pointerId, startY: e.clientY, height };
+    gallery.setPointerCapture(e.pointerId);
+    gallery.classList.add('moving');
+  });
+  gallery.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const distance = Math.min(340, gallery.offsetHeight * 0.57);
+    go(Math.round(drag.height + (80 * (drag.startY - e.clientY)) / distance), false);
+  });
+  gallery.addEventListener('lostpointercapture', () => {
+    if (!drag) return;
+    drag = undefined;
+    gallery.classList.remove('moving');
+    live.textContent = position.textContent;
+  });
+  keep.addEventListener('click', () => {
+    if (saved.length === 2) return;
+    saved.push(Math.round(height));
+    if (saved.length === 1) {
+      // The next viewer gets the same neutral starting position every time.
+      go(eye * 100, false);
+      keep.textContent = text.next;
+      caption.textContent = text.second;
+      live.textContent = text.saved;
+      return;
+    }
+    go(saved[1], false);
+    keep.hidden = true;
+    savedGroup.hidden = false;
+    caption.textContent = text.pair;
+    savedButtons.forEach(
+      (button, i) => (button.querySelector('span')!.textContent = unit(saved[i])),
+    );
+    savedButtons[0].focus({ preventScroll: true });
+    live.textContent = text.pair;
+  });
+  savedButtons.forEach((b, i) => b.addEventListener('click', () => go(saved[i])));
+  section.querySelector('[data-level]')!.addEventListener('click', () => {
+    section.scrollIntoView({ block: 'start', behavior: 'instant' });
+    slider.focus({ preventScroll: true });
+    go(eye * 100);
+  });
+  section.querySelector('[data-reset]')!.addEventListener('click', () => {
+    saved.length = 0;
+    savedGroup.hidden = true;
+    keep.hidden = false;
+    keep.textContent = text.keep;
+    caption.textContent = text.drag;
+    go(start, false);
+    live.textContent = text.low;
+  });
+  if ('IntersectionObserver' in window)
+    new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting && frame) go(goal, false);
+    }).observe(gallery);
+  draw(start);
+  section.setAttribute('data-on', '');
+</script>
+<style>
+  .beside {
+    --pane: #f7f6f0;
+    --sienna: #c63a0a;
+    --char: #1d2020;
+    --edge: max(5vw, calc((100vw - 1620px) / 2));
+    color: var(--char);
+    background: var(--pane);
+    font-family: var(--font-body);
+    overflow: clip;
+  }
+  .room {
+    display: grid;
+    grid-template-columns: 39% 61%;
+    grid-template-areas: 'text gallery' 'controls gallery';
+    grid-template-rows: 1fr 1fr;
+    min-height: clamp(690px, calc(100svh - var(--header-height)), 1080px);
+  }
+  .intro,
+  .controls {
+    margin: 0 clamp(24px, 3.4vw, 80px) 0 min(var(--edge), 7vw);
+    position: relative;
+  }
+  .intro {
+    grid-area: text;
+    align-self: end;
+    padding-top: 52px;
+  }
+  h1 {
+    font: 690 clamp(52px, 5.65vw, 112px)/0.98 var(--font-body);
+    letter-spacing: -0.072em;
+    margin-left: -0.05em;
+  }
+  h1 em {
+    color: var(--sienna);
+    font-style: normal;
+  }
+  .intro p {
+    margin-top: clamp(20px, 2.15vw, 39px);
+    font-size: clamp(18px, 1.54vw, 27px);
+    letter-spacing: -0.024em;
+    max-width: 20.7em;
+    line-height: 1.37;
+    text-wrap: pretty;
+  }
+  .intro strong {
+    font-weight: 720;
+  }
+  .gallery {
+    position: relative;
+    grid-area: gallery;
+    isolation: isolate;
+    overflow: hidden;
+    background: #dddcd5;
+    cursor: ns-resize;
+    touch-action: pan-x pinch-zoom;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .gallery :global(.interior) {
+    position: absolute;
+    inset: 0;
+  }
+  .gallery::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, #695f4e15, transparent 6%, transparent 96%, #695f4e10);
+    pointer-events: none;
+  }
+  .gallery.moving {
+    cursor: grabbing;
+  }
+  .gallery figcaption {
+    position: absolute;
+    bottom: clamp(26px, 5svh, 55px);
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 90%;
+    padding: 0.62em 1em;
+    display: flex;
+    align-items: center;
+    gap: 0.52em;
+    font-size: clamp(16px, 1.28vw, 22px);
+    font-weight: 590;
+    line-height: 1.32;
+    letter-spacing: -0.024em;
+    background: rgba(255, 254, 249, 0.88);
+    border-radius: 5px;
+    box-shadow: 0 2px 4px #251c1816;
+    pointer-events: none;
+    transition: opacity 0.24s;
+  }
+  figcaption svg {
+    flex: none;
+  }
+  .gallery.moving figcaption {
+    opacity: 0;
+  }
+  .controls {
+    grid-area: controls;
+    align-self: start;
+    padding-top: clamp(26px, 3.45vw, 62px);
+    padding-bottom: 44px;
+    max-width: 486px;
+  }
+  .beside button {
+    cursor: pointer;
+    padding: 0;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    background: none;
+    font-weight: 650;
+    min-height: 44px;
+    letter-spacing: -0.022em;
+    gap: 0.42em;
+  }
+  .beside :is(button, summary, a, input):focus-visible {
+    outline: 3px solid var(--sienna);
+    outline-offset: 5px;
+  }
+  .height {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    font-size: clamp(18px, 1.42vw, 25px);
+    letter-spacing: -0.024em;
+  }
+  .height label {
+    font-weight: 520;
+  }
+  .height output {
+    font-variant-numeric: tabular-nums;
+    font-weight: 710;
+  }
+  .height button {
+    margin-left: auto;
+    width: 44px;
+    margin-right: -10px;
+  }
+  .height svg {
+    transition: transform 0.23s ease;
+  }
+  .range {
+    margin-top: 1px;
+    position: relative;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+  }
+  .range::before {
+    content: '';
+    position: absolute;
+    height: 10px;
+    left: 12px;
+    right: 12px;
+    bottom: 0;
+    background: repeating-linear-gradient(90deg, #1d1d1f65 0 1px, transparent 1px 2.5%);
+    border-right: 1px solid #1d1d1f65;
+    pointer-events: none;
+  }
+  input {
+    color: var(--char);
+    margin: 0;
+    width: 100%;
+    height: 44px;
+    background: linear-gradient(currentColor, currentColor) center / calc(100% - 22px) 2px no-repeat;
+    appearance: none;
+    cursor: ew-resize;
+    position: relative;
+  }
+  input::-webkit-slider-thumb {
+    appearance: none;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #ed521f;
+    border: 2px solid #222422;
+    box-shadow: inset 0 0 0 3px #faf6e9;
+  }
+  input::-moz-range-thumb {
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background: #ed521f;
+    border: 2px solid #222422;
+    box-shadow: inset 0 0 0 3px #faf6e9;
+  }
+  .actions,
+  .comparison {
+    display: flex;
+    align-items: center;
+    gap: 0.44em 1.21em;
+    flex-wrap: wrap;
+  }
+  .actions {
+    margin-top: clamp(23px, 2.23vw, 42px);
+  }
+  .actions button,
+  .comparison button {
+    font-size: clamp(16px, 1.28vw, 22px);
+  }
+  .actions .change {
+    padding: 0 1.03em;
+    border-radius: 5px;
+    background: var(--char);
+    color: #fff;
+    min-height: clamp(50px, 3.88vw, 66px);
+    transition: background 0.2s;
+  }
+  .change svg {
+    color: #ffa167;
+  }
+  .change.down svg {
+    transform: rotate(180deg);
+  }
+  .keep,
+  .explain button,
+  .point a {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+  }
+  .comparison {
+    gap: 24px;
+    margin-top: 10px;
+  }
+  .comparison button {
+    border-bottom: 2px solid transparent;
+  }
+  .comparison button[aria-pressed='true'] {
+    color: var(--sienna);
+    border-color: currentColor;
+  }
+  .beside:not([data-on]) :is(.height, .range, .actions, figcaption, [data-level]) {
+    display: none;
+  }
+  .beside:not([data-on]) .gallery {
+    touch-action: auto;
+    cursor: auto;
+  }
+  .unpack {
+    color: #f9f7f2;
+    background: var(--char);
+    padding: 0 var(--edge);
+  }
+  .unpack summary,
+  .point {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2em;
+    padding-block: clamp(40px, 5vw, 90px);
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+  h2 {
+    font-size: clamp(34px, 3.6vw, 76px);
+    line-height: 1.08;
+    font-weight: 550;
+    letter-spacing: -0.054em;
+    text-wrap: balance;
+  }
+  .solve {
+    display: flex;
+    align-items: center;
+    gap: 0.68em;
+    color: #ffae76;
+    font-size: clamp(17px, 1.37vw, 23px);
+    line-height: 1.45;
+    letter-spacing: -0.012em;
+    font-weight: 580;
+  }
+  .unpack:not([open]) .solve span:nth-child(2),
+  .unpack[open] .solve span:first-child {
+    display: none;
+  }
+  .solve svg {
+    transition: transform 0.23s;
+  }
+  .unpack[open] .solve svg {
+    transform: rotate(45deg);
+  }
+  .explain {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 7vw;
+    padding-bottom: clamp(46px, 5vw, 90px);
+    font-size: clamp(19px, 1.55vw, 26px);
+    line-height: 1.4;
+    letter-spacing: -0.018em;
+  }
+  .diagram svg {
+    width: 100%;
+    display: block;
+  }
+  .explain button {
+    color: #ffae76;
+    font-weight: 550;
+    margin-top: 0.8em;
+  }
+  .point {
+    margin-inline: var(--edge);
+  }
+  .point p {
+    font-size: clamp(25px, 2.34vw, 47px);
+    line-height: 1.23;
+    font-weight: 505;
+    max-width: 22em;
+    letter-spacing: -0.039em;
+    text-wrap: balance;
+  }
+  .point a {
+    color: var(--sienna);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 650;
+    gap: 0.8em;
+    min-height: 48px;
+    font-size: clamp(17px, 1.29vw, 23px);
+    letter-spacing: -0.017em;
+  }
+  .point a span {
+    font-size: 1.18em;
+    transition: transform 0.23s;
+  }
+  @media (hover: hover) {
+    .actions .change:hover {
+      background: #96320e;
+    }
+    .height button:hover svg {
+      transform: rotate(-55deg);
+    }
+    .keep:hover {
+      color: var(--sienna);
+    }
+    .point a:hover span {
+      transform: translate(3px, -3px);
+    }
+  }
+  @media (max-width: 1100px) {
+    .room {
+      grid-template-columns: 40% 60%;
+      min-height: clamp(660px, calc(100svh - var(--header-height)), 850px);
+    }
+    .intro,
+    .controls {
+      margin-inline: 4.6vw 2.7vw;
+    }
+    .actions {
+      gap: 8px 14px;
+    }
+  }
+  @media (max-width: 840px) {
+    .room {
+      grid-template-columns: 100%;
+      grid-template-rows: auto auto auto;
+      grid-template-areas: 'text' 'gallery' 'controls';
+      min-height: auto;
+    }
+    .intro,
+    .controls {
+      margin: 0 auto;
+      width: min(90%, 560px);
+    }
+    .intro {
+      padding: 30px 0 25px;
+    }
+    h1 {
+      font-size: clamp(32px, 9.82vw, 63px);
+      line-height: 1.04;
+      letter-spacing: -0.059em;
+    }
+    h1 br {
+      display: none;
+    }
+    .intro p {
+      font-size: clamp(17px, 4.45vw, 21px);
+      margin-top: 12px;
+      line-height: 1.31;
+      max-width: 28em;
+    }
+    .gallery {
+      height: min(85vw, 490px);
+    }
+    .gallery figcaption {
+      bottom: 13px;
+      font-size: 16px;
+      padding: 0.43em 0.72em;
+      gap: 0.39em;
+    }
+    .gallery figcaption svg {
+      height: 20px;
+    }
+    .controls {
+      padding: 18px 0 28px;
+      max-width: 560px;
+    }
+    .actions {
+      margin-top: 20px;
+      gap: 6px 18px;
+    }
+    .height {
+      font-size: 18px;
+    }
+    .range {
+      height: 46px;
+    }
+    .unpack summary,
+    .point {
+      align-items: start;
+      flex-direction: column;
+      gap: 1.35em;
+    }
+    .explain {
+      grid-template-columns: 1fr;
+      gap: 26px;
+    }
+    .point a {
+      line-height: 1.27;
+      padding: 7px 0;
+    }
+  }
+  @media (max-width: 374px) {
+    .actions {
+      gap: 4px 12px;
+    }
+    .actions .change {
+      padding-inline: 12px;
+    }
+    .actions .change svg {
+      display: none;
+    }
+    .comparison {
+      gap: 14px;
+    }
+  }
+</style>

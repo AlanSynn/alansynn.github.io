@@ -136,6 +136,10 @@ a {
   padding: 12px;
 }
 [data-design='ink'],
+[data-design='duet'] main,
+[data-design='glance'] main,
+[data-design='after'],
+[data-design='equal'],
 [data-design='studio'],
 [data-design='fold'],
 [data-design='intentions'] {
@@ -143,6 +147,8 @@ a {
   --head-weight: 500;
 }
 [data-design='linkage'],
+[data-design='proof'],
+[data-design='beside'],
 [data-design='volume'],
 [data-design='score'] {
   --labels: var(--font-mono);
@@ -160,6 +166,6 @@ a {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    transition: none !important;
   }
 }

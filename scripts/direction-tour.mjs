@@ -21,6 +21,100 @@ const ease = (t) => t * t * (3 - 2 * t);
 const plus = ([x, y], u, v) => [x + u, y + v];
 
 const shots = {
+  async equal({ point, move, click }) {
+    await move(19, await point('[data-side="1"] .choose'));
+    await click();
+    await move(42, await point('#silks .trade'));
+    await click();
+    await move(69, await point('#silks .paths'));
+    await click();
+  },
+  async after({ point, move, click, dragTo }) {
+    const slider = '#skyline input[name=now]';
+    await move(20, await point(slider, 0, 0.29));
+    await dragTo(52, await point(slider, 0, 0.72));
+    await move(68, await point('#skyline .take'));
+    await click();
+    await move(91, await point('#skyline .go'));
+  },
+  async duet({ point, move, click }) {
+    await move(15, await point('.duet .lead'));
+    await click();
+    await move(45, await point('.duet .offer'));
+    await click();
+  },
+  async signal({ point, move, click }) {
+    await move(15, await point('.signals .send-wave'));
+    await click();
+  },
+  async spark({ point, move, drag, page }) {
+    const flower = '[data-night] [data-pad]';
+    const p = await point(flower);
+    const radius = phone ? 140 : 258;
+    await move(17, p);
+    await drag(41, (t) => {
+      const angle = 0.65 + 1.18 * Math.sin(t * 3.5);
+      return plus(p, radius * t * Math.cos(angle), -radius * t * Math.sin(angle));
+    });
+    if ((await page.locator('[data-night]').getAttribute('data-state')) === 'still')
+      throw new Error('The flower did not take the new stroke.');
+  },
+  async puppet({ point, move, click, drag }) {
+    const grip = '[data-stage="first"] [data-grip]';
+    const sock = await point(grip);
+    await move(12, sock);
+    const reach = phone ? 96 : 188;
+    const lift = phone ? 210 : 365;
+    await drag(45, (t) =>
+      plus(
+        sock,
+        -reach * Math.sin(t * 2 * Math.PI),
+        -lift * Math.sin(t * Math.PI * 0.82) - 0.18 * lift * Math.sin(t * 4 * Math.PI),
+      ),
+    );
+    if (phone) await move(51, await point(grip));
+    await click();
+  },
+  async proof({ point, move, click, dragTo }) {
+    const sheet = '[data-wave] [data-stage]';
+    const left = await point(sheet, 0, 0.08, 0.61);
+    const right = await point(sheet, 0, 0.94, 0.61);
+    await move(10, left);
+    await dragTo(35, right);
+    await dragTo(59, left);
+    await move(73, await point('[data-unfold]'));
+    await click();
+  },
+  async return({ point, move, click, until, page }) {
+    // The 25 cm pendulum crosses the line roughly twice a second.
+    const line = await point(
+      '[data-hero] [data-tap]',
+      0,
+      phone ? 0.57 : 0.715,
+      phone ? 0.76 : 0.88,
+    );
+    await move(7, line);
+    for (let pass = 0; pass < 8; pass++) {
+      await until(7 + Math.round(pass * Math.PI * Math.sqrt(25 / 981) * fps));
+      await click();
+    }
+    if (!(await page.locator('[data-hero] [data-again]').isVisible()))
+      throw new Error('The taps did not bring the shadow into step.');
+  },
+  async glance({ point, move, click }) {
+    await move(18, await point('[data-land]', 0, 0.51, 0.47));
+    await click();
+    await move(42, await point('[data-trace]'));
+    await click();
+  },
+  async beside({ point, move, click }) {
+    await move(13, await point('[data-lift]'));
+    await click();
+    await move(52, await point('[data-keep]'));
+    await click();
+    await move(76, await point('#bs-height', 0, 0.09));
+    await click();
+  },
   async ink({ point, dragTo, move }) {
     const p = await point('#swim .node', 1);
     await move(17, p);
@@ -140,7 +234,15 @@ async function film(browser, slug) {
         document.addEventListener(kind, show, true);
     }, phone);
     await page.clock.runFor(
-      slug === 'volume' ? 125 : slug === 'ink' ? 40 : slug === 'type' ? 2400 : 900,
+      slug === 'volume'
+        ? 125
+        : slug === 'ink'
+          ? 40
+          : slug === 'type'
+            ? 2400
+            : slug === 'return'
+              ? 720
+              : 900,
     );
     const out = spawn(
       'ffmpeg',
@@ -175,7 +277,12 @@ async function film(browser, slug) {
     const point = async (selector, n = 0, rx = 0.5, ry = 0.5) => {
       const box = await page.locator(selector).nth(n).boundingBox({ timeout: 4000 });
       if (!box) throw new Error('Missing tour control ' + selector);
-      return [box.x + box.width * rx, box.y + box.height * ry];
+      const x = box.x + box.width * rx,
+        y = box.y + box.height * ry;
+      const viewport = page.viewportSize();
+      if (x < 0 || x >= viewport.width || y < 0 || y >= viewport.height)
+        throw new Error(`Tour control ${selector} is off screen at ${x}, ${y}`);
+      return [x, y];
     };
     const cdp = phone ? await page.context().newCDPSession(page) : null;
     let i = 0,
@@ -232,9 +339,79 @@ async function film(browser, slug) {
       if (code !== 0) throw new Error('FFmpeg failed on ' + slug);
     }
     console.log(slug, i + ' frames');
+    if (!phone) {
+      // Hover previews are separate from the tour so one visitor action only
+      // downloads four seconds of video, even over a slow connection.
+      const preview = new URL('../public/directions/previews/' + slug + '.mp4', import.meta.url);
+      await mkdir(new URL('.', preview), { recursive: true });
+      execFileSync('ffmpeg', [
+        '-v',
+        'error',
+        '-y',
+        '-i',
+        cache + slug + '.mp4',
+        '-vf',
+        'fps=20,scale=672:420:flags=lanczos',
+        '-an',
+        '-c:v',
+        'libx264',
+        '-threads',
+        '2',
+        '-pix_fmt',
+        'yuv420p',
+        '-crf',
+        '23',
+        '-movflags',
+        '+faststart',
+        fileURLToPath(preview),
+      ]);
+    }
   } finally {
     await page.close();
   }
+}
+
+// Pack the shots into one stream for "Play all". One browser decoder can
+// update the entire grid while every image remains an ordinary link.
+function contactSheet(names, columns) {
+  const width = 384,
+    height = 240;
+  const inputs = names.flatMap((name) => ['-threads', '1', '-i', name + '.mp4']);
+  const filters = names.map(
+    (_, i) => `[${i}:v]fps=20,scale=${width}:${height}:flags=lanczos[t${i}]`,
+  );
+  const tiles = names.map((_, i) => `[t${i}]`).join('');
+  const layout = names
+    .map((_, i) => (i % columns) * width + '_' + Math.floor(i / columns) * height)
+    .join('|');
+  filters.push(tiles + 'xstack=inputs=' + names.length + ':layout=' + layout + ':fill=white');
+  const sheet = fileURLToPath(new URL('../public/directions/sheet.mp4', import.meta.url));
+  execFileSync(
+    'ffmpeg',
+    [
+      '-v',
+      'error',
+      '-y',
+      ...inputs,
+      '-filter_complex_threads',
+      '2',
+      '-filter_complex',
+      filters.join(';'),
+      '-an',
+      '-c:v',
+      'libx264',
+      '-threads',
+      '4',
+      '-crf',
+      '20',
+      '-pix_fmt',
+      'yuv420p',
+      '-movflags',
+      '+faststart',
+      sheet,
+    ],
+    { cwd: cache },
+  );
 }
 
 await mkdir(cache, { recursive: true });
@@ -248,6 +425,7 @@ try {
   const names = await gallery
     .locator('[data-pick]')
     .evaluateAll((buttons) => buttons.map((b) => b.dataset.pick));
+  const columns = Number(await gallery.locator('button.together').getAttribute('data-columns'));
   await gallery.close();
   if (!names.length) throw new Error('No designs found');
   const subset = process.argv.slice(2).filter((arg) => arg !== '--phone');
@@ -286,6 +464,7 @@ try {
       { cwd: cache },
     );
     await copyFile(cache + 'tour.mp4', destination);
+    if (!phone) contactSheet(names, columns);
     console.log('Tour assembled · ' + (names.length * duration) / fps + 's');
   }
 } finally {

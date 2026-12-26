@@ -1,0 +1,91 @@
+name: One Spark
+summary: >-
+  Make one move in the night sky. It stays lit while 299 copies of it open
+  into a flower, and you can always go back to the move alone.
+gesture: Press the sky, make one move and let go.
+accent: '#5856d6'
+copy:
+  headline: Keep the instant an idea lights up.
+  intro: >-
+    I’m {name}. In human-computer interaction and computer graphics, I build
+    tools that catch a movement while your hand can still feel it.
+  still_mouse: Press the sky and make one move.
+  still_touch: Touch the flower and make one move.
+  still_hint: This one grew from a single curve.
+  live: Keep going.
+  live_hint: Let go when it feels right.
+  open: The lit one is yours.
+  open_hint: I copied it {count} times.
+  fallen: You held still, so your spark fell.
+  fall_hint: Draw a curve to give it a different path.
+  alone: This is all you did.
+  alone_hint: It was enough.
+  sent: Someone sent you a spark.
+  sent_hint: The lit one is theirs. Make one back.
+  try_1: Now try a loop.
+  try_2: Now try it slowly.
+  try_3: Now press and hold still.
+  try_4: Now draw the last thing that made you laugh.
+  sky: Night sky
+  keys: >-
+    Hold the arrow keys to steer a spark and let go to release it. Press Enter
+    to let one fall.
+  petals: Petals
+  petals_value: '{count} of 300 petals'
+  one: Just the one
+  all: All 300
+  press: Press it on paper
+  reset: Start over
+  page_title: How much of it is you?
+  page_yours: >-
+    Here’s your flower by daylight, pressed flat. I taped your petal down and
+    left my 299 copies loose.
+  page_example: >-
+    Here’s the flower by daylight, pressed flat. I taped the original curve to
+    the page and left its 299 copies loose.
+  page_theirs: >-
+    Here’s the flower by daylight, pressed flat. The taped petal is the move you
+    were sent, and the other 299 are copies.
+  page_fall: >-
+    A still hand let the spark fall. I taped the path of that fall to the page
+    and left its 299 copies loose.
+  page_make: Make one of your own
+  brush_mouse: Press and brush the copies off the page.
+  brush_touch: Brush sideways to sweep the copies off.
+  taped: The taped one will stay.
+  brushing: '{count} copies left'
+  bare: That’s the whole idea.
+  bare_yours: The dots are your hand, thirty times a second.
+  bare_theirs: The dots are their hand, thirty times a second.
+  bare_example: The dots are one curve, thirty times a second.
+  bare_fall: The dots trace a simulated fall, half a second long.
+  bare_rule: >-
+    The pencil marks show the turn between copies, about 137.5°.
+  blow: Brush them off
+  back: Put them back
+  save: Save page
+  copy_link: Copy link
+  copied: Link copied
+  copy_failed: Copy the link from the address bar
+  link_note: The link holds the move itself. Nothing you did has left this page.
+  why: >-
+    Repeat almost any scribble around a circle and it turns beautiful.
+    That’s easy for a tool, and it says little about you. What interests me
+    is what happens when you brush away everything the tool added.
+    Does the gesture still feel like your idea?
+  work: >-
+    MotionSmith begins with a sketched movement too. Working with three
+    automata makers taught me to follow what a sketch means, even where
+    the line is rough.
+  work_link: See MotionSmith
+  picture_title: One move and 299 copies.
+  picture_move: The gold petal took {seconds} seconds to make.
+  picture_example: The gold petal is the original curve.
+  picture_fall: The gold petal traces a falling spark.
+  picture_signed: alansynn.com
+  fallback: >-
+    One golden stroke of light lies across a pale flower with three hundred
+    petals in a dark violet sky. With scripts turned on, you can draw the stroke.
+  pressed: >-
+    The same flower pressed flat on paper in pink, violet and peach. The petal it
+    started from is gold and held down with two strips of tape.

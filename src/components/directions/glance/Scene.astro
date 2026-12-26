@@ -1,0 +1,598 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import Print from './Print.astro';
+
+const c = directions.glance.copy;
+const labels = {
+  instruction: c.instruction,
+  another: c.another,
+  together: c.together,
+  image: c.image,
+  faces: c.faces,
+  coast: c.coast,
+  profiles: c.profiles,
+  reveal: c.reveal,
+  marked: c.marked,
+  hidden: c.hidden,
+  both: c.both,
+  unchanged: c.unchanged,
+};
+---
+
+<section
+  class="glance"
+  aria-labelledby="glance-title"
+  data-glance
+  data-labels={JSON.stringify(labels)}
+>
+  <div class="opening">
+    <div class="editorial">
+      <h1 id="glance-title">
+        {c.title} <em>{c.turn}</em>
+      </h1>
+      <div class="copy">
+        <p>
+          {c.intro} <b>{site.short_name}.</b> {c.stance}
+        </p>
+        <p class="instruction">
+          <svg
+            width="29"
+            height="29"
+            viewBox="0 0 30 30"
+            aria-hidden="true"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <circle cx="15" cy="15" r="12" stroke-dasharray="4 3" />
+            <circle cx="15" cy="15" r="5" fill="currentColor" />
+          </svg>
+          <span data-cue>{c.instruction}</span>
+        </p>
+      </div>
+    </div>
+    <button
+      class="land"
+      type="button"
+      data-land
+      disabled
+      aria-label={c.mark}
+      aria-describedby="gl-hint gl-description"
+    >
+      <Print />
+    </button>
+    <p class="visually-hidden" id="gl-description">
+      {c.image}
+    </p>
+    <p class="visually-hidden" id="gl-hint">
+      {c.keys}
+    </p>
+    <div class="rail">
+      <button type="button" class="trace" data-trace>
+        <svg
+          width="31"
+          height="25"
+          viewBox="0 0 32 25"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <path d="M2 13Q16 -6 30 13Q16 30 2 13Z" />
+          <circle cx="16" cy="12.5" r="5.5" fill="currentColor" />
+        </svg>
+        <span>{c.reveal}</span>
+      </button>
+      <div class="ledger">
+        {[c.firstPin, c.secondPin].map((label, i) => (
+          <button class="pin" data-read={i} type="button" hidden>
+            <i aria-hidden="true"></i>
+            {label}
+          </button>
+        ))}
+      </div>
+      <button type="button" class="reset" data-clear hidden>
+        <svg
+          width="22"
+          height="22"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <path d="M4 10a8.4 8.4 0 1 1 3.1 8.9M4 4v7h7" />
+        </svg>
+        {c.reset}
+      </button>
+    </div>
+  </div>
+  <p class="visually-hidden" aria-live="polite" aria-atomic="true" data-live></p>
+  <div class="companion">
+    <div class="pass">
+      <h2>{c.share}</h2>
+      <p>{c.prompt}</p>
+      <button type="button" data-pass>
+        <span>{c.second}</span>
+        <span aria-hidden="true">↗</span>
+      </button>
+    </div>
+    <div class="research">
+      <p>{c.caption}</p>
+      <a href={motionSmith.project}>
+        {c.work} <span aria-hidden="true">↗</span>
+      </a>
+      <a href="/blog/what-my-best-answer-could-not-see/">
+        {c.essay} <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<script>
+  const host = document.querySelector<HTMLElement>('[data-glance]')!;
+  const text: Record<string, string> = JSON.parse(host.dataset.labels!);
+  const land = host.querySelector<HTMLButtonElement>('[data-land]')!;
+  const art = host.querySelector<SVGSVGElement>('[data-print]')!;
+  const iris = art.querySelector<SVGCircleElement>('[data-iris]')!;
+  const cursor = art.querySelector<SVGGElement>('[data-aim]')!;
+  const marks = [...art.querySelectorAll<SVGGElement>('[data-spot]')];
+  const keys = [...host.querySelectorAll<HTMLButtonElement>('[data-read]')];
+  const trace = host.querySelector<HTMLButtonElement>('[data-trace]')!;
+  const reset = host.querySelector<HTMLButtonElement>('[data-clear]')!;
+  const pass = host.querySelector<HTMLButtonElement>('[data-pass]')!;
+  const cue = host.querySelector<HTMLElement>('[data-cue]')!;
+  const live = host.querySelector<HTMLElement>('[data-live]')!;
+  const description = host.querySelector('#gl-description')!;
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+
+  type Point = { x: number; y: number };
+  const center = { x: 800, y: 350 };
+  let pointer = center;
+  let face = false;
+  let waiting = false;
+  let spots: Point[] = [];
+  let frame = 0;
+
+  function stamp(target: SVGElement, point: Point) {
+    target.setAttribute('transform', `translate(${point.x} ${point.y})`);
+    target.setAttribute('visibility', 'visible');
+  }
+  function fromScreen(x: number, y: number) {
+    return new DOMPoint(x, y).matrixTransform(art.getScreenCTM()!.inverse());
+  }
+  function show(next: boolean, at: Point, animate = true) {
+    cancelAnimationFrame(frame);
+    const before = face;
+    face = next;
+    const area = land.getBoundingClientRect();
+    const radius = Math.hypot(area.width, area.height) / art.getScreenCTM()!.a;
+    iris.setAttribute('cx', String(at.x));
+    iris.setAttribute('cy', String(at.y));
+    function paint(t: number) {
+      const amount = 1 - (1 - t) ** 2;
+      iris.setAttribute(
+        'r',
+        String(t === 1 ? (face ? 5000 : 0) : radius * (face ? amount : 1 - amount)),
+      );
+    }
+    if (animate && before !== face && !reduced.matches) {
+      const start = performance.now();
+      const move = (now: number) => {
+        const t = Math.max(0, Math.min(1, (now - start) / 940));
+        paint(t);
+        frame = t < 1 ? requestAnimationFrame(move) : 0;
+      };
+      move(start);
+    } else {
+      paint(1);
+      frame = 0;
+    }
+    trace.querySelector('span')!.textContent = face
+      ? text.coast
+      : spots.length && !waiting
+        ? text.profiles
+        : text.reveal;
+    description.textContent = face ? text.faces : text.image;
+    cue.textContent = waiting
+      ? text.instruction
+      : spots.length === 2
+        ? text.together
+        : spots.length
+          ? text.another
+          : text.instruction;
+    keys.forEach((button, index) => {
+      button.hidden = waiting || !spots[index];
+      marks[index].removeAttribute('data-highlight');
+      if (button.hidden) marks[index].setAttribute('visibility', 'hidden');
+      else stamp(marks[index], spots[index]);
+    });
+    reset.hidden = (!spots.length || waiting) && !face;
+    pass.querySelector('span')!.textContent =
+      !spots.length || waiting ? text.instruction : pass.dataset.label!;
+  }
+  function mark(p: Point) {
+    cursor.setAttribute('visibility', 'hidden');
+    if (spots.length) {
+      spots[1] = p;
+      live.textContent = text.both;
+    } else {
+      spots[0] = p;
+      live.textContent = text.marked;
+    }
+    waiting = false;
+    show(!face, p);
+  }
+  function moveCursor(point: Point) {
+    const box = land.getBoundingClientRect();
+    const a = fromScreen(box.left + 12, box.top + 12);
+    const b = fromScreen(box.right - 12, box.bottom - 12);
+    pointer = {
+      x: Math.max(a.x, Math.min(b.x, point.x)),
+      y: Math.max(a.y, Math.min(b.y, point.y)),
+    };
+    stamp(cursor, pointer);
+  }
+  land.addEventListener('pointermove', (e) => {
+    if (e.pointerType === 'mouse') moveCursor(fromScreen(e.clientX, e.clientY));
+  });
+  land.addEventListener('pointerleave', () => cursor.setAttribute('visibility', 'hidden'));
+  land.addEventListener('blur', () => cursor.setAttribute('visibility', 'hidden'));
+  land.addEventListener('focus', () => {
+    if (land.matches(':focus-visible')) moveCursor(pointer);
+  });
+  land.addEventListener('keydown', (e) => {
+    const step = e.shiftKey ? 80 : 24;
+    const offsets: Record<string, number[]> = {
+      ArrowRight: [step, 0],
+      ArrowLeft: [-step, 0],
+      ArrowUp: [0, -step],
+      ArrowDown: [0, step],
+    };
+    if (!Object.hasOwn(offsets, e.key)) return;
+    e.preventDefault();
+    const [dx, dy] = offsets[e.key];
+    moveCursor({ x: pointer.x + dx, y: pointer.y + dy });
+  });
+  land.addEventListener('click', (e) => {
+    const p = e.detail ? fromScreen(e.clientX, e.clientY) : pointer;
+    pointer = p;
+    mark(p);
+  });
+  keys.forEach((button, i) =>
+    button.addEventListener('click', () => {
+      const point = spots[i];
+      show(false, point);
+      marks[i].setAttribute('data-highlight', '');
+      if (!reduced.matches)
+        marks[i].querySelector('circle')!.animate(
+          [
+            { r: '30px', opacity: 1 },
+            { r: '68px', opacity: 0 },
+          ],
+          { duration: 720, iterations: 2 },
+        );
+      live.textContent = button.textContent;
+      pointer = point;
+    }),
+  );
+  trace.addEventListener('click', () => {
+    show(!face, spots.at(-1) ?? center);
+    live.textContent = face ? text.faces : text.unchanged;
+  });
+  reset.addEventListener('click', () => {
+    spots = [];
+    pointer = center;
+    waiting = false;
+    show(false, center, false);
+    live.textContent = text.instruction;
+    land.focus({ preventScroll: true });
+  });
+  pass.dataset.label = pass.querySelector('span')!.textContent!;
+  pass.querySelector('span')!.textContent = text.instruction;
+  pass.addEventListener('click', () => {
+    if (spots.length) {
+      spots = [spots[0]];
+      waiting = true;
+      show(false, center, false);
+      live.textContent = text.hidden;
+    }
+    pointer = center;
+    host.scrollIntoView({ behavior: reduced.matches ? 'instant' : 'smooth', block: 'start' });
+    land.focus({ preventScroll: true });
+  });
+  if ('IntersectionObserver' in window)
+    new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting && frame) show(face, center, false);
+    }).observe(land);
+  land.disabled = false;
+  host.setAttribute('data-on', '');
+</script>
+<style>
+  .glance {
+    --oat: #fff3d7;
+    --blue: #112957;
+    --indigo: #0c2252;
+    --flame: #be321a;
+    --edge: max(6vw, calc((100vw - 1550px) / 2));
+    background: var(--oat);
+    color: var(--blue);
+    overflow: clip;
+  }
+  .opening {
+    min-height: clamp(650px, calc(100svh - var(--header-height)), 1100px);
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+  }
+  .editorial {
+    display: flex;
+    justify-content: space-between;
+    gap: 5vw;
+    align-items: center;
+    padding: clamp(36px, 5.6svh, 76px) var(--edge) clamp(24px, 3.4svh, 43px);
+  }
+  h1,
+  h2 {
+    font: 460 clamp(60px, 6.9vw, 127px)/0.9 var(--font-display);
+    letter-spacing: -0.052em;
+  }
+  h1 em {
+    display: block;
+    color: var(--flame);
+    font-weight: 445;
+  }
+  .copy {
+    font-size: clamp(18px, 1.58vw, 27px);
+    max-width: 22em;
+    line-height: 1.32;
+    letter-spacing: -0.022em;
+    text-wrap: pretty;
+    padding-right: 1em;
+  }
+  .instruction {
+    display: flex;
+    align-items: center;
+    gap: 0.52em;
+    color: var(--flame);
+    margin-top: 0.86em;
+    font-weight: 685;
+  }
+  .instruction svg {
+    flex: none;
+  }
+  .glance button {
+    color: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+    min-height: 44px;
+  }
+  .glance .land {
+    position: relative;
+    display: block;
+    width: 100%;
+    min-height: clamp(360px, 30vw, 610px);
+    overflow: hidden;
+    cursor: crosshair;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    background: linear-gradient(var(--oat) 40%, var(--indigo) 40%);
+  }
+  .glance :global([data-highlight] circle:last-child) {
+    fill: #fff;
+  }
+  .glance .land:focus-visible {
+    outline: 4px dashed #f25735;
+    outline-offset: -5px;
+  }
+  .rail {
+    background: var(--indigo);
+    padding: 14px var(--edge) 26px;
+    color: var(--oat);
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    font-weight: 630;
+    font-size: clamp(17px, 1.39vw, 24px);
+    letter-spacing: -0.014em;
+  }
+  .rail button,
+  .pass button,
+  .research a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6em;
+    letter-spacing: -0.02em;
+    cursor: pointer;
+    min-height: 44px;
+    text-decoration: underline;
+    text-underline-offset: 0.23em;
+    text-decoration-thickness: 1px;
+  }
+  .rail button:focus-visible,
+  .companion :is(a, button):focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+  .rail .trace {
+    color: #ffdb7e;
+  }
+  .trace svg {
+    transition: transform 0.3s;
+  }
+  .ledger {
+    display: flex;
+    gap: 1.5em;
+    margin-inline: auto;
+  }
+  .rail .pin {
+    font-size: 0.94em;
+    gap: 0.4em;
+  }
+  .pin i {
+    display: block;
+    width: 1em;
+    height: 1em;
+    border-radius: 50%;
+    border: 3px solid #ffcf42;
+  }
+  .pin[data-read='1'] i {
+    border-color: #7af5dc;
+  }
+  .rail .reset {
+    font-weight: 550;
+  }
+  .companion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 9vw;
+    padding: clamp(60px, 7vw, 112px) var(--edge);
+    font-size: clamp(19px, 1.51vw, 25px);
+    line-height: 1.42;
+    letter-spacing: -0.018em;
+    align-items: center;
+  }
+  h2 {
+    max-width: 12em;
+    font-size: clamp(42px, 4.7vw, 80px);
+    line-height: 1;
+    letter-spacing: -0.042em;
+    text-wrap: balance;
+  }
+  .pass p {
+    margin: 1.1em 0 0.72em;
+    max-width: 24em;
+  }
+  .glance .pass button,
+  .research a {
+    color: var(--flame);
+    font-weight: 660;
+    text-align: left;
+  }
+  .research p {
+    font: 410 clamp(27px, 2.5vw, 44px)/1.19 var(--font-display);
+    letter-spacing: -0.032em;
+    margin-bottom: 0.71em;
+  }
+  .research a {
+    width: fit-content;
+    display: flex;
+  }
+  .companion [aria-hidden] {
+    font-size: 1.25em;
+    transition: transform 0.2s ease;
+  }
+  .glance:not([data-on]) :is(.instruction, .rail, .pass) {
+    display: none;
+  }
+  .glance:not([data-on]) .land {
+    cursor: default;
+    pointer-events: none;
+  }
+  .glance:not([data-on]) .companion {
+    display: block;
+  }
+  @media (hover: hover) {
+    .rail button:hover,
+    .rail button:hover svg {
+      color: #fff;
+    }
+    .trace:hover svg {
+      transform: scale(1.15);
+    }
+    .companion :is(button, a):hover [aria-hidden] {
+      transform: translate(3px, -3px);
+    }
+  }
+  @media (max-width: 950px) {
+    .copy {
+      max-width: 20em;
+      padding: 0;
+    }
+    .editorial {
+      gap: 3vw;
+    }
+    .glance {
+      --edge: 4.5vw;
+    }
+  }
+  @media (max-width: 760px) {
+    .opening {
+      min-height: auto;
+      grid-template-rows: auto auto auto;
+    }
+    .editorial {
+      display: block;
+      text-align: center;
+      padding: clamp(32px, 5svh, 50px) 4.8vw 24px;
+    }
+    h1 {
+      font-size: clamp(50px, 14.6vw, 81px);
+      line-height: 0.94;
+    }
+    .copy {
+      font-size: clamp(17px, 4.61vw, 21px);
+      max-width: 24em;
+      margin: 20px auto 0;
+      text-wrap: balance;
+    }
+    .instruction {
+      justify-content: center;
+      margin-top: 0.84em;
+    }
+    .instruction svg {
+      width: 24px;
+      height: 24px;
+    }
+    .glance .land {
+      min-height: 0;
+      height: min(87vw, 510px);
+    }
+    .rail {
+      padding: 9px var(--edge) 20px;
+      gap: 0 12px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .rail .trace {
+      margin-inline: auto;
+    }
+    .ledger {
+      order: 2;
+      flex: 1 0 100%;
+      justify-content: center;
+    }
+    .rail:has([data-clear]:not([hidden])) .trace {
+      margin-inline: 0;
+    }
+    .companion {
+      grid-template-columns: 1fr;
+      gap: 2em;
+      padding-inline: 6vw;
+    }
+    .pass p {
+      margin: 0.8em 0 0.6em;
+    }
+    .research {
+      border-top: 1px solid #14245959;
+      padding-top: 2em;
+    }
+  }
+  @media (max-width: 360px) {
+    .editorial {
+      padding-block: 26px 17px;
+    }
+    .copy {
+      margin-top: 14px;
+    }
+    .rail {
+      font-size: 16px;
+      gap: 0 8px;
+    }
+    .trace svg {
+      width: 22px;
+    }
+  }
+</style>

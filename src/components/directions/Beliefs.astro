@@ -1,0 +1,250 @@
+---
+import { home } from '@/lib/data';
+import Sign from './Sign.astro';
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const { beliefs } = home;
+const selected = beliefs.findIndex((b) => [...b.studies, ...b.related].includes(slug));
+---
+
+<section id="beliefs" aria-labelledby="belief-heading">
+  <div class="inside">
+    <div>
+      <h2 id="belief-heading">What I believe</h2>
+      <div
+        class="choices"
+        role="tablist"
+        aria-labelledby="belief-heading"
+        aria-orientation="vertical"
+      >
+        {beliefs.map((b, i) => (
+          <button
+            type="button"
+            role="tab"
+            id={'belief-tab-' + b.id}
+            aria-selected={i === selected ? 'true' : 'false'}
+            aria-controls={'belief-' + b.id}
+            tabindex={i === selected ? 0 : -1}
+            aria-label={b.label}
+          >
+            <Sign id={b.id} />
+            <span>{b.label}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+    <div class="statements">
+      {beliefs.map((b, i) => (
+        <div
+          role="tabpanel"
+          id={'belief-' + b.id}
+          tabindex="0"
+          aria-labelledby={'belief-tab-' + b.id}
+          class:list={{ chosen: i === selected }}
+        >
+          <h3>{b.title}</h3>
+          <p>{b.text}</p>
+          <a href={b.reading.href}>
+            {b.reading.label}{' '}
+            <span aria-hidden="true">{b.reading.href.startsWith('#') ? '↓' : '↗'}</span>
+          </a>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
+<script>
+  const container = document.querySelector<HTMLElement>('#beliefs')!;
+  const tablist = container.querySelector('[role="tablist"]')!;
+  const tabs = Array.from(container.querySelectorAll<HTMLButtonElement>('[role="tab"]'));
+  const narrow = matchMedia('(max-width: 720px)');
+  function orient() {
+    tablist.setAttribute('aria-orientation', narrow.matches ? 'horizontal' : 'vertical');
+  }
+  orient();
+  narrow.addEventListener('change', orient);
+  function choose(index: number) {
+    tabs.forEach((tab, i) => {
+      const selected = i === index;
+      tab.tabIndex = selected ? 0 : -1;
+      tab.setAttribute('aria-selected', String(selected));
+      const sheet = document.getElementById(tab.getAttribute('aria-controls')!)!;
+      sheet.classList.toggle('chosen', selected);
+    });
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => choose(i));
+    tab.addEventListener('keydown', (e) => {
+      let k: number;
+      if (e.key === 'Home') k = 0;
+      else if (e.key === 'End') k = tabs.length - 1;
+      else if (e.key === (narrow.matches ? 'ArrowRight' : 'ArrowDown')) k = (i + 1) % tabs.length;
+      else if (e.key === (narrow.matches ? 'ArrowLeft' : 'ArrowUp'))
+        k = (i + tabs.length - 1) % tabs.length;
+      else return;
+      e.preventDefault();
+      choose(k);
+      tabs[k].focus();
+    });
+  });
+</script>
+<style>
+  #beliefs {
+    padding: clamp(3.4rem, 6vw, 6.5rem) var(--page-edge);
+    background: var(--paper);
+    color: var(--ink);
+    border-top: 1px solid var(--line);
+  }
+  .inside {
+    display: grid;
+    grid-template-columns: 27% minmax(0, 1fr);
+    align-items: center;
+    gap: 4%;
+    max-width: 1180px;
+    margin: auto;
+  }
+  h2 {
+    font: var(--head-weight) var(--step-2)/1.12 var(--title);
+    letter-spacing: -0.04em;
+  }
+  .choices {
+    display: grid;
+    gap: 0.26rem;
+    margin-top: 1.38rem;
+  }
+  button {
+    position: relative;
+    text-align: left;
+    border: 0;
+    background: transparent;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 46px;
+    min-width: 46px;
+    letter-spacing: -0.02em;
+    color: var(--muted);
+    font-size: 1.1rem;
+    font-weight: 520;
+  }
+  button:hover,
+  button[aria-selected='true'] {
+    color: var(--ink);
+  }
+  button[aria-selected='true'] {
+    font-weight: 730;
+  }
+  button:is(:hover, [aria-selected='true']) span {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.35rem;
+  }
+  button:not([aria-selected='true']):not(:hover) {
+    --sign: 1.65rem;
+  }
+  button:not([aria-selected='true']):not(:hover) :global(svg) {
+    margin-inline: 0.175rem;
+  }
+  .statements {
+    display: grid;
+    align-items: center;
+  }
+  .statements > div {
+    grid-area: 1/1;
+    visibility: hidden;
+  }
+  .statements > .chosen {
+    visibility: visible;
+    animation: enter 0.21s ease-out;
+  }
+  @keyframes enter {
+    from {
+      opacity: 0.4;
+      transform: translateY(6px);
+    }
+  }
+  h3 {
+    font: var(--head-weight) clamp(2.25rem, 3.85vw, 4rem)/1.04 var(--title);
+    max-width: 23ch;
+    text-wrap: balance;
+    letter-spacing: -0.045em;
+  }
+  p {
+    font-size: clamp(1.18rem, 1.56vw, 1.55rem);
+    letter-spacing: -0.018em;
+    line-height: 1.43;
+    max-width: 54ch;
+    margin-top: 1.1em;
+    text-wrap: pretty;
+    color: var(--ink-soft);
+  }
+  a {
+    display: inline-block;
+    margin-top: 0.6rem;
+    padding-block: 0.65rem;
+    min-height: 44px;
+    color: var(--reading-link);
+    font-weight: 600;
+    line-height: 1.34;
+    text-wrap: pretty;
+  }
+  a span {
+    white-space: nowrap;
+    display: inline-block;
+    margin-left: 0.08em;
+  }
+  :global(.no-js) .choices {
+    display: none;
+  }
+  :global(.no-js) .statements > div {
+    grid-area: auto;
+    visibility: visible;
+  }
+  :global(.no-js) .statements {
+    gap: 2rem;
+  }
+  @media (max-width: 850px) {
+    .inside {
+      grid-template-columns: 31% minmax(0, 1fr);
+    }
+  }
+  @media (max-width: 720px) {
+    .inside {
+      display: block;
+    }
+    .statements {
+      align-items: start;
+      margin-top: 1.75rem;
+    }
+    .choices {
+      display: flex;
+      justify-content: space-between;
+      max-width: 22rem;
+      margin-top: 1rem;
+    }
+    button {
+      justify-content: center;
+      min-height: 54px;
+    }
+    button span {
+      display: none;
+    }
+    button[aria-selected='true']::after {
+      position: absolute;
+      bottom: -1px;
+      content: '';
+      height: 3px;
+      background: currentColor;
+      width: 90%;
+    }
+    h3 {
+      font-size: clamp(2.05rem, 7vw, 3.15rem);
+    }
+    p {
+      font-size: 1.15rem;
+    }
+  }
+</style>

@@ -1,7 +1,7 @@
 ---
 import ThemeToggle from '../ThemeToggle.astro';
 import { site, home } from '@/lib/data';
-import { sequence } from '@/lib/directions';
+import { galleryURL, sequence } from '@/lib/directions';
 interface Props {
   preview: boolean;
   slug: string;
@@ -9,6 +9,7 @@ interface Props {
 const { preview, slug } = Astro.props;
 const cv = site.socials.find((s) => s.icon === 'cv')!;
 const links = [
+  ['Beliefs', '#beliefs'],
   ['What’s next', '#next-question'],
   ['Publications', '#publications'],
   ['Writing', '#writing'],
@@ -50,7 +51,7 @@ const links = [
       Search
     </a>
     {preview && (
-      <a href="/directions/" class="mobile preview">
+      <a href={galleryURL(slug)} class="mobile preview">
         All designs
       </a>
     )}
@@ -65,7 +66,7 @@ const links = [
     <ThemeToggle />
     {preview && (
       <a
-        href="/directions/"
+        href={galleryURL(slug)}
         class="preview grid"
         title="All designs"
         aria-label={`All designs, current design ${sequence.indexOf(slug) + 1} of ${sequence.length}`}
@@ -234,7 +235,7 @@ const links = [
       margin-top: 3px;
     }
   }
-  @media (max-width: 880px) {
+  @media (max-width: 965px) {
     .mobile {
       display: flex;
       align-items: center;

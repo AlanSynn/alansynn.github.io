@@ -1,0 +1,43 @@
+name: The Moment I’d Keep
+summary: I want people to be able to show a motion editor what feels right, even when they can’t explain why.
+gesture: Catch an instant in the flock and keep the seconds around it.
+accent: '#ff952d'
+copy:
+  title: Which moment
+  word: stays
+  end: with you?
+  intro: I’m
+  who: I make tools for working with motion. I want you to be able to say “that bit” and have a way to hold on to it.
+  sky: A murmuration of dark birds sweeping across an apricot sky above city rooftops.
+  catch: Keep this moment
+  other: Choose another
+  loop: Your loop
+  play: Play
+  pause: Pause
+  here: Find my moment
+  scrub: Move through the flight
+  caption: An animated study of a flock at dusk.
+  instant: Moment kept.
+  look: Trim the loop
+  skyHint: Tap the sky to keep an instant.
+  lead: How much of it matters?
+  walk: A moment can start long before you notice it. Keep an instant above, then change how far you want to go back.
+  made: The gold line marks your instant. Choose how soon the loop begins and how long to stay after it.
+  preview: Selected loop
+  seek: Scrub through the selected loop
+  before: Before
+  after: After
+  save: Save GIF
+  share: Copy loop link
+  copied: Link copied
+  linkField: Link to your loop
+  saving: Drawing frames…
+  ready: GIF ready
+  failed: Couldn’t save the animation. Try again.
+  sample: Try this example or go back and catch your own.
+  original: Back to the full flight
+  private: Your browser makes the GIF. The link contains only the timing.
+  article: I can point to it.
+  story: I can show you exactly where the flock seems to hold its breath. I’m less sure I could write down a rule for finding it again.
+  bridge: In MotionSmith, artists could sketch how they wanted a machine to move. I want to take that exchange further. Could I hand an editor a moment like this and ask it to keep whatever caught my eye?
+  link: Explore MotionSmith

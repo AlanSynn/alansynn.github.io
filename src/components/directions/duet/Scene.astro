@@ -1,0 +1,605 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import Dancer from './Dancer.astro';
+import { rest } from './pose';
+const c = directions.duet.copy;
+---
+
+<div class="duet">
+  <section id="dance" aria-labelledby="dance-title">
+    <div class="dance-intro">
+      <h1 id="dance-title">
+        {c.lead} <em>{c.ask}</em>
+      </h1>
+      <p>
+        {c.first} <b>{site.short_name}.</b> {c.purpose}
+      </p>
+    </div>
+    <div class="performance" role="group" aria-label={c.stage}>
+      <div class="proscenium">
+        <svg
+          class="players"
+          viewBox="0 0 1200 530"
+          preserveAspectRatio="none"
+          role="img"
+          aria-label={c.description}
+        >
+          <circle fill="#ffda6d" cx="600" cy="260" r="246" />
+          <Dancer blue={false} />
+          <Dancer blue={true} />
+          <g
+            class="flare"
+            opacity="0"
+            stroke="var(--ink-duet)"
+            stroke-width="4"
+            stroke-linecap="round"
+          >
+            <path d="M-11 -28L-23 -43M2 -30L4 -55M15 -24L28 -34" />
+          </g>
+        </svg>
+        <div
+          role="slider"
+          tabindex="0"
+          data-reach
+          hidden
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow="46"
+          aria-label={c.hand}
+          aria-describedby="reach-keys"
+          style={`left:${rest[0].x / 12}%;top:${rest[0].y / 5.3}%`}
+        >
+          <svg
+            viewBox="0 0 68 68"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.3"
+            aria-hidden="true"
+          >
+            <circle cx="34" cy="34" r="31" stroke-dasharray="3 5" stroke-linecap="round" />
+            <path
+              d="M24 19L34 13L44 19M24 50L34 56L44 50"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+      </div>
+    </div>
+    <div class="invitation" hidden>
+      <p id="duet-cue" data-wait={c.cue} data-hold={c.heldCue} data-invite={c.inviteCue}>
+        {c.cue}
+      </p>
+      <div class="duet-actions">
+        <button
+          type="button"
+          class="offer"
+          data-wait={c.offer}
+          data-invite={c.accept}
+          data-hold={c.leave}
+        >
+          <span>{c.offer}</span>
+          <svg
+            width="21"
+            height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M2 12h19m-7-7 7 7-7 7" />
+          </svg>
+        </button>
+        <button type="button" class="lead" data-invite={c.follow} data-room={c.room}>
+          {c.follow}
+        </button>
+        <button type="button" class="restart">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M3 8a7.3 7.3 0 1 1 .7 6M3 2V8H9" />
+          </svg>
+          {c.reset}
+        </button>
+      </div>
+      <p id="reach-keys" class="visually-hidden">
+        {c.keys}
+      </p>
+      <span
+        class="visually-hidden"
+        role="status"
+        data-description
+        data-resting={c.resting}
+        data-noticed={c.noticed}
+        data-held={c.held}
+        data-parted={c.parted}
+        data-invited={c.invited}
+      ></span>
+    </div>
+  </section>
+  <section class="next-beat" aria-labelledby="duet-proof">
+    <div>
+      <h2 id="duet-proof">{c.next}</h2>
+      <button type="button" class="again" hidden>
+        {c.again}
+        <span aria-hidden="true">↑</span>
+      </button>
+    </div>
+    <div>
+      <p>{c.proof}</p>
+      <p>{c.idea}</p>
+      <a href={motionSmith.project}>
+        {c.link}
+        <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+</div>
+<script>
+  import { rest, far, near, clamp, pose } from './pose';
+  const scene = document.querySelector<HTMLElement>('.duet')!;
+  const stage = scene.querySelector<HTMLElement>('.proscenium')!;
+  const grip = scene.querySelector<HTMLElement>('[data-reach]')!;
+  const cue = scene.querySelector<HTMLElement>('#duet-cue')!;
+  const action = scene.querySelector<HTMLButtonElement>('.offer')!;
+  const other = scene.querySelector<HTMLButtonElement>('.lead')!;
+  const description = scene.querySelector<HTMLElement>('[data-description]')!;
+  const flare = scene.querySelector<SVGGElement>('.flare')!;
+  const dancers = [...stage.querySelectorAll('[data-dancer]')].map((group) =>
+    [...group.querySelectorAll<SVGElement>('[data-d], [data-t]')].map((el) => ({
+      el,
+      key: (el.dataset.d ?? el.dataset.t) as keyof ReturnType<typeof pose>,
+      attr: el.dataset.d ? 'd' : 'transform',
+    })),
+  );
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const hand = { ...rest[0] };
+  let invited = false;
+  let parted = false;
+  let partedTime = 0;
+  let nearTime = 0;
+  let lift = 0;
+  let frame = 0;
+  let previous = 0;
+  let visible = false;
+  let dragging = false;
+  let notice = 0;
+  const positions = rest.map((h) => ({ ...h }));
+
+  // The second dancer needs an offer to last for a moment. Once contact is made,
+  // they can initiate a lift. Withdrawing breaks contact and leaves an invitation.
+  function advance(now: number) {
+    frame = 0;
+    const instant = reduced.matches;
+    const dt = Math.max(0, Math.min(60, previous ? now - previous : 16));
+    previous = now;
+    const close = hand.x > near - 20;
+    nearTime = close ? nearTime + dt : 0;
+    const holding = close && (instant || nearTime > 235);
+    const offer = clamp((hand.x - rest[0].x) / (near - rest[0].x), 0, 1);
+    if (parted && !close) {
+      partedTime += dt;
+      if (instant || partedTime > 650) {
+        parted = false;
+        invited = true;
+      }
+    }
+    const active = invited;
+    const attention = active ? 1 : offer;
+    const approaching = close && !holding;
+    let changing = approaching || parted;
+    const follow = (from: number, to: number, delay: number) => {
+      if (instant || Math.abs(to - from) < 0.04) return to;
+      changing = true;
+      return to + (from - to) * Math.exp(-dt / delay);
+    };
+    notice = follow(notice, attention, 100);
+    // A small delay separates noticing, reaching and leading.
+    const liftGoal = holding && (instant || nearTime > 580) ? 1 : 0;
+    if (holding && !liftGoal) changing = true;
+    lift = follow(lift, liftGoal, 180);
+    const x = hand.x - lift * 5;
+    const y = hand.y - lift * clamp(hand.y - 136, 0, 56);
+    const targetX = parted ? 482 : active ? 604 : rest[1].x + notice * 72;
+    const targetY = parted ? 273 : active ? 191 : rest[1].y + notice * (hand.y - rest[1].y + 35);
+    const left = positions[0],
+      right = positions[1];
+    left.x = follow(left.x, x, dragging ? 12 : 105);
+    left.y = follow(left.y, y, dragging ? 12 : 100);
+    right.x = follow(right.x, holding ? 1200 - left.x : targetX, holding ? 60 : 156);
+    right.y = follow(right.y, holding ? left.y : targetY, holding ? 72 : 176);
+    positions.forEach((pos, i) => {
+      const attributes = pose(pos, i ? notice : offer, i === 1);
+      dancers[i].forEach(({ el, key, attr }) => el.setAttribute(attr, attributes[key]));
+    });
+    grip.style.left = left.x / 12 + '%';
+    grip.style.top = left.y / 5.3 + '%';
+    grip.setAttribute('aria-valuenow', String(Math.round(((hand.x - far) / (near - far)) * 100)));
+    const meeting = holding && Math.hypot(1200 - left.x - right.x, left.y - right.y) < 16;
+    flare.setAttribute('transform', `translate(${left.x} ${left.y})`);
+    flare.setAttribute('opacity', meeting ? '1' : '0');
+    const mode = close ? 'hold' : active ? 'invite' : 'wait';
+    if (scene.dataset.mode !== mode) {
+      scene.dataset.mode = mode;
+      cue.textContent = cue.dataset[mode]!;
+      action.querySelector('span')!.textContent = action.dataset[mode]!;
+      other.textContent = (mode === 'invite' ? other.dataset.room : other.dataset.invite)!;
+    }
+    const meaning = meeting
+      ? 'held'
+      : close || offer > 0.1
+        ? 'noticed'
+        : invited
+          ? 'invited'
+          : parted
+            ? 'parted'
+            : 'resting';
+    if (description.textContent !== description.dataset[meaning])
+      description.textContent = description.dataset[meaning]!;
+    if (changing && visible && !document.hidden) frame = requestAnimationFrame(advance);
+  }
+  function update() {
+    if (frame) return;
+    previous = 0;
+    advance(performance.now());
+  }
+  function reach(x: number, y: number) {
+    if (hand.x > near - 20 && x <= near - 20) {
+      parted = nearTime > 235 || reduced.matches;
+      partedTime = 0;
+      invited = false;
+    }
+    if (x > near - 20) parted = false;
+    hand.x = clamp(x, far, near);
+    hand.y = clamp(y, 135, 294);
+    update();
+  }
+  function offer() {
+    if (hand.x > near - 20) reach(far + 10, 272);
+    else reach(near, invited || parted ? 191 : 221);
+  }
+  function lead() {
+    invited = true;
+    parted = false;
+    Object.assign(hand, { x: far + 25, y: 253 });
+    update();
+  }
+  function reset() {
+    invited = false;
+    parted = false;
+    Object.assign(hand, rest[0]);
+    update();
+  }
+  action.addEventListener('click', offer);
+  other.addEventListener('click', () => (scene.dataset.mode === 'invite' ? reset() : lead()));
+  scene.querySelector('.restart')!.addEventListener('click', reset);
+  scene.querySelector('.again')!.addEventListener('click', () => {
+    lead();
+    scene.scrollIntoView({ block: 'start' });
+    action.focus({ preventScroll: true });
+  });
+  grip.addEventListener('keydown', (e) => {
+    switch (e.key) {
+      case 'ArrowLeft':
+        reach(hand.x - 18, hand.y);
+        break;
+      case 'ArrowRight':
+        reach(hand.x + 18, hand.y);
+        break;
+      case 'ArrowUp':
+        reach(hand.x, hand.y - 18);
+        break;
+      case 'ArrowDown':
+        reach(hand.x, hand.y + 18);
+        break;
+      case 'Home':
+        reach(far, 265);
+        break;
+      case 'End':
+        reach(near, 190);
+        break;
+      case 'Enter':
+      case ' ':
+        offer();
+        break;
+      case 'Escape':
+        reset();
+        break;
+      default:
+        return;
+    }
+    e.preventDefault();
+  });
+  let grabX = 0,
+    grabY = 0,
+    moved = false;
+  grip.addEventListener('pointerdown', (e) => {
+    if (!e.isPrimary || e.button !== 0) return;
+    dragging = true;
+    grabX = e.clientX;
+    grabY = e.clientY;
+    moved = false;
+    grip.setPointerCapture(e.pointerId);
+  });
+  grip.addEventListener('pointermove', (e) => {
+    if (!grip.hasPointerCapture(e.pointerId)) return;
+    if (!moved && Math.hypot(e.clientX - grabX, e.clientY - grabY) < 4) return;
+    moved = true;
+    const r = stage.getBoundingClientRect();
+    reach(((e.clientX - r.left) / r.width) * 1200, ((e.clientY - r.top) / r.height) * 530);
+  });
+  grip.addEventListener('pointerup', (e) => {
+    if (grip.hasPointerCapture(e.pointerId) && !moved) offer();
+  });
+  grip.addEventListener('lostpointercapture', () => (dragging = false));
+  function watch() {
+    cancelAnimationFrame(frame);
+    frame = 0;
+    if (visible && !document.hidden) update();
+  }
+  new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    watch();
+  }).observe(stage);
+  document.addEventListener('visibilitychange', watch);
+  reduced.addEventListener('change', watch);
+  scene.querySelectorAll<HTMLElement>('[hidden]').forEach((el) => (el.hidden = false));
+  update();
+</script>
+<style>
+  .duet {
+    --ink-duet: #251627;
+    --red: #cc2914;
+    --blue: #2736ba;
+    font-family: var(--font-body);
+  }
+  #dance {
+    background: #fff3da;
+    color: var(--ink-duet);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: clamp(16px, 2svh, 34px);
+    min-height: min(calc(100svh - var(--header-height)), 78vw);
+    padding-block: clamp(32px, 5vh, 76px) clamp(32px, 4.7vh, 69px);
+    isolation: isolate;
+    position: relative;
+    overflow: clip;
+  }
+  .dance-intro {
+    text-align: center;
+    padding-inline: var(--page-edge);
+  }
+  .dance-intro h1,
+  .next-beat h2 {
+    font: 510 clamp(4rem, 6.9vw, 10rem)/1 var(--font-display);
+    letter-spacing: -0.064em;
+    text-wrap: balance;
+  }
+  .dance-intro em {
+    font-weight: 455;
+    color: var(--blue);
+  }
+  .dance-intro p {
+    font-size: clamp(1.16rem, 1.6vw, 1.85rem);
+    margin: 0.66em auto 0;
+    letter-spacing: -0.022em;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  .performance {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    min-height: 30vw;
+    max-height: 45vw;
+  }
+  .proscenium {
+    flex: none;
+    position: relative;
+    width: min(100%, 130svh);
+    min-height: 100%;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .players {
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    top: 0;
+    left: 0;
+  }
+  [data-reach] {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    width: clamp(58px, 5vw, 90px);
+    aspect-ratio: 1;
+    cursor: grab;
+    border-radius: 50%;
+    color: var(--ink-duet);
+    touch-action: none;
+  }
+  [data-reach] svg {
+    display: block;
+    width: 100%;
+    transform: rotate(90deg);
+  }
+  [data-reach]:active {
+    cursor: grabbing;
+  }
+  [data-reach]:hover,
+  [data-reach]:focus-visible {
+    background: #fff9e34d;
+  }
+  .duet[data-mode='hold'] [data-reach]:not(:hover, :focus-visible) {
+    opacity: 0.38;
+  }
+  .duet button,
+  .duet a {
+    border: 0;
+    padding: 0;
+    background: none;
+    color: inherit;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5em;
+    font-size: clamp(1.05rem, 1.25vw, 1.4rem);
+    font-weight: 650;
+    min-height: 46px;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    text-decoration: none;
+  }
+  .duet button:hover,
+  .duet a:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.24em;
+  }
+  .invitation,
+  .duet-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(18px, 2.4vw, 46px);
+  }
+  .invitation {
+    padding: 0 var(--page-edge);
+    font-size: clamp(1.1rem, 1.34vw, 1.6rem);
+    letter-spacing: -0.02em;
+  }
+  .duet-actions .offer {
+    background: var(--ink-duet);
+    color: #fff5dd;
+    padding: 0 1.35em;
+    min-height: 54px;
+    border-radius: 30px;
+  }
+  .duet-actions .offer:hover {
+    background: var(--red);
+    text-decoration: none;
+  }
+  .duet[data-mode='hold'] .offer svg {
+    transform: rotate(180deg);
+  }
+  .duet-actions .lead {
+    color: var(--blue);
+  }
+  .next-beat {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6vw;
+    padding: clamp(58px, 7vw, 130px) var(--page-edge);
+    align-items: start;
+    color: #fff3da;
+    background: #282397;
+  }
+  .next-beat h2 {
+    max-width: 9ch;
+  }
+  .next-beat p {
+    font-size: clamp(1.2rem, 1.6vw, 1.9rem);
+    line-height: 1.39;
+    letter-spacing: -0.025em;
+    max-width: 43ch;
+  }
+  .next-beat p + p {
+    margin-top: 0.85em;
+  }
+  .next-beat button,
+  .next-beat a {
+    margin-top: 1.4em;
+    color: #ffdc72;
+  }
+  @media (max-width: 880px) {
+    #dance {
+      min-height: calc(100svh - var(--header-height));
+    }
+    .performance {
+      max-height: 59vw;
+      min-height: 43vw;
+    }
+    .proscenium {
+      width: 120vw;
+    }
+    .dance-intro p {
+      max-width: 36ch;
+    }
+    .invitation {
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .next-beat {
+      grid-template-columns: 1fr;
+      gap: 2em;
+    }
+    .next-beat h2 {
+      max-width: none;
+    }
+  }
+  @media (max-width: 600px) {
+    #dance {
+      min-height: min(100svh - var(--header-height), 219vw);
+      gap: 16px;
+      padding-block: 32px 22px;
+    }
+    .dance-intro h1 {
+      font-size: clamp(2.8rem, 12.2vw, 4.25rem);
+      line-height: 0.99;
+    }
+    .dance-intro em {
+      display: block;
+    }
+    .dance-intro p {
+      margin-top: 1.1em;
+      font-size: 1.09rem;
+      max-width: 32ch;
+    }
+    .performance {
+      min-height: 68vw;
+      max-height: 100vw;
+    }
+    .proscenium {
+      width: 170vw;
+    }
+    .duet-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 4px 1.6rem;
+    }
+    .duet-actions .offer {
+      grid-column: 1/-1;
+    }
+    .duet-actions .restart {
+      font-weight: 500;
+    }
+    .invitation {
+      gap: 10px;
+      font-size: 1.05rem;
+    }
+    .next-beat h2 {
+      font-size: clamp(3rem, 12vw, 4.1rem);
+    }
+  }
+  @media (max-width: 600px) and (max-height: 710px) {
+    #dance {
+      padding-block: 22px 14px;
+      gap: 12px;
+    }
+    .dance-intro p {
+      margin-top: 0.55em;
+    }
+  }
+</style>

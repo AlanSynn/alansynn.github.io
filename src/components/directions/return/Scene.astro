@@ -1,0 +1,246 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import Yours from './Yours.astro';
+const c = directions.return.copy;
+---
+
+<section class="hero" data-hero aria-labelledby="return-title">
+  <canvas aria-hidden="true"></canvas>
+  <noscript>
+    <img
+      class="still"
+      src="/directions/return/still.webp"
+      alt={c.still}
+      width="1440"
+      height="828"
+    />
+  </noscript>
+  <button type="button" class="pad" data-tap aria-label={c.tap}></button>
+  <div class="words" data-words>
+    <h1 id="return-title">
+      {c.title1} <br />
+      <i>{c.title2}</i>
+    </h1>
+    <p>
+      {c.intro} <a href="#profile">{site.short_name}</a>. {c.stance}
+    </p>
+  </div>
+  <div class="foot" data-foot>
+    <p class="cue" data-cue aria-live="polite">
+      {c.cue}
+    </p>
+    <button type="button" data-again hidden>
+      {c.again}
+    </button>
+    <a href="#yours" data-next hidden>
+      {c.next}
+    </a>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+
+<Yours copy={c} />
+
+<section class="next">
+  <p>
+    {c.close1} <i>{c.close2}</i>
+  </p>
+  <p>
+    <a href={motionSmith.project}>{c.project}</a>
+    <a href="/blog/on-truth-computer-research">{c.essay}</a>
+  </p>
+</section>
+
+<style>
+  .hero {
+    --cream: #fff3da;
+    position: relative;
+    height: calc(100svh - var(--header-height));
+    min-height: 500px;
+    background: #2f4c40;
+    color: var(--cream);
+    overflow: hidden;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  canvas,
+  .pad {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  canvas {
+    transition: opacity 0.7s;
+  }
+  .hero:not([data-ready]) canvas {
+    opacity: 0; /* the sun comes out when everything is there */
+  }
+  .pad {
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    touch-action: pan-y;
+  }
+  .pad:focus-visible {
+    outline: 3px solid var(--cream);
+    outline-offset: -10px;
+  }
+  .still {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 72% 50%;
+  }
+  .hero:not([data-ready]) .foot {
+    visibility: hidden;
+  }
+  .words {
+    position: absolute;
+    left: var(--page-edge);
+    top: clamp(1.6rem, 9svh, 6rem);
+    pointer-events: none;
+  }
+  h1 {
+    font: 400 min(6.35vw, 13svh) / 0.94 var(--font-display);
+    letter-spacing: -0.045em;
+    white-space: nowrap;
+    padding-right: 0.2em;
+  }
+  .words p {
+    margin-top: 1.6rem;
+    max-width: 25em;
+    font-size: clamp(1.08rem, 1.36vw, 1.45rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  a {
+    color: inherit;
+    font-weight: 700;
+    pointer-events: auto;
+  }
+  .foot {
+    position: absolute;
+    left: var(--page-edge);
+    bottom: clamp(1.4rem, 5svh, 2.8rem);
+    width: 33vw;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem 1.4rem;
+    pointer-events: none;
+  }
+  .cue {
+    flex-basis: 100%;
+    font-weight: 700;
+    font-size: clamp(1.2rem, 1.65vw, 1.7rem);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  .foot button,
+  .foot a {
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--cream);
+    font: inherit;
+    font-weight: 700;
+    line-height: 48px;
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
+    text-decoration-thickness: 1.5px;
+    pointer-events: auto;
+  }
+  .foot [hidden] {
+    display: none;
+  }
+  .foot :hover:is(a, button) {
+    color: #ffd98a;
+  }
+  .hero :is(a, .foot button):focus-visible {
+    outline-color: var(--cream);
+  }
+  .next {
+    padding: clamp(3rem, 7vw, 6.4rem) var(--page-edge);
+    background: #16241d;
+    color: #fff3da;
+  }
+  .next p:first-child {
+    max-width: 19em;
+    font: 400 clamp(2.1rem, 4.6vw, 4.6rem) / 1.04 var(--font-display);
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .next p + p {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.8rem;
+    margin-top: 1.6rem;
+  }
+  .next a {
+    padding: 0.7rem 0;
+    font-size: 1.1rem;
+    text-underline-offset: 0.25em;
+  }
+  .next a:hover {
+    color: #ffd98a;
+  }
+  .next a:focus-visible {
+    outline-color: #fff3da;
+  }
+  @media (max-width: 859px) {
+    .hero {
+      min-height: 640px;
+    }
+    .still {
+      top: auto;
+      height: 52%;
+      object-position: 74% 0;
+      mask-image: linear-gradient(174deg, transparent 1%, #000 6%);
+    }
+    .words {
+      top: 1.4rem;
+      right: var(--page-edge);
+    }
+    h1 {
+      font-size: min(14.2vw, 6rem);
+    }
+    .words p {
+      margin-top: 0.8rem;
+      font-size: 1.08rem;
+      line-height: 1.38;
+    }
+    .foot {
+      right: var(--page-edge);
+      width: auto;
+      bottom: 0.8rem;
+      min-height: 5.4rem;
+      align-content: center;
+      gap: 0 1.4rem;
+    }
+    .cue {
+      font-size: 1.12rem;
+    }
+  }
+  @media (max-width: 359px) {
+    .hero {
+      min-height: 700px;
+    }
+  }
+</style>
+
+<script>
+  import { start as hero } from './hero';
+  import { start as yours } from './yours';
+  const pictures = '/directions/return/';
+  hero(document.querySelector<HTMLElement>('[data-hero]')!, pictures);
+  yours(document.querySelector<HTMLElement>('[data-yours]')!, pictures);
+</script>

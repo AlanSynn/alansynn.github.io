@@ -1,0 +1,96 @@
+---
+import { pose, rest } from './pose';
+interface Props {
+  blue: boolean;
+}
+const { blue } = Astro.props;
+const v = pose(rest[+blue], 0.3, blue);
+---
+
+<g
+  class:list={['dancer', { blue }]}
+  data-dancer
+  transform={blue ? 'translate(1200 0) scale(-1 1)' : undefined}
+>
+  <g fill="#452038" opacity=".12">
+    <ellipse cx="302" cy="510" rx="262" ry="10" />
+    <ellipse cx="431" cy="511" rx="85" ry="7" />
+  </g>
+  <path d={v.sash} data-d="sash" fill="var(--bright)" />
+  <g data-t="heel" transform={v.heel}>
+    <path d="M17-33L-28 17Q-56 44-50 47H-20L50 3Z" fill="var(--skin)" />
+    <path d="M-8-5Q-22 15-6 29L-15 46H-65Q-66 33-8-5" fill="var(--ink-duet)" />
+  </g>
+  <path d={v.backLeg} data-d="backLeg" fill="var(--suit)" />
+  <path d={v.backShade} data-d="backShade" fill="var(--deep)" />
+  <g data-t="feet" transform={v.feet}>
+    <path d="M-35-8L-39 27H24L-8-3Z" fill="var(--skin)" />
+    <path d="M-38 14Q-31 31 3 13L47 27Q69 35 58 39H-43Z" fill="var(--ink-duet)" />
+  </g>
+  <path d={v.frontLeg} data-d="frontLeg" fill="var(--suit)" />
+  <path d={v.frontShade} data-d="frontShade" fill="var(--deep)" />
+  <path d={v.backArm} data-d="backArm" fill="var(--skin)" />
+  <g data-t="backHand" transform={v.backHand} fill="var(--skin)">
+    <path d="M-7-8C10-8 5-20 18-22Q23-22 18-15L15-12L43-17Q48-16 44-12L27-6L52-7Q56-4 52-2L31 0L51 5Q55 9 49 10L26 6L41 14Q45 18 38 18Q7 7-7 8Z" />
+  </g>
+  <path d={v.neck} data-d="neck" fill="var(--skin)" />
+  <path d={v.upper} data-d="upper" fill="var(--top)" />
+  <path d={v.shadow} data-d="shadow" fill="var(--belt)" />
+  <g data-t="face" transform={v.face}>
+    {blue ? (
+      <path
+        fill="var(--ink-duet)"
+        d="M-33 13C-48 11-54-2-49-12Q-63-32-42-33Q-40-58-24-52Q-8-67 7-54Q27-61 34-45Q55-41 43-21Q38-13 21-14L-20 19Z"
+      />
+    ) : (
+      <g fill="var(--ink-duet)">
+        <path d="M-14-25C-56-97-108-10-193-19C-135-6-134-5-108-17Q-158 22-218 6C-118 61-101 0-26-2Z" />
+        <path d="M-26-20Q-71-45-114-9Q-63-25-29 1Z" fill="var(--suit)" />
+        <path d="M-46-7Q-56-41-26-48Q-7-46-9-24Z" />
+      </g>
+    )}
+    <path
+      fill="var(--skin)"
+      d="M-34-5Q-30-42 5-40Q28-38 32-17L35-3L46 7L36 9Q36 22 28 31Q26 39-2 31Q-32 17-34-5"
+    />
+    <path
+      fill="var(--ink-duet)"
+      d="M-14 20Q-11-9-3-9Q17-8 19-33Q41-19 43-27Q33-45 15-47Q-34-59-42-21Q-47 9-14 20Z"
+    />
+    <circle fill="var(--skin)" cx="-9" cy="1" r="9" />
+    <path
+      d="M15-8Q20-14 28-10M25 18Q29 21 35 16"
+      stroke="var(--ink-duet)"
+      stroke-width="2.7"
+      fill="none"
+      stroke-linecap="round"
+    />
+    <circle cx="24" cy="-3" r="2.9" fill="var(--ink-duet)" />
+    {!blue && <circle cx="-9" cy="13" r="7.5" stroke="#ffbf37" stroke-width="3.5" fill="none" />}
+    {blue && (
+      <path d="M-19-9Q-5-4 10-27Q38-19 41-35Q21-55 11-51Q-24-55-19-9Z" fill="var(--ink-duet)" />
+    )}
+  </g>
+  <path d={v.arm} data-d="arm" fill="var(--skin)" />
+  <g data-t="hand" transform={v.hand} fill="var(--skin)">
+    <path d="M-7-9C7-9 12-7 18-16Q25-22 26-17L21-6L44-8Q51-8 47-4L30 0L48 0Q51 3 46 5L29 7L42 8Q46 12 40 13L16 13Q2 9-7 8Z" />
+  </g>
+</g>
+<style>
+  .dancer {
+    --skin: #974329;
+    --suit: #f23f1d;
+    --top: #ff5634;
+    --deep: #be2140;
+    --bright: #ff7859;
+    --belt: #6a1230;
+  }
+  .blue {
+    --skin: #d57044;
+    --suit: #354ae0;
+    --top: #5188ff;
+    --deep: #261d83;
+    --bright: #7585fb;
+    --belt: #231550;
+  }
+</style>

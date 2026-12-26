@@ -1,0 +1,36 @@
+name: Across the Water
+summary: I want people to be able to send a movement as easily as a sentence, with every hesitation intact.
+gesture: Carry a light across the sky and watch the far shore answer.
+accent: '#ff9500'
+copy:
+  lead: Say it
+  finish: in motion.
+  first: I’m
+  purpose: I build graphics tools for the things I can show you more easily than I can say.
+  instruction: Drag the amber light. Let go to send.
+  keyboard: Use the arrow keys to move the light and Enter to send. Escape clears the motion.
+  handle: Amber signal lantern
+  picture: A warm lantern above a dark lake, with a lighthouse and illuminated windows across the water.
+  scene: A conversation in light
+  sample: Send a wave
+  replay: Replay
+  pause: Pause
+  resume: Resume
+  reset: Reset
+  recording: Release to send. Reset to start over.
+  keyboardSend: Press Enter to send or Escape to start over.
+  waiting: Watch for a reply from the far shore.
+  answering: The blue light repeats your gesture.
+  received: Your turn again. Move the light.
+  handoff: Pass it on
+  passTitle: A light for you.
+  passBody: Hand your screen to someone beside you. Let them see the gesture before you tell them what you meant.
+  playMessage: Play the message
+  return: Back to the lake
+  passing: Your message is ready.
+  playing: A gesture in light
+  after: What did you see?
+  proof: In MotionSmith, Tom Haney worked on a cheering figure. What made the arms read as a cheer was tied to the accent at the top of the lift.
+  idea: If I sent you just the upward sweep, would you recognize a cheer? I want to find out what has to survive the journey from one hand to another.
+  link: Watch the MotionSmith film
+  local: This gesture stays in this tab.

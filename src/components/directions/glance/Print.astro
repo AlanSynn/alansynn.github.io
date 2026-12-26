@@ -1,0 +1,325 @@
+---
+// Both impressions use the same two cut edges. Changing the ink only exposes
+// cues on one side of the edge or the other.
+const west =
+  'M-1650 122 L-25 121 Q65 124 135 148 Q260 136 350 101 C411 69 507 57 557 110 C590 148 603 192 607 215 Q607 230 595 244 Q586 257 599 277 L654 341 Q664 356 648 362 L614 370 Q607 380 619 397 Q629 408 603 417 Q620 424 613 437 Q592 448 598 468 Q610 522 551 530 L472 536 Q425 573 448 606 Q471 643 577 665 L648 717 H-1650 Z';
+const east =
+  'M-1650 55 H-40 L110 114 Q237 129 353 76 Q493 20 558 98 C586 131 590 178 588 207 Q602 217 595 238 Q586 255 598 276 Q621 315 652 332 Q666 350 649 358 L614 370 Q606 376 621 399 Q632 409 605 421 Q625 433 612 441 Q592 453 602 473 Q616 524 561 531 L498 536 Q472 581 501 608 Q537 637 655 678 L716 717 H-1650 Z';
+const reverse = 'translate(1600 -2) scale(-1 1)';
+let seed = 17;
+const rand = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const trees = [
+  [-375, 125, 0.75],
+  [-339, 128, 0.35],
+  [-331, 119, 0.51],
+  [-267, 120, 0.63],
+  [-244, 126, 0.7],
+  [-185, 128, 0.3],
+  [-155, 126, 0.85],
+  [-125, 129, 0.62],
+  [-102, 119, 0.37],
+  [-63, 133, 0.63],
+  [-48, 130, 0.46],
+  [-27, 111, 0.34],
+  [14, 137, 1],
+  [64, 141, 0.64],
+  [138, 152, 1.18],
+  [197, 158, 0.63],
+  [220, 154, 1.02],
+  [255, 143, 0.7],
+  [301, 134, 0.42],
+  [341, 114, 0.71],
+  [359, 112, 0.37],
+  [390, 100, 0.52],
+  [423, 96, 0.32],
+  [445, 87, 0.22],
+  [469, 92, 0.49],
+  [499, 88, 0.24],
+  [520, 98, 0.27],
+  [541, 107, 0.34],
+];
+const sides = [
+  { id: 'gp-west', transform: '', color: '#14388c' },
+  { id: 'gp-east', transform: reverse, color: '#173684' },
+];
+---
+
+<svg class="print" viewBox="0 0 1600 700" aria-hidden="true" data-print>
+  <defs>
+    <path id="gp-west" d={west} />
+    <path id="gp-east" d={east} />
+    <clipPath id="gp-cut">
+      <use href="#gp-west" />
+      <use href="#gp-east" transform={reverse} />
+    </clipPath>
+    <clipPath id="gp-iris">
+      <circle data-iris cx="800" cy="350" r="0" />
+    </clipPath>
+    <linearGradient id="gp-sky" x2="0" y2="1">
+      <stop stop-color="#fff3d7" />
+      <stop offset=".36" stop-color="#fff3d7" />
+      <stop offset="1" stop-color="#ffcf83" />
+    </linearGradient>
+    <linearGradient id="gp-ocean" x2="0" y2="1">
+      <stop stop-color="#7ad5cd" />
+      <stop offset="1" stop-color="#328bc1" />
+    </linearGradient>
+    <linearGradient id="gp-paper-edge" x2="0" y2="1">
+      <stop stop-color="#fff3d7" />
+      <stop offset="1" stop-color="#fff3d7" stop-opacity="0" />
+    </linearGradient>
+    <pattern id="gp-sand" width="109" height="113" patternUnits="userSpaceOnUse">
+      {Array.from({ length: 85 }, () => (
+        <path
+          stroke={rand() > 0.49 ? '#170b34' : '#fff5d9'}
+          opacity={0.12 + rand() * 0.23}
+          d={`M${Math.floor(rand() * 110)} ${Math.floor(rand() * 114)}l${(rand() * 3).toFixed(1)} -1`}
+          stroke-linecap="round"
+          stroke-width={0.4 + rand() * 1.6}
+        />
+      ))}
+    </pattern>
+    <pattern
+      id="gp-bars"
+      width="8"
+      height="8"
+      patternUnits="userSpaceOnUse"
+      patternTransform="rotate(38)"
+    >
+      <path d="M1 0V8" stroke="#0c286a" stroke-width="2.8" />
+    </pattern>
+    <pattern id="gp-lines" width="8" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 1H8" stroke="#e13020" stroke-width="2.2" opacity=".45" />
+    </pattern>
+    <g id="gp-pine" fill="currentColor">
+      <path d="M0 -127L3 -93 10 -92 7 -87 19 -83 4 -84 4 -81 9 -76 7 -77 18 -67 10 -68 24 -60 8 -62 13 -57 6 -59 25 -45 10 -48 19 -43 6 -45 32 -28 16 -30 21 -25 9 -28 28 -16 17 -16 31 -8 8 -13 8 7 -4 7 -4 -14 -32 -6 -20 -17 -26 -16 -18 -23 -12 -27 -26 -25 -20 -31 -35 -29 -25 -35 -26 -40 -8 -44 -27 -44 -15 -51 -21 -53 -6 -60 -26 -56 -18 -63 -25 -64 -8 -74 -15 -77 -6 -83 -18 -82 -7 -90 -12 -92 -4 -96Z" />
+    </g>
+    <path id="gp-gull" d="M-21 -5Q-8 -9 0 -2Q8 -13 24 -13Q8 -8 0 3Q-9 -4 -21 -5Z" />
+    <g id="gp-grass" fill="none" stroke-linecap="round">
+      <path
+        d="M0 2Q-16 -65 -79 -129M-16 -46Q-34 -78 -73 -78M-44 -87Q-51 -111 -45 -146M-69 -118Q-99 -137 -137 -134M-15 -44Q-1 -80 -11 -99"
+        stroke-width="5"
+      />
+      <g stroke-width="10">
+        <path d="M-125 -134l-25 -9M-99 -128l-22 -22M-77 -131l-8 -22M-46 -137l6 -26M-56 -110l-10 -20M-67 -77l-19 -10M-11 -100l13 -18M-14 -65l5 -9" />
+      </g>
+    </g>
+  </defs>
+  <g>
+    <rect x="-1600" y="-5" width="4800" height="355" fill="url(#gp-sky)" />
+    <circle cx="803" cy="190" r="120" fill="#ff542c" />
+    <path d="M683 188a120 120 0 0 0 240 0" fill="url(#gp-lines)" />
+    <path
+      d="M245 156 Q562 139 760 155 Q624 158 507 171L260 167ZM902 209L1144 199 1415 211 813 216Z M573 243L700 234 884 232 826 240 565 251Z"
+      fill="#fff3d7"
+      opacity=".86"
+    />
+    <g fill="#1d3370">
+      <use href="#gp-gull" transform="translate(633 113) rotate(-8) scale(1.35)" />
+      <use href="#gp-gull" transform="translate(677 82) rotate(17) scale(.73)" />
+      <use href="#gp-gull" transform="translate(955 144) rotate(-6) scale(.81)" />
+      <use href="#gp-gull" transform="translate(880 121) rotate(11) scale(.52)" />
+    </g>
+    <path
+      d="M302 192L505 221 640 274 694 266 753 304 849 280 902 249 960 260 1037 189 1250 215V362H338Z"
+      fill="#f69a51"
+    />
+    <path
+      d="M305 244L571 273 645 300 671 292 751 325 783 329 826 316 867 307 944 286 995 247 1232 251V341H307Z"
+      fill="#486e98"
+    />
+    <path d="M759 332H1300V255L1112 291 963 293 926 304 875 311Z" fill="#244a88" />
+    <rect x="-1600" y="330" width="4800" height="380" fill="url(#gp-ocean)" />
+    {Array.from({ length: 121 }, (_, i) => {
+      const depth = (i / 121) ** 1.35;
+      const x = 805 + (rand() - 0.5) * (202 + depth * 188);
+      const length = 13 + Math.round(rand() * (83 + depth * 84));
+      return (
+        <path
+          d={`M${Math.round(x - length / 2)} ${Math.round(331 + depth * 364)}h${length}`}
+          stroke={rand() > 0.6 ? '#ffcc77' : '#fff7d7'}
+          stroke-width={1 + depth * 5}
+          opacity={1 - 0.49 * depth}
+        />
+      );
+    })}
+    {Array.from({ length: 75 }, (_, i) => (
+      <path
+        d={`M${Math.round(410 + rand() * 707)} ${Math.round(341 + i * 4.75)}h${Math.round(14 + rand() * 82)}`}
+        stroke={rand() > 0.5 ? '#255793' : '#f5f9d7'}
+        stroke-width={1 + rand() * 3}
+        opacity=".61"
+      />
+    ))}
+    <g transform="translate(812 476)" fill="#102861">
+      <path d="M-41 -6H36L22 5H-28Z" />
+      <path d="M-1 -100V-2" stroke="#1b2f5d" stroke-width="3" />
+      <path d="M-4 -93Q-47 -46 -40 -11H-5Z" fill="#fff9d7" />
+      <path d="M3 -82L29 -11H4Z" fill="#ff5628" />
+      <path d="M-27 12H29L10 17H-3L-16 24 18 27 6 32 -24 29 -16 19Z" opacity=".45" />
+    </g>
+    <path
+      d="M304 256L476 326 540 349 599 382 588 409 673 432 686 456H302ZM1340 264L1081 333 1012 371 988 383 1001 405 954 414 937 425H1339Z"
+      fill="#2362a1"
+    />
+    <path
+      d="M693 555L663 516 614 499 421 402 304 525V579H719Z M1254 538L1091 543 1015 579 961 606H1352Z"
+      fill="#23559d"
+    />
+    <path
+      d="M634 535L687 576 747 617 648 646 743 672 717 701H213L373 519Z M997 578L923 619 905 629 943 650 974 659 928 688 935 701H1332V572Z"
+      fill="#163687"
+    />
+    {sides.map(({ id, transform, color }, i) => (
+      <g transform={transform} color={color}>
+        <use href={`#${id}`} fill={color} />
+        <path
+          d={
+            i
+              ? 'M-1600 59H110L246 94 371 82 419 103 259 169H-1650Z'
+              : 'M-1640 109H120L221 133 323 108 398 129 408 201H-1640Z'
+          }
+          fill={color}
+        />
+        {trees.map(([x, y, scale], j) => (
+          <use
+            href="#gp-pine"
+            transform={`translate(${x} ${i ? (x < 0 ? 70 : y - 13 - (j % 3) * 6) : y}) scale(${scale} ${scale * (i ? 0.79 : 1)})`}
+          />
+        ))}
+      </g>
+    ))}
+    <g clip-path="url(#gp-cut)">
+      {[false, true].map((right) => (
+        <g transform={right ? reverse : ''}>
+          <path
+            d="M-1421 206L-191 245 62 232 209 284 453 200 539 169 366 291 228 380 402 353 621 423 355 518 220 637H-1510Z"
+            fill="#123079"
+          />
+          <path
+            d="M277 415L417 363 522 150 492 291 568 228 584 247 518 342 563 308 523 392 632 349 600 457 442 534 381 620 77 644Z"
+            fill="url(#gp-bars)"
+          />
+          <path
+            d="M173 406L344 252 215 460 420 356 372 491 465 455 337 595 460 560 623 677 651 712H-760V207Z"
+            fill="#102962"
+          />
+          <path
+            d="M349 335L501 156 448 235 462 226 424 279ZM541 249L424 391 486 286ZM349 516L433 434 397 487ZM524 451L596 378 520 474Z"
+            fill="#2962a1"
+            opacity=".93"
+          />
+          {Array.from({ length: 21 }, (_, j) => (
+            <use
+              href="#gp-pine"
+              x={-60 + 23 * j}
+              y={474 + 0.33 * j * j}
+              color="#0c2252"
+              transform={`translate(0 ${right ? 41 : 0})`}
+            />
+          ))}
+        </g>
+      ))}
+    </g>
+    <path
+      d="M-1720 277H35Q179 331 268 505L386 599 481 624 576 675 618 711H-1730ZM3420 435H1562Q1415 467 1325 518L1154 601 1060 621 933 707H3359Z"
+      fill="#0c2252"
+    />
+    <g stroke="#0c2252">
+      <use href="#gp-grass" transform="translate(544 691)" />
+      <use href="#gp-grass" transform="translate(1060 695) scale(-1.15 .94)" />
+      <use href="#gp-grass" transform="translate(1022 693) scale(.6 .7)" />
+    </g>
+  </g>
+  <g clip-path="url(#gp-iris)">
+    <rect x="-1600" width="4800" height="700" fill="#fff3d7" />
+    <circle cx="811" cy="286" r="243" fill="#fbcb57" />
+    <circle cx="811" cy="286" r="224" fill="#ff562d" />
+    <path
+      d="M1097 144 1026 202 1017 173 850 277 1017 209 1010 241Z M500 170L585 224 566 226 772 309 599 210 602 192Z"
+      fill="#fff3d7"
+    />
+    {sides.map(({ id, transform }, i) => (
+      <g transform={transform}>
+        <use href={`#${id}`} fill={i ? '#0f2c72' : '#204db4'} />
+      </g>
+    ))}
+    <g clip-path="url(#gp-cut)">
+      <path
+        d="M-1500 101H319Q467 60 410 226Q361 346 414 455Q242 547 355 696H-1500Z"
+        fill="#0c2252"
+      />
+      <path
+        d="M-1368 209H214Q330 181 408 92M1444 293Q1312 361 1165 192L1119 112"
+        fill="none"
+        stroke="#356fca"
+        stroke-width="34"
+      />
+      <path d="M1336 69Q1211 192 1240 349T1348 672H1551L1654 38Z" fill="#143f9b" />
+      {sides.map(({ transform }, i) => (
+        <g transform={transform}>
+          <path d="M427 208Q483 154 559 207Q496 181 427 208Z" fill="#ffcc59" />
+          <path
+            d={
+              i
+                ? 'M437 258Q487 207 548 246Q503 304 437 258Z'
+                : 'M436 257Q492 205 551 259Q491 293 436 257Z'
+            }
+            fill="#fff3d7"
+          />
+          <circle cx={i ? 515 : 518} cy={i ? 246 : 255} r="18" fill="#0c2252" />
+          <circle cx={i ? 522 : 525} cy={i ? 241 : 249} r="5" fill="#fff3d7" />
+          <path d="M570 355Q579 342 590 362" fill="none" stroke="#0c2252" stroke-width="6" />
+          <path
+            d="M559 413Q594 387 626 398L609 417Q584 431 559 413Z M559 413Q583 446 618 433L622 417Z"
+            fill="#ff6737"
+          />
+          <path d="M548 415Q585 419 616 412" fill="none" stroke="#0c2252" stroke-width="4" />
+          <ellipse cx="466" cy="348" rx="52" ry="42" fill="#fa6640" />
+          <ellipse cx="466" cy="348" rx="52" ry="42" fill="url(#gp-lines)" />
+          <path
+            d="M341 312Q290 289 302 367Q315 407 350 412"
+            fill="none"
+            stroke="#84d4bc"
+            stroke-width="11"
+          />
+          <path d="M486 546L394 468 443 558" fill="#0c2252" />
+          <path d="M208 505Q428 640 590 657L737 708H-620V605Z" fill="#fa6536" />
+          <circle cx="333" cy="436" r={i ? 23 : 35} stroke="#ffce58" stroke-width="9" fill="none" />
+        </g>
+      ))}
+    </g>
+  </g>
+  <rect x="-1600" width="4800" height="700" fill="url(#gp-sand)" pointer-events="none" />
+  <rect x="-1600" width="4800" height="21" fill="url(#gp-paper-edge)" />
+  <g data-aim visibility="hidden">
+    <circle r="23" stroke="#0c2252" stroke-width="8" fill="none" />
+    <circle r="23" stroke="#fff9de" stroke-width="4" fill="none" />
+    <circle r="5" fill="#ff572d" stroke="#0c2252" stroke-width="2" />
+  </g>
+  {['#ffcf42', '#7af5dc'].map((color, index) => (
+    <g data-spot={index} visibility="hidden">
+      <circle r="30" fill="none" stroke="#101e47" stroke-width="10" />
+      <circle r="30" fill="none" stroke={color} stroke-width="5" />
+      <circle r="9" fill={color} stroke="#101e47" stroke-width="4" />
+    </g>
+  ))}
+</svg>
+
+<style>
+  [data-iris],
+  [data-spot],
+  [data-aim] {
+    transition-property: none;
+  }
+  .print {
+    height: 100%;
+    width: auto;
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    pointer-events: none;
+    overflow: visible;
+  }
+</style>

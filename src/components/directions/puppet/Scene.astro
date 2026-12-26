@@ -1,0 +1,830 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+const { copy } = directions.puppet;
+const [before, after] = copy.intro.split('{name}');
+---
+
+<section class="stage first" data-stage="first" aria-labelledby="puppet-title">
+  <div class="words">
+    <h1 id="puppet-title">{copy.headline}</h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="reach" data-reach></div>
+  <i class="peg" data-peg></i>
+  <i class="knob" data-knob></i>
+  <canvas aria-hidden="true"></canvas>
+  <div
+    class="grip"
+    data-grip
+    tabindex="0"
+    role="application"
+    aria-label={copy.grip}
+    aria-describedby="puppet-keys"
+  ></div>
+  <p id="puppet-keys" class="keys">
+    {copy.keys}
+  </p>
+  <div class="label" data-ui>
+    <div role="status">
+      <p class="say" data-say>
+        {copy.still}
+      </p>
+      <p class="hint" data-hint>
+        <span class="mouse">{copy.still_mouse}</span>
+        <span class="touch">{copy.still_touch}</span>
+      </p>
+    </div>
+  </div>
+  <div class="acts" data-ui data-acts hidden>
+    <button type="button" class="main" data-act="keep">
+      {copy.keep}
+    </button>
+    <button type="button" data-act="pause">
+      {copy.pause}
+    </button>
+    <button type="button" data-act="reset">
+      {copy.reset}
+    </button>
+  </div>
+  <img
+    class="still"
+    src="/directions/puppet/sock.webp"
+    alt={copy.fallback}
+    width="2000"
+    height="1167"
+    loading="lazy"
+  />
+</section>
+
+<section class="again" aria-labelledby="puppet-again">
+  <div class="stage pair" data-stage="pair">
+    <div class="words">
+      <h2 id="puppet-again">{copy.again_title}</h2>
+      <p>{copy.again}</p>
+      <button type="button" class="main" data-ui data-count-in>
+        {copy.count_in}
+      </button>
+    </div>
+    <div class="reach" data-reach></div>
+    <i class="peg" data-peg></i>
+    <i class="peg other" data-peg></i>
+    <canvas aria-hidden="true"></canvas>
+    <p class="count" data-count aria-live="assertive"></p>
+    {[copy.free, copy.cued].map((title) => (
+      <div
+        class="grip"
+        data-grip
+        tabindex="0"
+        role="application"
+        aria-label={copy.grip + ': ' + title}
+        aria-describedby="puppet-keys"
+      />
+    ))}
+    {[copy.free, copy.cued].map((title, i) => (
+      <div class:list={['tag', { other: i }]} data-ui data-tag>
+        <p>
+          <span data-tag-title>{title}</span>
+          <i class="time" data-time />
+        </p>
+        <button type="button" data-keep={i} hidden>
+          {copy.keep}
+        </button>
+      </div>
+    ))}
+  </div>
+  <div class="why">
+    <p class="choose" data-choose hidden>
+      {copy.choose}
+    </p>
+    <p>{copy.why}</p>
+    <p>
+      {copy.work} <a href={motionSmith.project}>{copy.work_link}</a>
+    </p>
+  </div>
+</section>
+
+<dialog class="sheet" data-sheet aria-labelledby="puppet-keep">
+  <div class="swatch" data-swatch></div>
+  <div class="take">
+    <h2 id="puppet-keep">{copy.keep_title}</h2>
+    <p data-about></p>
+    <p>{copy.keep_text}</p>
+    <div class="ways">
+      <button type="button" class="main" data-copy>
+        {copy.copy_link}
+      </button>
+      <button type="button" data-save>
+        {copy.save}
+      </button>
+      <button type="button" data-close>
+        {copy.close}
+      </button>
+    </div>
+    <p class="visually-hidden" role="status" data-kept></p>
+  </div>
+</dialog>
+
+<script type="application/json" id="puppet-copy" is:inline set:html={JSON.stringify(copy)}></script>
+<script>
+  import { chart, swatch } from './chart';
+  import type { Wool } from './look';
+  import { Stage, type Actor } from './stage';
+  import { Take } from './take';
+
+  const copy: Record<string, string> = JSON.parse(
+    document.querySelector('#puppet-copy')!.textContent!,
+  );
+  const BLUE: Wool = {
+    body: '#0071e3',
+    contrast: '#ffd966',
+    trim: '#ffd966',
+    move: '#ffffff',
+    speak: '#ff7eb6',
+    hair: '#ff9500',
+    mouth: '#8f1039',
+    tongue: '#ff7eb6',
+    buttons: ['#ffffff', '#e4ff1a'],
+  };
+  const GREEN: Wool = {
+    body: '#2fbf4f',
+    contrast: '#ff7eb6',
+    trim: '#ff7eb6',
+    move: '#ffffff',
+    speak: '#ffd966',
+    hair: '#e0306a',
+    mouth: '#5a123a',
+    tongue: '#ff5a36',
+    buttons: ['#ff5a36', '#4cb7ff'],
+  };
+  const wools = [BLUE, GREEN];
+  const seconds = (take: Take) => take.seconds.toFixed(1);
+  const say = (text: string, take: Take) => text.replace('{seconds}', () => seconds(take));
+
+  const root = document.querySelector<HTMLElement>('[data-stage="first"]')!;
+  const label = {
+    say: root.querySelector<HTMLElement>('[data-say]')!,
+    hint: root.querySelector<HTMLElement>('[data-hint]')!,
+  };
+  const hint = label.hint.innerHTML;
+  const acts = root.querySelector<HTMLElement>('[data-acts]')!;
+  const pause = acts.querySelector<HTMLButtonElement>('[data-act="pause"]')!;
+
+  const first = new Stage({
+    root,
+    wool: [BLUE],
+    wood: '#ff5a36',
+    shade: '#8a1a4e',
+    knob: '#ffd966',
+    sky: [0.4, 0.33, 0.4],
+    floor: [0.32, 0.15, 0.13],
+    change(actor) {
+      const { state, take, given } = actor;
+      root.dataset.state = state;
+      acts.hidden = !take;
+      pause.textContent = actor.paused ? copy.play : copy.pause;
+      const key = state === 'echo' && given ? 'given' : state;
+      if (label.say.textContent !== copy[key]) label.say.textContent = copy[key];
+      if (state === 'still') label.hint.innerHTML = hint;
+      else {
+        // The narrowest screens have room for the first sentence only.
+        const [start, ...more] = (
+          take && state === 'echo' ? say(copy[key + '_hint'], take) : copy.live_hint
+        ).split(/(?<=\.) /);
+        const rest = document.createElement('span');
+        rest.className = 'more';
+        rest.textContent = ' ' + more.join(' ');
+        label.hint.replaceChildren(start, rest);
+      }
+      if (state === 'echo' && take && !given) share(take);
+    },
+  });
+  acts.addEventListener('click', (event) => {
+    const button = (event.target as Element).closest<HTMLElement>('[data-act]');
+    const [actor] = first.actors;
+    if (button?.dataset.act === 'keep') keep(actor);
+    if (button?.dataset.act === 'pause') first.play(actor);
+    if (button?.dataset.act === 'reset') {
+      first.reset(actor);
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      root.querySelector<HTMLElement>('[data-grip]')!.focus({ preventScroll: true });
+    }
+  });
+
+  // Two socks: one that was never told, one that was counted in.
+  const other = document.querySelector<HTMLElement>('[data-stage="pair"]')!;
+  const tags = [...other.querySelectorAll<HTMLElement>('[data-tag]')];
+  const countIn = other.querySelector<HTMLButtonElement>('[data-count-in]')!;
+  const count = other.querySelector<HTMLElement>('[data-count]')!;
+  const choose = document.querySelector<HTMLElement>('[data-choose]')!;
+  const LONG = 4;
+  let pair: Stage | null = null;
+  let waiting: Take | null = null;
+  const openPair = () => {
+    if (pair) return pair;
+    pair = new Stage({
+      root: other,
+      wool: wools,
+      wood: '#f2f2f7',
+      shade: '#7a4a00',
+      knob: '#ff5a36',
+      sky: [0.42, 0.4, 0.34],
+      floor: [0.36, 0.35, 0.35],
+      change(actor) {
+        tags[actor.index].dataset.state = actor.state;
+        tags[actor.index].querySelector('button')!.hidden = !actor.take;
+        const [title] = [tags[actor.index].querySelector('[data-tag-title]')!];
+        if (!actor.index)
+          title.textContent = actor.take || actor.state === 'live' ? copy.free : copy.free_empty;
+        const both = pair!.actors.every(({ take }) => take);
+        choose.hidden = !both;
+        if (both && actor.state === 'echo') pair!.together();
+        if (actor.index && actor.state === 'echo') {
+          countIn.disabled = false;
+          countIn.textContent = copy.count_again;
+        }
+      },
+    });
+    pair.actors[1].closed = true;
+    pair.actors[0].tint.version++;
+    tags[0].querySelector('[data-tag-title]')!.textContent = copy.free_empty;
+    if (waiting) pair.perform(pair.actors[0], waiting);
+    return pair;
+  };
+  new IntersectionObserver(
+    ([entry], watch) => {
+      if (!entry.isIntersecting) return;
+      watch.disconnect();
+      openPair();
+    },
+    { rootMargin: '500px' },
+  ).observe(other);
+  const share = (take: Take) => {
+    waiting = take;
+    if (pair) pair.perform(pair.actors[0], take);
+  };
+
+  const wait = (ms: number) => new Promise((done) => setTimeout(done, ms));
+  countIn.addEventListener('click', async () => {
+    const stage = openPair();
+    const actor = stage.actors[1];
+    countIn.disabled = true;
+    stage.reset(actor);
+    actor.closed = true;
+    for (const n of [3, 2, 1]) {
+      count.textContent = String(n);
+      count.classList.remove('beat');
+      void count.offsetWidth;
+      count.classList.add('beat');
+      await wait(720);
+    }
+    count.textContent = '';
+    tags[1].querySelector<HTMLElement>('[data-time]')!.style.setProperty('--long', LONG + 's');
+    stage.cue(actor, LONG);
+  });
+  tags.forEach((tag, i) =>
+    tag.querySelector('button')!.addEventListener('click', () => keep(openPair().actors[i])),
+  );
+
+  // Keeping one.
+  const sheet = document.querySelector<HTMLDialogElement>('[data-sheet]')!;
+  const copyButton = sheet.querySelector<HTMLButtonElement>('[data-copy]')!;
+  const kept = sheet.querySelector<HTMLElement>('[data-kept]')!;
+  let link = '';
+  let paper = '';
+  const keep = (actor: Actor) => {
+    const take = actor.take!;
+    const wool = wools[actor.index];
+    const about = say(copy.chart_about, take).replace('{slice}', () =>
+      (take.seconds / take.rows().length).toFixed(2),
+    );
+    link = location.origin + location.pathname + '#p=' + take;
+    paper = chart(take, wool, {
+      title: copy.chart_title,
+      about,
+      body: copy.chart_body,
+      move: copy.chart_move,
+      speak: copy.chart_speak,
+      how: copy.chart_how,
+      signed: copy.chart_signed,
+    });
+    sheet.querySelector('[data-swatch]')!.innerHTML = swatch(take, wool);
+    sheet.querySelector('[data-about]')!.textContent = about;
+    copyButton.textContent = copy.copy_link;
+    kept.textContent = '';
+    sheet.showModal();
+  };
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(link);
+      kept.textContent = copyButton.textContent = copy.copied;
+    } catch {
+      history.replaceState(null, '', link);
+      kept.textContent = copyButton.textContent = copy.copy_failed;
+    }
+  });
+  sheet.querySelector('[data-save]')!.addEventListener('click', () => {
+    const url = URL.createObjectURL(new Blob([paper], { type: 'image/svg+xml' }));
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'sock-chart.svg';
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+  sheet.querySelector('[data-close]')!.addEventListener('click', () => sheet.close());
+  sheet.addEventListener('click', (event) => event.target === sheet && sheet.close());
+
+  const receive = () => {
+    const take = Take.parse(new URLSearchParams(location.hash.slice(1)).get('p') ?? '');
+    if (take) first.perform(first.actors[0], take, true);
+  };
+  receive();
+  addEventListener('hashchange', receive);
+</script>
+
+<style>
+  .stage {
+    --gap: 20px;
+    --front: calc(var(--unit) * 1.55 + var(--gap));
+    position: relative;
+    isolation: isolate;
+    container-type: inline-size;
+    overflow: clip;
+    color: #1d1d1f;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  /* The same drawer the canvas paints, so nothing jumps when it arrives. */
+  .stage::before {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: calc(var(--front) + var(--unit) * 0.206);
+    background: linear-gradient(var(--inside) calc(var(--unit) * 0.179), var(--wood) 0);
+    z-index: -2;
+  }
+  .first {
+    --unit: min(max(24.5svh, 130px), 16cqw, 300px);
+    --wood: #ff5a36;
+    --inside: #d64a30;
+    min-height: max(600px, calc(100svh - var(--header-height)));
+    background: #ff7eb6;
+  }
+  .pair {
+    --unit: min(max(21svh, 130px), 13.4cqw, 205px);
+    --gap: 124px;
+    --wood: #f2f2f7;
+    --inside: #c8c5c3;
+    background: #ffd966;
+    padding-bottom: calc(var(--front) + 70px);
+    min-height: calc(var(--front) + var(--unit) * 2.35);
+  }
+  .words {
+    padding: clamp(28px, 6.4svh, 68px) var(--page-edge) 0;
+  }
+  h1,
+  h2 {
+    font-weight: 650;
+    letter-spacing: -0.045em;
+    line-height: 0.95;
+    text-wrap: balance;
+  }
+  h1 {
+    font-size: clamp(3rem, min(8cqw, 12.2svh), 9rem);
+    max-width: 6.4em;
+  }
+  h2 {
+    font-size: clamp(2.6rem, 5.6cqw, 5.4rem);
+    max-width: 6em;
+  }
+  .words p {
+    margin-top: 1.3rem;
+    max-width: 30.5rem;
+    font-size: clamp(1.0625rem, 1.35cqw, 1.25rem);
+    line-height: 1.45;
+  }
+  .words strong {
+    font-weight: 650;
+  }
+  .words button {
+    margin-top: 1.4rem;
+  }
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .peg,
+  .reach,
+  .knob {
+    position: absolute;
+    bottom: var(--front);
+    pointer-events: none;
+  }
+  .peg {
+    left: 70%;
+    width: var(--unit);
+  }
+  .knob {
+    left: 50%;
+  }
+  .reach {
+    left: 47%;
+    right: calc(var(--unit) * 0.42);
+    top: calc(var(--unit) * 0.6);
+  }
+  .pair .peg {
+    left: 57%;
+  }
+  .pair .peg.other {
+    left: 83.5%;
+  }
+  .pair .reach {
+    left: 42%;
+    top: calc(100% - var(--front) - var(--unit) * 1.75);
+  }
+  .grip {
+    position: absolute;
+    touch-action: none;
+    cursor: grab;
+    border-radius: 14px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  [data-state='live'] .grip {
+    cursor: none;
+  }
+  .grip:focus-visible {
+    outline-color: #1d1d1f;
+  }
+  .keys {
+    position: absolute;
+    left: 70%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    background: #1d1d1f;
+    color: #ffffff;
+    font-size: 1rem;
+    width: max-content;
+    max-width: min(40rem, 58%);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .grip:focus-visible ~ .keys {
+    opacity: 1;
+  }
+  .label {
+    position: absolute;
+    left: var(--page-edge);
+    top: calc(100% - var(--front) + var(--unit) * 0.24);
+    width: min(26rem, 36cqw);
+  }
+  .say {
+    font-size: clamp(1.5rem, 2.5cqw, 2.35rem);
+    font-weight: 650;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+  .hint {
+    margin-top: 0.45rem;
+    font-size: clamp(1rem, 1.25cqw, 1.125rem);
+    line-height: 1.4;
+  }
+  .touch {
+    display: none;
+  }
+  @media (hover: none) {
+    .touch {
+      display: inline;
+    }
+    .mouse {
+      display: none;
+    }
+  }
+  .acts {
+    position: absolute;
+    left: var(--page-edge);
+    bottom: clamp(20px, 3.6svh, 36px);
+    display: flex;
+    gap: 8px;
+  }
+  button {
+    min-height: 44px;
+    padding: 0 1rem;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #1d1d1f;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    -webkit-tap-highlight-color: transparent;
+  }
+  button:hover {
+    text-decoration-thickness: 2px;
+  }
+  button.main {
+    background: #1d1d1f;
+    color: #ffffff;
+    text-decoration: none;
+    padding-inline: 1.25rem;
+  }
+  button.main:hover {
+    background: #3a3a3c;
+  }
+  button:disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+  button:focus-visible {
+    outline-color: #1d1d1f;
+  }
+
+  .count {
+    position: absolute;
+    left: 83.5%;
+    bottom: calc(var(--front) + var(--unit) * 0.2);
+    transform: translateX(-50%);
+    font-size: calc(var(--unit) * 1.9);
+    font-weight: 750;
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+    pointer-events: none;
+  }
+  .count.beat {
+    animation: beat 0.72s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+  }
+  @keyframes beat {
+    from {
+      transform: translateX(-50%) scale(1.18);
+    }
+  }
+  .tag {
+    position: absolute;
+    left: 57%;
+    bottom: 14px;
+    width: calc(var(--unit) * 1.9);
+    transform: translateX(-50%);
+    text-align: center;
+    display: grid;
+    justify-items: center;
+    align-content: start;
+    height: 92px;
+  }
+  .tag.other {
+    left: 83.5%;
+  }
+  .tag p {
+    font-weight: 600;
+    font-size: 1.0625rem;
+    line-height: 1.3;
+    text-wrap: balance;
+  }
+  .time {
+    display: block;
+    height: 4px;
+    margin: 8px auto 0;
+    width: 100%;
+    background: #1d1d1f;
+    transform-origin: left;
+    transform: scaleX(0);
+  }
+  .tag.other[data-state='live'] .time {
+    animation: run var(--long, 4s) linear both;
+  }
+  @keyframes run {
+    from {
+      transform: scaleX(1);
+    }
+    to {
+      transform: scaleX(0);
+    }
+  }
+  .again {
+    position: relative;
+    color: #1d1d1f;
+  }
+  .why {
+    position: absolute;
+    left: var(--page-edge);
+    bottom: 40px;
+    width: min(31rem, 36%);
+  }
+  .why p {
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+  .why p + p {
+    margin-top: 0.8rem;
+  }
+  .why .choose {
+    font-size: clamp(1.35rem, 1.9cqw, 1.7rem);
+    font-weight: 650;
+    letter-spacing: -0.025em;
+    line-height: 1.15;
+  }
+  .why a {
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .sheet {
+    margin: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 12px;
+    width: min(56rem, calc(100vw - 32px));
+    max-height: calc(100svh - 32px);
+    background: var(--paper);
+    color: var(--ink);
+    overflow: auto;
+  }
+  .sheet[open] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .sheet::backdrop {
+    background: rgb(29 29 31 / 0.6);
+  }
+  .swatch {
+    min-height: min(34rem, 100%);
+    position: relative;
+  }
+  .swatch :global(svg) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .take {
+    padding: 44px 40px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-height: 34rem;
+  }
+  .take h2 {
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+  }
+  .take p {
+    line-height: 1.5;
+    max-width: 24rem;
+  }
+  .ways {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+  .ways button:not(.main) {
+    color: inherit;
+    margin-left: -1rem;
+  }
+  :global([data-theme='dark']) .ways .main {
+    background: #ffffff;
+    color: #1d1d1f;
+  }
+
+  /* Without scripts there is only a sock. */
+  .still {
+    display: none;
+    position: absolute;
+    left: 70%;
+    bottom: calc(var(--front) - var(--unit) * 1.656);
+    width: calc(var(--unit) * 6.349);
+    max-width: none;
+    height: auto;
+    transform: translateX(-70%);
+    z-index: -1;
+  }
+  :global(.no-js) .still {
+    display: block;
+  }
+  :global(.no-js) .label,
+  :global(.no-js) .grip,
+  :global(.no-js) .pair {
+    display: none;
+  }
+  :global(.no-js) .why {
+    position: static;
+    width: auto;
+    padding: 44px var(--page-edge);
+    background: #ffd966;
+  }
+
+  @media (max-width: 899px) {
+    .first {
+      --unit: min(33cqw, 21svh, 176px);
+      --gap: 84px;
+      padding-bottom: calc(var(--front) + var(--unit) * 1.35);
+    }
+    .first .peg,
+    .still,
+    .keys {
+      left: 71%;
+    }
+    .first .reach {
+      left: calc(var(--unit) * 0.45);
+      top: calc(100% - var(--front) - var(--unit) * 1.5);
+    }
+    .knob {
+      display: none;
+    }
+    .words {
+      padding-top: 24px;
+    }
+    .words p {
+      margin-top: 0.8rem;
+    }
+    .label {
+      width: calc(71cqw - var(--unit) * 0.8 - var(--page-edge));
+      top: calc(100% - var(--front) + 18px);
+    }
+    .say {
+      font-size: 1.4rem;
+    }
+    .acts {
+      left: calc(var(--page-edge) - 4px);
+      right: calc(var(--page-edge) - 4px);
+      bottom: 14px;
+      justify-content: space-between;
+    }
+    .pair {
+      --unit: min(30cqw, 200px);
+      --gap: 116px;
+      padding-bottom: calc(var(--front) + var(--unit) * 2.1);
+    }
+    .pair .peg,
+    .tag {
+      left: 27%;
+    }
+    .pair .peg.other,
+    .tag.other,
+    .count {
+      left: 74%;
+    }
+    .pair .reach {
+      left: calc(var(--unit) * 0.4);
+      right: calc(var(--unit) * 0.4);
+      top: calc(100% - var(--front) - var(--unit) * 1.6);
+    }
+    .tag {
+      width: 46%;
+    }
+    .why {
+      position: static;
+      width: auto;
+      padding: 12px var(--page-edge) 44px;
+      background: #f2f2f7;
+    }
+  }
+  /* A phone on its side: the words sit beside the sock instead of above it. */
+  @media (max-width: 899px) and (orientation: landscape) {
+    .first {
+      --unit: max(118px, 21svh);
+      min-height: 0;
+      padding-bottom: calc(var(--front) + 44px);
+    }
+    .first .words p {
+      max-width: 26rem;
+    }
+    .first .peg,
+    .still {
+      left: 76%;
+    }
+    .first .reach {
+      left: 52%;
+      top: calc(100% - var(--front) - var(--unit) * 1.45);
+    }
+    .label {
+      width: 40cqw;
+    }
+  }
+  @media (max-width: 370px) {
+    .hint :global(.more) {
+      display: none;
+    }
+  }
+  @media (max-width: 640px) {
+    .sheet[open] {
+      display: block;
+    }
+    .swatch {
+      height: 34svh;
+      min-height: 0;
+    }
+    .take {
+      padding: 24px 22px 18px;
+      min-height: 0;
+    }
+  }
+</style>

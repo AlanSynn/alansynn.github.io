@@ -1,9 +1,10 @@
 ---
 import Head from '@/components/directions/Head.astro';
 import Header from '@/components/directions/Header.astro';
+import Beliefs from '@/components/directions/Beliefs.astro';
 import Archive from '@/components/directions/Archive.astro';
 import { directions, site } from '@/lib/data';
-import { sequence, directionURL } from '@/lib/directions';
+import { sequence, directionURL, galleryURL } from '@/lib/directions';
 interface Props {
   slug: string;
 }
@@ -31,11 +32,12 @@ const next = sequence[(number + 1) % sequence.length];
     <Header preview={preview} slug={slug} />
     <main id="main" data-pagefind-body={preview ? undefined : ''}>
       <slot />
+      <Beliefs slug={slug} />
       <Archive slug={slug} />
     </main>
     {preview && (
       <nav class="explore" aria-label="Explore designs">
-        <a href="/directions/">All designs</a>
+        <a href={galleryURL(slug)}>All designs</a>
         <a href={directionURL(next)}>Next · {directions[next].name} →</a>
       </nav>
     )}

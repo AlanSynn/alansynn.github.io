@@ -1,0 +1,32 @@
+name: May I?
+summary: I want to build tools for making a gesture that leaves the other person a turn.
+gesture: Offer a hand, then let the other dancer lead.
+accent: '#f04a28'
+copy:
+  lead: Can a gesture
+  ask: ask a question?
+  first: I’m
+  purpose: I want to give makers a way to compose a gesture and leave room for a reply.
+  description: Two illustrated dancers, one in red and one in blue, reaching toward each other.
+  stage: A dance for two
+  cue: Drag the circled hand toward blue.
+  offer: Offer a hand
+  leave: Let go
+  follow: Let blue lead
+  room: Give space
+  accept: Take the hand
+  reset: Reset
+  hand: Reach of the dancer in red
+  keys: Move left or right to reach or withdraw. Move up or down to change the height. Press Enter to offer a hand or let go.
+  resting: Both dancers are waiting.
+  noticed: Blue turns toward your hand.
+  held: Blue meets your hand and starts to lift it.
+  parted: Blue lets your hand go and waits.
+  invited: Blue is offering a hand. Reach to meet it.
+  heldCue: Pull away to give blue a turn.
+  inviteCue: Blue asks this time. Reach back.
+  next: Who moves next?
+  proof: Lu Lyu wanted the elephant in her automaton to look shy as it held a flower. The pause between lifting and settling mattered to her choice of mechanism in MotionSmith.
+  idea: I keep thinking about the person on the other side of that gesture. What would I need to give a maker so the elephant could wait for a reply?
+  link: Meet the makers in MotionSmith
+  again: Try the other lead

@@ -1,0 +1,427 @@
+---
+import { motionSmith } from '@/lib/directions';
+
+interface Props {
+  copy: Record<string, string>;
+}
+const { copy: c } = Astro.props;
+---
+
+<noscript>
+  <style is:inline>
+    .check {
+      display: none;
+    }
+  </style>
+</noscript>
+<section class="check" data-check aria-labelledby="check-title">
+  <div class="how">
+    <h2 id="check-title">
+      {c.checkTitle1} <br />
+      {c.checkTitle2}
+    </h2>
+    <p>
+      {c.make1}{' '}
+      <button type="button" data-paper="a4">
+        A4
+      </button>{' '}
+      {c.or}{' '}
+      <button type="button" data-paper="letter">
+        US Letter
+      </button>
+      {c.make2}
+    </p>
+    <p>{c.count}</p>
+  </div>
+  <div class="room" data-room>
+    <div class="wall" data-wall>
+      <canvas aria-hidden="true"></canvas>
+      <svg aria-hidden="true">
+        <path class="tape" data-tape></path>
+        <path class="line" data-wide></path>
+      </svg>
+      <b data-mm>210 mm</b>
+      <div
+        class="grip"
+        data-grip
+        role="slider"
+        tabindex="0"
+        aria-label={c.grip}
+        aria-valuemin="99"
+        aria-valuemax="271"
+        aria-valuenow="210"
+      >
+        <svg viewBox="-24 -24 48 48" aria-hidden="true">
+          <circle r="23"></circle>
+          <path d="M-5-8L-13 0L-5 8M5-8L13 0L5 8M-12 0H12"></path>
+        </svg>
+      </div>
+    </div>
+    <div class="floor" data-floor>
+      <svg aria-hidden="true">
+        <g data-plan>
+          <path class="pink" data-pink></path>
+          <path class="look" data-look></path>
+          <path class="edges" data-edges></path>
+          <path class="row" data-row></path>
+          <path class="line" data-gone></path>
+        </g>
+      </svg>
+      <b data-back>{c.back}</b>
+      <b data-across>{c.back}</b>
+      <div
+        class="shoes"
+        data-shoes
+        role="slider"
+        tabindex="0"
+        aria-label={c.shoes}
+        aria-valuenow="0"
+      >
+        <svg viewBox="-80 -40 160 80" aria-hidden="true">
+          {[0, 1].map(() => (
+            <g data-foot>
+              <path
+                class="sole"
+                d="M-1-31C8-32 13.5-23 13-11C12.6-3 9.6 3 10 12C10.4 22 8 31 0 31C-8 31-10.4 23-9.2 13C-8.2 5-10.6-1-11.4-10C-12.4-22-9-30-1-31Z"
+              />
+              <path
+                class="mouth"
+                d="M0 5C5 5 6 11 5.6 17C5.2 23 3.4 26 0 26C-3.4 26-5.2 23-5.6 17C-6 11-5 5 0 5Z"
+              />
+              <path class="lace" d="M-6-12.5L6.4-13.5M-5.6-6.5L6-7.5M-5-.8L5.4-1.6" />
+            </g>
+          ))}
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="result">
+    <p data-answer aria-live="polite">
+      {c.square}
+    </p>
+    <div>
+      <button type="button" class="dark" data-here disabled>
+        {c.here}
+      </button>
+      <button type="button" class="dark" data-fix hidden>
+        {c.squeeze}
+      </button>
+    </div>
+    <p class="believe">{c.believe}</p>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+
+<section class="mover">
+  <p>{c.mechanism}</p>
+  <p>
+    <a href={motionSmith.project}>{c.project}</a> <a href={motionSmith.pdf}>{c.paper}</a>
+  </p>
+</section>
+
+<style>
+  .check {
+    --blue: #1a2bd8;
+    --wall: #fff4e4;
+    --centre: 0.585;
+    position: relative;
+    height: max(90svh, 760px);
+    background: var(--wall);
+    color: #1d1d1f;
+    overflow: hidden;
+  }
+  .check:not([data-ready]) :is(b, .grip, .shoes, .result) {
+    visibility: hidden;
+  }
+  .room,
+  .wall,
+  .floor,
+  .wall svg,
+  .floor > svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+  }
+  .wall {
+    height: 55%;
+  }
+  .floor {
+    top: 55%;
+    background: #ff5a36;
+    border-top: 7px solid #1d1d1f;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+  .wall svg,
+  .floor > svg {
+    height: 100%;
+    pointer-events: none;
+  }
+  canvas {
+    position: absolute;
+    top: 0;
+    height: 100%;
+    filter: drop-shadow(3px 7px 7px #5a2a1040);
+  }
+  .tape {
+    fill: var(--blue);
+    opacity: 0.94;
+  }
+  .line,
+  .edges {
+    fill: none;
+    stroke: #1d1d1f;
+    stroke-width: 2;
+  }
+  .edges {
+    stroke-width: 3.5;
+  }
+  .pink {
+    fill: #ff97d0;
+  }
+  .row,
+  .look {
+    stroke: var(--wall);
+    stroke-width: 3;
+  }
+  .look {
+    stroke-dasharray: 2 9;
+    stroke-linecap: round;
+  }
+  .room b {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 0.12em 0.42em;
+    border-radius: 3px;
+    background: var(--wall);
+    font-size: clamp(1.2rem, 1.7vw, 1.6rem);
+    font-weight: 780;
+    letter-spacing: -0.03em;
+    line-height: 1.48;
+    text-align: center;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    pointer-events: none;
+  }
+  .grip,
+  .shoes {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+  }
+  .grip {
+    cursor: ew-resize;
+    touch-action: none;
+  }
+  .wall .grip svg {
+    position: static;
+    pointer-events: auto;
+    fill: #ffd966;
+    stroke: #1d1d1f;
+    stroke-width: 2.6;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+  }
+  .grip:hover circle {
+    fill: #fff;
+  }
+  .grip path {
+    fill: none;
+  }
+  .shoes {
+    width: calc(80px * var(--size, 1));
+    height: calc(80px * var(--size, 1));
+    border-radius: 12px;
+    pointer-events: none;
+  }
+  .shoes svg {
+    display: block;
+    width: 200%;
+    margin-left: -50%;
+    overflow: visible;
+  }
+  .sole {
+    fill: var(--blue);
+    stroke: #1d1d1f;
+    stroke-width: 2.4;
+  }
+  .mouth {
+    fill: #1d1d1f;
+  }
+  .lace {
+    fill: none;
+    stroke: var(--wall);
+    stroke-width: 2.6;
+    stroke-linecap: round;
+  }
+  .how {
+    position: absolute;
+    z-index: 1;
+    left: var(--page-edge);
+    top: clamp(1.6rem, 5svh, 3.4rem);
+    width: 35vw;
+  }
+  h2 {
+    font: 780 min(4.15vw, 5.6rem) / 0.96 var(--font-body);
+    letter-spacing: -0.055em;
+    margin: 0 0 1.3rem -0.04em;
+  }
+  .how p {
+    max-width: 29em;
+    margin-top: 0.8rem;
+    font-size: clamp(1.05rem, 1.3vw, 1.3rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .how button {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--blue);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .how button:hover {
+    color: #1d1d1f;
+  }
+  .result {
+    position: absolute;
+    z-index: 1;
+    left: calc(var(--centre) * 100% + var(--sheet, 320px) * 0.6 + 44px);
+    right: var(--page-edge);
+    top: clamp(1.6rem, 5svh, 3.4rem);
+  }
+  .result p {
+    max-width: 20em;
+    font-size: clamp(1.08rem, 1.42vw, 1.45rem);
+    line-height: 1.32;
+    font-weight: 700;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+  .result .believe {
+    font-size: clamp(1.02rem, 1.2vw, 1.2rem);
+    font-weight: 450;
+    letter-spacing: 0;
+    line-height: 1.4;
+  }
+  .result div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1rem 0 1.1rem;
+  }
+  .dark {
+    min-height: 50px;
+    padding: 0 1.15rem;
+    border: 0;
+    border-radius: 3px;
+    background: var(--blue);
+    color: #fff;
+    font-weight: 650;
+  }
+  .dark:hover {
+    background: #1d1d1f;
+  }
+  .dark:disabled {
+    background: #1d1d1f1f;
+    color: #1d1d1fb0;
+    cursor: default;
+  }
+  .check :focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+  }
+  .floor .shoes:focus-visible {
+    outline-color: #1d1d1f;
+    outline-offset: 0;
+  }
+  @media (max-width: 1239px) {
+    .check {
+      --centre: 0.53;
+    }
+    .how {
+      width: 30vw;
+    }
+  }
+  @media (max-width: 999px) {
+    .check {
+      --centre: 0.5;
+      height: auto;
+      padding-top: 2.6rem;
+    }
+    .how,
+    .room,
+    .result {
+      position: relative;
+      inset: auto;
+      width: auto;
+    }
+    .how {
+      padding: 0 var(--page-edge);
+    }
+    h2 {
+      font-size: clamp(2.5rem, 10.6vw, 4.6rem);
+      margin-bottom: 1rem;
+    }
+    .how p,
+    .result .believe {
+      font-size: 1.06rem;
+    }
+    .room {
+      --high: clamp(292px, 52vw, 430px);
+      height: calc(var(--high) + clamp(206px, 43vw, 340px));
+      margin-top: 1rem;
+    }
+    .wall {
+      height: var(--high);
+    }
+    .floor {
+      top: var(--high);
+    }
+    .result {
+      padding: 1.5rem var(--page-edge) 2.4rem;
+    }
+    .result p {
+      max-width: 28em;
+      font-size: 1.15rem;
+    }
+  }
+  .mover {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: 1.6rem 3rem;
+    padding: clamp(2.6rem, 6vw, 5rem) var(--page-edge);
+    background: #1a2bd8;
+    color: #fff;
+  }
+  .mover p:first-child {
+    max-width: 21em;
+    font: 780 clamp(1.75rem, 3.5vw, 3.4rem) / 1.04 var(--font-body);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  .mover a {
+    display: inline-block;
+    padding: 0.7rem 0;
+    margin-right: 1.6rem;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.15rem;
+    text-underline-offset: 0.25em;
+  }
+  .mover a:hover {
+    color: #ffd966;
+  }
+  .mover a:focus-visible {
+    outline-color: #ffd966;
+  }
+</style>

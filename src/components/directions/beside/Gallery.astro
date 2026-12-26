@@ -1,0 +1,318 @@
+---
+import {
+  cx,
+  cy,
+  f,
+  eye,
+  radius,
+  rear,
+  left,
+  right,
+  ceiling,
+  discs,
+  path,
+  side,
+  front,
+  floorPlan,
+  horizontal,
+  wall,
+  panel,
+  shadow,
+  surface,
+} from './projection';
+
+const lin = (...points: Parameters<typeof path>) => path(...points).slice(0, -1);
+const divisions = [2.8, 4.2, 5.6, 7, 8.4, 9.8, 11.2, 12.6, 14, 15.3];
+const backFloor = cy + (eye * f) / rear;
+const backRoof = cy + ((eye - ceiling) * f) / rear;
+const leftEdge = cx + (left * f) / rear;
+const rightEdge = cx + (right * f) / rear;
+---
+
+<svg class="interior" viewBox="0 0 1000 840" aria-hidden="true" data-interior>
+  <defs>
+    <linearGradient id="bs-hall">
+      <stop stop-color="#c6c6c5" />
+      <stop offset=".1" stop-color="#f4f3ea" />
+      <stop offset=".8" stop-color="#fffcf3" />
+      <stop offset="1" stop-color="#d9d7ce" />
+    </linearGradient>
+    <linearGradient id="bs-plaster" x2="0" y2="1">
+      <stop stop-color="#a4a19c" />
+      <stop offset=".57" stop-color="#e0ded8" />
+      <stop offset=".96" stop-color="#f3f1e9" />
+      <stop offset="1" stop-color="#c8c4bb" />
+    </linearGradient>
+    <linearGradient id="bs-stone" x2=".05" y2="1">
+      <stop stop-color="#bebdb8" />
+      <stop offset=".09" stop-color="#dfded8" />
+      <stop offset=".33" stop-color="#eae9e3" />
+      <stop offset=".7" stop-color="#bcbdbb" />
+      <stop offset="1" stop-color="#9c9f9f" />
+    </linearGradient>
+    <linearGradient id="bs-sky" x2="0" y2="1">
+      <stop stop-color="#69c1fb" />
+      <stop offset="1" stop-color="#d8f1ff" />
+    </linearGradient>
+    <linearGradient id="bs-timber" x2=".6" y2="1">
+      <stop stop-color="#ffdfb2" />
+      <stop offset=".5" stop-color="#e5b17b" />
+      <stop offset="1" stop-color="#ba8052" />
+    </linearGradient>
+    <linearGradient id="bs-brass" x2="1" y2=".16">
+      <stop stop-color="#433128" />
+      <stop offset=".2" stop-color="#ddab6e" />
+      <stop offset=".46" stop-color="#fffbe3" />
+      <stop offset=".68" stop-color="#906346" />
+      <stop offset="1" stop-color="#e6bf79" />
+    </linearGradient>
+    <linearGradient id="bs-reflect" x2="0" y2="1">
+      <stop stop-color="#fff" stop-opacity=".8" />
+      <stop offset=".72" stop-color="#fff" stop-opacity=".1" />
+      <stop offset="1" stop-color="#fff" stop-opacity=".65" />
+    </linearGradient>
+    <linearGradient id="bs-light" x1=".25" y1=".25" x2=".7" y2="1">
+      <stop stop-color="#fffdf2" />
+      <stop offset="1" stop-color="#fff4cf" stop-opacity=".76" />
+    </linearGradient>
+    <filter id="bs-blur" x="-50%" y="-50%" width="200%" height="210%">
+      <feGaussianBlur stdDeviation="3.6" />
+    </filter>
+    <pattern id="bs-grit" width="97" height="91" patternUnits="userSpaceOnUse">
+      <filter x="0" y="0" width="100%" height="100%" id="bs-noise">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".77"
+          numOctaves="3"
+          stitchTiles="stitch"
+          seed="6"
+        />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="97" height="91" opacity=".12" filter="url(#bs-noise)" />
+    </pattern>
+    {discs.map(({ i, color, edge, glint }) => (
+      <>
+        <linearGradient id={`bs-glass${i}`} x1=".18" y1=".03" x2=".75" y2="1">
+          <stop stop-color={glint} stop-opacity=".78" />
+          <stop offset=".11" stop-color={color} stop-opacity=".94" />
+          <stop offset=".42" stop-color={color} stop-opacity=".74" />
+          <stop offset=".9" stop-color={color} stop-opacity=".92" />
+          <stop offset="1" stop-color={edge} stop-opacity=".96" />
+        </linearGradient>
+        <linearGradient id={`bs-rim${i}`} x2=".25" y2="1">
+          <stop stop-color={edge} />
+          <stop offset=".22" stop-color={color} />
+          <stop offset=".45" stop-color={glint} />
+          <stop offset=".64" stop-color={color} />
+          <stop offset="1" stop-color={edge} />
+        </linearGradient>
+      </>
+    ))}
+    <clipPath id="bs-disk">
+      <circle r={radius - 2} />
+    </clipPath>
+  </defs>
+  <g {...surface(horizontal(ceiling))}>
+    <rect x="-750" y="-900" width="2500" height={backRoof + 906} fill="#d0cfc9" />
+    <path
+      d={floorPlan(ceiling, -2.9, 2.55, 2, 13.8)}
+      fill="url(#bs-sky)"
+      stroke="#929997"
+      stroke-width="9"
+    />
+    <path d={floorPlan(ceiling, -2.93, -2.8, 2, 13.8)} fill="#858b90" />
+    <path d={floorPlan(ceiling, 2.5, 2.6, 2, 13.84)} fill="#f9f7f1" />
+    {[-1.6, -0.2, 1.18].map((x) => (
+      <path d={floorPlan(ceiling, x, x + 0.054, 2, 13.8)} fill="#eff3ed" />
+    ))}
+    {divisions.slice(0, -1).map((z) => (
+      <>
+        <path d={floorPlan(ceiling, -2.88, 2.55, z, z + 0.11)} fill="#8b9290" />
+        <path d={floorPlan(ceiling, -2.88, 2.55, z + 0.07, z + 0.19)} fill="#fffdf2" />
+      </>
+    ))}
+    <path d={floorPlan(ceiling, left, right, 14.6, rear)} fill="#b4b1ac" />
+  </g>
+
+  <g {...surface(panel(rear))}>
+    <rect
+      x={leftEdge - 2}
+      width={rightEdge - leftEdge + 4}
+      y={backRoof - 2}
+      height={backFloor - backRoof + 5}
+      fill="url(#bs-plaster)"
+    />
+    <path d={front(rear, left, right, 3.89, 3.81)} fill="#e8e6de" />
+    <path d={front(rear, left, right, 3.79, 3.85)} fill="#a09b95" />
+    <path
+      d={path([left, 2.6, rear], [right, 3.8, rear], [right, 0.3, rear], [left, 0.05, rear])}
+      fill="url(#bs-light)"
+    />
+    <path d={front(rear, 1.8, 3.58, 0.2, 3.51)} fill="#b3aca0" />
+    <path d={front(rear, 1.96, 3.58, 0.23, 3.5)} fill="url(#bs-sky)" />
+    <path d={front(rear, 1.96, 3.58, 0.21, 1.24)} fill="#9dc4cf" />
+    <path d={front(rear, 1.96, 3.58, 0.21, 0.97)} fill="#ced7d1" />
+    <path d={front(rear, 1.96, 3.58, 0.21, 0.76)} fill="#f6ecda" />
+    <path d={front(rear, 2.71, 2.75, 0.21, 3.51)} fill="#f1eee7" />
+    <path d={front(rear, left, right, 0, 0.04)} fill="#a09b94" />
+  </g>
+  {[left, right].map((x, i) => (
+    <g {...surface(wall(x))}>
+      <path d={side(x, 0, ceiling, 1.5, rear)} fill="url(#bs-hall)" />
+      <path d={side(x, 0, ceiling, 1.5, rear)} fill="#899398" opacity={i ? 0.18 : 0.06} />
+      <path d={side(x, 0.035, 0.0, 1.5, rear)} fill="#b2aaa1" />
+      <path d={side(x, 4.02, ceiling, 1.5, rear)} fill="#bab7ad" />
+      <path d={side(x, 3.95, 4.01, 1.5, rear)} fill="#fffcef" />
+      <path
+        d={path([x, 3.94, 4.3], [x, 3.94, 14.45], [x, 0.05, 10], [x, 0.05, 2.65])}
+        fill="#fffbef"
+        opacity={i ? 0.35 : 0.84}
+      />
+      {[1.5, 2.86].map((h) => (
+        <path d={lin([x, h, 2], [x, h, rear])} stroke="#b6b5b0" stroke-width=".8" />
+      ))}
+      {divisions.map((z) => (
+        <g>
+          <path
+            d={lin([x, 0.06, z], [x, 3.95, z])}
+            stroke="#b0ada7"
+            opacity=".62"
+            stroke-width="1"
+          />
+          {[0.27, 1.28, 1.73, 2.66, 3.09, 3.75].map((h) => (
+            <circle
+              cx={cx + (x * f) / (z - 0.17)}
+              cy={cy + ((eye - h) * f) / (z - 0.17)}
+              r={(0.012 * f) / z}
+              fill="#9f9d96"
+              opacity=".65"
+            />
+          ))}
+        </g>
+      ))}
+    </g>
+  ))}
+  <g {...surface(horizontal(0))}>
+    <path d={floorPlan(0, left, right, 0.95, rear)} fill="url(#bs-stone)" />
+    <path d={floorPlan(0, -2.94, 2.55, 4.85, 14.55)} fill="url(#bs-light)" />
+    {[-1.6, -0.2, 1.18].map((x) => (
+      <path d={floorPlan(0, x, x + 0.065, 4.85, 14.55)} fill="#caceca" opacity=".65" />
+    ))}
+    {divisions.slice(2, -1).map((z) => (
+      <path d={floorPlan(0, -2.94, 2.55, z, z + 0.17)} fill="#caceca" opacity=".68" />
+    ))}
+    {Array.from({ length: 9 }, (_, i) => (
+      <path
+        d={lin([-3.32 + i * 0.84, 0, 1.1], [-3.32 + i * 0.84, 0, rear])}
+        stroke="#979a9a"
+        opacity=".37"
+        stroke-width=".9"
+      />
+    ))}
+    {Array.from({ length: 17 }, (_, i) => (
+      <path
+        d={lin([left, 0, 1.9 + i * 0.82], [right, 0, 1.9 + i * 0.82])}
+        stroke="#9e9c97"
+        opacity=".35"
+        stroke-width=".9"
+      />
+    ))}
+    <g filter="url(#bs-blur)">
+      {discs.map((d) => (
+        <path d={shadow(d)} fill={d.color} opacity=".42" style="mix-blend-mode:multiply" />
+      ))}
+    </g>
+    {discs.map((d) => (
+      <path d={shadow(d)} fill="none" stroke={d.color} opacity=".32" stroke-width="2" />
+    ))}
+    <ellipse
+      cx="937"
+      cy="686"
+      rx="170"
+      ry="25"
+      fill="#5c4432"
+      opacity=".16"
+      transform="rotate(18 937 686)"
+    />
+  </g>
+
+  <!-- A short oak bench beside the far wall gives the space a human scale. -->
+  {[8.25, 5.4].map((z) => (
+    <>
+      <path {...surface(wall(2.2))} d={side(2.2, 0, 0.45, z, z + 0.14)} fill="#966649" />
+      <path {...surface(panel(z))} d={front(z, 2.2, 2.64, 0, 0.45)} fill="#bd8559" />
+    </>
+  ))}
+  <path {...surface(wall(2.12))} d={side(2.12, 0.42, 0.5, 5, 8.59)} fill="#c48e61" />
+  <path {...surface(panel(5))} d={front(5, 2.12, 2.72, 0.42, 0.5)} fill="#986645" />
+  <path
+    {...surface(horizontal(0.5))}
+    d={floorPlan(0.5, 2.12, 2.72, 5, 8.59)}
+    fill="url(#bs-timber)"
+  />
+  <rect x="-650" y="-300" width="2300" height="1550" fill="url(#bs-grit)" />
+  {discs.map(({ i, z, u, color, edge, glint }) => (
+    <g {...surface(panel(z))}>
+      <g data-disc={i} transform={`translate(${u} ${cy})`}>
+        <path d={`M0 ${((eye - ceiling) * f) / z}V-69`} stroke="#354040" stroke-width="1.65" />
+        <path d={`M1.1 ${((eye - ceiling) * f) / z}V-69`} stroke="#fff" stroke-width=".85" />
+        <ellipse cy={((eye - ceiling) * f) / z} rx="3.7" ry="1.75" fill="#545350" />
+        <circle
+          r={radius}
+          cx="2.8"
+          cy="3.5"
+          stroke={edge}
+          stroke-width="5"
+          opacity=".77"
+          fill="none"
+        />
+        <circle
+          r={radius}
+          fill={`url(#bs-glass${i})`}
+          stroke={`url(#bs-rim${i})`}
+          stroke-width="4.3"
+        />
+        <g clip-path="url(#bs-disk)">
+          <path
+            d="M-93 -21L-22 -92H-12L-88 7ZM-106 30L-3 -84H37L-95 71Z"
+            fill="#fff"
+            opacity=".14"
+          />
+          <path d="M36 90L101 16V29L44 98Z" fill="#fff" opacity=".36" />
+          <path d="M-69 -22Q-43 -74 3 -73Q-48 -78 -69 -22" fill="white" opacity=".69" />
+          <path
+            d="M-86 24Q4 -31 91 -14"
+            stroke={color}
+            stroke-width="21"
+            fill="none"
+            opacity=".24"
+          />
+          <path
+            d="M-54 54A75 75 0 0 0 53 53"
+            fill="none"
+            stroke={glint}
+            stroke-width="3.5"
+            opacity=".79"
+          />
+        </g>
+        <circle r="74.9" fill="none" stroke="url(#bs-reflect)" stroke-width="1.4" />
+        <rect x="-3.2" y="-88" width="6.4" height="24" fill="url(#bs-brass)" rx="1.6" />
+        <circle cy="-65" r="5.4" fill="url(#bs-brass)" stroke="#665345" stroke-width=".8" />
+        <circle cy="-65" cx="-.4" r="2" fill="#503f38" />
+      </g>
+    </g>
+  ))}
+</svg>
+<style>
+  .interior :global([data-projection]) {
+    transition-property: none;
+  }
+  .interior {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    pointer-events: none;
+  }
+</style>

@@ -1,0 +1,45 @@
+name: A Measure of Grace
+summary: I want a motion tool to make room for the qualities I can recognize long before I can put them into words.
+gesture: Pick a ribbon, then trade the timing between them.
+accent: '#ed4927'
+copy:
+  title: Can you measure
+  grace: grace?
+  intro: I’m
+  who: I design tools for making motion. I’m drawn to the parts of a gesture that I can see and feel but can’t quite name.
+  invite: Which movement would you keep?
+  description: Two silk trails follow the same looping path. One travels steadily. The other gathers speed and then lingers.
+  chooseA: Keep A
+  chooseB: Keep B
+  chosenA: Kept A
+  chosenB: Kept B
+  swap: Trade timing
+  undo: Trade back
+  pause: Pause
+  play: Play
+  show: Show paths
+  hide: Hide paths
+  scrub: Scrub through one turn
+  still: Both traces cover the same path in four seconds. The difference is in the pacing.
+  noPick: Each takes four seconds. Watch where the silk bunches up.
+  keptSteady: You chose the steady one.
+  keptSurge: You chose the one that lingers.
+  keptEdited: You chose your own rhythm.
+  retained: Your timing is now on
+  inspect: Look closer
+  ask: What did the numbers miss?
+  explain: Both tips travel the same distance in four seconds. Their average speeds match exactly. All I changed was how much of that time each spends in a turn.
+  detail: Each dot marks a quarter of a second.
+  edit: Move the ring along either curve to choose where the silk slows down. Set how long it lingers with the slider.
+  steady: Steady
+  linger: Linger
+  control: Adjust how long one ribbon lingers
+  graph: Where the ribbon slows down
+  place: '{percent}% of the way around ribbon {side}'
+  keys: The same curve is drawn twice. Use the arrow keys to move the ring and Space to switch ribbons.
+  again: See the silk
+  reset: Restore timing
+  demo: The silk is an illustration. Its trails show recent positions of the tips.
+  closing: An artist once showed me why this matters.
+  real: When Lu Lyu made her shy elephant in MotionSmith, she chose a four-bar linkage for the way the flower lifted, paused and settled. Another mechanism came closer to the path she drew.
+  project: See Lu’s elephant in MotionSmith

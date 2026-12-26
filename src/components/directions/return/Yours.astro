@@ -1,0 +1,211 @@
+---
+interface Props {
+  copy: Record<string, string>;
+}
+const { copy: c } = Astro.props;
+---
+
+<noscript>
+  <style is:inline>
+    .yours {
+      display: none;
+    }
+  </style>
+</noscript>
+<section class="yours" id="yours" data-yours aria-labelledby="yours-title">
+  <canvas aria-hidden="true"></canvas>
+  <button type="button" class="pad" data-tap aria-label={c.tapYours}></button>
+  <div class="how">
+    <h2 id="yours-title">
+      {c.yours1} <br />
+      <i>{c.yours2}</i>
+    </h2>
+    <p>{c.hang}</p>
+  </div>
+  <div class="room" data-room></div>
+  <div class="now">
+    <p class="cue" data-cue aria-live="polite">
+      {c.ready}
+    </p>
+    <div class="tools">
+      <button type="button" class="main" data-card hidden>
+        {c.shorter}
+      </button>
+      <button type="button" data-flip hidden>
+        {c.flip}
+      </button>
+      <button type="button" data-trips hidden>
+        {c.trips}
+      </button>
+      <button type="button" data-over hidden>
+        {c.over}
+      </button>
+      <button type="button" data-swap>
+        {c.borrow}
+      </button>
+    </div>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+
+<style>
+  .yours {
+    --cream: #fff3da;
+    position: relative;
+    height: max(94svh, 640px);
+    background: #2f4c40;
+    color: var(--cream);
+    overflow: hidden;
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  canvas,
+  .pad {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  canvas {
+    transition: opacity 0.7s;
+  }
+  .yours:not([data-ready]) canvas {
+    opacity: 0; /* the sun comes out when everything is there */
+  }
+  .pad {
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    touch-action: pan-y;
+  }
+  .pad:focus-visible {
+    outline: 3px solid var(--cream);
+    outline-offset: -10px;
+  }
+  .room {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 61%;
+    pointer-events: none;
+  }
+  .how,
+  .now {
+    position: absolute;
+    left: 63.5%;
+    right: var(--page-edge);
+    pointer-events: none;
+  }
+  .how {
+    top: clamp(2rem, 9svh, 5.6rem);
+  }
+  .now {
+    bottom: clamp(2rem, 7svh, 4.4rem);
+  }
+  h2 {
+    font: 400 min(5.1vw, 6.6rem) / 0.95 var(--font-display);
+    letter-spacing: -0.042em;
+    white-space: nowrap;
+  }
+  .how p {
+    margin-top: 1.4rem;
+    max-width: 23em;
+    font-size: clamp(1.06rem, 1.3vw, 1.35rem);
+    line-height: 1.44;
+    text-wrap: pretty;
+  }
+  .cue {
+    max-width: 21em;
+    font-weight: 700;
+    font-size: clamp(1.16rem, 1.55vw, 1.6rem);
+    line-height: 1.28;
+    letter-spacing: -0.014em;
+    text-wrap: pretty;
+  }
+  .tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 1.3rem;
+    margin-top: 0.9rem;
+  }
+  .tools button {
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--cream);
+    font: inherit;
+    font-weight: 700;
+    text-align: left;
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
+    text-decoration-thickness: 1.5px;
+    pointer-events: auto;
+  }
+  .tools .main {
+    padding: 0 1.2rem;
+    margin-right: 0.2rem;
+    border-radius: 3px;
+    background: var(--cream);
+    color: #1d2a22;
+    text-decoration: none;
+  }
+  .tools button:hover {
+    color: #ffd98a;
+  }
+  .tools .main:hover {
+    background: #ffd98a;
+    color: #1d2a22;
+  }
+  .tools [hidden] {
+    display: none;
+  }
+  .tools button:focus-visible {
+    outline-color: var(--cream);
+  }
+  .yours:not([data-ready]) .tools {
+    visibility: hidden;
+  }
+  @media (max-width: 859px) {
+    .yours {
+      height: auto;
+      padding: 2.2rem 0 1rem;
+    }
+    .how,
+    .room,
+    .now {
+      position: relative;
+      inset: auto;
+      width: auto;
+    }
+    .how,
+    .now {
+      padding: 0 var(--page-edge);
+    }
+    h2 {
+      font-size: min(13vw, 5.4rem);
+    }
+    .how p {
+      margin-top: 0.8rem;
+      max-width: 34em;
+      font-size: 1.06rem;
+      line-height: 1.4;
+    }
+    .room {
+      margin-top: 0.7rem;
+      height: clamp(430px, 114vw, 660px);
+    }
+    .now {
+      min-height: 11.4rem;
+    }
+    .cue {
+      font-size: 1.14rem;
+    }
+    .tools {
+      margin-top: 0.4rem;
+    }
+  }
+</style>

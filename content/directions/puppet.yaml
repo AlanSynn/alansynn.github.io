@@ -1,0 +1,70 @@
+name: The Sock Drawer
+summary: >-
+  Put a hand in a knitted sock and move. It keeps your last few seconds
+  without being asked, performs them back to you and knits their rhythm
+  into its own leg.
+gesture: Move onto the sock and make it talk.
+accent: '#ff5a36'
+copy:
+  headline: Without you, it’s a sock.
+  intro: >-
+    I’m {name}. I work in human-computer interaction and computer graphics
+    so that anyone, animator or not, can give an idea a body while it’s
+    still lit up.
+  still: Put a hand in.
+  still_mouse: Move onto the sock. Press to open its mouth.
+  still_touch: Drag the sock. Tap to make it talk. Two fingers work its jaws.
+  live: There you are.
+  live_hint: Stop whenever you like.
+  echo: That was you.
+  echo_hint: You never pressed record. Those {seconds} seconds are in the knitting now.
+  given: Someone was here.
+  given_hint: This sock came with {seconds} seconds of what they did. Put a hand in to make your own.
+  grip: Sock puppet
+  keys: Arrow keys move the sock. Hold Space to open its mouth. When you stop, it repeats what you did.
+  pause: Pause
+  play: Play
+  keep: Keep it
+  reset: Put it back
+  again_title: Now do it on three.
+  again: >-
+    The blue sock keeps whatever you do, whenever you do it. Give the green
+    one four seconds on a countdown, then watch them together.
+  free: Before you knew
+  free_empty: Put a hand in, any time
+  cued: On the count of three
+  count_in: Count me in
+  count_again: Count me in again
+  choose: Which one is more like you? Keep that one.
+  why: >-
+    Most tools start paying attention when you press record. By then, the
+    instant an idea lights up may be gone. I want to build tools that remember
+    your last few seconds, forget everything before that, and leave you to
+    decide what was worth keeping.
+  work: >-
+    MotionSmith starts from a movement too. You sketch a path, and it suggests
+    mechanisms that can perform it.
+  work_link: See MotionSmith
+  keep_title: Keep this one
+  keep_text: The link holds the movement itself. Nothing you did has left this page.
+  copy_link: Copy link
+  copied: Link copied
+  copy_failed: Copy the link from the address bar
+  save: Save the chart
+  close: Close
+  chart_title: That was you.
+  chart_about: >-
+    {seconds} seconds of a hand in a sock. Each round of knitting holds
+    {slice} of a second.
+  chart_body: The sock
+  chart_move: Moving
+  chart_speak: Talking
+  chart_how: >-
+    Start at the bottom and read each round from right to left. Repeat the
+    eight stitches around any sock with a multiple of eight. Wide rows mean
+    your hand was moving fast. I haven’t knitted this one yet, so make a
+    swatch first.
+  chart_signed: Made at alansynn.com
+  fallback: >-
+    A blue knitted sock with two odd buttons hangs over an open drawer.
+    With scripts turned on, you can put a hand in it.

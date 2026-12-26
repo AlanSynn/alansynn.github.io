@@ -1,0 +1,57 @@
+name: Your Key, My Shadow
+summary: I want a simulation to change its mind when the real thing disagrees with it.
+gesture: Tap when the key passes the middle, and its shadow falls into step.
+accent: '#2f7d4f'
+copy:
+  title1: Let the world
+  title2: correct me.
+  intro: I’m
+  stance: >-
+    I work in HCI and computer graphics. The shadow is my simulation of this
+    key. I only measured to the knot, so it keeps the wrong time. The key is
+    simulated too, until you bring your own.
+  still: A brass key hangs from a nail on a sunlit green wall. Its shadow has a shorter string and swings the other way.
+  tap: Tap each time the key passes the middle
+  cue: Tap each time the key passes the middle.
+  begin: Tap to set it swinging.
+  more: Again, each time it passes.
+  better: Keep going. I’m listening.
+  steady: Watch the pencil line and tap as the key crosses it.
+  settled: I stand corrected. {cm} cm, give or take {give}.
+  drift: Left alone, I drift. Tap again.
+  again: Do it again
+  next: Now with your own keys
+  yours1: Your keys,
+  yours2: my shadow.
+  hang: >-
+    Tie your keys to a shoelace or a charging cable. Pinch the top, let them
+    swing a little, and tap this wall each time they pass the middle. There’s
+    no camera and no sensor. I only get your taps.
+  tapYours: Tap each time your keys pass the middle
+  ready: Tap as they pass.
+  readyMine: Tap as it passes.
+  hearing: Keep going. I’m listening.
+  uneven: Smaller swings are easier to follow. Keep tapping.
+  heard: >-
+    I make it {cm} cm from your fingers to the middle of the keys. That’s about
+    {cards} bank cards. Hold one up and check me.
+  heardMine: I make it {cm} cm from the nail to the middle of the key.
+  shorter: Pinch it one card lower
+  shorterMine: Tie it one card shorter
+  longer: Let out one more card
+  flip: Mine go the other way
+  trips: Too long? I tapped every other pass
+  expect: Then it should be {said} cm and swing like this. Swing yours and tap along.
+  expectMine: Then it should be {said} cm and swing like this. Tap along and see.
+  agree: I said {said} cm. Your keys say {cm}. I can design with that.
+  differ: I said {said} cm. Your keys say {cm}. The keys win.
+  drawn: >-
+    I said {said} cm, and my key says {cm}. Of course it does. I drew them
+    both. Yours can prove me wrong.
+  over: Start over
+  borrow: No keys nearby? Use mine
+  giveBack: Use my own keys
+  close1: MotionSmith turns a sketch into a machine.
+  close2: Next, I want the machine to correct the sketch.
+  project: See MotionSmith
+  essay: Same Computer Science, Different Senses of Reality

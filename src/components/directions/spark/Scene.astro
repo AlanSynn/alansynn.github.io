@@ -1,0 +1,715 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+const { copy } = directions.spark;
+const [before, after] = copy.intro.split('{name}');
+---
+
+<section class="night" data-night aria-labelledby="spark-title">
+  <canvas aria-hidden="true"></canvas>
+  <noscript>
+    <img src="/directions/spark/flower.webp" alt={copy.fallback} width="1200" height="1200" />
+  </noscript>
+  <div class="words">
+    <h1 id="spark-title" data-words>
+      {copy.headline}
+    </h1>
+    <p data-words>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div
+    class="pad"
+    data-pad
+    tabindex="0"
+    role="application"
+    aria-label={copy.sky}
+    aria-describedby="spark-keys"
+  ></div>
+  <p id="spark-keys" class="keys">
+    {copy.keys}
+  </p>
+  <div class="now" data-ui data-words>
+    <p class="say" data-say>
+      <span class="mouse">{copy.still_mouse}</span>
+      <span class="touch">{copy.still_touch}</span>
+    </p>
+    <p class="hint" data-hint>
+      {copy.still_hint}
+    </p>
+    <div class="fuse">
+      <button type="button" data-one>
+        {copy.one}
+      </button>
+      <input type="range" min="1" max="300" value="300" data-petals aria-label={copy.petals} />
+      <button type="button" data-all>
+        {copy.all}
+      </button>
+    </div>
+    <div class="acts">
+      <a href="#pressed" class="main">
+        {copy.press}
+      </a>
+      <button type="button" data-reset>
+        {copy.reset}
+      </button>
+    </div>
+    <p class="visually-hidden" role="status" data-told></p>
+  </div>
+</section>
+
+<section class="page" id="pressed" data-page aria-labelledby="spark-page">
+  <canvas aria-hidden="true"></canvas>
+  <div class="text">
+    <h2 id="spark-page">{copy.page_title}</h2>
+    <p data-page-text>{copy.page_example}</p>
+    <p>
+      <a href="#main" data-ui data-make>
+        {copy.page_make}
+      </a>
+    </p>
+  </div>
+  <div class="flower" data-flower>
+    <noscript>
+      <img
+        src="/directions/spark/pressed.webp"
+        alt={copy.pressed}
+        width="960"
+        height="960"
+        loading="lazy"
+      />
+    </noscript>
+  </div>
+  <div class="hands">
+    <p class="say" data-page-say>
+      <span class="mouse">{copy.brush_mouse}</span>
+      <span class="touch">{copy.brush_touch}</span>
+    </p>
+    <div class="acts" data-ui>
+      <button type="button" class="main" data-blow>
+        {copy.blow}
+      </button>
+      <button type="button" data-save>
+        {copy.save}
+      </button>
+      <button type="button" data-copy>
+        {copy.copy_link}
+      </button>
+    </div>
+    <p class="hint" data-page-hint>
+      {copy.taped}
+    </p>
+    <p class="visually-hidden" role="status" data-page-told></p>
+  </div>
+  <div class="why">
+    <p>{copy.why}</p>
+    <p>
+      {copy.work}{' '}
+      <a href={motionSmith.project} data-ui>
+        {copy.work_link}
+      </a>
+    </p>
+  </div>
+</section>
+
+<script type="application/json" id="spark-copy" is:inline set:html={JSON.stringify(copy)}></script>
+<script>
+  import { PETALS } from './flower';
+  import { Pressed } from './pressed';
+  import { Night, type State } from './scene';
+  import { Stroke } from './stroke';
+
+  const copy: Record<string, string> = JSON.parse(
+    document.querySelector('#spark-copy')!.textContent!,
+  );
+  const root = document.querySelector<HTMLElement>('[data-night]')!;
+  const page = document.querySelector<HTMLElement>('[data-page]')!;
+  const find = <T extends HTMLElement>(name: string, from: HTMLElement = root) =>
+    from.querySelector<T>(`[data-${name}]`)!;
+
+  // The example that is open before anybody has touched the sky: a curve drawn by this formula, not by a hand.
+  const example = new Stroke(
+    Array.from({ length: 60 }, (_, i) => {
+      const t = i / 59;
+      const r = 260 * Math.pow(t, 0.92),
+        a = 2.5 - 0.5 * Math.sin(t * 2.2);
+      return { x: r * Math.cos(a), y: r * Math.sin(a), t: 0.9 * (0.62 * t + 0.38 * t * t * t) };
+    }),
+  );
+  const received = () =>
+    location.hash.startsWith('#s=') ? Stroke.parse(location.hash.slice(3)) : null;
+  const sent = received();
+
+  const say = find('say'),
+    hint = find('hint'),
+    told = find('told'),
+    range = find<HTMLInputElement>('petals');
+  const still = say.innerHTML;
+  const number = document.createElement('b');
+  let made = 0;
+  let whose: 'example' | 'yours' | 'theirs' = sent ? 'theirs' : 'example';
+  let current = sent ?? example;
+  const source = () => (current.moved ? whose : 'fall');
+
+  const write = (line: string, more: string) => {
+    if (line) say.textContent = line;
+    else say.innerHTML = still;
+    const [start, end] = more.split('{count}');
+    hint.replaceChildren(start, ...(end === undefined ? [] : [number, end]));
+    // Nothing has happened yet when the page opens, so there is nothing to announce.
+    if (root.dataset.state)
+      told.textContent =
+        (line || copy.still_mouse) + ' ' + more.replace('{count}', number.textContent!);
+  };
+  const tell = (state: State) => {
+    speak(state);
+    root.dataset.state = state;
+  };
+  const speak = (state: State) => {
+    if (state === 'live') return write(copy.live, copy.live_hint);
+    if (!current.moved) return write(whose === 'theirs' ? copy.sent : copy.fallen, copy.fall_hint);
+    if (state === 'alone' && whose === 'yours') return write(copy.alone, copy.alone_hint);
+    if (whose === 'theirs') return write(copy.sent, copy.sent_hint);
+    if (whose === 'example') return write('', copy.still_hint);
+    const next = copy['try_' + (((made - 1) % 4) + 1)];
+    write(copy.open, copy.open_hint + ' ' + next);
+  };
+
+  const night = new Night({
+    root,
+    first: current,
+    change(state, stroke) {
+      if (state === 'live') {
+        whose = 'yours';
+        made++;
+      } else if (stroke !== current) {
+        current = stroke;
+        lay();
+      }
+      tell(state);
+    },
+    count(petals) {
+      const copies = String(petals - 1);
+      if (number.textContent !== copies) number.textContent = copies;
+      if (document.activeElement !== range || !held) range.value = String(petals);
+      range.style.setProperty('--at', String((petals - 1) / (PETALS - 1)));
+      const value = copy.petals_value.replace('{count}', String(petals));
+      if (range.getAttribute('aria-valuetext') !== value)
+        range.setAttribute('aria-valuetext', value);
+    },
+  });
+  let held = false;
+  range.addEventListener('pointerdown', () => (held = true));
+  addEventListener('pointerup', () => (held = false));
+  range.addEventListener('input', () => night.keep(Number(range.value)));
+  find('one').addEventListener('click', () => night.keep(1));
+  find('all').addEventListener('click', () => night.keep(PETALS));
+  find('reset').addEventListener('click', () => {
+    whose = 'example';
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    night.set(example, undefined, undefined, undefined, true);
+  });
+
+  addEventListener('hashchange', () => {
+    const stroke = received();
+    if (!stroke) return;
+    whose = 'theirs';
+    night.set(stroke, undefined, undefined, undefined, true);
+  });
+
+  // The same flower on paper.
+  const pageSay = find('page-say', page),
+    pageHint = find('page-hint', page),
+    pageTold = find('page-told', page),
+    pageText = find('page-text', page),
+    make = find('make', page),
+    blow = find<HTMLButtonElement>('blow', page);
+  const brush = pageSay.innerHTML;
+  let bare = false;
+  const pressed = new Pressed({
+    root: page,
+    left(copies) {
+      bare = !copies;
+      page.dataset.bare = String(bare);
+      blow.textContent = bare ? copy.back : copy.blow;
+      if (bare) {
+        pageSay.textContent = copy.bare;
+        pageHint.textContent = copy['bare_' + source()] + ' ' + copy.bare_rule;
+        pageTold.textContent = copy.bare + ' ' + pageHint.textContent;
+      } else {
+        if (pageSay.innerHTML !== brush) pageSay.innerHTML = brush;
+        pageHint.textContent =
+          copies === PETALS - 1 ? copy.taped : copy.brushing.replace('{count}', String(copies));
+      }
+    },
+  });
+  const lay = () => {
+    pageText.textContent = copy['page_' + source()];
+    make.hidden = whose === 'yours';
+    pressed.press(current);
+  };
+  lay();
+  tell('given');
+  blow.addEventListener('click', () => (bare ? pressed.return() : pressed.blow()));
+
+  find('save', page).addEventListener('click', async () => {
+    const origin = source();
+    const picture = await pressed.picture([
+      copy.picture_title,
+      origin === 'example' || origin === 'fall'
+        ? copy['picture_' + origin]
+        : copy.picture_move.replace('{seconds}', current.seconds.toFixed(1)),
+      copy.picture_signed,
+    ]);
+    if (!picture) return;
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(picture);
+    link.download = 'one-spark.png';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+  });
+  const copyButton = find<HTMLButtonElement>('copy', page);
+  let timer = 0;
+  copyButton.addEventListener('click', async () => {
+    const url = location.origin + location.pathname + '#s=' + current;
+    try {
+      await navigator.clipboard.writeText(url);
+      copyButton.textContent = copy.copied;
+    } catch {
+      history.replaceState(null, '', url);
+      copyButton.textContent = copy.copy_failed;
+    }
+    pageHint.textContent = copy.link_note;
+    pageTold.textContent = copyButton.textContent + ' ' + copy.link_note;
+    clearTimeout(timer);
+    timer = window.setTimeout(() => (copyButton.textContent = copy.copy_link), 2600);
+  });
+</script>
+
+<style>
+  .night {
+    position: relative;
+    height: calc(100svh - var(--header-height));
+    min-height: 620px;
+    background: linear-gradient(#130f24, #271944);
+    color: #fff;
+    overflow: clip;
+    cursor:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%23ff9500' opacity='.28'/%3E%3Ccircle cx='16' cy='16' r='4.5' fill='%23ffd966'/%3E%3C/svg%3E")
+        16 16,
+      crosshair;
+  }
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .words {
+    padding: clamp(36px, 8.4svh, 92px) var(--page-edge) 0;
+    pointer-events: none;
+  }
+  h1 {
+    max-width: 7.6em;
+    font-size: clamp(2.9rem, min(6.1vw, 13svh), 8rem);
+    font-weight: 650;
+    line-height: 0.97;
+    letter-spacing: -0.045em;
+  }
+  .words > * {
+    position: relative;
+    width: fit-content;
+  }
+  .words p {
+    max-width: 27em;
+    margin-top: 1.5em;
+    font-size: clamp(1.06rem, 1.35vw, 1.3rem);
+    line-height: 1.5;
+    color: #dedaf5;
+  }
+  .words strong {
+    font-weight: 650;
+    color: #fff;
+  }
+  .pad,
+  .night :global(img) {
+    --size: min(47vw, 84svh - var(--header-height));
+    position: absolute;
+    right: 3.2%;
+    top: calc(50% - var(--size) / 2);
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    touch-action: none;
+  }
+  /* The picture for visitors without scripts holds a little sky around the flower. */
+  .night :global(img) {
+    scale: 1.2;
+    mask-image: radial-gradient(closest-side, #000 84%, transparent);
+  }
+  .pad:focus-visible {
+    outline: 2px dashed #ffd966;
+    outline-offset: 6px;
+  }
+  .keys {
+    position: absolute;
+    right: 4%;
+    bottom: 18px;
+    padding: 8px 14px;
+    background: #0d0a20;
+    font-size: 1rem;
+    opacity: 0;
+    pointer-events: none;
+  }
+  .pad:focus-visible + .keys {
+    opacity: 1;
+  }
+
+  .now {
+    position: absolute;
+    left: var(--page-edge);
+    bottom: clamp(28px, 6svh, 60px);
+    width: min(430px, 34vw);
+    cursor: default;
+  }
+  .say {
+    font-size: clamp(1.3rem, 1.75vw, 1.7rem);
+    font-weight: 650;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+  .hint {
+    min-height: 1.5em;
+    margin-top: 0.3em;
+    font-size: 1.06rem;
+    font-variant-numeric: tabular-nums;
+    color: #cfc9ee;
+  }
+  .hint :global(b) {
+    font-weight: 650;
+    color: #ffd966;
+  }
+  .touch {
+    display: none;
+  }
+  @media (hover: none) {
+    .mouse {
+      display: none;
+    }
+    .touch {
+      display: inline;
+    }
+  }
+  .fuse {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 10px;
+  }
+  .fuse button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-size: 1rem;
+    white-space: nowrap;
+    color: #dedaf5;
+  }
+  .fuse button:hover {
+    color: #ffd966;
+  }
+  input {
+    --at: 1;
+    flex: 1;
+    min-width: 0;
+    height: 44px;
+    margin: 0;
+    background: none;
+    appearance: none;
+    -webkit-appearance: none;
+  }
+  input::-webkit-slider-runnable-track {
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #ff5a36, #ffd966) 0 / calc(var(--at) * 100%) 100% no-repeat
+      #57508a;
+  }
+  input::-moz-range-track {
+    height: 2px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #ff5a36, #ffd966) 0 / calc(var(--at) * 100%) 100% no-repeat
+      #57508a;
+  }
+  input::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    margin-top: -8px;
+    border: 0;
+    border-radius: 50%;
+    background: radial-gradient(#fffbe8 25%, #ffd966 55%, #ff9500);
+    box-shadow:
+      0 0 14px 4px rgb(255 160 50 / 0.65),
+      0 0 34px 10px rgb(255 90 40 / 0.3);
+  }
+  input::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border: 0;
+    border-radius: 50%;
+    background: radial-gradient(#fffbe8 25%, #ffd966 55%, #ff9500);
+    box-shadow: 0 0 14px 4px rgb(255 160 50 / 0.65);
+  }
+  .acts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 22px;
+    margin-top: 10px;
+  }
+  .acts > * {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.25em;
+    color: inherit;
+  }
+  .acts .main {
+    padding: 0 20px;
+    border-radius: 4px;
+    background: #ffd966;
+    text-decoration: none;
+    color: #1d1d1f;
+  }
+  .night .acts > :not(.main):hover {
+    color: #ffd966;
+  }
+  .acts .main:hover {
+    background: #ffe596;
+  }
+  .night :focus-visible {
+    outline-color: #ffd966;
+  }
+
+  .page {
+    --sheet: #fafafc;
+    position: relative;
+    display: grid;
+    grid-template: auto auto 1fr / minmax(0, 0.76fr) minmax(0, 1fr);
+    column-gap: 5vw;
+    min-height: 880px;
+    padding: clamp(64px, 9vw, 130px) var(--page-edge) clamp(56px, 6vw, 96px);
+    background: var(--sheet);
+    color: #1d1d1f;
+    overflow: clip;
+    touch-action: pan-y pinch-zoom;
+    cursor: grab;
+  }
+  .page[data-sweeping] {
+    cursor: grabbing;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  :global([data-theme='dark']) .page {
+    --sheet: #dcd8ec;
+  }
+  .page canvas {
+    pointer-events: none;
+  }
+  .text,
+  .hands,
+  .why {
+    position: relative;
+    grid-column: 1;
+    pointer-events: none;
+  }
+  .page [data-ui] {
+    pointer-events: auto;
+  }
+  h2 {
+    max-width: 5.4em;
+    text-wrap: balance;
+    font-size: clamp(2.7rem, 5.4vw, 5.6rem);
+    font-weight: 650;
+    line-height: 0.98;
+    letter-spacing: -0.04em;
+  }
+  .text p {
+    max-width: 29em;
+    margin-top: 1.3em;
+    font-size: clamp(1.08rem, 1.3vw, 1.25rem);
+    line-height: 1.5;
+  }
+  .text p + p {
+    margin-top: 0.4em;
+  }
+  .page a {
+    font-weight: 600;
+    color: #4a38c4;
+  }
+  .text a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+  }
+  .flower {
+    --size: min(100%, 78svh, 900px);
+    position: relative;
+    grid-area: 1 / 2 / span 3;
+    justify-self: center;
+    width: var(--size);
+    aspect-ratio: 1;
+    margin-top: 2%;
+  }
+  .hands {
+    margin-top: 40px;
+  }
+  .hands .hint {
+    max-width: 27em;
+    min-height: 3em;
+    margin-top: 10px;
+    color: #4a4a55;
+  }
+  .page .acts .main {
+    background: #4a38c4;
+    color: #fff;
+  }
+  .page .acts .main:hover {
+    background: #3a2aa8;
+  }
+  .why {
+    align-self: end;
+    max-width: 35em;
+    margin-top: 48px;
+    font-size: clamp(1.04rem, 1.15vw, 1.15rem);
+    line-height: 1.55;
+  }
+  .why p + p {
+    margin-top: 1em;
+  }
+
+  /* Upright screens: the words, then the flower in whatever room is left, then the controls. */
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .night {
+      display: grid;
+      grid-template: auto minmax(250px, 1fr) auto / minmax(0, 1fr);
+      height: auto;
+      min-height: calc(100svh - var(--header-height));
+    }
+    .words {
+      padding-top: clamp(20px, 3.4svh, 60px);
+    }
+    h1 {
+      font-size: clamp(2.3rem, min(12.6vw, 7svh), 5.4rem);
+    }
+    .words p {
+      margin-top: 0.8em;
+      font-size: clamp(1rem, 2.2vw, 1.25rem);
+      line-height: 1.42;
+    }
+    .pad,
+    .night :global(img) {
+      position: relative;
+      grid-area: 2 / 1;
+      place-self: center;
+      right: auto;
+      top: auto;
+      width: auto;
+      height: min(100% - 14px, 88vw);
+      aspect-ratio: 1;
+    }
+    .now {
+      position: relative;
+      left: auto;
+      bottom: auto;
+      width: auto;
+      margin: 0 var(--page-edge);
+      padding-bottom: clamp(8px, 1.6svh, 40px);
+    }
+    .say {
+      font-size: 1.24rem;
+    }
+    .hint {
+      margin-top: 0.1em;
+      font-size: 1rem;
+    }
+    .fuse {
+      max-width: 460px;
+      margin-top: 0;
+    }
+    .acts {
+      column-gap: 18px;
+      margin-top: 0;
+    }
+    .acts .main {
+      padding: 0 16px;
+    }
+    .page {
+      display: block;
+      min-height: 0;
+      padding-top: clamp(56px, 8vw, 90px);
+    }
+    .flower {
+      --size: min(100%, 74svh, 680px);
+      margin: 24px auto 0;
+    }
+    .hands {
+      margin-top: 22px;
+    }
+    .hands .acts {
+      margin-top: 8px;
+    }
+  }
+  /* A phone on its side. */
+  @media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+    .night {
+      min-height: 300px;
+    }
+    .words {
+      padding-top: 10px;
+    }
+    h1 {
+      font-size: clamp(2.1rem, 11svh, 3.4rem);
+    }
+    .words p {
+      max-width: 25em;
+      margin-top: 0.5em;
+      font-size: 1rem;
+      line-height: 1.35;
+    }
+    .pad,
+    .night :global(img) {
+      --size: min(45vw, 96svh - var(--header-height));
+    }
+    .now {
+      bottom: 4px;
+      width: 44vw;
+    }
+    .say {
+      font-size: 1.15rem;
+    }
+    .hint {
+      display: none;
+    }
+    .fuse,
+    .acts {
+      margin-top: 0;
+    }
+  }
+  .flower :global(img) {
+    width: 100%;
+    height: 100%;
+  }
+  :global(.no-js) :is(.now, .pad, .keys, .hands, [data-make]) {
+    display: none;
+  }
+</style>

@@ -1,0 +1,111 @@
+---
+import type { home } from '@/lib/data';
+interface Props {
+  id: (typeof home.beliefs)[number]['id'];
+}
+const { id } = Astro.props;
+---
+
+<svg
+  class={'sign ' + id}
+  viewBox="0 0 48 48"
+  fill="none"
+  width="48"
+  height="48"
+  aria-hidden="true"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  {id === 'qualities' && (
+    <>
+      <path
+        d="M5 37h38M8 37v-6m8 6v-4m8 4v-6m8 6v-4m8 4v-6"
+        stroke="currentColor"
+        stroke-width="2.5"
+      />
+      <path d="M6 24Q14 -5 23 15T42 8" stroke="#ff5a36" stroke-width="6" />
+      <circle
+        class="move"
+        cx="24"
+        cy="17"
+        r="4.3"
+        fill="#ffd966"
+        stroke="currentColor"
+        stroke-width="1.8"
+      />
+    </>
+  )}
+  {id === 'gestures' && (
+    <>
+      <path d="M2 22C7 7 23 6 29 23C20 42 6 38 2 22Z" fill="#ff7eb6" />
+      <path d="M46 22C40 5 24 7 18 23C24 43 39 39 46 22Z" fill="#1983ed" />
+      <path d="M23.6 14.1Q27 17 29 23Q27 29 23 32.1Q20 29 18 23Q20 17 23.6 14.1" fill="#4631a3" />
+      <path
+        class="move"
+        d="M7 23c6 0 7-5 11-5s7 10 11 10 4-5 11-5"
+        stroke="white"
+        stroke-width="2.5"
+      />
+    </>
+  )}
+  {id === 'creativity' && (
+    <>
+      <path
+        d="M24 1 28 16 41 7 33 20 47 24 33 28 41 41 28 33 24 47 20 33 7 41 15 28 1 24 15 20 7 7 20 16Z"
+        fill="#ffd34b"
+        stroke="currentColor"
+        stroke-width="1.55"
+      />
+      <circle class="move" cx="24" cy="24" r="6" fill="#f65a2f" />
+    </>
+  )}
+  {id === 'reality' && (
+    <>
+      <path d="M6 14 24 4 42 14 24 25Z" fill="#59dec3" />
+      <path d="M24 25 42 14V34L24 44Z" fill="#078d9d" />
+      <path
+        class="move"
+        d="M6 14 24 25V44L6 34ZM6 14 24 4 42 14V34L24 44M24 25 42 14"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.15"
+      />
+    </>
+  )}
+  {id === 'people' && (
+    <>
+      <path d="M1 24Q24 -9 47 24Q24 57 1 24Z" fill="#8b69e5" />
+      <circle cx="24" cy="24" r="11.5" fill="white" />
+      <circle class="move" cx="21" cy="24" r="7" fill="#221b3d" />
+      <circle cx="24" cy="21" r="2.4" fill="#fff" />
+    </>
+  )}
+</svg>
+<style>
+  .sign {
+    display: block;
+    flex: none;
+    width: var(--sign, 2rem);
+    height: var(--sign, 2rem);
+    overflow: visible;
+  }
+  .move {
+    transition: transform 0.35s ease;
+    transform-origin: center;
+  }
+  :global(:is(a, button):hover) .qualities .move {
+    transform: translate(6px, 6px);
+  }
+  :global(:is(a, button):hover) .gestures .move {
+    transform: scaleY(-1);
+  }
+  :global(:is(a, button):hover) .creativity .move {
+    transform: scale(1.48);
+  }
+  :global(:is(a, button):hover) .reality .move {
+    transform: translate(-3px, 2px);
+  }
+  :global(:is(a, button):hover) .people .move {
+    transform: translateX(6px);
+  }
+</style>

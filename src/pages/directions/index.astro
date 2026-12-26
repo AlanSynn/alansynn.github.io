@@ -1,9 +1,19 @@
 ---
 import { site, home, directions } from '@/lib/data';
-import { directionURL, sequence } from '@/lib/directions';
+import { directionURL, sequence, designNumber, tourOrder, originals } from '@/lib/directions';
+import Sign from '@/components/directions/Sign.astro';
 import Head from '@/components/directions/Head.astro';
 import ThemeToggle from '@/components/ThemeToggle.astro';
-const number = (i: number) => String(i + 1).padStart(2, '0');
+const groups = [
+  ...home.beliefs,
+  {
+    id: 'originals' as const,
+    label: home.gallery.archive,
+    title: home.gallery.archive,
+    text: home.gallery.archiveIntro,
+    studies: originals,
+  },
+];
 const secondsPerScene = 4;
 const length = sequence.length * secondsPerScene;
 ---
@@ -16,10 +26,14 @@ const length = sequence.length * secondsPerScene;
       title={home.gallery.title + ' · ' + site.short_name}
       description={home.gallery.intro}
     />
+    <script is:inline>
+      if (new URLSearchParams(location.search).get('view') === 'all')
+        document.documentElement.classList.add('overview');
+    </script>
   </head>
   <body data-pagefind-ignore="all">
     <header>
-      <a class="brand" href="/">
+      <a class="brand" href="/" aria-label={site.short_name}>
         <svg width="35" height="35" viewBox="0 0 40 40" aria-hidden="true">
           <path d="M4 4h15v15H4z" fill="#5856d6" />
           <circle cx="29" cy="11.5" r="8" fill="#ff5a36" />
@@ -31,6 +45,49 @@ const length = sequence.length * secondsPerScene;
       <a class="current" href="/">
         Current site ↗
       </a>
+      <button
+        class="together"
+        type="button"
+        data-columns="5"
+        aria-label="Animate all previews at once"
+        aria-pressed="false"
+      >
+        <svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path class="play" d="M2 3l8 7-8 7ZM10 3l8 7-8 7Z" />
+          <rect class="stop" x="4" y="4" width="12" height="12" rx="1" />
+        </svg>
+        <span class="play">Play all</span>
+        <span class="stop">Stop all</span>
+      </button>
+      <button type="button" class="tour-link" aria-label="Watch the tour" title="Watch the tour">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true">
+          <circle cx="12" cy="12" r="11" />
+          <path d="m10 7.5 7 4.5-7 4.5Z" fill="var(--paper)" />
+        </svg>
+        <span>
+          {Math.floor(length / 60)}:{String(length % 60).padStart(2, '0')} tour
+        </span>
+      </button>
+      <button
+        type="button"
+        class="view"
+        aria-label="Show all designs in a compact grid"
+        title="Show all 20"
+      >
+        <svg width="20" height="20" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true">
+          <g class="many">
+            {[1, 8.5, 16].map((x) =>
+              [1, 8.5, 16].map((y) => <rect x={x} y={y} width="5" height="5" rx=".8" />),
+            )}
+          </g>
+          <path
+            class="few"
+            d="M1 2h7v7H1zM1 13h7v7H1zM11 3h10v2H11zM11 7h7v2h-7zM11 14h10v2H11zM11 18h7v2h-7z"
+          />
+        </svg>
+        <span class="many">All {sequence.length}</span>
+        <span class="few">By belief</span>
+      </button>
       <ThemeToggle />
       <button class="compare" type="button" disabled aria-label="Compare selected designs">
         <svg
@@ -65,52 +122,125 @@ const length = sequence.length * secondsPerScene;
           </a>
         </div>
       </div>
-      <div class="gallery">
-        {sequence.map((slug, i) => {
-          const d = directions[slug];
-          return (
-            <article style={`--signature:${d.accent}`}>
-              <a href={directionURL(slug)} class="image" aria-label={'Open ' + d.name}>
-                <img
-                  loading={i < 2 ? 'eager' : 'lazy'}
-                  src={'/directions/previews/' + slug + '.jpg'}
-                  width="1080"
-                  height="675"
-                  alt={d.gesture}
-                />
+      <button class="jump-guide" aria-expanded="false" aria-controls="guide" type="button">
+        Browse by belief
+        <span>
+          {home.beliefs.map((b) => (
+            <Sign id={b.id} />
+          ))}
+        </span>
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 20 20"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <path d="m4 7 6 6 6-6" />
+        </svg>
+      </button>
+      <nav class="guide" id="guide" aria-label="Browse by belief">
+        {groups.map((g) => (
+          <a href={'#' + g.id}>
+            {g.id !== 'originals' && <Sign id={g.id} />}
+            {g.label} {g.id === 'originals' && <span aria-hidden="true">↓</span>}
+          </a>
+        ))}
+      </nav>
+      {groups.map((group) => (
+        <section class="group" id={group.id} aria-labelledby={group.id + '-heading'}>
+          <div class="group-info">
+            <div>
+              <h2 id={group.id + '-heading'}>
+                {group.id !== 'originals' && <Sign id={group.id} />}
+                {group.title}
+              </h2>
+              {group.id === 'originals' ? (
+                <p>{group.text}</p>
+              ) : (
+                <details>
+                  <summary>In my words</summary>
+                  <p>{group.text}</p>
+                </details>
+              )}
+            </div>
+            {group.id !== 'originals' && (
+              <a data-pair href={'?compare=' + group.studies.join(',')}>
+                Compare {group.studies.map(designNumber).join(' + ')}{' '}
+                <span aria-hidden="true">↗</span>
               </a>
-              <div class="caption">
-                <a class="name" href={directionURL(slug)}>
-                  <span class="num">{number(i)}</span>
-                  <h2>{d.name}</h2>
-                </a>
-                <button
-                  type="button"
-                  aria-label={'Select ' + d.name + ' to compare'}
-                  aria-pressed="false"
-                  class="pick"
-                  data-pick={slug}
-                >
-                  <svg
-                    aria-hidden="true"
-                    width="18"
-                    height="18"
-                    viewBox="0 0 18 18"
-                    stroke-width="1.8"
-                    stroke="currentColor"
-                    fill="none"
-                  >
-                    <path class="plus" d="M9 2v14M2 9h14" />
-                    <path class="tick" d="m2 9 5 5 9-10" />
-                  </svg>
-                  <span>Select</span>
-                </button>
-              </div>
-              <p>{d.gesture}</p>
-            </article>
-          );
-        })}
-      </div>
+            )}
+          </div>
+          <div class="gallery">
+            {group.studies.map((slug) => {
+              const d = directions[slug];
+              return (
+                <article id={'preview-' + slug} style={`--signature:${d.accent}`}>
+                  <div class="preview">
+                    <a href={directionURL(slug)} class="image" aria-label={'Open ' + d.name}>
+                      <img
+                        loading={group === groups[0] ? 'eager' : 'lazy'}
+                        src={'/directions/previews/' + slug + '.jpg'}
+                        width="1080"
+                        height="675"
+                        alt={d.gesture}
+                      />
+                    </a>
+                    <button
+                      class="sample"
+                      type="button"
+                      data-sample={slug}
+                      aria-label={'Play a preview of ' + d.name}
+                      aria-pressed="false"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        width="20"
+                        height="20"
+                        aria-hidden="true"
+                        fill="currentColor"
+                      >
+                        <path class="play" d="M6 3l15 9-15 9Z" />
+                        <path class="stop" d="M5 4h5v16H5zM14 4h5v16h-5z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="caption">
+                    <a class="name" href={directionURL(slug)}>
+                      <span class="num">{designNumber(slug)}</span>
+                      <h3>{d.name}</h3>
+                    </a>
+                    <button
+                      type="button"
+                      aria-label={'Select ' + d.name + ' to compare'}
+                      aria-pressed="false"
+                      class="pick"
+                      data-pick={slug}
+                    >
+                      <svg
+                        aria-hidden="true"
+                        width="18"
+                        height="18"
+                        viewBox="0 0 18 18"
+                        stroke-width="1.8"
+                        stroke="currentColor"
+                        fill="none"
+                      >
+                        <path class="plus" d="M9 2v14M2 9h14" />
+                        <path class="tick" d="m2 9 5 5 9-10" />
+                      </svg>
+                      <span>Select</span>
+                    </button>
+                  </div>
+                  <p>{d.gesture}</p>
+                </article>
+              );
+            })}
+          </div>
+        </section>
+      ))}
     </main>
     <footer>
       <a href="/">Current homepage ↗</a>
@@ -125,9 +255,9 @@ const length = sequence.length * secondsPerScene;
       <form method="dialog" class="tour-tools">
         <button autofocus>← Gallery</button>
         <select aria-label="Choose a scene">
-          {sequence.map((slug, i) => (
+          {tourOrder.map((slug) => (
             <option value={directionURL(slug)} data-gesture={directions[slug].gesture}>
-              {number(i)} · {directions[slug].name}
+              {designNumber(slug)} · {directions[slug].name}
             </option>
           ))}
         </select>
@@ -142,8 +272,8 @@ const length = sequence.length * secondsPerScene;
         aria-label="Silent screen recording of each interactive homepage"
       ></video>
       <div class="tour-tools">
-        <p>{directions[sequence[0]].gesture}</p>
-        <a href={directionURL(sequence[0])} target="_blank" rel="noopener">
+        <p>{directions[tourOrder[0]].gesture}</p>
+        <a href={directionURL(tourOrder[0])} target="_blank" rel="noopener">
           Open this design ↗
         </a>
       </div>
@@ -161,6 +291,7 @@ const length = sequence.length * secondsPerScene;
               Section
             </option>
             <option value="top">Opening</option>
+            <option value="beliefs">Beliefs</option>
             <option value="next-question">What’s next</option>
             <option value="profile">About</option>
             <option value="publications">Publications</option>
@@ -214,9 +345,9 @@ const length = sequence.length * secondsPerScene;
           <section class="pane" data-pane={id}>
             <div class="bar">
               <select aria-label={'Design ' + id.toUpperCase()}>
-                {sequence.map((slug, i) => (
+                {sequence.map((slug) => (
                   <option value={slug} data-gesture={directions[slug].gesture}>
-                    {number(i)} · {directions[slug].name}
+                    {designNumber(slug)} · {directions[slug].name}
                   </option>
                 ))}
               </select>
@@ -234,7 +365,16 @@ const length = sequence.length * secondsPerScene;
     </dialog>
     <script>
       import '@/components/directions/compare';
+      import '@/components/directions/samples';
+      const guide = document.querySelector<HTMLButtonElement>('.jump-guide')!;
+      guide.addEventListener('click', () =>
+        guide.setAttribute('aria-expanded', String(guide.getAttribute('aria-expanded') !== 'true')),
+      );
+      document.querySelector('#guide')!.addEventListener('click', (e) => {
+        if ((e.target as Element).closest('a')) guide.setAttribute('aria-expanded', 'false');
+      });
       const link = document.querySelector<HTMLAnchorElement>('a.tour')!;
+      document.querySelector('.tour-link')!.addEventListener('click', () => link.click());
       const tour = document.querySelector<HTMLDialogElement>('#tour')!;
       const video = tour.querySelector('video')!;
       const seconds = Number(tour.dataset.seconds);
@@ -362,6 +502,41 @@ const length = sequence.length * secondsPerScene;
     color: white;
     border-radius: 9px;
   }
+  .view {
+    padding-inline: 0.6rem;
+    min-width: 44px;
+  }
+  .view:hover,
+  .tour-link:hover,
+  .together:hover {
+    color: var(--reading-link);
+    text-decoration: underline;
+  }
+  .together {
+    display: none;
+  }
+  @media (min-width: 1051px) {
+    :global(.overview) .together {
+      display: flex;
+      padding: 0 10px;
+      min-width: 7.2rem;
+    }
+  }
+  header .tour-link,
+  .view .few,
+  :global(.overview) .view .many,
+  :global(.overview) .current,
+  .no-js .view {
+    display: none;
+  }
+  :global(.overview) .view .few {
+    display: inline;
+  }
+  :global(.overview) header .tour-link {
+    display: flex;
+    min-width: 44px;
+    color: var(--reading-link);
+  }
   .compare:hover {
     background: #0058b9;
   }
@@ -378,7 +553,7 @@ const length = sequence.length * secondsPerScene;
     scroll-margin-top: 72px;
   }
   .intro {
-    padding: clamp(2.5rem, 4.3vw, 5rem) 0 clamp(1.6rem, 2.7vw, 3rem);
+    padding: clamp(1.75rem, 2.6vw, 3.5rem) 0 clamp(1rem, 1.8vw, 2rem);
     gap: 16px;
     flex-wrap: wrap;
     justify-content: space-between;
@@ -411,6 +586,148 @@ const length = sequence.length * secondsPerScene;
     font-size: var(--step--1);
     color: var(--muted);
     font-variant-numeric: tabular-nums;
+  }
+  .jump-guide {
+    display: none;
+  }
+  .guide,
+  .guide a,
+  .group-info,
+  .group-info h2,
+  .group-info a {
+    display: flex;
+    align-items: center;
+  }
+  .guide {
+    flex-wrap: wrap;
+    gap: 0.3rem clamp(0.4rem, 2.6vw, 2.6rem);
+    padding: 0.65rem 0;
+    border-block: 1px solid var(--line);
+  }
+  .guide a {
+    min-height: 44px;
+    gap: 0.52em;
+    font-size: clamp(1rem, 1.22vw, 1.16rem);
+    font-weight: 580;
+    letter-spacing: -0.022em;
+    --sign: 1.7rem;
+  }
+  .guide a:last-child {
+    margin-left: auto;
+  }
+  .guide a:hover,
+  .group-info a:hover,
+  .group-info summary:hover {
+    text-decoration: underline;
+  }
+  main .group[id] {
+    scroll-margin-top: 74px;
+    padding-top: clamp(1.4rem, 2vw, 3rem);
+  }
+  main .group + .group {
+    border-top: 1px solid var(--line);
+    margin-top: clamp(2.4rem, 4.7vw, 5rem);
+  }
+  .group-info {
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: clamp(0.75rem, 1vw, 1.4rem);
+  }
+  .group-info h2 {
+    font: 500 clamp(1.95rem, 3.32vw, 3.45rem)/1.09 var(--font-display);
+    letter-spacing: -0.046em;
+    gap: 0.32em;
+    text-wrap: balance;
+    --sign: 1em;
+  }
+  .group-info a {
+    font-weight: 650;
+    color: var(--reading-link);
+    gap: 0.46rem;
+    min-height: 44px;
+    flex: none;
+  }
+  .group-info summary {
+    display: inline-flex;
+    gap: 0.45rem;
+    align-items: center;
+    min-height: 40px;
+    font-weight: 570;
+    cursor: pointer;
+    list-style: none;
+    color: var(--ink-soft);
+  }
+  .group-info summary::-webkit-details-marker {
+    display: none;
+  }
+  .group-info summary::after {
+    content: '+';
+    font-size: 1.2em;
+  }
+  .group-info details[open] summary::after {
+    content: '−';
+  }
+  .group-info p {
+    max-width: 65ch;
+    text-wrap: pretty;
+    font-size: clamp(1.05rem, 1.4vw, 1.32rem);
+    margin-top: 0.3rem;
+    color: var(--ink-soft);
+    line-height: 1.38;
+  }
+  .preview {
+    position: relative;
+  }
+  article[id] {
+    scroll-margin-top: calc(84px + 1.35rem);
+  }
+  article:target .num {
+    color: var(--ink);
+    box-shadow: inset 0 -4px var(--signature);
+  }
+  .preview .sample {
+    position: absolute;
+    bottom: 0.65rem;
+    right: 0.65rem;
+    display: grid;
+    place-items: center;
+    gap: 0;
+    min-width: 44px;
+    min-height: 44px;
+    background: var(--paper);
+    color: var(--ink);
+    border-radius: 50%;
+    box-shadow: 0 2px 10px #09112424;
+  }
+  .preview .sample:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  button[aria-pressed='false'] .stop,
+  button[aria-pressed='true'] .play,
+  .no-js .sample,
+  .no-js [data-pair] {
+    display: none;
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .sample {
+      opacity: 0;
+      transition: opacity 0.15s;
+    }
+    .preview:is(:hover, :focus-within) .sample {
+      opacity: 1;
+    }
+  }
+  .image {
+    position: relative;
+  }
+  .image :global(:is(video, canvas)) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
   }
   .gallery {
     display: grid;
@@ -451,7 +768,7 @@ const length = sequence.length * secondsPerScene;
     gap: 0.85rem;
     align-items: baseline;
   }
-  h2 {
+  .name h3 {
     font-size: clamp(1.35rem, 2.1vw, 2.1rem);
     font-weight: 620;
     letter-spacing: -0.043em;
@@ -662,6 +979,69 @@ const length = sequence.length * secondsPerScene;
     border-radius: 11px;
   }
   @media (max-width: 850px) {
+    .jump-guide {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.6rem;
+      min-height: 54px;
+      width: 100%;
+      border-block: 1px solid var(--line);
+    }
+    .jump-guide span {
+      display: flex;
+      align-items: center;
+      gap: 0.31rem;
+      margin-left: auto;
+      --sign: clamp(1.25rem, 5.85vw, 1.55rem);
+    }
+    .jump-guide[aria-expanded='true'] > svg {
+      transform: rotate(180deg);
+    }
+    :global(html:not(.no-js)) .jump-guide[aria-expanded='false'] + .guide {
+      display: none;
+    }
+    .no-js .jump-guide {
+      display: none;
+    }
+    .guide {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 0.4rem;
+    }
+    .guide a {
+      font-size: 1rem;
+      gap: 0.42em;
+      --sign: 1.5rem;
+      min-height: 42px;
+    }
+    .guide a:last-child {
+      margin-left: 1.9rem;
+    }
+    .group-info {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+      margin-bottom: 0.65rem;
+    }
+    .group-info h2 {
+      align-items: flex-start;
+      gap: 0.38em;
+      font-size: clamp(1.88rem, 5.6vw, 2.7rem);
+    }
+    .group-info details {
+      margin-top: 0.4rem;
+    }
+    .group-info a {
+      min-height: 42px;
+      justify-self: end;
+      margin-top: -42px;
+    }
+    .group-info:has(details[open]) a {
+      margin-top: 0.3rem;
+    }
+    .group-info details[open] p {
+      margin-bottom: 0.6rem;
+    }
     .gallery {
       grid-template-columns: 1fr;
     }
@@ -671,7 +1051,7 @@ const length = sequence.length * secondsPerScene;
     }
     .intro {
       gap: 0.5rem;
-      padding-block: 2.25rem 1.6rem;
+      padding-block: 1.5rem 0.75rem;
     }
     .intro p {
       max-width: 48ch;
@@ -760,6 +1140,24 @@ const length = sequence.length * secondsPerScene;
     }
   }
   @media (max-width: 370px) {
+    .guide a {
+      --sign: 1.32rem;
+      letter-spacing: -0.04em;
+    }
+    .group-info a,
+    .group-info summary {
+      font-size: var(--step--1);
+    }
+    .guide a:last-child {
+      margin-left: 1.7rem;
+    }
+    .pick span {
+      display: none;
+    }
+    .pick {
+      width: 44px;
+      flex: none;
+    }
     .brand svg {
       display: none;
     }
@@ -768,6 +1166,172 @@ const length = sequence.length * secondsPerScene;
     }
     .jump select {
       width: 5rem;
+    }
+  }
+  /* Five columns keep each row of ten in the same half of the sheet.
+     On a phone use the same controls and retain each study pair on one row. */
+  :global(.overview) main {
+    display: grid;
+    width: min(95%, max(924px, 200svh - 33rem), 1780px);
+    padding: 12px 0 0;
+    margin-inline: auto;
+    gap: clamp(6px, 1svh, 18px) clamp(0.5rem, 1.2vw, 1.5rem);
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+  :global(.overview) main .group,
+  :global(.overview) .gallery {
+    display: contents;
+  }
+  :global(.overview) :is(.guide, .jump-guide, .group-info, .intro > div, article p, .pick span) {
+    display: none;
+  }
+  :global(.overview) .intro {
+    position: absolute;
+    clip-path: inset(50%);
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+  }
+  :global(.overview) .caption {
+    margin: 0;
+    gap: 0.2rem;
+    min-height: 44px;
+  }
+  :global(.overview) .image {
+    border-radius: 6px;
+  }
+  :global(.overview) .name {
+    min-width: 0;
+    gap: 0.45rem;
+  }
+  :global(.overview) .name h3 {
+    font-size: clamp(1rem, 1.15vw, 1.24rem);
+    line-height: 1.08;
+    letter-spacing: -0.027em;
+  }
+  :global(.overview) .num {
+    font-size: var(--step--1);
+  }
+  :global(.overview) .pick {
+    min-width: 36px;
+    flex: none;
+  }
+  :global(.overview) .pick[aria-pressed='true'] svg {
+    background: var(--reading-link);
+    color: var(--paper);
+    border-radius: 50%;
+  }
+  :global(.overview) footer {
+    margin-top: 1.5rem;
+  }
+  :global(.overview) .sample {
+    bottom: 0.3rem;
+    right: 0.3rem;
+  }
+  @media (max-width: 1050px) {
+    :global(.overview) main {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 850px) {
+    .view {
+      min-width: 44px;
+      padding: 0;
+    }
+    .tour-link span {
+      display: none;
+    }
+    :global(.overview) main {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      width: 94%;
+      gap: 0.8rem;
+    }
+    :global(.overview) .name {
+      display: block;
+    }
+    :global(.overview) .name h3 {
+      display: inline;
+    }
+    :global(.overview) .num {
+      margin-right: 0.3em;
+    }
+    :global(.overview) .pick {
+      min-width: 34px;
+    }
+  }
+  @media (max-width: 500px) {
+    :global(.overview) .view span.few {
+      display: none;
+    }
+  }
+  @media (max-width: 460px) {
+    header {
+      gap: 2px;
+    }
+    :global(.overview) .name h3 {
+      display: block;
+      font-size: 1rem;
+    }
+    :global(.overview) .caption {
+      margin-top: 0.36rem;
+      align-items: flex-start;
+    }
+    :global(.overview) .preview .sample {
+      bottom: 0;
+      right: 0;
+      background: transparent;
+      box-shadow: none;
+    }
+    :global(.overview) .sample svg {
+      box-sizing: content-box;
+      background: var(--paper);
+      color: var(--ink);
+      padding: 7px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      box-shadow: 0 2px 10px #09112424;
+    }
+    :global(.overview) .name h3 {
+      text-wrap: balance;
+    }
+    :global(.overview) .brand svg {
+      display: none;
+    }
+  }
+  @media (max-width: 415px) {
+    .brand svg {
+      display: none;
+    }
+  }
+  @media (max-width: 388px) {
+    .view span.many {
+      display: none;
+    }
+    :global(.overview) .brand span {
+      display: none;
+    }
+    :global(.overview) .brand svg {
+      display: block;
+    }
+  }
+  @media (max-width: 352px) {
+    header {
+      gap: 0;
+    }
+    .brand {
+      letter-spacing: -0.05em;
+      font-size: 1.13rem;
+    }
+    .compare {
+      padding-inline: 0.5rem;
+      gap: 0.3rem;
+    }
+  }
+  @media (min-width: 461px) and (max-width: 529px) {
+    :global(.overview) .brand svg {
+      display: none;
     }
   }
 </style>

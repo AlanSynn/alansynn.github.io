@@ -1,0 +1,364 @@
+---
+import { directions, site } from '@/lib/data';
+import Check from './Check.astro';
+import { arm, colors, TALL, WIDE, type Side } from './art';
+import { papers } from './print';
+const c = directions.proof.copy;
+const strips = Array.from({ length: 20 }, (_, k) => (k - 4) * (WIDE / 12));
+const still = (['a', 'b'] as Side[]).map((side) => ({ side, ...arm(side, colors[side]) }));
+---
+
+<section class="hero" data-wave aria-labelledby="proof-title">
+  <canvas aria-hidden="true"></canvas>
+  <noscript>
+    <svg
+      class="still"
+      viewBox="-14 0 177 178"
+      preserveAspectRatio="xMidYMid slice"
+      aria-hidden="true"
+    >
+      <clipPath id="proof-b">
+        {strips.map((x) => (
+          <rect x={x + WIDE / 12 - 3.4} width="3.4" height={TALL} />
+        ))}
+      </clipPath>
+      {still.map(({ side, place: p, layers }) => (
+        <g clip-path={side === 'b' ? 'url(#proof-b)' : undefined}>
+          <rect x="-60" width="270" height={TALL} fill={colors[side]} />
+          <g
+            transform={`translate(${p.x} ${p.y}) rotate(${p.turn}) translate(${p.shift} ${p.lift}) scale(${p.scale})`}
+          >
+            {layers.map((l) => (
+              <path
+                d={l.d}
+                fill={l.fill ?? 'none'}
+                stroke={l.stroke}
+                stroke-width={l.width}
+                stroke-linecap="round"
+              />
+            ))}
+          </g>
+        </g>
+      ))}
+    </svg>
+    <div class="bench downloads">
+      <b>{c.print}</b>
+      <a href="/directions/proof/wave-a4.pdf">A4 PDF</a>
+      <a href="/directions/proof/wave-letter.pdf">US Letter PDF</a>
+    </div>
+  </noscript>
+  <div
+    data-stage
+    class="stage"
+    role="slider"
+    tabindex="0"
+    aria-label={c.stage}
+    aria-valuemin="-52"
+    aria-valuemax="52"
+    aria-valuenow="-29"
+  ></div>
+  <div class="words" data-words>
+    <h1 id="proof-title">
+      {c.title1} <br />
+      {c.title2} <br class="both" />
+      {c.title3} <br />
+      {c.title4}
+    </h1>
+    <p>
+      {c.intro} <a href="#profile">{site.short_name}</a>. {c.stance}
+    </p>
+    <p class="spec" data-spec>
+      {c.spec.replace('{size}', papers.a4.name)}
+    </p>
+  </div>
+  <div class="bench" data-bench>
+    <p data-cue aria-live="polite">
+      {c.move}
+    </p>
+    <div class="tools look">
+      <button type="button" class="quiet" data-unfold>
+        {c.unfold}
+      </button>
+      <button type="button" class="quiet" data-draw>
+        {c.draw}
+      </button>
+    </div>
+    <div class="tools ink">
+      <button type="button" class="quiet" data-undo disabled>
+        {c.undo}
+      </button>
+      <button type="button" class="quiet" data-blank>
+        {c.blank}
+      </button>
+      <button type="button" class="quiet" data-done>
+        {c.done}
+      </button>
+      <button type="button" class="solid" data-over>
+        {c.toRight}
+      </button>
+    </div>
+    <button type="button" class="main" data-print>
+      {c.print}
+    </button>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Check copy={c} />
+
+<style>
+  section {
+    --blue: #1a2bd8;
+    --yellow: #ffd966;
+  }
+  .hero {
+    --bench: 104px;
+    position: relative;
+    height: calc(100svh - var(--header-height));
+    min-height: 620px;
+    background: var(--blue);
+    color: #1d1d1f;
+    overflow: hidden;
+  }
+  .hero:not([data-ready])::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 var(--bench);
+    background: #ff5a36;
+  }
+  .hero:not([data-ready]) [data-bench] > * {
+    visibility: hidden;
+  }
+  :global(.no-js) :is(.stage, [data-bench]) {
+    display: none;
+  }
+  .downloads a {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.5em;
+    min-height: 44px;
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+  }
+  .still {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 55%;
+    height: calc(100% - var(--bench));
+  }
+  canvas {
+    position: absolute;
+    left: 0;
+    top: var(--top, 0);
+    width: 100%;
+    height: calc(100% - var(--top, 0px));
+    pointer-events: none;
+  }
+  .stage {
+    position: absolute;
+    inset: var(--top, 0) 0 var(--bench);
+    touch-action: pan-y;
+    cursor: ew-resize;
+  }
+  .stage:focus-visible {
+    outline-offset: -8px;
+    outline-color: #1d1d1f;
+  }
+  .drawing .stage {
+    cursor: crosshair;
+    touch-action: none;
+  }
+  .words {
+    position: absolute;
+    left: var(--page-edge);
+    top: clamp(1.2rem, 5.4svh, 3.7rem);
+    width: min(33.5vw, 34rem);
+    pointer-events: none;
+  }
+  .words a {
+    pointer-events: auto;
+    font-weight: 700;
+  }
+  h1 {
+    font: 780 min(8.05vw, 14.2svh) / 0.88 var(--font-body);
+    letter-spacing: -0.058em;
+    margin-left: -0.045em;
+    white-space: nowrap;
+  }
+  .words p {
+    margin-top: clamp(1rem, 3svh, 1.9rem);
+    max-width: 24em;
+    font-size: clamp(1.06rem, min(1.36vw, 2.5svh), 1.45rem);
+    line-height: 1.38;
+    text-wrap: pretty;
+  }
+  .words .spec {
+    font-weight: 700;
+  }
+  .bench {
+    position: absolute;
+    inset: auto 0 0;
+    height: var(--bench);
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 14px var(--page-edge) 0;
+    color: #fff;
+  }
+  [data-cue] {
+    margin-right: auto;
+    font-weight: 700;
+    font-size: clamp(1.15rem, 1.5vw, 1.5rem);
+    letter-spacing: -0.02em;
+  }
+  .tools {
+    display: flex;
+    gap: 0.4rem;
+  }
+  .hero:not(.drawing) .ink,
+  .drawing .look {
+    display: none;
+  }
+  button {
+    min-height: 50px;
+    padding: 0 1.15rem;
+    border: 0;
+    border-radius: 3px;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .quiet {
+    background: none;
+    color: #fff;
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
+    text-decoration-thickness: 1.5px;
+  }
+  .quiet:hover {
+    background: #ffffff1f;
+  }
+  .quiet:disabled {
+    opacity: 0.45;
+    cursor: default;
+    text-decoration: none;
+  }
+  .solid {
+    background: #fff;
+    color: #1d1d1f;
+  }
+  .main {
+    background: var(--yellow);
+    color: #1d1d1f;
+  }
+  .solid:hover,
+  .main:hover {
+    background: #1d1d1f;
+    color: #fff;
+  }
+  .bench :focus-visible {
+    outline-color: var(--yellow);
+  }
+  @media (max-width: 859px) {
+    .hero {
+      --bench: 132px;
+      height: auto;
+      min-height: max(calc(100svh - var(--header-height)), 660px);
+    }
+    .words {
+      position: relative;
+      left: 0;
+      top: 0;
+      width: auto;
+      padding: 1.1rem var(--page-edge) 0.9rem;
+      background: #ff5a36;
+    }
+    h1 {
+      font-size: min(11.9vw, 5.4rem);
+      line-height: 0.92;
+    }
+    br:not(.both) {
+      display: none;
+    }
+    .words p {
+      margin-top: 0.7rem;
+      max-width: 34em;
+      font-size: 1.06rem;
+      line-height: 1.36;
+    }
+    .words .spec {
+      margin-top: 0.35rem;
+    }
+    .still {
+      top: auto;
+      bottom: var(--bench);
+      width: 100%;
+      height: 330px;
+    }
+    .bench {
+      flex-wrap: wrap;
+      align-content: center;
+      gap: 0 0.3rem;
+      padding-top: 10px;
+    }
+    .downloads b {
+      flex-basis: 100%;
+      padding-left: 0.5em;
+    }
+    [data-cue] {
+      flex-basis: 100%;
+      line-height: 1.25;
+      margin-bottom: 0.35rem;
+    }
+    .main,
+    .solid {
+      margin-left: auto;
+    }
+    .tools {
+      gap: 0;
+    }
+    .ink {
+      flex: 1;
+    }
+    .drawing .main {
+      display: none;
+    }
+    button {
+      padding: 0 1rem;
+    }
+    .quiet {
+      padding: 0 0.7rem;
+    }
+    .tools .quiet:first-child {
+      margin-left: -0.7rem;
+    }
+  }
+  @media (max-width: 359px) {
+    .hero {
+      --bench: 190px; /* the print button gets its own line */
+    }
+  }
+</style>
+
+<script>
+  import { start as check } from './check';
+  import { Ink } from './ink';
+  import { open, papers, usual, type PaperSize } from './print';
+  import { start } from './wave';
+
+  const hero = document.querySelector<HTMLElement>('[data-wave]')!;
+  const say = JSON.parse(hero.querySelector('[data-say]')!.textContent!);
+  const ink = new Ink();
+  let size = usual();
+  hero.querySelector('[data-spec]')!.textContent = say.spec.replace('{size}', papers[size].name);
+  start(hero, ink);
+  const room = check(document.querySelector<HTMLElement>('[data-check]')!, ink, () => size);
+
+  hero.querySelector('[data-print]')!.addEventListener('click', () => open(ink, size, say));
+  document.querySelectorAll<HTMLElement>('[data-paper]').forEach((button) =>
+    button.addEventListener('click', () => {
+      size = button.dataset.paper as PaperSize;
+      room.refresh();
+      open(ink, size, say);
+    }),
+  );
+</script>

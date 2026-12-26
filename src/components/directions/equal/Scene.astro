@@ -1,0 +1,664 @@
+---
+import { directions, site } from '@/lib/data';
+import { motionSmith } from '@/lib/directions';
+import { poster, tip, initialPace, path, colors } from './silk';
+const c = directions.equal.copy;
+const clocks = [0, initialPace];
+---
+
+<section
+  id="silks"
+  data-keep-steady={c.keptSteady}
+  data-keep-surge={c.keptSurge}
+  data-keep-edited={c.keptEdited}
+  data-retained={c.retained}
+>
+  <div class="opening">
+    <div class="lead">
+      <h1>
+        {c.title} <em>{c.grace}</em>
+      </h1>
+      <p>
+        {c.intro} <strong>{site.short_name}.</strong> {c.who}
+      </p>
+      <a href="#pace">
+        {c.inspect} <span aria-hidden="true">↓</span>
+      </a>
+    </div>
+    <div class="performance" role="group" aria-label={c.description}>
+      <p class="ask">{c.invite}</p>
+      <div class="pair">
+        {clocks.map((clock, i) => (
+          <button
+            type="button"
+            class="silk"
+            disabled
+            style={`--dye:${colors[i]}`}
+            data-side={i}
+            aria-pressed="false"
+            data-before={i === 0 ? c.chooseA : c.chooseB}
+            data-after={i === 0 ? c.chosenA : c.chosenB}
+          >
+            <span class="drawing">
+              <svg
+                viewBox="0 0 400 560"
+                class="poster"
+                aria-hidden="true"
+                set:html={poster(clock, i)}
+              />
+              <canvas width="800" height="1120" aria-hidden="true"></canvas>
+              <svg viewBox="0 0 400 560" class="guide" aria-hidden="true">
+                <path d={path} fill="none" stroke="#fff" stroke-width="4" />
+                <path
+                  d={path}
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-dasharray="5 7"
+                />
+                <circle data-head r="12" stroke="currentColor" stroke-width="3" fill="#ffd966" />
+              </svg>
+            </span>
+            <span class="choose">
+              <svg width="19" height="19" viewBox="0 0 20 20" aria-hidden="true">
+                <circle cx="10" cy="10" r="9" fill="var(--dye)" />
+                <path d="m5 10 3.5 3.5 6.5-7" stroke="white" stroke-width="2.2" fill="none" />
+              </svg>
+              <span>{i === 0 ? c.chooseA : c.chooseB}</span>
+            </span>
+          </button>
+        ))}
+      </div>
+      <p class="answer" aria-live="polite" data-placeholder={c.noPick}>
+        {c.noPick}
+      </p>
+      <noscript>
+        <p>{c.still}</p>
+      </noscript>
+      <div class="controls">
+        <button class="toggle" type="button" data-play={c.play} data-stop={c.pause}>
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+            <path class="off" d="M5 2L18 10L5 18Z" />
+            <path class="on" d="M4 3h4v14H4zM12 3h4v14h-4z" />
+          </svg>
+        </button>
+        <input name="progress" type="range" min="0" max="1000" aria-label={c.scrub} />
+        <button
+          type="button"
+          class="paths"
+          aria-pressed="false"
+          data-show={c.show}
+          data-hide={c.hide}
+        >
+          {c.show}
+        </button>
+        <button
+          type="button"
+          class="trade"
+          aria-pressed="false"
+          data-swap={c.swap}
+          data-back={c.undo}
+        >
+          <svg width="22" height="20" viewBox="0 0 22 20" aria-hidden="true">
+            <path d="M1 6h18l-4-4M21 14H3l4 4" fill="none" stroke="currentColor" stroke-width="2" />
+          </svg>
+          <span>{c.swap}</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <div id="pace">
+    <div class="copy">
+      <h2>{c.ask}</h2>
+      <p>{c.explain}</p>
+      <p>
+        {c.detail} <span class="edit">{c.edit}</span>
+      </p>
+    </div>
+    <div class="notation">
+      <div class="paths-pair" role="img" aria-label={c.graph} data-label={c.place}>
+        {clocks.map((clock, i) => (
+          <svg viewBox="0 0 400 560" data-plot={i} style={`--dye:${colors[i]}`} aria-hidden="true">
+            <path d={path} fill="none" stroke="currentColor" stroke-width="2" />
+            {Array.from({ length: 16 }, (_, j) => {
+              const p = tip(j / 16, clock);
+              return (
+                <circle
+                  data-tick
+                  cx={p.x}
+                  cy={p.y}
+                  r="8.5"
+                  fill="var(--dye)"
+                  stroke="var(--paper)"
+                  stroke-width="1.25"
+                />
+              );
+            })}
+            <circle data-head r="15" stroke="currentColor" stroke-width="3" fill="#ffd966" />
+            <g class="ring">
+              <circle r="30" fill="none" stroke="var(--paper)" stroke-width="10" />
+              <circle r="30" fill="none" stroke="currentColor" stroke-width="5" />
+            </g>
+            <path
+              class="track"
+              d={path}
+              stroke="transparent"
+              stroke-width="44"
+              fill="none"
+              vector-effect="non-scaling-stroke"
+            />
+          </svg>
+        ))}
+      </div>
+      <span id="pace-keys" class="visually-hidden">
+        {c.keys}
+      </span>
+      <label>
+        <span>{c.steady}</span>
+        <input name="pace" type="range" min="0" max="94" value="94" aria-label={c.control} />
+        <span>{c.linger}</span>
+      </label>
+      <div class="edits">
+        <button class="run" type="button">
+          {c.play}
+        </button>
+        <button class="restore" type="button">
+          {c.reset}
+        </button>
+        <a href="#silks">{c.again} ↑</a>
+      </div>
+    </div>
+  </div>
+  <div class="case">
+    <div>
+      <span aria-hidden="true" class="asterisk">
+        ✳
+      </span>
+      <div>
+        <h2>{c.closing}</h2>
+        <p>{c.real}</p>
+        <a href={motionSmith.project}>{c.project} ↗</a>
+      </div>
+    </div>
+    <small>{c.demo}</small>
+  </div>
+</section>
+<script>
+  import { instrument } from './instrument';
+  instrument(document.querySelector('#silks')!);
+</script>
+<style>
+  #silks {
+    --paper: #fbf8f1;
+    --ink: #211b17;
+    --red: #d5330c;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  :global([data-theme='dark']) #silks {
+    --paper: #1c1918;
+    --ink: #fff9f0;
+    --red: #ff7551;
+  }
+  button {
+    color: inherit;
+    border: 0;
+    background: none;
+    padding: 0;
+    font-weight: 600;
+    line-height: 1.12;
+    min-height: 44px;
+  }
+  .opening {
+    position: relative;
+    display: grid;
+    grid-template-columns: 37fr 63fr;
+    align-items: center;
+    gap: 1vw;
+    width: 100%;
+    min-height: calc(100svh - var(--header-height));
+    padding: clamp(1.3rem, 4svh, 3.5rem) var(--page-edge);
+    max-width: 2000px;
+    margin: auto;
+  }
+  .lead {
+    position: relative;
+    z-index: 1;
+  }
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 465;
+    letter-spacing: -0.06em;
+    text-wrap: balance;
+    line-height: 0.93;
+  }
+  h1 {
+    font-size: clamp(4.9rem, min(8vw, 15.1svh), 9.8rem);
+  }
+  h1 em {
+    display: block;
+    color: var(--red);
+    font-weight: 410;
+    font-size: 1.17em;
+    margin: 0.05em 0 0 -0.025em;
+  }
+  .lead p,
+  .copy p,
+  .case p {
+    font-size: clamp(1.09rem, 1.42vw, 1.54rem);
+    max-width: 31ch;
+    line-height: 1.37;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+    margin-top: 1.3em;
+  }
+  .lead a,
+  .case a {
+    display: inline-flex;
+    gap: 0.9em;
+    align-items: center;
+    min-height: 44px;
+    margin-top: 1.4rem;
+    text-underline-offset: 0.27em;
+    font-weight: 625;
+  }
+  .lead a span {
+    font-size: 1.3em;
+  }
+  .performance {
+    text-align: center;
+    min-width: 0;
+  }
+  .ask {
+    font-size: clamp(1.25rem, 1.8vw, 2rem);
+    letter-spacing: -0.037em;
+    font-weight: 570;
+    line-height: 1.24;
+  }
+  .pair,
+  .paths-pair {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+  }
+  .pair {
+    margin: 0 -1.2vw 0;
+  }
+  .silk {
+    width: 50%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .drawing {
+    position: relative;
+    display: block;
+    aspect-ratio: 5/7;
+    width: min(100%, 43svh, max(230px, (100svh - 295px) / 1.4));
+    max-width: 520px;
+    margin: 0.4rem 0 0.8rem;
+  }
+  .drawing::before {
+    position: absolute;
+    content: '';
+    bottom: -1.4%;
+    left: 14%;
+    width: 69%;
+    height: 5%;
+    background: radial-gradient(ellipse closest-side, #70462628, transparent);
+    filter: blur(5px);
+  }
+  .drawing :is(canvas, svg) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .woven .poster,
+  .guide {
+    visibility: hidden;
+  }
+  .traced .guide {
+    visibility: visible;
+  }
+  .choose,
+  .controls,
+  .controls button,
+  .notation label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+  }
+  .choose {
+    min-width: 7.6em;
+    min-height: 44px;
+    border-radius: 3rem;
+    border: 1px solid currentColor;
+    font-size: 1.02rem;
+    padding: 0.45rem 1rem;
+  }
+  .choose svg path {
+    display: none;
+  }
+  .silk:is(:hover, [aria-pressed='true']) .choose {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  .silk[aria-pressed='true'] .choose svg path {
+    display: block;
+  }
+  .silk:focus-visible {
+    outline: 0;
+  }
+  .silk:focus-visible .choose {
+    outline: 3px solid var(--action);
+    outline-offset: 4px;
+  }
+  .answer {
+    margin: 1rem auto 0.6rem;
+    line-height: 1.3;
+    min-height: 1.4em;
+  }
+  .controls {
+    gap: clamp(0.5rem, 1.6vw, 2rem);
+  }
+  .controls button {
+    flex: none;
+    font-size: 1rem;
+    letter-spacing: -0.016em;
+  }
+  .controls button:hover,
+  .restore:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.23em;
+  }
+  .toggle {
+    width: 44px;
+  }
+  .toggle[data-running='false'] .on,
+  .toggle:not([data-running='false']) .off {
+    display: none;
+  }
+  input[type='range'] {
+    min-width: 4rem;
+    width: min(12vw, 11rem);
+    margin: 0;
+    height: 44px;
+    accent-color: var(--ink);
+  }
+  #pace,
+  .case {
+    padding: clamp(3rem, 6vw, 7rem) var(--page-edge);
+    border-top: 1px solid color-mix(in srgb, var(--ink) 24%, var(--paper));
+  }
+  #pace {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    align-items: center;
+    gap: 3rem;
+  }
+  h2 {
+    font-size: clamp(2.6rem, 4.7vw, 6rem);
+    line-height: 1.04;
+    max-width: 18ch;
+  }
+  .copy p {
+    max-width: 38ch;
+  }
+  .notation {
+    text-align: center;
+  }
+  .paths-pair {
+    margin-bottom: 1rem;
+  }
+  .paths-pair svg {
+    width: 48%;
+    max-width: 18rem;
+  }
+  .paths-pair[role='slider'] svg {
+    touch-action: none;
+  }
+  .ring {
+    display: none;
+  }
+  .active .ring {
+    display: block;
+  }
+  .track {
+    cursor: crosshair;
+    pointer-events: stroke;
+  }
+  .active .track {
+    cursor: grab;
+  }
+  .track:active {
+    cursor: grabbing;
+  }
+  .paths-pair svg:hover .ring {
+    color: var(--dye);
+  }
+  .notation label {
+    gap: 1.5rem;
+    font-weight: 650;
+  }
+  .notation input {
+    width: min(20rem, 60%);
+    appearance: none;
+    background: transparent;
+  }
+  .notation input::-webkit-slider-runnable-track {
+    height: 3px;
+    background: var(--ink);
+  }
+  .notation input::-webkit-slider-thumb {
+    appearance: none;
+    border-radius: 50%;
+    border: 2px solid #181512;
+    background: #ffd966;
+    height: 30px;
+    width: 30px;
+    margin-top: -13px;
+  }
+  .notation input::-moz-range-track {
+    height: 3px;
+    background: var(--ink);
+  }
+  .notation input::-moz-range-thumb {
+    border-radius: 50%;
+    border: 2px solid #181512;
+    background: #ffd966;
+    height: 26px;
+    width: 26px;
+  }
+  .edits {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.1rem clamp(0.7rem, 4vw, 1.5rem);
+    margin-top: 0.6rem;
+    font-size: 1rem;
+  }
+  .edits button {
+    min-width: 44px;
+  }
+  .edits a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-weight: 600;
+    text-underline-offset: 0.23em;
+  }
+  .run:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.23em;
+  }
+  .case > div {
+    display: flex;
+    align-items: flex-start;
+    gap: 7vw;
+    max-width: 1120px;
+    margin: auto;
+  }
+  .case h2 {
+    max-width: 23ch;
+  }
+  .case p {
+    max-width: 54ch;
+  }
+  .asterisk {
+    font-size: clamp(6rem, 12vw, 13rem);
+    line-height: 0.91;
+    color: var(--red);
+  }
+  .case small {
+    display: block;
+    max-width: 1120px;
+    margin: 4rem auto 0;
+    font-size: var(--step--1);
+  }
+  :global(.no-js)
+    :is(
+      .choose,
+      .controls,
+      .answer,
+      .edit,
+      .edits,
+      .notation label,
+      .ask,
+      [data-head],
+      .track,
+      #pace-keys
+    ) {
+    display: none;
+  }
+  :global(.no-js) .silk {
+    pointer-events: none;
+  }
+  @media (max-width: 960px) and (min-width: 801px) {
+    .controls {
+      gap: 0.67rem;
+    }
+    .controls input {
+      width: 5rem;
+    }
+    h1 {
+      font-size: 8.2vw;
+    }
+  }
+  @media (max-width: 800px), (max-aspect-ratio: 19/20) {
+    .opening {
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+      text-align: center;
+      align-content: center;
+      padding-block: clamp(1.75rem, 4svh, 3.5rem) 1.2rem;
+    }
+    .lead a {
+      display: none;
+    }
+    h1 {
+      font-size: clamp(2.5rem, 12vw, 5.4rem);
+      line-height: 0.95;
+      max-width: 12ch;
+      margin: auto;
+    }
+    h1 em {
+      display: inline;
+    }
+    .lead p {
+      margin: 0.85rem auto 0;
+      font-size: clamp(1rem, 2.85vw, 1.23rem);
+      max-width: 38ch;
+    }
+    .pair {
+      margin: 0 -3vw;
+    }
+    .drawing {
+      width: min(100%, 32svh);
+      margin: 0.28rem 0 0.65rem;
+    }
+    .answer {
+      max-width: 34ch;
+      min-height: 2.7em;
+    }
+    .controls {
+      gap: 0.25rem 0.8rem;
+      flex-wrap: wrap;
+    }
+    .controls input {
+      width: min(28vw, 10rem);
+    }
+    #pace {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+    .notation {
+      width: 100%;
+    }
+    .case > div {
+      display: block;
+    }
+    .asterisk {
+      display: none;
+    }
+    .case small {
+      margin-top: 2rem;
+    }
+    .notation label {
+      gap: 1rem;
+    }
+  }
+  @media (max-width: 540px) {
+    .controls {
+      display: grid;
+      grid-template-columns: 44px 1fr auto auto;
+      gap: 0.64rem;
+    }
+    .controls input {
+      width: 100%;
+      min-width: 0;
+    }
+    .trade svg {
+      display: none;
+    }
+    .controls button {
+      font-size: 1rem;
+    }
+    .choose {
+      min-width: 7em;
+    }
+    .answer {
+      margin-top: 0.85rem;
+      margin-bottom: 0.28rem;
+    }
+  }
+  @media (max-width: 369px) {
+    .opening {
+      padding-block: 0.8rem;
+      gap: 0.9rem;
+    }
+    .ask {
+      font-size: 1.1rem;
+    }
+    .controls {
+      grid-template-columns: 44px 1fr auto auto;
+      gap: 0.45rem;
+    }
+    .lead p {
+      margin-top: 0.5rem;
+    }
+    .drawing {
+      width: min(100%, 28svh);
+    }
+    .answer {
+      margin-top: 0.55rem;
+    }
+  }
+</style>

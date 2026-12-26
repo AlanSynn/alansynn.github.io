@@ -11,7 +11,34 @@ export const homeSchema = z
     active: z.string().regex(/^[a-z][a-z-]*$/),
     field: z.string().min(1),
     shortField: z.string().min(1),
-    gallery: z.object({ title: z.string().min(1), intro: z.string().min(1) }).strict(),
+    gallery: z
+      .object({
+        title: z.string().min(1),
+        intro: z.string().min(1),
+        archive: z.string().min(1),
+        archiveIntro: z.string().min(1),
+      })
+      .strict(),
+    beliefs: z
+      .array(
+        z
+          .object({
+            id: z.enum(['qualities', 'gestures', 'creativity', 'reality', 'people']),
+            label: z.string().min(1),
+            title: z.string().min(1),
+            text: z.string().min(1),
+            reading: z
+              .object({
+                label: z.string().min(1),
+                href: z.string().regex(/^(?:\/(?!\/)|#).+/),
+              })
+              .strict(),
+            studies: z.tuple([z.string(), z.string()]),
+            related: z.array(z.string()),
+          })
+          .strict(),
+      )
+      .length(5),
     bio: z.string().min(1),
     invitation: z.string().min(1),
     essays: z.array(z.string()).min(1),
@@ -32,6 +59,47 @@ export const homeSchema = z
 // Each scene uses a different set of captions and control labels. A record
 // with an enum key requires every label and rejects stale or misspelled ones.
 const directionFields: Record<string, string> = {
+  equal: `title grace intro who invite description chooseA chooseB chosenA chosenB swap undo
+    pause play show hide scrub still noPick keptSteady keptSurge keptEdited retained inspect
+    ask explain detail edit steady linger control graph place keys again
+    reset demo closing real project`,
+  after: `title word end intro who sky catch other loop play pause here scrub caption
+    instant look skyHint lead walk made preview seek before after save share copied linkField
+    saving ready failed
+    sample original private article story bridge link`,
+  duet: `lead ask first purpose description stage cue offer leave follow room accept reset
+    hand keys resting noticed held parted invited heldCue inviteCue next proof idea link
+    again`,
+  signal: `lead finish first purpose instruction keyboard handle picture scene sample replay
+    pause resume reset recording keyboardSend waiting answering received handoff passTitle
+    passBody playMessage return passing playing after proof idea link local`,
+  spark: `headline intro still_mouse still_touch still_hint live live_hint open open_hint
+    fallen fall_hint alone alone_hint sent sent_hint try_1 try_2 try_3 try_4 sky keys petals
+    petals_value one all press reset page_title page_yours page_example page_theirs
+    page_fall page_make brush_mouse brush_touch taped brushing bare bare_yours bare_theirs
+    bare_example bare_fall bare_rule blow back save copy_link copied copy_failed link_note why work
+    work_link picture_title picture_move picture_example picture_fall picture_signed fallback pressed`,
+  puppet: `headline intro still still_mouse still_touch live live_hint echo echo_hint given
+    given_hint grip keys pause play keep reset again_title again free free_empty cued
+    count_in count_again choose why work work_link keep_title keep_text copy_link copied
+    copy_failed save close chart_title chart_about chart_body chart_move chart_speak
+    chart_how chart_signed fallback`,
+  proof: `title1 title2 title3 title4 intro stance spec stage fromLeft ahead fromRight move
+    swipe print unfold fold flat draw drawLeft drawRight drewLeft drewRight toRight toLeft
+    undo blank hand done printTitle print1 print2 print3 print4 print5 printLong printShort
+    printCheck printFrom checkTitle1 checkTitle2 make1 or make2 count grip shoes back steps
+    left right middle both one folded square wide narrow pulled fixed here squeeze letOut
+    believe mechanism project paper`,
+  return: `title1 title2 intro stance still tap cue begin more better steady settled drift
+    again next yours1 yours2 hang tapYours ready readyMine hearing uneven heard heardMine
+    shorter shorterMine longer flip trips expect expectMine agree differ drawn over borrow
+    giveBack close1 close2 project essay`,
+  glance: `title turn instruction another together intro stance image faces mark keys coast
+    profiles reveal second reset firstPin secondPin marked hidden both unchanged share
+    prompt caption work essay`,
+  beside: `heading end intro stance description rail lower higher reset drag unit high level
+    low question open close proof model equal handoff project essay keep next second pair
+    one two saved`,
   ink: `question verb intro work hint help arm cancel guide short undo reset play pause bend fish
     why paragraph chart explain try return original changed download example project essay`,
   volume: `title1 title2 title3 identityLead identity label stage turn turnPaper turnSide apart
