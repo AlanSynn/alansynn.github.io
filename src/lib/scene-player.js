@@ -17,8 +17,12 @@ export function mountScenes(article) {
   for (const figure of article.querySelectorAll('figure[data-scene]')) {
     const svg = figure.querySelector('svg');
     if (!svg || figure.querySelector('.scene-controls')) continue;
-    // Keep reduced motion's final pose, with manual playback still available.
-    svg.classList.remove('motion');
+    // The site's motion reset shortens CSS animations to 0.01 ms. Restore the
+    // authored duration only for these manually driven, paused tracks. With
+    // reduced motion the player stays on the last frame until the reader acts.
+    for (const part of svg.querySelectorAll('.action')) {
+      part.style.setProperty('animation-duration', part.style.animationDuration, 'important');
+    }
     const tracks = svg.getAnimations({ subtree: true });
     if (!tracks.length) continue;
     for (const track of tracks) track.pause();

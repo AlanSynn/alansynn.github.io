@@ -1441,6 +1441,10 @@ figcaption {
 }
 
 /* ---- Math (mathyml) --------------------------------------------------- */
+.prose > math[display='block'] {
+  max-width: 100%;
+  overflow-x: auto;
+}
 .inline-equation,
 .mathyml-inline-span {
   display: inline-block;
