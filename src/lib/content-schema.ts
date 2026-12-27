@@ -6,6 +6,110 @@
 
 import { z } from 'astro/zod';
 
+const text = z.string().trim().min(1);
+export const characterProgramSchema = z
+  .object({
+    chapters: z.record(
+      z.string().regex(/^[a-z]+$/),
+      z.object({ focus: text, seconds: z.number().int().positive() }).strict(),
+    ),
+    gallery: z.object({ first: text, last: text }).strict(),
+    aim: text,
+    bio: text,
+    conviction: text,
+    invitation: text,
+    research: z
+      .object({
+        title: text,
+        case: text,
+        project: text,
+        assistant: text,
+        prompt: text,
+        reveal: text,
+        sketch: text,
+        built: text,
+        foundation: text,
+        fabrication: z.array(z.object({ name: text, detail: text }).strict()).length(5),
+        steps: z
+          .array(
+            z
+              .object({
+                id: z.enum(['character', 'motion', 'body', 'perception']),
+                field: text,
+                title: text,
+                text,
+                help: text,
+                caption: text,
+              })
+              .strict(),
+          )
+          .length(4)
+          .refine((rows) => new Set(rows.map((r) => r.id)).size === rows.length),
+        play: text,
+        pause: text,
+        time: text,
+        keep: text,
+        again: text,
+        second: text,
+        reset: text,
+        first: text,
+        last: text,
+        next: text,
+        links: z.array(
+          z.object({ name: text, text, href: z.string().regex(/^(?:\/(?!\/)|#).+/) }).strict(),
+        ),
+      })
+      .strict(),
+  })
+  .strict();
+
+// Zod 4 treats an enum-keyed record as exhaustive. A missing button label or
+// an unused spelling in a scene should fail at build time, even in client code.
+const characterFields: Record<string, string> = {
+  hello: `first middle last word intro cast bori pip kit rabbit bird robot draw drawMore wave
+    audition recording send copied manual replay pause reset live yours received firstTake
+    compare explain scrub save printTitle printNote`,
+  pencil: `headline subject yours say hello first intro image newImage hint transfer customHint
+    drawHint blank play replay stop resume draw redraw cancel reshape shorten start save
+    fileHint fileName pad tug keys keyHint drawKeys made recorded tooSmall pencilDown
+    pencilUp paw ear bag top left right`,
+  audition: `title middle end intro purpose invitation a b choose chosen fresh directed replay step
+    stepCount undo reset notes performer still left right titleNotes lead pinned basis
+    empty pause wave finish short mid long low shoulder high quiet little spring noGuess
+    guessShort guessLong guessLow guessHigh guessQuiet guessSpring hold held compare kept
+    edited prefers longer shorter higher lower bigger smaller and custom back method detail
+    rule offer research remove weight forgotten`,
+  table: `defaultName title1 title2 intro stance still board hand pull take cutting small cut
+    stamp paw ear head pullEar longer shorter wheelPaw wheelEar wheelHead after earlier
+    together play over ask room all allNote allLate allFits part partNote partFits shorten
+    both keep home homeText herName herColor persimmon marigold rose moss bare print
+    cutfile holdsAll holdsKept cutNote wireGuide boardProfile cutLead cutEnd cutBridge cutLeg cutWheel
+    inner stem tip rest mitten glueBack glueFront window back behind skewerPaw
+    skewerHead feet flags lead tail boardHow needs step1 step2 step3 step4 step5 step6
+    step7 check onCard onPaper unbuilt`,
+  stage: `headline intro headline_back picture_one picture_two hint_bori still_bori rushed_bori
+    startled_bori met_bori let_bori far_bori apart_bori lead_bori more_bori next_bori
+    grown_bori size_bori hint_mo still_mo rushed_mo startled_mo met_mo let_mo far_mo
+    apart_mo lead_mo next_mo paw_bori paw_mo ear pull lamp_bori lamp_mo hold again`,
+};
+export function characterSchema(slug: string) {
+  if (!Object.hasOwn(characterFields, slug))
+    throw new Error(`[content/characters/${slug}.yaml] Unknown design`);
+  const fields = characterFields[slug].split(/\s+/);
+  return z
+    .object({
+      name: text,
+      summary: text,
+      gesture: text,
+      accent: z.string().regex(/^#[0-9a-f]{6}$/i),
+      bridge: text,
+      question: text,
+      test: text,
+      copy: z.record(z.enum(fields), text),
+    })
+    .strict();
+}
+
 export const homeSchema = z
   .object({
     active: z.string().regex(/^[a-z][a-z-]*$/),

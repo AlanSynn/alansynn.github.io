@@ -1,0 +1,320 @@
+---
+import { program } from '@/lib/data';
+interface Props {
+  image: string;
+  alt: string;
+  sketch: boolean;
+  caption: string;
+}
+const { image, alt, sketch, caption } = Astro.props;
+const r = program.research;
+// The six panels of the published process figure, in source pixels. Keep the
+// original asset intact, including the letters used to identify each view.
+const drawing = '0 0 462 555';
+const views = [
+  '469 0 227 274',
+  '703 0 228 274',
+  '469 281 227 274',
+  '703 281 228 274',
+  '938 0 462 555',
+];
+const finished = views[4];
+---
+
+<figure class="process">
+  {sketch ? (
+    <>
+      <div class="exhibit">
+        <div class="pair" data-drawing-pair style="--reveal:72%">
+          {[finished, drawing].map((crop, i) => (
+            <svg
+              class:list={['layer', { drawing: i === 1 }]}
+              role="img"
+              aria-label={i === 1 ? r.sketch : r.built}
+              viewBox={crop}
+              width="462"
+              height="555"
+            >
+              <image href={image} width="1400" height="555" />
+            </svg>
+          ))}
+          <div class="divider" aria-hidden="true">
+            <svg width="44" height="44" viewBox="0 0 44 44">
+              <circle cx="22" cy="22" r="20" fill="white" />
+              <path
+                d="M16 16L10 22 16 28M28 16L34 22 28 28"
+                fill="none"
+                stroke="#1345c4"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="72"
+            aria-label={r.reveal}
+            data-left={r.sketch}
+            data-right={r.built}
+          />
+        </div>
+      </div>
+      <figcaption>{caption}</figcaption>
+    </>
+  ) : (
+    <div class="build" data-fabrication>
+      <div class="exhibit stages">
+        <svg
+          class="assembly"
+          viewBox={finished}
+          width="462"
+          height="555"
+          role="img"
+          aria-label={r.fabrication[4].detail}
+        >
+          <image href={image} width="1400" height="555" />
+        </svg>
+        <div class="strip" role="group" aria-label={caption}>
+          {r.fabrication.map((step, i) => (
+            <button
+              type="button"
+              aria-pressed={i === 4 ? 'true' : 'false'}
+              data-detail={step.detail}
+            >
+              <svg viewBox={views[i]} width="46" height="55" aria-hidden="true">
+                <image href={image} width="1400" height="555" />
+              </svg>
+              {step.name}
+            </button>
+          ))}
+        </div>
+        <noscript>
+          <svg width="100%" viewBox="469 0 931 555" role="img" aria-label={alt}>
+            <image href={image} width="1400" height="555" />
+          </svg>
+        </noscript>
+      </div>
+      <figcaption aria-live="polite">{r.fabrication[4].detail}</figcaption>
+    </div>
+  )}
+</figure>
+<script>
+  const pair = document.querySelector<HTMLElement>('[data-drawing-pair]')!;
+  const range = pair.querySelector('input')!;
+  function reveal() {
+    pair.style.setProperty('--reveal', range.value + '%');
+    range.setAttribute(
+      'aria-valuetext',
+      range.dataset.left +
+        ' ' +
+        range.value +
+        '%, ' +
+        range.dataset.right +
+        ' ' +
+        (100 - range.valueAsNumber) +
+        '%',
+    );
+  }
+  range.oninput = reveal;
+  reveal();
+  const build = document.querySelector<HTMLElement>('[data-fabrication]')!;
+  const art = build.querySelector<SVGSVGElement>('.assembly')!;
+  const steps = Array.from(build.querySelectorAll('button'));
+  for (const [i, button] of steps.entries()) {
+    button.onclick = () => {
+      steps.forEach((el) => el.setAttribute('aria-pressed', String(el === button)));
+      art.setAttribute('viewBox', button.querySelector('svg')!.getAttribute('viewBox')!);
+      art.setAttribute('aria-label', button.dataset.detail!);
+      build.querySelector('figcaption')!.textContent = button.dataset.detail!;
+    };
+    button.onkeydown = (event) => {
+      const indices: Record<string, number> = {
+        ArrowRight: i + 1,
+        ArrowLeft: i - 1,
+        Home: 0,
+        End: steps.length - 1,
+      };
+      if (!(event.key in indices)) return;
+      event.preventDefault();
+      const next = steps[(indices[event.key] + steps.length) % steps.length];
+      next.focus();
+      next.click();
+    };
+  }
+</script>
+<style>
+  .exhibit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    overflow: hidden;
+    height: var(--study-height);
+    background:
+      linear-gradient(90deg, transparent 95%, #d8e1e9 95%) 50% 50%/16px 16px,
+      linear-gradient(transparent 95%, #d8e1e9 95%) 50% 50%/16px 16px,
+      #fafcfe;
+  }
+  .pair {
+    height: 100%;
+    position: relative;
+    aspect-ratio: 462/555;
+  }
+  .layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+  .drawing {
+    clip-path: inset(0 calc(100% - var(--reveal)) 0 0);
+  }
+  .divider {
+    pointer-events: none;
+    position: absolute;
+    height: 100%;
+    left: var(--reveal);
+    width: 3px;
+    background: white;
+    box-shadow: 0 0 0 1px #13255242;
+    transform: translateX(-50%);
+  }
+  .divider svg {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    translate: -50% -50%;
+    filter: drop-shadow(0 2px 6px #26365457);
+  }
+  .pair input {
+    position: absolute;
+    inset: 0 -8px;
+    height: 100%;
+    width: calc(100% + 16px);
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+  .pair:focus-within .divider svg {
+    outline: 3px solid #0058b9;
+    border-radius: 50%;
+  }
+  .stages {
+    background: #f9f4e9;
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+  .assembly {
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    justify-self: center;
+    overflow: hidden;
+    border-radius: 4px;
+    background: white;
+  }
+  .strip {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 5px;
+  }
+  .strip button {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    font: 650 var(--step--1)/1.2 var(--font-body);
+    color: #473e36;
+    padding: 6px 0;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background: transparent;
+  }
+  .strip button:hover {
+    background: #fff;
+  }
+  .strip button[aria-pressed='true'] {
+    background: #fff;
+    border-color: #174abe;
+    color: #0d40b4;
+  }
+  .strip svg {
+    width: 44px;
+    height: auto;
+    overflow: hidden;
+    border-radius: 3px;
+  }
+  .strip button:focus-visible {
+    outline-offset: 0;
+  }
+  figcaption {
+    margin-top: 0.55rem;
+    font-size: var(--step--1);
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  .build figcaption {
+    min-height: 2.8em;
+  }
+  :global(.no-js) :is(.strip, .assembly, .divider, .pair input) {
+    display: none;
+  }
+  :global(.no-js) .stages {
+    display: flex;
+  }
+  .process,
+  noscript {
+    min-width: 0;
+  }
+  noscript {
+    display: block;
+    width: 100%;
+  }
+  noscript svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+  }
+  @media (max-width: 1050px) {
+    .strip svg {
+      width: 34px;
+    }
+    .stages {
+      padding: 8px;
+      gap: 6px;
+    }
+    .strip {
+      gap: 2px;
+    }
+    .strip button {
+      padding-block: 4px;
+    }
+  }
+  @media (max-width: 760px) {
+    .build figcaption {
+      min-height: 0;
+    }
+  }
+  @media (max-width: 360px) {
+    .stages {
+      padding: 6px;
+    }
+    .strip {
+      gap: 0;
+    }
+    .strip button {
+      letter-spacing: -0.03em;
+    }
+  }
+</style>

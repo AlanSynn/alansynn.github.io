@@ -90,6 +90,7 @@ export default defineConfig({
       // edit.
       filter: (page) =>
         !page.includes('/directions/') &&
+        !page.includes('/characters/') &&
         !page.includes('/projects/example-graphics') &&
         !page.includes('/projects/young-makers') &&
         // Feeds: /rss.xml, /blog/rss.xml, and per-topic /blog/rss/<tag>.xml:

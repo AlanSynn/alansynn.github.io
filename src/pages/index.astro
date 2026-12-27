@@ -11,6 +11,7 @@ import {
   site,
   researchInterests,
   home,
+  characters,
   experience,
   education,
   honors,
@@ -20,6 +21,7 @@ import {
 } from '@/lib/data';
 import { getHomeContent } from '@/lib/home';
 
+if (Object.hasOwn(characters, home.active)) return Astro.rewrite(`/characters/${home.active}/`);
 if (home.active !== 'classic') return Astro.rewrite(`/directions/${home.active}/`);
 const { papers, morePubs, projects, news } = await getHomeContent();
 

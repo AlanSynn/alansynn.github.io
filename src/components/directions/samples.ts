@@ -6,6 +6,7 @@ clip.playsInline = true;
 clip.preload = 'none';
 clip.setAttribute('aria-hidden', 'true');
 const together = document.querySelector<HTMLButtonElement>('.together')!;
+const collection = document.querySelector<HTMLElement>('#compare')!.dataset.collection!;
 const images = Array.from(document.querySelectorAll<HTMLElement>('article .image'));
 const columns = Number(together.dataset.columns);
 const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -54,10 +55,10 @@ function start(button: HTMLButtonElement) {
   clip.loop = button === together;
   clip.hidden = true;
   if (clip.loop) {
-    clip.src = '/directions/sheet.mp4';
+    clip.src = '/' + collection + '/sheet.mp4';
     frame = clip.requestVideoFrameCallback(paintAll);
   } else {
-    clip.src = '/directions/previews/' + button.dataset.sample + '.mp4';
+    clip.src = '/' + collection + '/previews/' + button.dataset.sample + '.mp4';
     button.parentElement!.querySelector('a')!.append(clip);
   }
   clip.play().catch(() => {
@@ -101,7 +102,7 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('[data-sample]
 }
 still.addEventListener('change', stop);
 document.addEventListener('visibilitychange', stop);
-document.querySelector('.view')!.addEventListener('click', stop);
+document.querySelector('button.view')?.addEventListener('click', stop);
 window.addEventListener('popstate', stop);
 document
   .querySelectorAll('dialog')

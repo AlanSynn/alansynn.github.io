@@ -1,0 +1,843 @@
+---
+import { characters, site } from '@/lib/data';
+import Bori from './Bori.astro';
+import { start, features, type Slot } from './preference';
+
+const { copy } = characters.audition;
+const first = start();
+const codes = [copy.a, copy.b];
+const parts = [copy.pause, copy.wave, copy.finish];
+const slots: Slot[] = [0, 1];
+---
+
+<section
+  class="audition"
+  aria-labelledby="au-title"
+  data-audition
+  data-words={JSON.stringify(copy)}
+>
+  <div class="set">
+    <div class="hero">
+      <div class="aim">
+        <h1 id="au-title">
+          {copy.title}
+          <br />
+          {copy.middle} <br />
+          <em>{copy.end}</em>
+        </h1>
+        <p>
+          {copy.intro} <strong>{site.short_name}.</strong> {copy.purpose}
+        </p>
+      </div>
+      <div class="duet" role="group" aria-label={copy.performer}>
+        {slots.map((slot) => (
+          <button
+            type="button"
+            class="performer"
+            data-choose={slot}
+            disabled
+            aria-describedby={`au-take-${slot}`}
+          >
+            <span class="portrait">
+              <span class="letter" aria-hidden="true">
+                {codes[slot]}
+              </span>
+              <Bori side={slot} take={first.takes[slot]} />
+            </span>
+            <span class="pick">
+              <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <path
+                  d="M3 10 8 15 17 5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.7"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                />
+              </svg>
+              {copy.choose} {codes[slot]}
+            </span>
+            <span class="history">
+              <span data-role></span>
+              <span data-quality></span>
+            </span>
+            <span class="visually-hidden" id={`au-take-${slot}`} data-description>
+              {slot === 0 ? copy.left : copy.right}
+            </span>
+          </button>
+        ))}
+      </div>
+      <div class="direction">
+        <p class="suggestion" aria-live="polite" aria-atomic="true" data-idea>
+          {copy.invitation}
+        </p>
+        <div class="tools">
+          <button class="replay" type="button" data-play>
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 10a8 8 0 1 1 2 8M4 4v6h6" />
+            </svg>
+            <span>{copy.replay}</span>
+          </button>
+          <button type="button" class="undo" data-undo hidden>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M10 4L3 10l7 6M3 10h10q8 0 8 10" />
+            </svg>
+            {copy.undo}
+          </button>
+          <button type="button" class="reset" data-reset hidden>
+            {copy.reset}
+          </button>
+          <span class="step" hidden data-moment aria-live="polite"></span>
+        </div>
+        <a href="#audition-notes" class="reveal">
+          {copy.notes} <span aria-hidden="true">↓</span>
+        </a>
+      </div>
+      <p class="fallback">
+        {copy.still} {copy.performer}
+      </p>
+    </div>
+  </div>
+  <div class="notebook" id="audition-notes">
+    <div class="opening">
+      <h2>{copy.titleNotes}</h2>
+      <p>{copy.lead}</p>
+    </div>
+    <div class="notes">
+      <div class="prompt">
+        <p data-base>{copy.empty}</p>
+        <a class="back" href="#au-title">
+          {copy.back} <span aria-hidden="true">↑</span>
+        </a>
+      </div>
+      <div class="sheet">
+        {features.map((i) => (
+          <div class="entry" role="group" aria-labelledby={`au-part-${i}`}>
+            <div>
+              <h3 id={`au-part-${i}`}>{parts[i]}</h3>
+              <span data-value></span>
+            </div>
+            <button type="button" data-forget={i} class="inference" disabled>
+              <span class="visually-hidden">
+                {copy.remove} {parts[i]}
+              </span>
+              <span data-lean>{copy.noGuess}</span>
+              <span data-weight></span>
+              <svg
+                width="15"
+                height="15"
+                aria-hidden="true"
+                viewBox="0 0 16 16"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="2"
+                stroke-linecap="round"
+              >
+                <path d="M3 3l10 10M3 13 13 3" />
+              </svg>
+            </button>
+            <button type="button" class="lock" data-hold={i} aria-pressed="false">
+              <svg
+                width="20"
+                height="22"
+                viewBox="0 0 20 22"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path d="M7 10C7 0 17 1 17 8" class="open" />
+                <path d="M5 11V7C5 0 15 0 15 7V11" class="closed" />
+                <rect x="2" y="10" width="16" height="10" rx="2" />
+                <path d="M10 14v2" />
+              </svg>
+              <span>{copy.hold}</span>
+              <span class="visually-hidden">{parts[i]}</span>
+            </button>
+            <button type="button" class="counter" data-change={i}>
+              {copy.compare} <span class="visually-hidden">{parts[i]}</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        ))}
+      </div>
+      <p class="hint">{copy.pinned}</p>
+      <p class="visually-hidden" data-message aria-live="polite"></p>
+    </div>
+    <details class="logic">
+      <summary>{copy.method}</summary>
+      <div>
+        <p>{copy.detail}</p>
+        <p>{copy.rule}</p>
+        <p>{copy.offer}</p>
+      </div>
+    </details>
+    <a class="research" href="#research">
+      {copy.research} <span aria-hidden="true">↓</span>
+    </a>
+  </div>
+</section>
+
+<script>
+  import './audition';
+</script>
+
+<style>
+  .audition {
+    --pine: #024333;
+    --leaf: #006949;
+    --lime: #edff9f;
+    --ivory: #fff8de;
+    --deep: #102d23;
+    --edge: max(var(--page-edge, 5vw), calc((100vw - 1620px) / 2));
+    color: var(--ivory);
+    font-family: var(--font-body);
+    overflow: clip;
+  }
+  .set {
+    background: radial-gradient(ellipse at 76% 34%, #069563 1%, #007550 37%, #00543c 77%);
+    position: relative;
+    isolation: isolate;
+  }
+  .set::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset: 61% -4% 0;
+    background:
+      radial-gradient(ellipse at 73% 38%, #46b77e55, transparent 48%),
+      linear-gradient(173deg, transparent 32%, #00463877 89%),
+      linear-gradient(90deg, #00543c, #007259);
+    clip-path: ellipse(85% 100% at 73% 100%);
+  }
+  .hero {
+    margin-inline: var(--edge);
+    min-height: clamp(710px, calc(100svh - var(--header-height)), 1050px);
+    padding-block: clamp(48px, 6svh, 100px);
+    display: grid;
+    grid-template-columns: 37% 63%;
+    grid-template-areas: 'text pair' 'direction pair';
+    align-content: center;
+  }
+  .aim {
+    grid-area: text;
+    align-self: end;
+    position: relative;
+    z-index: 2;
+  }
+  h1,
+  h2 {
+    font: 460 clamp(58px, 6.45vw, 114px)/0.945 var(--font-display);
+    letter-spacing: -0.052em;
+    margin-left: -0.04em;
+  }
+  h1 em {
+    color: var(--lime);
+    font-weight: 430;
+  }
+  .aim p {
+    max-width: 18.8em;
+    margin-top: clamp(21px, 2.25vw, 35px);
+    font-size: clamp(20px, 1.59vw, 28px);
+    letter-spacing: -0.024em;
+    line-height: 1.36;
+    text-wrap: pretty;
+  }
+  .aim strong {
+    font-weight: 740;
+  }
+  .direction {
+    grid-area: direction;
+    align-self: start;
+    position: relative;
+    z-index: 2;
+    margin-top: 1.35em;
+  }
+  .suggestion {
+    max-width: 22em;
+    min-height: 4.14em;
+    font-size: clamp(17px, 1.35vw, 24px);
+    color: #e3f6e4;
+    line-height: 1.38;
+    letter-spacing: -0.012em;
+    text-wrap: pretty;
+  }
+  .audition button {
+    border: 0;
+    background: none;
+    padding: 0;
+    color: inherit;
+    cursor: pointer;
+    font-weight: 660;
+    letter-spacing: -0.018em;
+  }
+  .audition :is(button, a, summary):focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 6px;
+  }
+  .duet {
+    grid-area: pair;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    align-self: center;
+    margin-inline: -2% -2%;
+  }
+  .audition .performer {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 0;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    user-select: none;
+  }
+  .portrait {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 480/595;
+  }
+  .letter {
+    font: 840 min(28vw, 500px)/1 var(--font-body);
+    color: #7df1ad30;
+    letter-spacing: -0.09em;
+    pointer-events: none;
+    position: absolute;
+    left: 0;
+    top: 0;
+    text-align: left;
+    transform: rotate(-8deg);
+    z-index: -1;
+  }
+  .performer:nth-child(2) .letter {
+    left: auto;
+    right: 7%;
+    top: -1%;
+    transform: rotate(8deg);
+  }
+  .portrait::before,
+  .portrait::after {
+    content: '';
+    position: absolute;
+    top: 89%;
+    left: 9%;
+    width: 85%;
+    height: 13%;
+    background: radial-gradient(ellipse at 54% 47%, #abffb563 21%, #b3ffb941 66%, #cdffcb0a 70%);
+    border-radius: 50%;
+    z-index: -1;
+  }
+  .portrait::after {
+    top: 96%;
+    left: 9%;
+    height: 2.4%;
+    width: 12%;
+    transform: rotate(-9deg);
+    background: #ffe998;
+    clip-path: polygon(
+      0 15%,
+      26% 0,
+      59% 36%,
+      83% 2%,
+      99% 17%,
+      70% 50%,
+      100% 80%,
+      75% 100%,
+      52% 69%,
+      22% 100%,
+      0 84%,
+      32% 52%
+    );
+  }
+  .performer:nth-child(2) .portrait::after {
+    left: 82%;
+    transform: rotate(13deg);
+  }
+  .pick {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 8.2em;
+    min-height: clamp(52px, 4.2vw, 72px);
+    padding-inline: 1.2em;
+    gap: 0.4em;
+    margin-top: 0.86em;
+    font-size: clamp(19px, 1.55vw, 29px);
+    color: var(--pine);
+    background: var(--ivory);
+    box-shadow: 0 4px 0 #003a2d;
+    letter-spacing: -0.025em;
+    border-radius: 100px;
+    transition:
+      background 0.18s,
+      transform 0.2s,
+      box-shadow 0.17s;
+  }
+  .pick svg {
+    display: none;
+  }
+  [data-kept] .pick {
+    background: var(--lime);
+  }
+  [data-kept] .pick svg {
+    display: block;
+  }
+  .audition .performer:focus-visible {
+    outline: 0;
+  }
+  .performer:focus-visible .pick {
+    outline: 3px solid var(--lime);
+    outline-offset: 6px;
+  }
+  .history {
+    display: block;
+    min-height: 1.43em;
+    font-size: clamp(16px, 1.26vw, 21px);
+    font-weight: 560;
+    color: #d7f6dc;
+    line-height: 1.3;
+    margin-top: 0.78em;
+  }
+  [data-quality]:not(:empty)::before {
+    content: ' · ';
+  }
+  .tools,
+  .tools button,
+  .reveal,
+  .back,
+  .lock,
+  .counter,
+  .research {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    gap: 0.51em;
+  }
+  .tools {
+    flex-wrap: wrap;
+    gap: 0 1.1em;
+    margin-top: 0.88em;
+    font-size: clamp(17px, 1.29vw, 23px);
+  }
+  .tools .replay {
+    color: var(--ivory);
+  }
+  .tools button {
+    gap: 0.36em;
+    white-space: nowrap;
+  }
+  .tools svg {
+    color: var(--lime);
+  }
+  .tools .undo,
+  .tools .reset {
+    font-size: 0.93em;
+    font-weight: 540;
+  }
+  .step {
+    font-size: 1rem;
+  }
+  .reveal,
+  .back,
+  .research {
+    width: fit-content;
+    text-decoration: underline;
+    font-weight: 640;
+    text-underline-offset: 4px;
+    font-size: clamp(17px, 1.32vw, 23px);
+    letter-spacing: -0.02em;
+    color: var(--lime);
+  }
+  .reveal span,
+  .back span,
+  .counter span[aria-hidden],
+  .research span {
+    font-size: 1.22em;
+    transition: transform 0.2s;
+  }
+  .fallback {
+    display: none;
+  }
+  .audition:not([data-on]) :is(.direction, .pick, .history, .notes, .opening) {
+    display: none;
+  }
+  .audition:not([data-on]) .performer {
+    cursor: default;
+  }
+  .audition:not([data-on]) .fallback {
+    display: block;
+    grid-area: direction;
+    margin-top: 1em;
+    max-width: 23em;
+  }
+  .notebook {
+    background: #fff9e8;
+    color: var(--deep);
+    padding: clamp(68px, 6vw, 125px) var(--edge);
+  }
+  .opening,
+  .prompt,
+  .entry,
+  .logic div {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7vw;
+    align-items: center;
+  }
+  h2 {
+    font-size: clamp(48px, 5.1vw, 94px);
+    line-height: 1;
+    font-weight: 470;
+    text-wrap: balance;
+  }
+  .opening p {
+    max-width: 25em;
+    font-size: clamp(20px, 1.6vw, 29px);
+    letter-spacing: -0.02em;
+    line-height: 1.38;
+  }
+  .notes {
+    margin-top: clamp(32px, 3.7vw, 74px);
+  }
+  .prompt {
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+    padding-block: 0.6em;
+    font-size: clamp(17px, 1.38vw, 26px);
+    font-weight: 640;
+    letter-spacing: -0.02em;
+    border-bottom: 2px solid var(--deep);
+  }
+  .prompt p {
+    max-width: 40em;
+  }
+  .back {
+    flex-shrink: 0;
+  }
+  .back,
+  .research {
+    color: #00583e;
+  }
+  .entry {
+    grid-template-columns: 1.1fr 1.1fr 0.6fr 1fr;
+    border-bottom: 1px solid #1a372b4f;
+    gap: 1.35em;
+    padding: 1.08em 0;
+    font-size: clamp(17px, 1.36vw, 24px);
+    letter-spacing: -0.02em;
+  }
+  h3 {
+    font-size: 1.17em;
+    font-weight: 720;
+    letter-spacing: -0.026em;
+  }
+  [data-value] {
+    color: #475d4e;
+  }
+  .entry .inference {
+    display: grid;
+    -webkit-tap-highlight-color: transparent;
+    width: fit-content;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    text-align: left;
+    gap: 0 0.5em;
+    font-weight: 500;
+    min-height: 44px;
+  }
+  .entry .inference svg {
+    grid-area: 1 / 2;
+    color: #ae390d;
+  }
+  .entry .inference:disabled {
+    opacity: 1;
+  }
+  .inference:disabled svg {
+    display: none;
+  }
+  .inference:not(:disabled):hover [data-lean] {
+    text-decoration: line-through 2px #ae390d;
+  }
+  [data-weight] {
+    grid-area: 2 / 1 / 3 / -1;
+    display: block;
+    color: #40584a;
+    font-size: 0.95em;
+    font-variant-numeric: tabular-nums;
+  }
+  [data-lean] {
+    grid-area: 1 / 1;
+    font-weight: 670;
+    color: #07543f;
+  }
+  .entry .lock {
+    width: fit-content;
+    min-width: 6em;
+    border: 1px solid #1a372b69;
+    border-radius: 5px;
+    justify-content: center;
+    padding: 0.3em 0.65em;
+  }
+  .entry .lock[aria-pressed='true'] {
+    background: var(--pine);
+    color: var(--ivory);
+  }
+  .lock[aria-pressed='true'] .open,
+  .lock[aria-pressed='false'] .closed {
+    display: none;
+  }
+  .entry .counter {
+    width: fit-content;
+    justify-self: end;
+    color: #07543f;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    white-space: nowrap;
+  }
+  .entry button:disabled {
+    opacity: 0.48;
+    cursor: default;
+  }
+  .hint {
+    margin-top: 1em;
+    font-size: clamp(16px, 1.24vw, 22px);
+    line-height: 1.38;
+    color: #3b5348;
+  }
+  .logic {
+    margin-top: 1.9em;
+    border-block: 1px solid #183a2866;
+  }
+  .logic summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+    font-size: clamp(18px, 1.44vw, 26px);
+    font-weight: 670;
+    letter-spacing: -0.02em;
+    padding-block: 0.96em;
+    min-height: 48px;
+  }
+  .logic summary::-webkit-details-marker {
+    display: none;
+  }
+  .logic summary::after {
+    content: '+';
+    font-size: 1.45em;
+    line-height: 1;
+  }
+  .logic[open] summary::after {
+    content: '−';
+  }
+  .logic div {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3vw;
+    padding-block: 0 2em;
+    font-size: clamp(17px, 1.22vw, 22px);
+    line-height: 1.45;
+    align-items: start;
+  }
+  .research {
+    margin-top: 1.35em;
+  }
+  @media (hover: hover) {
+    .performer:hover .pick {
+      background: var(--lime);
+      transform: translateY(-3px);
+      box-shadow: 0 7px 0 #003a2d;
+    }
+    .tools button:hover {
+      color: var(--lime);
+    }
+    .reveal:hover span,
+    .research:hover span {
+      transform: translateY(4px);
+    }
+    .back:hover span {
+      transform: translateY(-4px);
+    }
+    .counter:not(:disabled):hover span[aria-hidden] {
+      transform: translate(3px, -3px);
+    }
+    .lock:not(:disabled):hover {
+      border-color: var(--pine);
+    }
+  }
+  .performer:active .pick {
+    transform: translateY(3px);
+    box-shadow: none;
+  }
+  @media (max-width: 1100px) {
+    .hero {
+      grid-template-columns: 40% 60%;
+    }
+    .duet {
+      margin-inline: -3% -3%;
+    }
+    .aim p,
+    .suggestion {
+      max-width: 92%;
+    }
+    .tools {
+      gap: 0 0.85em;
+    }
+    .tools button {
+      font-size: 16px;
+    }
+    .direction {
+      margin-top: 16px;
+    }
+  }
+  @media (max-width: 850px) {
+    .hero {
+      grid-template-columns: 1fr;
+      grid-template-areas: 'text' 'pair' 'direction';
+      text-align: center;
+      padding: clamp(28px, 4svh, 50px) 0 22px;
+      min-height: calc(100svh - var(--header-height));
+      gap: 13px;
+    }
+    .set::before {
+      inset: 45% -40% 0;
+    }
+    .aim p,
+    .suggestion {
+      margin: 14px auto 0;
+      max-width: 25em;
+      font-size: clamp(17px, 4.53vw, 22px);
+      line-height: 1.29;
+      text-wrap: balance;
+    }
+    h1 {
+      font-size: clamp(35px, 10.65vw, 69px);
+      line-height: 1;
+    }
+    h1 br:nth-of-type(2) {
+      display: none;
+    }
+    h1 em {
+      white-space: nowrap;
+    }
+    .duet {
+      width: min(102%, 540px);
+      margin: 0;
+      justify-self: center;
+    }
+    .letter {
+      font-size: min(64vw, 310px);
+    }
+    .pick {
+      min-height: 48px;
+      font-size: 18px;
+      margin-top: 7px;
+      min-width: 7em;
+    }
+    .history {
+      margin-top: 10px;
+      font-size: 16px;
+      min-height: 2.6em;
+    }
+    [data-quality]:not(:empty) {
+      display: block;
+      font-weight: 450;
+    }
+    [data-quality]:not(:empty)::before {
+      content: none;
+    }
+    .direction {
+      margin-top: 0;
+    }
+    .suggestion {
+      margin: 0 auto;
+      min-height: 3.9em;
+    }
+    .tools {
+      justify-content: center;
+      margin-top: 4px;
+      font-size: 17px;
+      gap: 0 1em;
+    }
+    .reveal {
+      margin: 0 auto;
+    }
+    .opening,
+    .logic div {
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+    .notebook {
+      padding-block: 50px;
+    }
+    .notes {
+      margin-top: 30px;
+    }
+    .prompt {
+      flex-wrap: wrap;
+      gap: 0;
+    }
+    .entry {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 8px;
+    }
+    .entry .counter {
+      justify-self: start;
+    }
+    .opening p {
+      font-size: 19px;
+    }
+    h2 {
+      font-size: clamp(42px, 11vw, 64px);
+    }
+    .logic summary {
+      font-size: 18px;
+    }
+    .logic div {
+      font-size: 17px;
+    }
+  }
+  @media (max-width: 390px) {
+    .hero {
+      gap: 10px;
+    }
+    .tools {
+      gap: 0 0.75em;
+    }
+    .pick {
+      padding-inline: 1em;
+      min-width: 6em;
+    }
+    .entry {
+      font-size: 16px;
+    }
+    .entry .counter {
+      gap: 0.28em;
+    }
+  }
+</style>

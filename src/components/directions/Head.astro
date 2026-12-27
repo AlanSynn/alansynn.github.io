@@ -8,19 +8,26 @@ interface Props {
   description?: string;
   preview: boolean;
   slug?: string;
+  collection?: 'directions' | 'characters';
 }
-const { title = site.name, description = home.bio, preview, slug } = Astro.props;
+const {
+  title = site.name,
+  description = home.bio,
+  preview,
+  slug,
+  collection = 'directions',
+} = Astro.props;
 const pageTitle = title + ' · ' + home.field;
 const canonical = new URL(preview ? Astro.url.pathname : '/', site.url).href;
 const image = new URL(
-  slug ? '/directions/previews/' + slug + '.jpg' : '/directions/overview.jpg',
+  slug ? '/' + collection + '/previews/' + slug + '.jpg' : '/' + collection + '/overview.jpg',
   site.url,
 ).href;
 const graph = {
   '@context': 'https://schema.org',
   '@type': 'ProfilePage',
   '@id': canonical,
-  mainEntity: { ...personNode, description: home.bio },
+  mainEntity: { ...personNode, description },
 };
 ---
 

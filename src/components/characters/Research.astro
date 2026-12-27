@@ -1,0 +1,708 @@
+---
+import { program, characters, getPaperByKey } from '@/lib/data';
+import { getProjectBySlug } from '@/lib/projects';
+import { motionSmith } from '@/lib/directions';
+import { shots } from '../directions/reel/film';
+import Process from './Process.astro';
+
+interface Props {
+  slug: string;
+}
+const { slug } = Astro.props;
+const r = program.research;
+const project = await getProjectBySlug('motionsmith');
+const lu = project.data.cases?.find((c) => c.tab === 'Lu Lyu');
+if (!lu)
+  throw new Error(
+    '[content/projects/motionsmith.md] The character homepages need the Lu Lyu case.',
+  );
+const paper = getPaperByKey(project.data.paper!)!;
+const shot = shots.elephant;
+const [w, h] = shot.cell;
+const filmStyle = {
+  '--film': 'url(' + shot.src + ')',
+  '--cols': shot.columns,
+  '--rows': Math.ceil(shot.frames / shot.columns),
+  '--cell': w + '/' + h,
+  '--x': ((shot.rest % shot.columns) / (shot.columns - 1)) * 100 + '%',
+  '--y':
+    (Math.floor(shot.rest / shot.columns) / (Math.ceil(shot.frames / shot.columns) - 1)) * 100 +
+    '%',
+};
+const icons = {
+  character:
+    'M9 12C5 6 7 1 10 2Q13 3 14 10C19 1 25 6 25 9Q25 13 20 10L18 12C28 23 2 26 6 16Q7 13 9 12ZM11 16V17M17 16V17',
+  motion: 'M2 18C4 4 21 3 16 14C14 18 9 17 12 13Q15 9 25 4M20 4H25V9',
+  body: 'M2 21H26M5 21L8 11M11 8L19 6M22 9L23 21M11 8a3 3 0 1 1-6 0a3 3 0 1 1 6 0M25 6a3 3 0 1 1-6 0a3 3 0 1 1 6 0',
+  perception: 'M2 14Q14-2 26 14Q14 30 2 14ZM18 14a4 4 0 1 1-8 0a4 4 0 1 1 8 0',
+};
+---
+
+<section id="research" aria-labelledby="research-title" data-character-study>
+  <div class="intro">
+    <h2 id="research-title">{r.title}</h2>
+    <p>{characters[slug].bridge}</p>
+  </div>
+  <div class="tabs" aria-label={r.prompt} data-decisions>
+    {r.steps.map((s) => (
+      <a href={'#decision-' + s.id} id={'study-' + s.id}>
+        <svg aria-hidden="true" width="28" height="26" viewBox="0 0 28 26">
+          <path
+            d={icons[s.id]}
+            stroke="currentColor"
+            stroke-width="1.95"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            fill="none"
+          />
+        </svg>
+        <span>{s.field}</span>
+      </a>
+    ))}
+  </div>
+  {r.steps.map((s, i) => {
+    const film = s.id === 'motion' || s.id === 'perception';
+    const choices = s.id === 'perception';
+    const next = r.steps[(i + 1) % r.steps.length];
+    return (
+      <div id={'decision-' + s.id} class="chapter" data-decision={s.id}>
+        {film ? (
+          <figure>
+            <div
+              class="exhibit film"
+              style={filmStyle}
+              data-gesture-film
+              data-count={shot.frames}
+              data-rest={shot.rest}
+              data-columns={shot.columns}
+            >
+              <div class="frames">
+                <div class="still" hidden data-other>
+                  <div class="photo" role="img" aria-label={r.first}></div>
+                  <span>{r.first}</span>
+                </div>
+                <div class="still">
+                  <div class="photo" role="img" aria-label={r.case} data-frame></div>
+                  <span hidden data-last>
+                    {r.last}
+                  </span>
+                </div>
+              </div>
+              <div class="controls">
+                <div class="transport">
+                  <button
+                    type="button"
+                    data-play
+                    aria-label={r.play}
+                    data-start={r.play}
+                    data-pause={r.pause}
+                  >
+                    <svg viewBox="0 0 20 20" width="22" height="22" aria-hidden="true">
+                      <path fill="currentColor" d="M5 2L18 10 5 18Z" />
+                      <path fill="currentColor" d="M4 3H8V17H4ZM12 3H16V17H12Z" />
+                    </svg>
+                  </button>
+                  <input
+                    type="range"
+                    min="0"
+                    max={shot.frames - 1}
+                    value={shot.rest}
+                    aria-label={r.time}
+                  />
+                  <output>{(shot.rest / 24).toFixed(2)} s</output>
+                </div>
+                {choices && (
+                  <div class="choices">
+                    <button
+                      type="button"
+                      data-pick
+                      data-next={r.again}
+                      data-keep={r.keep}
+                      data-compare={r.second}
+                    >
+                      {r.keep}
+                    </button>
+                    <button type="button" data-clear hidden>
+                      {r.reset}
+                    </button>
+                  </div>
+                )}
+              </div>
+            </div>
+            <figcaption>{s.caption}</figcaption>
+          </figure>
+        ) : (
+          <Process
+            image={lu.image}
+            alt={lu.alt}
+            caption={s.caption}
+            sketch={s.id === 'character'}
+          />
+        )}
+        <div class="passage">
+          <div class="credit">
+            <a href={motionSmith.project + '#cases'}>{r.case} ↗</a> · {paper.fields.abbr}{' '}
+            {paper.fields.year}
+          </div>
+          <h3>{s.title}</h3>
+          <p>{s.text}</p>
+          <aside>
+            <h4>{r.assistant}</h4>
+            <p>“{s.help}”</p>
+          </aside>
+          <div class="read">
+            <a href={motionSmith.project}>{r.project} ↗</a>
+            <button type="button" aria-label={r.next + ' · ' + next.field} data-advance>
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <path d="M4 12H20M13 5L20 12L13 19" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    );
+  })}
+  <h3 class="foundation">{r.foundation}</h3>
+  <div class="sources">
+    {r.links.map((link) => (
+      <a href={link.href}>
+        <strong>
+          {link.name} <span aria-hidden="true">{link.href.startsWith('#') ? '↓' : '↗'}</span>
+        </strong>
+        <span>{link.text}</span>
+      </a>
+    ))}
+  </div>
+</section>
+<script>
+  const study = document.querySelector<HTMLElement>('[data-character-study]')!;
+  const bar = study.querySelector<HTMLElement>('[data-decisions]')!;
+  const tabs = Array.from(bar.querySelectorAll('a'));
+  const panels = Array.from(study.querySelectorAll<HTMLElement>('[data-decision]'));
+  const stops = Array.from(study.querySelectorAll<HTMLElement>('[data-gesture-film]'), initFilm);
+  const hashIndex = () => panels.findIndex((el) => location.hash === '#' + el.id);
+  function choose(index: number, focus = false) {
+    for (const stop of stops) stop();
+    for (const [i, tab] of tabs.entries()) {
+      tab.tabIndex = i === index ? 0 : -1;
+      tab.setAttribute('aria-selected', String(i === index));
+      panels[i].hidden = i !== index;
+    }
+    if (focus) {
+      tabs[index].focus({ preventScroll: true });
+      if (bar.getBoundingClientRect().top < 0)
+        bar.scrollIntoView({ block: 'start', behavior: 'instant' });
+      history.replaceState(null, '', '#' + panels[index].id);
+    }
+  }
+  bar.setAttribute('role', 'tablist');
+  for (const [i, tab] of tabs.entries()) {
+    const panel = panels[i];
+    tab.setAttribute('role', 'tab');
+    tab.setAttribute('aria-controls', panel.id);
+    panel.setAttribute('role', 'tabpanel');
+    panel.setAttribute('aria-labelledby', tab.id);
+    panel.tabIndex = 0;
+    tab.addEventListener('click', (e) => {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      choose(i, true);
+    });
+    tab.addEventListener('keydown', (e) => {
+      const keys: Record<string, number> = {
+        ArrowRight: i + 1,
+        ArrowLeft: i - 1,
+        Home: 0,
+        End: tabs.length - 1,
+        ' ': i,
+      };
+      if (!(e.key in keys)) return;
+      e.preventDefault();
+      choose((keys[e.key] + tabs.length) % tabs.length, true);
+    });
+    panel.querySelector<HTMLButtonElement>('[data-advance]')!.onclick = () =>
+      choose((i + 1) % tabs.length, true);
+  }
+  choose(Math.max(hashIndex(), 0));
+  if (hashIndex() !== -1) bar.scrollIntoView({ block: 'start', behavior: 'instant' });
+  addEventListener('hashchange', () => {
+    if (hashIndex() !== -1) choose(hashIndex(), true);
+  });
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) stops.forEach((stop) => stop());
+  });
+
+  // A single filmed take, shared by the motion viewer and the two-person comparison.
+  function initFilm(film: HTMLElement) {
+    const rest = Number(film.dataset.rest),
+      count = Number(film.dataset.count),
+      cols = Number(film.dataset.columns);
+    const input = film.querySelector('input')!;
+    const readout = film.querySelector('output')!;
+    const play = film.querySelector<HTMLButtonElement>('[data-play]')!;
+    const photo = film.querySelector<HTMLElement>('[data-frame]')!;
+    const pick = film.querySelector<HTMLButtonElement>('[data-pick]');
+    let raf = 0;
+    function pose(el: HTMLElement, frame: number) {
+      el.style.setProperty('--x', ((frame % cols) / (cols - 1)) * 100 + '%');
+      el.style.setProperty(
+        '--y',
+        (Math.floor(frame / cols) / (Math.ceil(count / cols) - 1)) * 100 + '%',
+      );
+    }
+    function draw(frame: number) {
+      input.value = String(frame);
+      pose(photo, frame);
+      const time = (frame / 24).toFixed(2) + ' s';
+      input.setAttribute('aria-valuetext', time);
+      readout.value = time;
+    }
+    function pause() {
+      cancelAnimationFrame(raf);
+      raf = 0;
+      play.removeAttribute('data-running');
+      play.setAttribute('aria-label', play.dataset.start!);
+    }
+    input.oninput = () => {
+      pause();
+      draw(input.valueAsNumber);
+    };
+    play.onclick = () => {
+      if (raf) return pause();
+      const at = performance.now(),
+        base = input.valueAsNumber;
+      play.setAttribute('data-running', '');
+      play.setAttribute('aria-label', play.dataset.pause!);
+      function tick(now: number) {
+        const frames = Math.floor(Math.max(0, now - at) * 0.024);
+        draw((base + frames) % count);
+        if (frames >= count * 2) return pause();
+        raf = requestAnimationFrame(tick);
+      }
+      raf = requestAnimationFrame(tick);
+    };
+    if (pick) {
+      const other = film.querySelector<HTMLElement>('[data-other]')!;
+      const label = film.querySelector<HTMLElement>('[data-last]')!;
+      const clear = film.querySelector<HTMLButtonElement>('[data-clear]')!;
+      const transport = film.querySelector<HTMLElement>('.transport')!;
+      let first: number | undefined;
+      function restore() {
+        pause();
+        first = undefined;
+        other.hidden = label.hidden = clear.hidden = true;
+        transport.hidden = pick!.hidden = input.disabled = play.disabled = false;
+        pick!.textContent = pick!.dataset.keep!;
+        draw(rest);
+      }
+      pick.onclick = () => {
+        pause();
+        if (first === undefined) {
+          first = input.valueAsNumber;
+          play.disabled = input.disabled = true;
+          clear.hidden = false;
+          pick.textContent = pick.dataset.next!;
+        } else if (input.disabled) {
+          draw(rest);
+          play.disabled = input.disabled = false;
+          pick.textContent = pick.dataset.compare!;
+          input.focus({ preventScroll: true });
+        } else {
+          pose(other.querySelector<HTMLElement>('.photo')!, first);
+          other.querySelector('span')!.textContent =
+            other.querySelector('.photo')!.getAttribute('aria-label')! +
+            ' · ' +
+            (first / 24).toFixed(2) +
+            ' s';
+          label.textContent = label.dataset.name + ' · ' + readout.value;
+          other.hidden = label.hidden = false;
+          transport.hidden = pick.hidden = true;
+          clear.focus({ preventScroll: true });
+        }
+      };
+      label.dataset.name = label.textContent!;
+      clear.onclick = () => {
+        restore();
+        input.focus({ preventScroll: true });
+      };
+    }
+    const observer = new IntersectionObserver((entries) => {
+      if (!entries[0].isIntersecting) pause();
+    });
+    observer.observe(film);
+    return pause;
+  }
+</script>
+<style>
+  #research {
+    --study-height: clamp(340px, 31vw, 460px);
+    --accent: color-mix(in srgb, var(--signature) 73%, #0c1431);
+    padding: clamp(3rem, 6vw, 6rem) max(var(--page-edge), (100% - 76rem)/2);
+    background: var(--paper);
+    color: var(--ink);
+  }
+  :global([data-theme='dark']) #research {
+    --accent: color-mix(in srgb, var(--signature) 42%, white);
+  }
+  .intro,
+  .chapter {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 6vw, 6.5rem);
+    align-items: center;
+  }
+  h2,
+  h3 {
+    font: 540 clamp(2.4rem, 4.35vw, 4.1rem)/1.02 var(--font-display);
+    letter-spacing: -0.044em;
+    text-wrap: balance;
+  }
+  .intro p {
+    font-size: var(--step-1);
+    letter-spacing: -0.02em;
+    line-height: 1.38;
+    text-wrap: pretty;
+    color: var(--ink-soft);
+  }
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    margin-top: clamp(1.7rem, 3vw, 3.4rem);
+    scroll-margin-top: 0.6rem;
+  }
+  .tabs a {
+    display: flex;
+    gap: clamp(0.4rem, 0.9vw, 1rem);
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 70px;
+    color: var(--muted);
+    font-size: clamp(var(--step-0), 1.4vw, 1.25rem);
+    font-weight: 670;
+    line-height: 1.16;
+    letter-spacing: -0.018em;
+    padding: 12px 4px;
+    border-bottom: 3px solid var(--line);
+    text-decoration: none;
+    transition:
+      color 0.18s ease,
+      border-color 0.18s ease;
+  }
+  .tabs a[aria-selected='true'],
+  .tabs a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .tabs svg {
+    flex-shrink: 0;
+  }
+  .chapter {
+    padding-block: clamp(1.6rem, 3.2vw, 3.5rem);
+    scroll-margin-top: 85px;
+  }
+  :global(html:not(.no-js)) .chapter ~ .chapter:not([role]) {
+    display: none;
+  }
+  .chapter[role] {
+    animation: develop 0.28s ease both;
+  }
+  @keyframes develop {
+    from {
+      opacity: 0.4;
+      transform: translateY(4px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .credit,
+  h4 {
+    font-size: var(--step-0);
+    font-weight: 690;
+    letter-spacing: -0.015em;
+  }
+  .credit {
+    color: var(--muted);
+  }
+  .credit a,
+  .sources a strong,
+  .read a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  h3 {
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin: 1rem 0 0.7rem;
+  }
+  .passage > p {
+    font-size: clamp(var(--step-0), 1.35vw, 1.22rem);
+    line-height: 1.48;
+    max-width: 55ch;
+    text-wrap: pretty;
+  }
+  aside {
+    padding-left: 1.25rem;
+    border-left: 3px solid var(--accent);
+    margin-top: 1.5rem;
+  }
+  h4 {
+    color: var(--accent);
+    margin: 0 0 0.32rem;
+  }
+  aside p {
+    font: italic 490 var(--step-1)/1.25 var(--font-display);
+    text-wrap: pretty;
+  }
+  .read {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 1.2rem;
+    font-weight: 670;
+  }
+  .read a {
+    padding-block: 0.7rem;
+    text-wrap: balance;
+  }
+  .credit a:hover,
+  .read a:hover,
+  .sources a:hover strong {
+    text-decoration: underline;
+  }
+  button {
+    display: inline-grid;
+    place-items: center;
+    border: none;
+    line-height: 1.15;
+    font-weight: 680;
+    border-radius: 99px;
+    min-height: 44px;
+    min-width: 44px;
+    background: var(--ground);
+    color: var(--ink);
+  }
+  .read button:hover {
+    background: var(--ink);
+    color: var(--paper);
+  }
+  .exhibit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--study-height);
+    overflow: hidden;
+    border-radius: 12px;
+    background: #eef2f6;
+    color: #1d1d1f;
+  }
+  figcaption {
+    margin-top: 0.55rem;
+    font-size: var(--step--1);
+    color: var(--muted);
+    line-height: 1.4;
+  }
+  .film {
+    flex-direction: column;
+    gap: 0.55rem;
+    padding: 1rem;
+  }
+  .frames {
+    display: flex;
+    gap: 0.6rem;
+    align-items: stretch;
+    width: 100%;
+    min-height: 0;
+    flex: 1;
+  }
+  .still {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    flex: 1;
+    gap: 8px;
+    container-type: size;
+  }
+  .still span {
+    font-size: var(--step--1);
+    font-weight: 680;
+    text-align: center;
+    line-height: 1.25;
+  }
+  .photo {
+    flex: none;
+    aspect-ratio: var(--cell);
+    height: min(100cqh, 119cqw);
+    clip-path: inset(1px);
+    background-image: var(--film);
+    background-size: calc(100% * var(--cols)) calc(100% * var(--rows));
+    background-position: var(--x) var(--y);
+    background-repeat: no-repeat;
+  }
+  .still:has(span:not([hidden])) .photo {
+    height: min(100cqh - 48px, 119cqw);
+  }
+  .controls {
+    width: 100%;
+  }
+  .transport,
+  .choices {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    justify-content: center;
+  }
+  .choices {
+    margin-top: 0.4rem;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+  }
+  .film button {
+    background: #fff;
+    color: #172331;
+  }
+  [data-pick] {
+    padding: 0.6rem 1.15rem;
+    background: #174abe !important;
+    color: white !important;
+  }
+  [data-clear] {
+    padding: 0.6rem 1rem;
+  }
+  .film button:disabled,
+  .film input:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+  .film button:enabled:hover {
+    box-shadow: 0 0 0 2px #1751db;
+  }
+  [data-play]:not([data-running]) path:last-child,
+  [data-running] path:first-child {
+    display: none;
+  }
+  input {
+    flex: 1;
+    height: 42px;
+    min-width: 0;
+    width: 100%;
+    margin: 0;
+    accent-color: #1751db;
+  }
+  output {
+    font: 500 var(--step--1)/1.2 var(--font-mono);
+  }
+  .foundation {
+    border-top: 1px solid var(--line);
+    font-size: var(--step-2);
+    padding-top: 2rem;
+    margin: 0;
+  }
+  .sources {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 4vw;
+  }
+  .sources a {
+    padding: 1.3rem 0 0;
+    text-decoration: none;
+    color: var(--ink-soft);
+    line-height: 1.4;
+  }
+  .sources strong {
+    display: block;
+    margin-bottom: 0.4rem;
+    font-size: 1.12em;
+    letter-spacing: -0.025em;
+  }
+  :global(.no-js) .controls,
+  :global(.no-js) [data-advance] {
+    display: none;
+  }
+  @media (max-width: 930px) {
+    .tabs a {
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+    .intro,
+    .chapter {
+      gap: 2rem;
+    }
+    .chapter {
+      grid-template-columns: 0.9fr 1.1fr;
+    }
+  }
+  @media (max-width: 760px) {
+    .intro,
+    .chapter {
+      grid-template-columns: 1fr;
+      gap: 1.3rem;
+    }
+    .intro p {
+      font-size: 1.1rem;
+    }
+    .tabs {
+      grid-template-columns: repeat(2, 1fr);
+      column-gap: 0.6rem;
+    }
+    .tabs a {
+      flex-direction: row;
+      justify-content: flex-start;
+      text-align: left;
+      min-height: 64px;
+      gap: 0.5rem;
+      padding: 6px 0;
+    }
+    .tabs svg {
+      width: 24px;
+    }
+    .chapter {
+      scroll-margin-top: 145px;
+    }
+    #research {
+      --study-height: clamp(310px, 86vw, 400px);
+    }
+    .film {
+      padding: 0.7rem;
+      gap: 0.3rem;
+      min-height: 330px;
+    }
+    .sources {
+      grid-template-columns: 1fr;
+    }
+    .sources strong {
+      margin-bottom: 0.18rem;
+    }
+    .choices button {
+      padding: 0.5rem 0.8rem;
+    }
+  }
+  @media (max-width: 359px) {
+    .film {
+      padding: 0.55rem;
+    }
+    .choices button {
+      padding: 0.5rem 0.6rem;
+    }
+    .transport {
+      gap: 0.45rem;
+    }
+    .tabs svg {
+      width: 19px;
+    }
+    .tabs a {
+      gap: 0.28rem;
+    }
+  }
+</style>

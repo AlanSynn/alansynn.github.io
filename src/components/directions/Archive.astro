@@ -2,6 +2,8 @@
 import {
   site,
   home,
+  characters,
+  program,
   education,
   experience,
   teaching,
@@ -21,7 +23,11 @@ interface Props {
 }
 const { slug } = Astro.props;
 const { papers, morePubs, projects, news, posts } = await getHomeContent();
-const { question, test, belief, essay } = home.questions[slug];
+const character = characters[slug];
+const { question, test } = character ?? home.questions[slug];
+const { belief, essay } = character
+  ? { belief: program.conviction, essay: home.essays[0] }
+  : home.questions[slug];
 const essays = [...new Set([essay, ...home.essays])].map((id) => {
   const post = posts.find((post) => post.id === id);
   if (!post) throw new Error(`[content/home.yaml] Unknown or unpublished essay "${id}"`);
@@ -45,13 +51,32 @@ const narrative = [
   'after',
   'duet',
   'glance',
+  'pencil',
+  'stage',
 ].includes(slug);
-const catalogue = ['studio', 'reel', 'fold', 'signal', 'puppet', 'proof'].includes(slug);
+const catalogue = [
+  'studio',
+  'reel',
+  'fold',
+  'signal',
+  'puppet',
+  'proof',
+  'table',
+  'audition',
+].includes(slug);
 ---
 
 <section id="next-question" class="next" aria-labelledby="question">
   <div>
-    <span class="lead">What I’d like to find out</span>
+    <span class="lead">
+      {character ? (
+        <span>
+          <strong>{program.chapters[slug].focus}</strong>What I’d like to find out
+        </span>
+      ) : (
+        'What I’d like to find out'
+      )}
+    </span>
     <div>
       <h2 id="question">{question}</h2>
       <details>
@@ -71,7 +96,7 @@ const catalogue = ['studio', 'reel', 'fold', 'signal', 'puppet', 'proof'].includ
       <p class="designation">
         {site.title} · <a href={site.affiliation_url}>{site.affiliation}</a>
       </p>
-      <p class="bio">{home.bio}</p>
+      <p class="bio">{character ? program.bio : home.bio}</p>
       <p class="future">{belief}</p>
       <a class="essay-link" href={'/blog/' + essay + '/'}>
         {essays[0].data.title} <span aria-hidden="true">↗</span>
@@ -192,7 +217,7 @@ const catalogue = ['studio', 'reel', 'fold', 'signal', 'puppet', 'proof'].includ
 <footer id="contact">
   <div>
     <h2>Get in touch</h2>
-    <p>{home.invitation}</p>
+    <p>{character ? program.invitation : home.invitation}</p>
     <a class="email" href="#contact" data-u={mailUser} data-d={mailDomain}>
       {site.email_obfuscated} <span aria-hidden="true">↗</span>
     </a>
@@ -264,6 +289,16 @@ const catalogue = ['studio', 'reel', 'fold', 'signal', 'puppet', 'proof'].includ
     border-radius: 50%;
     border: 1.5px solid var(--ink);
     background: var(--signature);
+  }
+  .lead strong {
+    display: block;
+    font-size: var(--step-1);
+    margin-bottom: 0.25rem;
+    letter-spacing: -0.024em;
+  }
+  .lead:has(strong)::before {
+    align-self: flex-start;
+    margin-top: 0.36rem;
   }
   .next h2 {
     font-size: clamp(2rem, 3.3vw, 3.35rem);

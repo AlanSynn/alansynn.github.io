@@ -1,0 +1,107 @@
+# Five independent homepages with one research program and the same example character.
+# The order here controls the gallery and both films.
+chapters:
+  hello: { focus: Motion transfer, seconds: 8 }
+  pencil: { focus: Character design, seconds: 8 }
+  audition: { focus: AI for creators, seconds: 8 }
+  table: { focus: Robotics & fabrication, seconds: 8 }
+  stage: { focus: Nonverbal interaction, seconds: 12 }
+gallery:
+  first: One character.
+  last: Five hellos.
+aim: I want anyone who can imagine a character to be able to make it move like itself.
+bio: >-
+  I work in human-computer interaction and computer graphics. I build tools
+  for people to design characters and direct how they move, on a screen
+  and in the physical world.
+conviction: >-
+  I call the instant an idea lights up a blink. It happens in every field.
+  I want to make the distance from that instant to a character’s first
+  gesture as short as picking up a pencil.
+invitation: >-
+  Is there a character you can picture but can’t quite get to move the way
+  you want? I’d love to see a sketch, a clip, or even a gesture.
+
+research:
+  title: What makes a gesture belong to a character?
+  case: A shy elephant by Lu Lyu
+  project: See how we built MotionSmith
+  assistant: What I’d ask an AI assistant
+  prompt: Four decisions in one character
+  reveal: Compare Lu’s sketch and the finished elephant
+  sketch: Motion sketch
+  built: Finished elephant
+  fabrication:
+    - name: Linkage
+      detail: Lu adjusted a four-bar linkage to get the pause she wanted.
+    - name: Parts
+      detail: She turned the digital plan into a set of 3D-printed links.
+    - name: Flower
+      detail: The paper flower meets the mechanism at the elephant’s hand.
+    - name: Back
+      detail: Behind the frame, two linkages move the arm and the leg.
+    - name: Front
+      detail: From the front, you see the elephant offering the flower.
+  steps:
+    - id: character
+      field: Character design
+      title: Who am I making?
+      text: >-
+        Artist Lu Lyu imagined a shy elephant holding a flower. Before
+        anything moved, there was a question about the drawing. What
+        would this elephant dare to do with the flower? I want that first
+        sketch to be something anyone can pick up and pose.
+      help: Find the joints in my drawing. Leave the ones I placed alone.
+      caption: Lu’s drawing in MotionSmith and the elephant she made from it.
+    - id: motion
+      field: Motion authoring
+      title: How would I show you?
+      text: >-
+        Lift the flower. Wait. Let it fall. You can show someone that
+        little hesitation with your hand long before you find the words
+        for it. In MotionSmith, makers draw a path and adjust the timing.
+        I study how to keep the part of a gesture that carries its meaning.
+      help: Keep my pause. Show me two quieter ways to finish the lift.
+      caption: The finished gesture, filmed for our CHI paper.
+    - id: body
+      field: Robotics & fabrication
+      title: Can this body do it?
+      text: >-
+        Lu chose a four-bar linkage for the way it raised the flower,
+        paused and settled. Weight and friction can change that rhythm
+        once you build it. I want makers to be able to film their automaton
+        or robot, bring the motion back into the simulation and adjust
+        the design until the pause feels right.
+      help: Show me where this mechanism would lose the pause, and what I could change.
+      caption: Simulated linkage, assembled parts and the finished automaton.
+    - id: perception
+      field: Human perception
+      title: What did you see?
+      text: >-
+        Spur gears came closer to the drawn path. Lu kept the
+        four-bar linkage that felt right for her elephant. A score can measure the
+        miss, yet it can’t see through Lu’s eyes or yours. I want each
+        person to be able to point to what matters, even without a name for it.
+      help: Remember the moments we each picked. Let us see where we disagree.
+      caption: Stop on a moment that looks shy to you. Let someone else try.
+  play: Play the gesture
+  pause: Pause
+  time: Scrub through the filmed movement
+  keep: Keep my moment
+  again: Pass it on
+  second: Keep both
+  reset: Start over
+  first: First choice
+  last: Second choice
+  next: Next decision
+  foundation: What I bring to this question
+  links:
+    - name: Tangible-MakeCode
+      text: We made it possible to build a program with physical blocks. I want beginners to be able to shape timing just as directly.
+      href: '#yu2025tangible'
+    - name: Musio
+      text: I designed boards and firmware for a social robot. I bring that experience to the physical side of character design.
+      href: /projects/aka-musio-robot/
+    - name: Machine learning systems
+      text: I studied training with limited memory. Now I want to know what a small model can learn from a maker’s choices.
+      href: '#piao2023enabling'

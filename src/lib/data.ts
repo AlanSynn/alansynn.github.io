@@ -6,6 +6,7 @@
 
 import siteRaw from '@content/site.yaml';
 import homeRaw from '@content/home.yaml';
+import programRaw from '@content/character.yaml';
 import cvRaw from '@content/cv.yaml';
 import honorsRaw from '@content/honors.yaml';
 import referencesData from '@content/references.yaml';
@@ -19,6 +20,8 @@ import { getPapers, type Paper, type Author } from './papers';
 import {
   cvSchema,
   homeSchema,
+  characterSchema,
+  characterProgramSchema,
   directionSchema,
   siteSchema,
   honorsSchema,
@@ -52,6 +55,19 @@ function parseFile<T>(schema: z.ZodType<T>, data: unknown, file: string): T {
 const cv = parseFile(cvSchema, cvRaw, 'cv.yaml');
 
 export const home = parseFile(homeSchema, homeRaw, 'home.yaml');
+const characterContent = parseFile(characterProgramSchema, programRaw, 'character.yaml');
+export const program = { ...characterContent, order: Object.keys(characterContent.chapters) };
+const characterFiles = import.meta.glob('../../content/characters/*.yaml', {
+  eager: true,
+  import: 'default',
+});
+export const characters = Object.fromEntries(
+  Object.entries(characterFiles).map(([path, raw]) => {
+    const file = path.split('/').pop()!;
+    const slug = file.slice(0, -5);
+    return [slug, parseFile(characterSchema(slug), raw, `characters/${file}`)] as const;
+  }),
+);
 const directionFiles = import.meta.glob('../../content/directions/*.yaml', {
   eager: true,
   import: 'default',
@@ -63,6 +79,17 @@ export const directions = Object.fromEntries(
     return [slug, parseFile(directionSchema(slug), raw, `directions/${file}`)] as const;
   }),
 );
+if (
+  program.order.length !== Object.keys(characters).length ||
+  program.order.some(
+    (slug) =>
+      !Object.hasOwn(characters, slug) || Object.hasOwn(directions, slug) || slug === 'classic',
+  )
+) {
+  throw new Error(
+    '[content/character.yaml] List each character design once, with names distinct from the earlier designs.',
+  );
+}
 for (const slug of new Set([...Object.keys(home.questions), ...Object.keys(directions)])) {
   if (!Object.hasOwn(home.questions, slug) || !Object.hasOwn(directions, slug)) {
     throw new Error(
@@ -70,7 +97,11 @@ for (const slug of new Set([...Object.keys(home.questions), ...Object.keys(direc
     );
   }
 }
-if (home.active !== 'classic' && !Object.hasOwn(directions, home.active)) {
+if (
+  home.active !== 'classic' &&
+  !Object.hasOwn(directions, home.active) &&
+  !Object.hasOwn(characters, home.active)
+) {
   throw new Error(`[content/home.yaml] Unknown home design "${home.active}"`);
 }
 

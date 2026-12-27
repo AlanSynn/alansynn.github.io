@@ -1,5 +1,33 @@
 # Interactive homepage designs
 
+## One character, five hellos
+
+In [the character gallery](https://alansynn.com/characters/), each homepage starts with the same question. How can someone make a character move like itself? Each gives the visitor a different way to direct Bori, an orange rabbit with a mailbag. Try a greeting, then follow Lu Lyu’s shy elephant from the first sketch to a working automaton in [Research](https://alansynn.com/characters/pencil/#research). The photos, film and choice of linkage come from [MotionSmith](https://alansynn.com/projects/motionsmith/#cases). The AI requests and proposed studies describe work to pursue.
+
+| Homepage | Try it |
+| --- | --- |
+| [01 · A Hello of Your Own](https://alansynn.com/characters/hello/) | Draw a wave, switch bodies and [scrub all three](https://alansynn.com/characters/hello/#cast). Save a PNG or copy a link. The URL fragment carries the character and a resampled, timed gesture. |
+| [02 · A Hello in Pencil](https://alansynn.com/characters/pencil/) | Tug the paw, ear or bag. Draw a new outline to take up the same greeting, then download an animated SVG. |
+| [03 · Bori’s Audition](https://alansynn.com/characters/audition/) | Keep a take, then [examine the model](https://alansynn.com/characters/audition/#audition-notes). It ranks 27 greetings locally using pause, height and spring. Hold, undo or reverse one inference. |
+| [04 · A Hello You Can Hold](https://alansynn.com/characters/table/) | Pull the board to drive the paw, head and ear. Change the shape of a wave and take the pattern to the workbench. The mechanism is a prototype awaiting a physical build. |
+| [05 · Meet Me Halfway](https://alansynn.com/characters/stage/) | Bring Bori’s paw to the light and wait. Scroll to the other side and try leading with Mo. |
+
+[Compare two live pages](https://alansynn.com/characters/?compare=pencil,audition) in desktop or phone view, or watch the [desktop](https://alansynn.com/characters/tour.mp4) or [phone](https://alansynn.com/characters/tour-phone.mp4) recording. Each film runs 44 seconds and uses the actual controls. The last chapter gives both characters time to lead.
+
+The order, research questions, captions and shared profile text live in [content/character.yaml](../content/character.yaml) and [content/characters/](../content/characters/). Set `active: pencil` or another filename stem in [content/home.yaml](../content/home.yaml) to use one of these designs at the root. The gallery and demo URLs stay unlisted. Setting `active: classic` restores the original homepage.
+
+With the built site running locally, regenerate these previews with Playwright and FFmpeg. The 3D pages need WebGL 2 for recording. The same local origin and cache options as the earlier galleries apply.
+
+```sh
+node scripts/character-previews.mjs
+node scripts/direction-tour.mjs --characters
+node scripts/direction-tour.mjs --characters --phone
+```
+
+Commit the resulting files under `public/characters/`.
+
+## Earlier designs
+
 Open [the gallery](https://alansynn.com/directions/) to explore five beliefs through ten new interactive homepages. The [first ten designs](https://alansynn.com/directions/#originals) follow them. [All 20](https://alansynn.com/directions/?view=all) puts the designs in a compact grid. Hover over a picture or use its play button for a four-second example. Open the picture to try the interaction yourself.
 
 On a wide desktop, **Play all** animates the full grid. Each design is still selectable. All 20 clips share one video stream, downloaded only on request. There is also a [single image of all twenty](https://alansynn.com/directions/overview.jpg).

@@ -4,12 +4,14 @@ const picks = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-pic
 const slugs = picks.map((b) => b.dataset.pick!);
 const compare = document.querySelector<HTMLButtonElement>('button.compare')!;
 const dialog = document.querySelector<HTMLDialogElement>('#compare')!;
+const collection = dialog.dataset.collection!;
 const panes = dialog.querySelector<HTMLElement>('.panes')!;
 const selectors = Array.from(panes.querySelectorAll('select'));
 const jump = dialog.querySelector<HTMLSelectElement>('.jump select')!;
 const phone = window.matchMedia('(max-width:850px)');
-const viewButton = document.querySelector<HTMLButtonElement>('.view')!;
+const viewButton = document.querySelector<HTMLButtonElement>('button.view');
 function showMode() {
+  if (!viewButton) return;
   const overview = new URLSearchParams(location.search).get('view') === 'all';
   document.documentElement.classList.toggle('overview', overview);
   const label = overview ? 'Browse by belief' : 'Show all designs in a compact grid';
@@ -23,13 +25,13 @@ function pairURL() {
     selected.join(',')
   );
 }
-viewButton.addEventListener('click', () => {
+viewButton?.addEventListener('click', () => {
   const overview = document.documentElement.classList.contains('overview');
   history.pushState(null, '', overview ? location.pathname : '?view=all');
   showMode();
   window.scrollTo({ top: 0, behavior: 'instant' });
 });
-const key = 'direction-comparison';
+const key = collection === 'directions' ? 'direction-comparison' : 'character-comparison';
 let selected: string[] = [];
 let section = 'top';
 function readSelection(raw: string | null) {
@@ -168,7 +170,7 @@ function updateFrames() {
     const slug = selected[i];
     const pane = select.closest('section')!;
     select.value = slug;
-    const url = '/directions/' + slug + '/';
+    const url = '/' + collection + '/' + slug + '/';
     const frame = pane.querySelector('iframe')!;
     pane.querySelector('a')!.href = url;
     pane.querySelector('.gesture')!.textContent = select.selectedOptions[0].dataset.gesture!;

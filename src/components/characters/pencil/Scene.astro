@@ -1,0 +1,608 @@
+---
+import { characters, site } from '@/lib/data';
+import { frame, greeting, rabbit, studyTimes } from './gesture';
+import { artwork } from './print';
+
+const { copy } = characters.pencil;
+const model = rabbit();
+const studies = studyTimes(greeting);
+---
+
+<section id="pencil" class="pencil-sheet" aria-labelledby="pencil-title">
+  <div class="statement">
+    <h1 id="pencil-title">
+      {copy.headline}
+      <br />
+      <span data-subject data-start={copy.subject} data-new={copy.yours}>
+        {copy.subject}
+      </span>{' '}
+      {copy.say}{' '}
+      <em>
+        {copy.hello}
+        <svg viewBox="0 0 306 28" fill="none" aria-hidden="true">
+          <path d="M3 21 Q102 -4 297 8 Q239 4 211 9 Q80 11 3 21Z" fill="currentColor" />
+          <path
+            d="M22 20Q137 5 303 11M58 20Q145 15 232 15"
+            stroke="currentColor"
+            stroke-width="1.5"
+          />
+        </svg>
+      </em>
+    </h1>
+    <p>
+      {copy.first} <strong>{site.short_name}.</strong> {copy.intro}
+    </p>
+    <div class="make" hidden>
+      <button
+        type="button"
+        data-play
+        data-idle={copy.play}
+        data-replay={copy.replay}
+        data-stop={copy.stop}
+        data-resume={copy.resume}
+      >
+        <svg viewBox="0 0 20 20" fill="currentColor" width="20" height="20" aria-hidden="true">
+          <path class="play-triangle" d="M4 2L18 10 4 18Z" />
+          <path class="pause-bars" d="M4 2H8V18H4ZM12 2H16V18H12Z" />
+        </svg>
+        <span>{copy.play}</span>
+      </button>
+      <button
+        type="button"
+        data-draw
+        data-start={copy.draw}
+        data-redraw={copy.redraw}
+        data-cancel={copy.cancel}
+      >
+        <svg
+          viewBox="0 0 24 24"
+          width="24"
+          height="24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.8"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <path d="M3 21L5 14 17 2Q18 1 21 4L22 6 10 19ZM5 14L10 19M14 5L19 10M4 18L6 20" />
+        </svg>
+        <span>{copy.draw}</span>
+      </button>
+    </div>
+  </div>
+  <figure class="drawing">
+    <div class="board">
+      <svg
+        class="sheet-art"
+        viewBox="0 0 916 704"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        role="img"
+        aria-label={copy.image}
+        data-bori={copy.image}
+        data-new={copy.newImage}
+      >
+        <g class="guides" stroke="#6280aa" fill="none">
+          <path
+            data-bases
+            d="M0 539L236 537M11 542Q122 537 205 541M665 476L920 480M677 474L899 478"
+            stroke-width="1.3"
+          />
+          <path
+            d="M28 305C84 203 156 167 268 187M606 56Q754 19 832 129"
+            stroke-width="1.8"
+            stroke-dasharray="9 13"
+          />
+          <path d="M254 179L270 188L252 192M828 111L833 131L813 124" stroke-width="2.4" />
+          <path
+            d="M50 339L207 322M100 229L137 545M665 276L908 305M820 152L767 488"
+            stroke-dasharray="28 6 4 6"
+            opacity=".72"
+          />
+        </g>
+        <g class="roughs">
+          <g
+            transform="translate(1 260) scale(.49) rotate(-5 260 500)"
+            data-study
+            set:html={artwork(model, frame(model, greeting, studies[0]), true)}
+          />
+          <g
+            transform="translate(638 176) scale(.54) rotate(5 260 500)"
+            data-study
+            set:html={artwork(model, frame(model, greeting, studies[1]), true)}
+          />
+        </g>
+        <g class="ground" fill="none" stroke="#775639">
+          <path
+            d="M266 610Q431 587 690 611L651 614Q703 622 593 624Q430 635 231 618L298 614Z"
+            stroke="none"
+            fill="#deab56"
+            opacity=".22"
+          />
+          <path
+            d="M183 617Q420 628 766 612M213 621L502 621M336 634L644 622M589 612L690 611"
+            stroke-width="1.8"
+            opacity=".58"
+          />
+          {Array.from({ length: 33 }, (_, i) => (
+            <path
+              d={`M${305 + i * 8} ${613 + (i % 9)}l${12 + (i % 6)} -11`}
+              stroke-width="1.5"
+              opacity=".35"
+            />
+          ))}
+        </g>
+        <g data-character transform="translate(204 64)">
+          <g data-paint set:html={artwork(model, frame(model, greeting, 0))} />
+        </g>
+        <g
+          class="rays"
+          fill="none"
+          stroke="#254dce"
+          stroke-width="4.3"
+          transform="translate(278 347)"
+        >
+          <path d="M-54-54Q-80-61-91-79M-37-68L-59-109M-16-75Q-18-88-15-97" />
+        </g>
+        <g class="trace">
+          <path
+            d="M103 110V66H147M769 66H813V110M813 594V638H769M147 638H103V594"
+            fill="none"
+            stroke="#857e6e"
+            stroke-width="2.5"
+          />
+          <path data-stroke fill="#ff682e21" stroke="#254dce" stroke-width="5" />
+          <circle data-point r="11" cx="458" cy="352" fill="#254dce" />
+        </g>
+      </svg>
+      <button
+        class="tug"
+        type="button"
+        data-tug
+        hidden
+        aria-label={copy.tug}
+        aria-describedby="pencil-keys"
+      >
+        <svg
+          viewBox="0 0 100 100"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          aria-hidden="true"
+        >
+          <circle cx="50" cy="50" r="47" stroke-dasharray="6 6" />
+        </svg>
+      </button>
+      <div
+        class="pad"
+        hidden
+        tabindex="0"
+        role="application"
+        aria-label={copy.pad}
+        aria-describedby="pencil-draw-keys"
+      >
+        <span class="invitation" aria-hidden="true">
+          <svg
+            viewBox="0 0 128 90"
+            width="82"
+            height="58"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3"
+            stroke-linejoin="round"
+          >
+            <path d="M9 80C-12 2 61 76 82 17Q84-1 48 6C9 16 43 34 49 38C100 69 79 94 110 68M94 69L111 66L105 85" />
+          </svg>
+          {copy.blank}
+        </span>
+      </div>
+    </div>
+    <figcaption hidden>
+      <p
+        data-tip
+        data-start={copy.hint}
+        data-transfer={copy.transfer}
+        data-own={copy.customHint}
+        data-sketch={copy.drawHint}
+        data-error={copy.tooSmall}
+        data-key={copy.keyHint}
+        data-down={copy.pencilDown}
+        data-up={copy.pencilUp}
+      >
+        {copy.hint}
+      </p>
+      <div class="tools">
+        <button type="button" data-ears data-short={copy.reshape} data-long={copy.shorten}>
+          <svg
+            viewBox="0 0 24 24"
+            width="24"
+            height="24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M7 18C-1 10 5-4 9 6Q11 11 10 16M13 16C15-3 26 7 18 17M4 22Q4 15 11 15Q19 15 20 22" />
+          </svg>
+          <span>{copy.reshape}</span>
+        </button>
+        <button type="button" data-save data-file={copy.fileName} title={copy.fileHint}>
+          <svg
+            viewBox="0 0 24 24"
+            width="22"
+            height="22"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M12 2v14m-6-6 6 6 6-6M3 16v5h18v-5" />
+          </svg>
+          {copy.save}
+        </button>
+        <button type="button" data-reset>
+          <svg
+            width="19"
+            height="19"
+            viewBox="0 0 20 20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path d="M3 8a7.3 7.3 0 1 1 .7 6M3 2V8H9" />
+          </svg>
+          {copy.start}
+        </button>
+      </div>
+      <p id="pencil-keys" class="visually-hidden">
+        {copy.keys}
+      </p>
+      <p id="pencil-draw-keys" class="visually-hidden">
+        {copy.drawKeys}
+      </p>
+      <p
+        role="status"
+        class="visually-hidden"
+        data-status
+        data-made={copy.made}
+        data-recorded={copy.recorded}
+        data-joints={JSON.stringify([copy.paw, copy.ear, copy.bag])}
+        data-regions={JSON.stringify([copy.top, copy.left, copy.right])}
+      ></p>
+    </figcaption>
+  </figure>
+  <svg class="texture" aria-hidden="true" width="100%" height="100%">
+    <defs>
+      <filter id="paper-noise" x="0" y="0" width="100%" height="100%">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency=".49 .62"
+          numOctaves="4"
+          stitchTiles="stitch"
+        />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <pattern id="paper-fibre" width="220" height="220" patternUnits="userSpaceOnUse">
+        <rect width="220" height="220" filter="url(#paper-noise)" />
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#paper-fibre)" />
+  </svg>
+</section>
+
+<script>
+  import { setup } from './sheet';
+  setup(document.querySelector<HTMLElement>('#pencil')!);
+</script>
+
+<style>
+  .pencil-sheet {
+    --pen: #254ac4;
+    --sepia: #2c241d;
+    position: relative;
+    isolation: isolate;
+    background: #fff9eb;
+    color: var(--sepia);
+    display: grid;
+    align-items: center;
+    grid-template-columns: 37% 63%;
+    min-height: min(100svh - var(--header-height), 72vw);
+    padding: clamp(22px, 2.5vw, 66px) 1.15vw clamp(28px, 3vw, 78px) var(--page-edge);
+    overflow: clip;
+    font-family: var(--font-body);
+  }
+  .texture {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    mix-blend-mode: multiply;
+    opacity: 0.22;
+  }
+  .statement {
+    z-index: 1;
+  }
+  .statement h1 {
+    font: 465 clamp(3.65rem, 6.44vw, 10.5rem)/1.015 var(--font-display);
+    letter-spacing: -0.045em;
+    word-spacing: 0.052em;
+  }
+  .statement h1 em {
+    display: block;
+    position: relative;
+    font-weight: 475;
+    color: var(--pen);
+    width: max-content;
+  }
+  .statement h1 em svg {
+    width: 109%;
+    position: absolute;
+    left: -1%;
+    bottom: -0.072em;
+  }
+  .statement p {
+    margin: 1.65em 0 1.4em;
+    max-width: min(32vw, 34ch);
+    font-size: clamp(1.15rem, 1.52vw, 1.78rem);
+    letter-spacing: -0.02em;
+    line-height: 1.4;
+    text-wrap: pretty;
+  }
+  .pencil-sheet button {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.47em;
+    min-height: 44px;
+    line-height: 1.15;
+    padding: 0;
+    background: none;
+    border: 0;
+    letter-spacing: -0.018em;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .pencil-sheet button:hover {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+  .make,
+  .tools {
+    display: flex;
+    align-items: center;
+    gap: clamp(18px, 2vw, 46px);
+    flex-wrap: wrap;
+  }
+  .make {
+    font-size: clamp(1.09rem, 1.34vw, 1.5rem);
+    min-height: 56px;
+  }
+  .make [data-play] {
+    background: var(--pen);
+    color: #fffaf1;
+    border-radius: 99px;
+    min-height: 56px;
+    min-width: 8.33em;
+    padding-inline: 1.23em;
+  }
+  .make [data-play]:hover {
+    background: #183693;
+    text-decoration: none;
+  }
+  [data-play]:not(.playing) .pause-bars,
+  [data-play].playing .play-triangle {
+    display: none;
+  }
+  .drawing {
+    margin: 0;
+    min-width: 0;
+  }
+  .board {
+    position: relative;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .sheet-art {
+    display: block;
+    width: 100%;
+    overflow: visible;
+  }
+  .roughs {
+    opacity: 0.64;
+  }
+  .pencil-sheet:not(.making) .trace {
+    display: none;
+  }
+  .guides {
+    opacity: 0.74;
+  }
+  .sheet-art [data-paint],
+  .sheet-art [data-paint] :global(path) {
+    cursor: grab;
+    touch-action: none;
+  }
+  .sheet-art [data-paint]:active {
+    cursor: grabbing;
+  }
+  .board .tug {
+    position: absolute;
+    left: 30.35%;
+    top: 49.29%;
+    transform: translate(-50%, -50%);
+    touch-action: none;
+    width: 16%;
+    aspect-ratio: 1;
+    color: var(--pen);
+    cursor: grab;
+    border-radius: 50%;
+    opacity: 0.6;
+  }
+  .board .tug svg {
+    display: block;
+    width: 100%;
+  }
+  .board .tug:active {
+    cursor: grabbing;
+  }
+  .board .tug:is(:hover, :focus-visible) {
+    opacity: 1;
+  }
+  .pencil-sheet :focus-visible {
+    outline: 3px solid var(--pen);
+    outline-offset: 4px;
+  }
+  .pad {
+    position: absolute;
+    inset: 0;
+    cursor: crosshair;
+    touch-action: none;
+  }
+  .pad:focus-visible {
+    outline-offset: -6px;
+  }
+  .invitation {
+    display: grid;
+    justify-items: center;
+    gap: 10px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 72%;
+    transform: translate(-50%, -50%);
+    color: var(--pen);
+    font: italic 490 clamp(1.62rem, 2.4vw, 3.4rem)/1.1 var(--font-display);
+    letter-spacing: -0.02em;
+  }
+  .making:not(.marking) [data-point],
+  .marking .invitation {
+    display: none;
+  }
+  .making :is(.roughs, .rays, .guides, .ground, [data-character], .tug) {
+    visibility: hidden;
+  }
+  .making .tools {
+    visibility: hidden;
+  }
+  .running .tug,
+  .running .rays {
+    opacity: 0;
+  }
+  figcaption {
+    text-align: center;
+    font-size: clamp(1.06rem, 1.32vw, 1.45rem);
+    letter-spacing: -0.015em;
+    line-height: 1.25;
+  }
+  .tools {
+    justify-content: center;
+    font-size: clamp(1rem, 1.16vw, 1.3rem);
+    margin-top: 0.49em;
+    color: var(--pen);
+  }
+  @media (min-width: 791px) and (min-aspect-ratio: 5/3) {
+    .pencil-sheet {
+      padding-block: clamp(8px, 1vw, 18px);
+    }
+    .board {
+      max-width: max(82%, calc((100svh - var(--header-height) - 2vw - 5.4rem) * 1.3));
+      margin-inline: auto;
+    }
+  }
+  @media (max-width: 1000px) {
+    .pencil-sheet {
+      grid-template-columns: 40% 60%;
+    }
+    .statement h1 {
+      font-size: 7.3vw;
+    }
+    .make {
+      gap: 14px;
+      font-size: 1.02rem;
+      min-height: 50px;
+    }
+    .make [data-play] {
+      min-height: 50px;
+      padding-inline: 1em;
+    }
+    .statement p {
+      max-width: 36vw;
+    }
+  }
+  @media (max-width: 790px), (max-width: 940px) and (orientation: portrait) {
+    .pencil-sheet {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 12px;
+      padding: 36px var(--page-edge) 23px;
+      min-height: min(100svh - var(--header-height), 220vw);
+    }
+    .statement {
+      width: 100%;
+      text-align: center;
+    }
+    .statement h1 {
+      font-size: clamp(2.7rem, 11vw, 4.4rem);
+      line-height: 1.03;
+    }
+    .statement h1 em {
+      display: inline-block;
+    }
+    .statement p {
+      font-size: 1.095rem;
+      line-height: 1.29;
+      max-width: 37ch;
+      text-wrap: balance;
+      margin: 1.2em auto 1em;
+    }
+    .make {
+      justify-content: center;
+      gap: 6vw;
+    }
+    .drawing {
+      width: 100%;
+      max-width: 565px;
+    }
+    .board {
+      width: 117%;
+      margin-left: -8.5%;
+    }
+    figcaption {
+      margin: 0 -1vw;
+    }
+    .tools {
+      gap: 3.6vw;
+    }
+  }
+  @media (max-width: 500px) {
+    .pencil-sheet {
+      padding-top: 28px;
+      gap: 8px;
+    }
+    .statement h1 {
+      font-size: 13.5vw;
+    }
+    .statement p {
+      font-size: 1.04rem;
+    }
+    .board {
+      width: 129%;
+      margin-left: -14.5%;
+    }
+    .sheet-art .roughs {
+      opacity: 0.46;
+    }
+    .tools {
+      gap: 4.6vw;
+    }
+    .tools button {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    figcaption {
+      font-size: 1.04rem;
+    }
+  }
+</style>

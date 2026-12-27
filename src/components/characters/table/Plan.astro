@@ -1,0 +1,370 @@
+---
+import { characters } from '@/lib/data';
+import { HELLO, SHORTEST, initialLength } from './line';
+import { boardLengths } from './sheet';
+const { copy: c } = characters.table;
+const lengthCm = HELLO.length / 10;
+const [before, after] = c.room.split('{name}');
+const ways = [
+  { id: 'all', title: c.all, note: c.allFits },
+  { id: 'part', title: c.part, note: c.partFits },
+];
+const paints = [
+  ['#ff682e', c.persimmon],
+  ['#ffb21f', c.marigold],
+  ['#f58fb0', c.rose],
+  ['#5fae7a', c.moss],
+  ['#fff6e6', c.bare],
+];
+---
+
+<section class="plan" data-plan aria-labelledby="plan-title">
+  <div class="lead">
+    <h2 id="plan-title">{c.ask}</h2>
+    <div>
+      <p>
+        {before}
+        <span data-who>{c.defaultName}</span>
+        {after}
+      </p>
+      <button type="button" class="quiet" data-both>
+        {c.both}
+      </button>
+    </div>
+  </div>
+  <div class="ways">
+    {ways.map((w, i) => (
+      <div class="way" data-way={w.id}>
+        <div class="row">
+          <canvas aria-hidden="true" />
+          <div
+            data-end
+            class="end"
+            role="slider"
+            tabindex={i ? -1 : 0}
+            aria-hidden={i ? 'true' : undefined}
+            aria-label={c.shorten}
+            aria-valuemin={SHORTEST / 10}
+            aria-valuemax={lengthCm}
+            aria-valuenow={initialLength(HELLO.length) / 10}
+          >
+            <span class="grip">
+              <span data-long />
+            </span>
+          </div>
+        </div>
+        <div class="text">
+          <h3>{w.title}</h3>
+          <p data-note={w.id}>{w.note}</p>
+          <button type="button" data-keep={w.id} aria-pressed="false">
+            {c.keep.replace('{name}', c.defaultName)}
+          </button>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>
+<section class="home" data-home aria-labelledby="home-title">
+  <div class="form">
+    <h2 id="home-title">{c.home}</h2>
+    <p>{c.homeText}</p>
+    <div class="who">
+      <label for="table-name">{c.herName}</label>
+      <input
+        id="table-name"
+        data-name
+        value={c.defaultName}
+        maxlength="14"
+        autocomplete="off"
+        spellcheck="false"
+      />
+      <span id="table-paint">{c.herColor}</span>
+      <div class="paints" role="group" aria-labelledby="table-paint">
+        {paints.map(([tint, name]) => (
+          <button
+            type="button"
+            data-paint={tint}
+            aria-label={name}
+            title={name}
+            aria-pressed="false"
+            style={`--tint:${tint}`}
+          />
+        ))}
+      </div>
+    </div>
+    <div class="take">
+      <button type="button" data-print>
+        {c.print}
+      </button>
+      <button type="button" class="quiet" data-cutfile>
+        {c.cutfile}
+      </button>
+    </div>
+    <p class="holds" data-holds aria-live="polite">
+      {boardLengths(c.holdsAll, HELLO.length)}
+    </p>
+  </div>
+  <div class="stack" data-stack aria-hidden="true"></div>
+</section>
+
+<style>
+  :global(.no-js) :is(.plan, .home) {
+    display: none;
+  }
+  .plan,
+  .home {
+    background: #2148c7;
+    color: #fff;
+    overflow: hidden;
+  }
+  .plan {
+    padding: clamp(3.2rem, 7svh, 5.4rem) 0 clamp(2.4rem, 5svh, 4rem);
+  }
+  .lead {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 1.2rem 5vw;
+    align-items: end;
+    padding: 0 var(--page-edge) 1.2rem;
+  }
+  h2 {
+    font: 680 clamp(2.45rem, 4.9vw, 5.2rem) / 0.96 var(--font-body);
+    letter-spacing: -0.052em;
+    text-wrap: balance;
+  }
+  p {
+    font-size: clamp(1.06rem, 1.25vw, 1.3rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .ways {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 3vw;
+    padding: 0 var(--page-edge);
+  }
+  [data-kept='all'] [data-way='part'] .row,
+  [data-kept='part'] [data-way='all'] .row {
+    opacity: 0.42;
+  }
+  .row {
+    position: relative;
+    height: clamp(330px, 55svh, 620px);
+    margin-bottom: 0.8rem;
+    transition: opacity 0.3s;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .text {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.4rem 2vw;
+    align-items: center;
+  }
+  h3 {
+    font: 680 clamp(1.5rem, 2.2vw, 2.3rem) / 1.05 var(--font-body);
+    letter-spacing: -0.04em;
+  }
+  .text p {
+    grid-column: 1;
+  }
+  .text button {
+    grid-area: 1 / 2 / 3 / 3;
+    align-self: start;
+  }
+  button {
+    min-height: 48px;
+    padding: 0 1.2rem;
+    border: 2px solid #fff;
+    border-radius: 99px;
+    background: none;
+    color: #fff;
+    font-weight: 680;
+    line-height: 1.2;
+  }
+  button:hover,
+  button[aria-pressed='true'],
+  [data-print] {
+    background: #fff;
+    color: #17349c;
+  }
+  .quiet {
+    padding: 0;
+    border: 0;
+    text-decoration: underline;
+    text-underline-offset: 0.28em;
+  }
+  .quiet:hover {
+    background: none;
+    color: #fff;
+    text-decoration-thickness: 2px;
+  }
+  :focus-visible {
+    outline-color: #fff;
+  }
+  .end {
+    position: absolute;
+    left: -46px;
+    bottom: 0;
+    width: 92px;
+    touch-action: pan-y;
+    cursor: ew-resize;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .end::before {
+    content: '';
+    position: absolute;
+    inset: 0 auto 20px 44.5px;
+    width: 3px;
+    background: #fff;
+  }
+  .grip {
+    position: absolute;
+    left: 50%;
+    bottom: 6px;
+    translate: -50% 0;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.55rem 0.8rem;
+    border-radius: 99px;
+    background: #fff;
+    color: #17349c;
+    font-weight: 720;
+    white-space: nowrap;
+  }
+  .grip::before,
+  .grip::after {
+    content: '';
+    border: 5px solid transparent;
+    border-right: 7px solid;
+    border-left: 0;
+  }
+  .grip::after {
+    rotate: 180deg;
+  }
+  .home {
+    display: grid;
+    grid-template-columns: minmax(20rem, 0.72fr) 1fr;
+    gap: 2rem 5vw;
+    align-items: center;
+    padding: clamp(1rem, 3svh, 2rem) var(--page-edge) clamp(3.6rem, 9svh, 6rem);
+  }
+  .form h2 {
+    margin-bottom: 1.1rem;
+  }
+  .who {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.7rem 1.4rem;
+    align-items: center;
+    margin: 1.8rem 0;
+    font-weight: 680;
+  }
+  input {
+    width: 100%;
+    max-width: 15rem;
+    min-height: 48px;
+    padding: 0;
+    border: 0;
+    border-bottom: 2px solid #fff;
+    border-radius: 0;
+    background: none;
+    color: #fff;
+    font-size: 1.6rem;
+    font-weight: 680;
+    letter-spacing: -0.03em;
+  }
+  .paints {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .paints button {
+    width: 46px;
+    min-height: 46px;
+    padding: 0;
+    border: 3px solid #2148c7;
+    background: var(--tint);
+  }
+  .paints button[aria-pressed='true'] {
+    box-shadow: 0 0 0 3px #fff;
+  }
+  .take {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.6rem;
+    align-items: center;
+    margin-bottom: 1rem;
+  }
+  .stack {
+    display: flex;
+    justify-content: center;
+    min-height: 26vw;
+    padding: 2rem 0;
+  }
+  .stack :global(div) {
+    flex: 0 1 34%;
+    max-width: 21rem;
+    aspect-ratio: 210 / 285;
+    padding: 1.7%;
+    background: #fff;
+    box-shadow: 0 0.6rem 1.8rem #0b1c5c66;
+    rotate: -3deg;
+  }
+  .stack :global(div:nth-child(n + 2)) {
+    margin-left: -4%;
+    rotate: 1.4deg;
+  }
+  .stack :global(div:nth-child(n + 3)) {
+    rotate: 4.5deg;
+  }
+  .stack :global(svg) {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  @media (max-width: 859px) {
+    .lead,
+    .ways,
+    .home {
+      grid-template-columns: 1fr;
+    }
+    .way + .way {
+      margin-top: 1.4rem;
+    }
+    .row {
+      height: calc(64vw + 52px);
+      margin-inline: calc(var(--page-edge) * -1);
+    }
+    .text p {
+      grid-column: 1 / 3;
+    }
+    .text button {
+      grid-row: 1;
+    }
+    .who {
+      grid-template-columns: 1fr;
+      gap: 0.2rem;
+    }
+    .paints {
+      margin-top: 0.4rem;
+    }
+    .home {
+      padding-top: 2rem;
+    }
+    .stack {
+      min-height: 60vw;
+      padding: 1.4rem 0 0.6rem;
+    }
+    .stack :global(div) {
+      flex-basis: 46%;
+    }
+    .stack :global(div:nth-child(n + 2)) {
+      margin-left: -14%;
+    }
+  }
+</style>

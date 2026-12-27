@@ -1,0 +1,56 @@
+name: A Hello in Pencil
+summary: I want anyone who imagines a character to give it a way of moving that feels like its own.
+gesture: Tug Bori’s paw, then draw someone who would greet you differently.
+accent: '#234ac7'
+bridge: A wave can follow my drawing exactly and still feel wrong for Bori. I want the person who imagined the character to keep making that call, from the first mark to a body they can hold.
+question: Can you teach a drawing to move before you know where its joints are?
+test: >-
+  I’d ask first-time animators to draw a character and act out its greeting
+  with a hand. In one version of the tool they’d place joints, and in the
+  other they’d pull directly on the ink. I’d switch which tool people use
+  first and ask them to point out the moments each tool let them keep or
+  made them give up.
+copy:
+  headline: How would
+  subject: Bori
+  yours: yours
+  say: say
+  hello: hello?
+  first: I’m
+  intro: I want anyone to be able to draw a character in one imperfect line and give it a way of moving all its own.
+  image: Bori is a persimmon rabbit with one bent ear, a blue satchel and a raised paw. Blue pencil sketches show the greeting on either side.
+  newImage: Your outline, painted in persimmon, between two pencil studies of its greeting.
+  hint: Drag a paw, an ear or the bag to show Bori how.
+  transfer: Draw yours to try this greeting on a new body.
+  customHint: Drag the part that should say hello first.
+  drawHint: Lift your pencil to bring the outline to life.
+  blank: Draw one shape here
+  play: Play hello
+  replay: Replay
+  stop: Pause
+  resume: Resume
+  draw: Draw yours
+  redraw: Draw again
+  cancel: Cancel drawing
+  reshape: Longer ears
+  shorten: Shorter ears
+  start: Start over
+  save: Save motion
+  fileHint: Download your greeting as an animated SVG
+  fileName: my-hello.svg
+  pad: Draw the outline of a character
+  tug: Move the greeting point
+  keys: Press Space to change the part that leads. Use the arrows to tug, then release the key to finish. Press Enter for a wave.
+  keyHint: Space picks a part. Arrow keys tug it.
+  drawKeys: Use the arrows to move the pencil. Press Space to put the pencil down and Enter to finish, or Escape to cancel.
+  made: Your drawing is ready. Drag any part to show how it greets you.
+  recorded: Your greeting is ready to play or save.
+  tooSmall: Move the pencil a little farther to give the mark a shape.
+  pencilDown: Pencil down. Use arrows to draw and Enter to finish.
+  pencilUp: Pencil ready. Use arrows to position it and Space to start drawing.
+  paw: Paw
+  ear: Ear
+  bag: Bag
+  top: Top of your drawing
+  left: Left of your drawing
+  right: Right of your drawing

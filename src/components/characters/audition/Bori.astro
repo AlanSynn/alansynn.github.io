@@ -1,0 +1,304 @@
+---
+import { pose, duration } from './acting';
+import type { Slot, Take } from './preference';
+
+interface Props {
+  side: Slot;
+  take: Take;
+}
+const { side, take } = Astro.props;
+const p = pose(take, duration);
+const id = (key: string) => `bori-${side}-${key}`;
+const ink = (key: string) => `url(#${id(key)})`;
+const head =
+  'M253 174C314 172 359 194 377 253C390 282 398 298 391 325C383 363 322 383 253 385C178 387 118 368 107 327C101 307 106 289 114 270C129 221 165 178 220 176L221 165Q236 164 247 175L251 164Q260 164 271 175Z';
+const upright = 'M149 233C125 201 97 104 133 72C168 42 209 89 215 155Q220 184 225 206Z';
+const bent =
+  'M283 199C286 164 290 114 329 105C366 94 411 126 422 177Q437 234 398 242C369 249 352 216 342 184L337 224Z';
+const forelock =
+  'M307 122C334 101 362 134 372 159Q388 218 415 228C394 257 361 233 349 199Q326 116 307 122Z';
+const torso =
+  'M168 425C166 363 205 332 249 334C297 336 335 378 338 429Q357 535 257 535C193 535 155 500 168 425Z';
+let state = 37;
+const grain = () => {
+  state = (state * 48271) % 2147483647;
+  return state / 2147483647;
+};
+---
+
+<svg class="bori" data-bori={side} viewBox="0 0 480 595" aria-hidden="true" fill="none">
+  <defs>
+    <radialGradient id={id('orange')} cx=".38" cy=".28" r=".79">
+      <stop stop-color="#ffae54" />
+      <stop offset=".48" stop-color="#ff7b32" />
+      <stop offset=".78" stop-color="#ff5e24" />
+      <stop offset=".94" stop-color="#d63715" />
+      <stop offset="1" stop-color="#ff8143" />
+    </radialGradient>
+    <radialGradient id={id('cream')} cx=".39" cy=".22" r=".82">
+      <stop stop-color="#fffdf1" />
+      <stop offset=".67" stop-color="#ffefd1" />
+      <stop offset=".94" stop-color="#f8c284" />
+      <stop offset="1" stop-color="#ffe2a7" />
+    </radialGradient>
+    <linearGradient id={id('inner')} x1=".11" y1="0" x2=".7" y2=".92">
+      <stop stop-color="#dc4c2a" />
+      <stop offset=".47" stop-color="#ff8075" />
+      <stop offset="1" stop-color="#ffb682" />
+    </linearGradient>
+    <radialGradient id={id('body')} cx=".35" cy=".63" r=".71">
+      <stop stop-color="#ffae55" />
+      <stop offset=".55" stop-color="#ff7027" />
+      <stop offset=".89" stop-color="#b92f17" />
+      <stop offset="1" stop-color="#942511" />
+    </radialGradient>
+    <linearGradient id={id('hand')} x1=".18" y1="0" x2=".75" y2=".78">
+      <stop stop-color="#ffd278" />
+      <stop offset=".3" stop-color="#ff983f" />
+      <stop offset=".69" stop-color="#ff6528" />
+      <stop offset="1" stop-color="#e54519" />
+    </linearGradient>
+    <linearGradient id={id('flap')} x1=".36" y1="0" x2=".62" y2="1">
+      <stop stop-color="#6dbdff" />
+      <stop offset=".1" stop-color="#428aff" />
+      <stop offset=".5" stop-color="#235cf8" />
+      <stop offset="1" stop-color="#1428b9" />
+    </linearGradient>
+    <linearGradient id={id('gold')} x1="0" y1=".08" x2=".67" y2=".9">
+      <stop stop-color="#d59118" />
+      <stop offset=".13" stop-color="#fff5ad" />
+      <stop offset=".46" stop-color="#ffe158" />
+      <stop offset=".87" stop-color="#ffad10" />
+      <stop offset="1" stop-color="#fff37e" />
+    </linearGradient>
+    <radialGradient id={id('shadow')}>
+      <stop stop-color="#02221f" stop-opacity=".75" />
+      <stop offset=".61" stop-color="#042624" stop-opacity=".45" />
+      <stop offset="1" stop-color="#052b24" stop-opacity="0" />
+    </radialGradient>
+    <pattern id={id('pile')} width="59" height="55" patternUnits="userSpaceOnUse">
+      {Array.from({ length: 136 }, (_, i) => (
+        <path
+          d={`M${Math.round(59 * grain())} ${Math.round(55 * grain())} l${i % 3 === 0 ? -1 : 1} -2`}
+          stroke={i % 3 === 0 ? '#9d2708' : '#fffbc0'}
+          stroke-width={i % 4 === 1 ? 1.8 : 1.1}
+          opacity={i % 3 === 0 ? 0.12 : 0.21}
+          stroke-linecap="round"
+        />
+      ))}
+    </pattern>
+    <g id={id('shoe')}>
+      <path d="M-29 -63C-38 -25 -32 3 -7 5Q32 12 32 -22L34 -65Z" fill={ink('body')} />
+      <path d="M-39 -24C-40 -47 5 -52 23 -33Q45 -4 11 5Q-42 11 -39 -24Z" fill={ink('cream')} />
+      <path
+        d="M-23 -31Q-35 -22 -25 -9M-10 -32Q-22 -24 -14 -13"
+        stroke="#e59f63"
+        stroke-width="2.8"
+        stroke-linecap="round"
+      />
+      <path d="M14 -33Q29 -29 29 -18" stroke="#fff6da" stroke-width="3" />
+    </g>
+  </defs>
+  <g transform={p.shadow} data-part="shadow">
+    <ellipse rx="206" ry="38" fill={ink('shadow')} />
+    <ellipse cy="1" rx="136" ry="11" fill="#002d23" opacity=".33" />
+  </g>
+  <g transform={p.leftFoot} data-part="leftFoot">
+    <use href={`#${id('shoe')}`} transform="translate(194 550) rotate(-7)" />
+  </g>
+  <g transform={p.rightFoot} data-part="rightFoot">
+    <use href={`#${id('shoe')}`} transform="translate(298 551) scale(-1 1) rotate(-9)" />
+  </g>
+  <g transform={p.body} data-part="body">
+    <circle cx="160" cy="468" r="28" fill={ink('cream')} />
+    <g transform={p.quietArm} data-part="quietArm">
+      <path
+        d="M307 394Q340 402 342 451"
+        stroke="#ab3213"
+        stroke-width="62"
+        stroke-linecap="round"
+      />
+      <path
+        d="M309 392Q340 402 342 449"
+        stroke={ink('hand')}
+        stroke-width="58"
+        stroke-linecap="round"
+      />
+      <ellipse cx="342" cy="451" rx="28" ry="31" fill={ink('cream')} />
+    </g>
+    <path d={torso} fill={ink('body')} />
+    <path d={torso} fill={ink('pile')} />
+    <path
+      d="M204 460C205 409 224 394 254 397C290 399 310 429 299 474C286 523 204 519 204 460Z"
+      fill={ink('cream')}
+    />
+    <path d="M174 372Q220 430 312 476" stroke="#7d311c" stroke-width="23" opacity=".34" />
+    <path d="M174 367Q220 425 312 471" stroke="#162371" stroke-width="22" />
+    <path d="M174 365Q220 423 314 469" stroke="#2552df" stroke-width="18" />
+    <path d="M174 361Q220 419 314 465" stroke="#9cd6fc" stroke-width="2" stroke-dasharray="4 5" />
+    <g transform="translate(222 413) rotate(40)">
+      <rect x="-8" y="-11" width="17" height="22" rx="4" stroke={ink('gold')} stroke-width="4" />
+      <path d="M1 -10V10" stroke="#ffd657" stroke-width="4" />
+    </g>
+    <g transform={p.bag} data-part="bag">
+      <g transform="rotate(-8 334 476)">
+        <path
+          d="M286 444Q303 427 376 435Q391 437 392 472V494Q391 521 362 520H302Q281 518 282 496Z"
+          fill="#101c63"
+        />
+        <rect x="279" y="436" width="105" height="80" rx="18" fill={ink('flap')} />
+        <rect
+          x="286"
+          y="442"
+          width="91"
+          height="68"
+          rx="13"
+          stroke="#b0cdff"
+          stroke-width="1.5"
+          stroke-dasharray="3.5 4"
+        />
+        <path d="M278 458Q326 480 384 461V470Q363 496 329 493Q293 490 278 468Z" fill="#091d87" />
+        <path
+          d="M278 451Q278 429 298 429H363Q384 429 385 448V462Q368 482 333 483Q301 484 278 463Z"
+          fill={ink('flap')}
+          stroke="#101e6b"
+          stroke-width="2.8"
+        />
+        <path
+          d="M282 449Q278 435 302 435H366"
+          stroke="#a7e3ff"
+          stroke-width="3"
+          stroke-linecap="round"
+        />
+        <circle cx="332" cy="477" r="14" fill="#101861" />
+        <circle cx="332" cy="474" r="12" fill={ink('gold')} />
+        <path
+          d="M324 474Q325 467 332 467"
+          stroke="#fffed9"
+          stroke-width="3"
+          stroke-linecap="round"
+        />
+      </g>
+    </g>
+    <g transform={p.head} data-part="head">
+      <g transform={p.upright} data-part="upright">
+        <path d={upright} fill={ink('orange')} />
+        <path d={upright} fill={ink('pile')} />
+        <path d="M167 211C137 156 132 99 152 93C178 82 196 147 198 192Z" fill={ink('inner')} />
+        <path
+          d="M147 187C129 134 133 82 154 84"
+          stroke="#ffbc72"
+          stroke-width="3"
+          stroke-dasharray="4 5"
+          stroke-linecap="round"
+        />
+      </g>
+      <g transform={p.bent} data-part="bent">
+        <path d={bent} fill={ink('orange')} />
+        <path d={bent} fill={ink('pile')} />
+        <path d={forelock} fill="#b7341b" />
+        <path
+          d="M323 120Q363 121 379 189Q389 218 411 205Q401 231 385 217Q371 209 363 181Q350 134 323 120Z"
+          fill={ink('inner')}
+        />
+        <path
+          d="M330 117Q380 107 404 166"
+          stroke="#ffb463"
+          stroke-width="5"
+          stroke-linecap="round"
+        />
+      </g>
+      <path d={head} transform="translate(1 6)" fill="#87240f" opacity=".37" />
+      <path d={head} fill={ink('orange')} />
+      <path d={head} fill={ink('pile')} />
+      <path
+        d="M132 252Q158 199 205 192"
+        stroke="#ffc073"
+        stroke-width="4"
+        stroke-linecap="round"
+        stroke-dasharray="12 7"
+        opacity=".78"
+      />
+      <path
+        d="M120 303Q113 320 133 343M356 235Q369 252 371 271"
+        stroke="#ffaf63"
+        stroke-width="3.5"
+        stroke-linecap="round"
+        opacity=".72"
+      />
+      <ellipse cx="154" cy="322" rx="22" ry="15" fill="#e83728" opacity=".47" />
+      <ellipse cx="339" cy="322" rx="22" ry="15" fill="#e83728" opacity=".54" />
+      {[154, 339].map((x) => (
+        <path
+          d={`M${x - 9} 325l3 -7M${x + 1} 325l3 -7`}
+          stroke="#ffb183"
+          stroke-width="3.2"
+          stroke-linecap="round"
+        />
+      ))}
+      <path
+        d="M186 336C186 308 219 297 246 304C285 297 307 313 307 336C305 362 268 371 247 368Q186 367 186 336Z"
+        fill={ink('cream')}
+      />
+      <g transform={p.eyes} data-part="eyes">
+        {[186, 307].map((x) => (
+          <g>
+            <ellipse cx={x} cy="289" rx="10.2" ry="14.8" fill="#211930" />
+            <ellipse cx={x - 3} cy="283.8" rx="3.2" ry="3.5" fill="#fff8d8" />
+          </g>
+        ))}
+      </g>
+      <path d="M238 318C238 312 255 312 255 318Q254 323 246 325Q238 323 238 318" fill="#412131" />
+      <path
+        d="M246 322V330M230 330Q239 341 246 330Q254 341 263 330"
+        stroke="#412131"
+        stroke-width="3.8"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </g>
+    <g stroke-linecap="round">
+      <path data-part="arm" d={p.arm} stroke="#be3c13" stroke-width="62" />
+      <path data-part="arm" d={p.arm} stroke={ink('hand')} stroke-width="58" />
+      <path
+        data-part="arm"
+        d={p.arm}
+        transform="translate(-15 2)"
+        stroke="#ffbb67"
+        opacity=".55"
+        stroke-width="5"
+      />
+    </g>
+    <g transform={p.paw} data-part="paw">
+      <path
+        d="M-29 11C-36 -12 -29 -34 -17 -37Q-8 -46 3 -41Q17 -43 23 -30Q34 -19 27 -3Q35 -11 41 -4Q51 16 22 33Q-19 47 -29 11Z"
+        fill={ink('cream')}
+        stroke="#ec8845"
+        stroke-width="2.8"
+      />
+      <ellipse cx="2" cy="6" rx="14" ry="12.5" fill="#ffa17a" />
+      {[-15, 0, 15].map((x, i) => (
+        <ellipse cx={x} cy={i === 1 ? -22 : -17} rx="5.1" ry="6.6" fill="#ffad84" />
+      ))}
+    </g>
+    <g
+      transform={p.flick}
+      opacity={p.opacity}
+      stroke="#f2ffb3"
+      stroke-width="6"
+      stroke-linecap="round"
+      data-part="flick"
+    >
+      <path d="M-7 -68l1 -16M-43 -56l-12 -16M-59 -29l-13 -5" />
+    </g>
+  </g>
+</svg>
+<style>
+  .bori {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    pointer-events: none;
+  }
+</style>

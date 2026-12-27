@@ -1,0 +1,121 @@
+name: A Hello You Can Hold
+summary: I want anyone who imagines a character to be able to shape how it moves, down to a part they can hold in their hands.
+gesture: Pull the board. Guide Bori’s paw to cut a new wave.
+accent: '#2148c7'
+bridge: >-
+  The computer shortened Bori’s hello in two ways, and both of them fit.
+  It can’t tell me which one is still her. I want to build tools that show
+  what a body will cost a gesture, then leave the choice to the person who
+  imagined the character.
+question: When a body has no room for the whole gesture, which part has to stay?
+test: >-
+  I’d ask makers for a hello with a pause they care about, then give them a
+  board too short for it. One version would stay as close to their path as
+  it can. The other would protect the pause. I’d build and film both, and
+  ask each maker which one is still their character. If they pick the closer
+  path just as often, protecting the pause was my idea and not theirs.
+copy:
+  defaultName: Bori
+  title1: A hello
+  title2: you can hold.
+  intro: I’m
+  stance: >-
+    I work in HCI and computer graphics. I want anyone who imagines a
+    character to be able to make it move like itself.
+  still: A wooden rabbit named Bori stands on a small bridge and waves. Three brass wheels under her roll along a blue board cut in the shape of her hello.
+  board: Pull the board
+  hand: Take Bori’s paw and wave
+  pull: Pull the board. It’s {name}’s hello.
+  take: Now take her paw and wave.
+  cutting: 'Cutting {cm} cm'
+  small: That was too small to cut. Take her paw and wave.
+  cut: That’s {name}’s hello now. {cm} cm of wood.
+  stamp: '{name} says hello'
+  paw: paw
+  ear: ear
+  head: head
+  pullEar: Pull her ear longer, shorter or wider
+  longer: Longer ears. The bent one swings slower now.
+  shorter: Shorter ears. The bent one swings quicker now.
+  wheelPaw: Slide the paw wheel
+  wheelEar: Slide the ear wheel
+  wheelHead: Slide the head wheel
+  after: Her {part} follows {s} seconds after her paw.
+  earlier: Her {part} moves {s} seconds before her paw.
+  together: Her {part} moves with her paw.
+  play: Say hello
+  over: Start over
+  ask: How short can a hello get and still be hers?
+  room: >-
+    There’s never much room inside an automaton or a robot, so her board has
+    to shrink. Slide the white line and watch what she loses, painted in her
+    own color. You decide which one is still {name}.
+  all: All of it, smaller.
+  allNote: A wheel can’t go into a notch narrower than itself, so her paw stops {n} degrees short.
+  allLate: Her nod comes {s} seconds late.
+  allFits: Every wave still fits under her wheel.
+  part: Less of it, full size.
+  partNote: Every wave she keeps is as big as it was. The last {n}% of her hello is gone.
+  partFits: Nothing has been cut off yet.
+  shorten: Shorten the board
+  both: Say hello together
+  keep: This is {name}
+  home: Take her home.
+  homeText: >-
+    Try the gesture in paper at 60% scale, or take the full-size wood plan.
+    The paper version fits two skewers into the bridge. They move her paw
+    and head and let her bent ear swing freely. Both plans are unbuilt prototypes.
+  herName: Her name
+  herColor: Her color
+  persimmon: Persimmon
+  marigold: Marigold
+  rose: Rose
+  moss: Moss
+  bare: Leave her bare and color her in yourself
+  print: Print her
+  cutfile: Cut file for wood
+  holdsAll: 'Whole gesture · {cm} cm in wood, {paper} cm in paper.'
+  holdsKept: 'Your chosen gesture · {cm} cm in wood, {paper} cm in paper.'
+  cutNote: '{name} says hello. Millimeters at full size. Red outlines are cut paths. Blue notes show stock thickness. Unbuilt prototype.'
+  wireGuide: 'Wire paths from the wheels up. Each point gives right, up and forward in mm from the center of the bridge at axle height. Allow for bends and fasteners.'
+  boardProfile: Gesture profile
+  cutLead: Plain board, goes first
+  cutEnd: Plain board, goes last
+  cutBridge: Bridge
+  cutLeg: Leg
+  cutWheel: wheel
+  inner: inside of the ear
+  stem: bent ear, root
+  tip: bent ear, tip
+  rest: other arm
+  mitten: other paw
+  glueBack: Glue behind the back wall
+  glueFront: Glue to the front of the bridge
+  window: Cut out this window
+  back: Back wall. Fold it behind the front.
+  behind: Glue behind her head, as in the picture
+  skewerPaw: Paw skewer. Cut it this long.
+  skewerHead: Head skewer. Cut it this long.
+  feet: Two of each wheel. The skewer goes between them.
+  flags: Flags. Fold one over the top of each skewer.
+  lead: Goes first. Hold her hello by this end.
+  tail: Goes last.
+  boardHow: >-
+    Glue these end to end on two layers of corrugated cardboard, plain
+    piece first. Then cut along the top of her hello, through every layer.
+  needs: >-
+    You need card, corrugated cardboard, two bamboo skewers, a
+    drinking straw, five paper fasteners, two coins and glue.
+  step1: Cut along the outside of the blue lines. Fold on the dashed lines.
+  step2: Fold the bridge into a flat tube and glue the tab. Leave both sides open.
+  step3: Cut out both circles. Glue a bit of drinking straw into each one and drop a skewer through.
+  step4: Glue a pair of wheels to the bottom of each skewer and a flag to the top.
+  step5: Glue her body on. Pin her arm, her head and the flags. Let the bent ear swing.
+  step6: Tape one coin behind her paw and one behind her cheek, so they press down.
+  step7: Slide the board in from the right and pull.
+  check: Print at actual size. This line is 10 cm long.
+  onCard: Print this page on card, at actual size. Unbuilt prototype.
+  onPaper: The steps. Any paper will do.
+  unbuilt: >-
+    This paper prototype is at 60% scale. I haven’t built it yet.
+    Fit, friction, weight and strength still need testing.

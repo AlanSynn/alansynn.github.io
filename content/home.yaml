@@ -1,4 +1,4 @@
-# Set active to classic or to any filename stem in directions/.
+# Set active to classic or to any filename stem in directions/ or characters/.
 active: classic
 field: HCI & Computer Graphics
 shortField: HCI & Graphics

@@ -1,0 +1,632 @@
+---
+import { characters, site } from '@/lib/data';
+import { names } from './performance';
+const { copy: c } = characters.hello;
+const [before, after] = c.intro.split('{name}');
+---
+
+<section data-hello class="hello" aria-labelledby="greet-title">
+  <div class="pitch">
+    <h1 id="greet-title">
+      {c.first} <br />
+      {c.middle} <br />
+      {c.last}{' '}
+      <em>
+        {c.word}
+        <svg viewBox="0 0 238 34" aria-hidden="true" preserveAspectRatio="none">
+          <path
+            d="M6 24Q100 -3 231 13Q146 14 105 26"
+            fill="none"
+            stroke="#ff9b00"
+            stroke-width="6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+      </em>
+    </h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="portrait">
+    <div data-view class="view">
+      <img
+        class="poster"
+        width="1080"
+        height="1080"
+        alt={c.rabbit}
+        src="/characters/hello/bori.webp"
+      />
+      <canvas data-model aria-hidden="true"></canvas>
+      <svg aria-hidden="true" class="arc" viewBox="0 0 142 108">
+        <path
+          d="M16 91C13 47 38 21 79 15M55 37Q31 51 32 75"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="5"
+          stroke-linecap="round"
+        />
+      </svg>
+      <canvas data-trace aria-hidden="true"></canvas>
+      <div
+        tabindex="0"
+        role="application"
+        data-pad
+        aria-label={c.drawMore.replace('{name}', c.bori)}
+      ></div>
+    </div>
+    <div class="caption" data-tools>
+      <button type="button" data-action="play" aria-label={c.replay}>
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2.2"
+          width="23"
+          height="23"
+          aria-hidden="true"
+        >
+          <g class="play">
+            <path d="M5 7a9 9 0 1 1-1 8M5 2v6h6" />
+          </g>
+          <path class="stop" d="M8 5v14M16 5v14" />
+        </svg>
+      </button>
+      <span data-cue>{c.draw.replace('{name}', c.bori)}</span>
+      <button data-action="reset" type="button" hidden>
+        {c.reset}
+      </button>
+    </div>
+    <p class="visually-hidden" role="status" data-status></p>
+  </div>
+  <div class="controls" data-tools>
+    <div class="legend" id="cast-label">
+      {c.cast}
+    </div>
+    <div class="choices" role="group" aria-labelledby="cast-label">
+      {names.map((name, i) => (
+        <button data-cast={name} type="button" aria-pressed={i === 0 ? 'true' : 'false'}>
+          <svg viewBox="-25 -29 50 53" width="46" height="48" aria-hidden="true">
+            {i === 0 && (
+              <g fill="#ff6524">
+                <ellipse cx="-7" cy="-13" rx="4.5" ry="13" transform="rotate(-15 -7 -13)" />
+                <path d="M1 -4C1-24 19-27 20-13Q20-7 15-12Q10-16 10-3Z" />
+                <ellipse cy="3" rx="18" ry="15" />
+                <ellipse cy="7" rx="6.5" ry="3.8" fill="#fff1d8" />
+                <ellipse cy="5" rx="1.7" ry="1.2" fill="#201525" />
+              </g>
+            )}
+            {i === 1 && (
+              <g>
+                <path
+                  d="M-16 14C-24-3-9-14-3-12C-14-29 1-26 2-15C5-22 17-22 8-11C25-3 21 23 0 19Q-11 19-16 14"
+                  fill="#2b87f5"
+                />
+                <ellipse cy="6" rx="5.8" ry="3" fill="#ffba10" />
+              </g>
+            )}
+            {i === 2 && (
+              <g>
+                <path d="M0-4V-19" stroke="#1e2341" stroke-width="3" />
+                <circle cy="-21" r="4.2" fill="#ff6600" />
+                <rect x="-23" y="-3" width="46" height="13" rx="4" fill="#225adc" />
+                <rect
+                  x="-19"
+                  y="-11"
+                  width="38"
+                  height="30"
+                  rx="7"
+                  fill="#fff4d7"
+                  stroke="#acb5d0"
+                />
+                <rect x="-16" y="-8" width="32" height="23" rx="6" fill="#182744" />
+                <path d="M-3 8Q0 10 3 8" stroke="#77ffff" fill="none" />
+              </g>
+            )}
+            {[-1, 1].map((s) => (
+              <ellipse
+                cx={s * 7.5}
+                cy="1.5"
+                rx="1.8"
+                ry="2.85"
+                fill={i === 2 ? '#77ffff' : '#221023'}
+              />
+            ))}
+          </svg>
+          <span>{c[name]}</span>
+        </button>
+      ))}
+    </div>
+  </div>
+  <a class="read" href="#cast">
+    {c.firstTake} <span aria-hidden="true">↓</span>
+  </a>
+</section>
+<section class="take" id="cast" aria-labelledby="pose-title" data-take>
+  <div class="explain">
+    <h2 id="pose-title">{c.compare}</h2>
+    <p>{c.explain}</p>
+  </div>
+  <figure data-poses>
+    <canvas width="2160" height="716" role="img" aria-label={c.compare}></canvas>
+    <figcaption>
+      {names.map((name) => (
+        <strong>{c[name]}</strong>
+      ))}
+    </figcaption>
+  </figure>
+  <div data-tools class="scrubber">
+    <button type="button" data-action="scrubPlay" aria-label={c.replay}>
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+        <path class="play" d="M4 1 19 10 4 19z" />
+        <path class="stop" d="M4 2h4v16H4zm8 0h4v16h-4z" />
+      </svg>
+    </button>
+    <input type="range" min="0" max="1000" value="383" data-time aria-label={c.scrub} />
+    <output data-seconds>1.43 s</output>
+  </div>
+  <div class="actions" data-tools>
+    <button type="button" data-action="send">
+      {c.send} <span aria-hidden="true">↗</span>
+    </button>
+    <button type="button" data-action="save">
+      {c.save} <span aria-hidden="true">↓</span>
+    </button>
+    <input type="text" readonly hidden aria-label={c.manual} data-link />
+    <span role="status" class="visually-hidden" data-copy-status></span>
+  </div>
+</section>
+<script
+  type="application/json"
+  data-hello-copy
+  is:inline
+  set:html={JSON.stringify(c).replace(/</g, '\\u003c')}
+></script>
+<script>
+  import { start } from './direct';
+  start();
+</script>
+<style>
+  .hello,
+  .take {
+    --blue: #1345c4;
+    --night: #112442;
+    color: var(--night);
+  }
+  .hello {
+    position: relative;
+    isolation: isolate;
+    min-height: max(665px, calc(100svh - var(--header-height)));
+    display: grid;
+    grid-template-columns: 43% 57%;
+    grid-template-rows: 1fr auto auto 1fr;
+    padding-inline: var(--page-edge);
+    background:
+      radial-gradient(ellipse 70% 94% at 75% 40%, #94cfffaa, transparent 85%),
+      linear-gradient(176deg, #d8efff, #c7e7ff 63%, #e7f6ff);
+    overflow: clip;
+  }
+  .pitch,
+  .controls,
+  .read {
+    position: relative;
+    z-index: 1;
+    width: max-content;
+    max-width: 100%;
+    grid-column: 1;
+  }
+  .pitch {
+    grid-row: 2;
+    padding-top: 20px;
+    pointer-events: none;
+  }
+  h1 {
+    font: 730 clamp(3.6rem, min(6.56vw, 11.4svh), 9.4rem)/1.005 var(--font-body);
+    letter-spacing: -0.063em;
+    text-wrap: nowrap;
+  }
+  h1 em {
+    position: relative;
+    font: 500 italic 1.17em/0.91 var(--font-display);
+    color: var(--blue);
+    letter-spacing: -0.069em;
+  }
+  h1 em svg {
+    position: absolute;
+    top: 80%;
+    left: 2%;
+    width: 94%;
+    height: 0.32em;
+    overflow: visible;
+  }
+  .pitch p {
+    max-width: 31em;
+    font: 470 clamp(1.16rem, 1.55vw, 1.6rem)/1.42 var(--font-body);
+    letter-spacing: -0.024em;
+    text-wrap: pretty;
+    margin-top: clamp(1.65rem, 4.5vh, 3.7rem);
+    pointer-events: auto;
+  }
+  .controls {
+    grid-row: 3;
+    margin-top: clamp(1.75rem, 4.9vh, 3.9rem);
+    margin-bottom: clamp(2.2rem, 7.5vh, 5rem);
+  }
+  .legend {
+    font-weight: 630;
+    letter-spacing: -0.016em;
+    margin-bottom: 0.6em;
+  }
+  .choices,
+  .actions {
+    display: flex;
+    gap: 0.68rem;
+    align-items: center;
+  }
+  button {
+    padding: 0;
+    background: none;
+    border: none;
+    color: inherit;
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    font-weight: 650;
+    letter-spacing: -0.022em;
+  }
+  .choices button {
+    padding: 0.28em 1.03em 0.28em 0.55em;
+    border: 1.5px solid #28476a3d;
+    border-radius: 14px;
+    transition:
+      background 0.2s,
+      border-color 0.2s;
+    min-width: 7.05em;
+  }
+  .choices button[aria-pressed='true'] {
+    background: #fff;
+    border-color: var(--blue);
+    box-shadow:
+      0 0 0 1px var(--blue),
+      0 3px 0 #123ba825;
+  }
+  .choices button:hover {
+    background: #ffffff9c;
+  }
+  .choices button:hover svg {
+    transform: rotate(-6deg);
+  }
+  .portrait {
+    grid-column: 2;
+    grid-row: 1/-1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    min-width: 0;
+    padding-bottom: 5vh;
+  }
+  .view {
+    width: min(113%, calc(100svh - var(--header-height) - 6.4rem), 970px);
+    aspect-ratio: 1;
+    min-width: 545px;
+    position: relative;
+    transform: translateY(-0.5%);
+  }
+  .view canvas,
+  .poster,
+  [data-pad] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+  }
+  .poster {
+    object-fit: contain;
+  }
+  [data-model],
+  [data-trace] {
+    pointer-events: none;
+  }
+  [data-pad] {
+    cursor: crosshair;
+    touch-action: none;
+    border-radius: 42%;
+  }
+  [data-pad]:focus-visible {
+    outline-offset: -9px;
+  }
+  [data-ready] .poster {
+    visibility: hidden;
+  }
+  .arc {
+    position: absolute;
+    left: 8%;
+    top: 26%;
+    width: 16%;
+    opacity: var(--wave, 1);
+    color: var(--blue);
+    transform: rotate(-12deg);
+    pointer-events: none;
+  }
+  [data-ready='performing'] .arc,
+  [data-ready='directed'] .arc {
+    visibility: hidden;
+  }
+  .caption {
+    position: absolute;
+    bottom: max(4.7vh, calc(50% - 525px));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    max-width: 102%;
+    font-weight: 630;
+    color: var(--night);
+    letter-spacing: -0.015em;
+  }
+  .caption button:first-child,
+  .scrubber button {
+    width: 46px;
+    min-width: 46px;
+    min-height: 46px;
+    background: #fff;
+    border-radius: 50%;
+    color: var(--blue);
+  }
+  [data-action='reset'] {
+    color: var(--blue);
+    text-decoration: underline;
+    white-space: nowrap;
+  }
+  .read {
+    position: absolute;
+    left: 0;
+    bottom: max(4.7vh, calc(50% - 525px));
+    display: flex;
+    align-items: center;
+    gap: 0.65em;
+    font-weight: 640;
+    text-decoration: none;
+    min-height: 46px;
+    letter-spacing: -0.018em;
+  }
+  .read span {
+    font-size: 1.4em;
+    color: var(--blue);
+  }
+  .read:hover {
+    color: var(--blue);
+  }
+  button:hover,
+  button:focus-visible {
+    filter: brightness(0.92);
+  }
+  button:not([data-playing]) .stop,
+  button[data-playing] .play {
+    display: none;
+  }
+  .take {
+    background: #fffaf0;
+    padding: clamp(4rem, 8vw, 8rem) var(--page-edge);
+  }
+  .take > * {
+    width: min(100%, 1180px);
+    margin-inline: auto;
+  }
+  .explain {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5vw;
+  }
+  h2 {
+    font: 670 clamp(2.9rem, 5vw, 6rem)/0.963 var(--font-body);
+    letter-spacing: -0.066em;
+    max-width: 11ch;
+  }
+  .explain p {
+    max-width: 29em;
+    font-size: clamp(1.18rem, 1.58vw, 1.5rem);
+    letter-spacing: -0.022em;
+    text-wrap: pretty;
+  }
+  .take canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-top: 2rem;
+  }
+  figcaption {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    font-size: var(--step-1);
+    margin-top: -0.8rem;
+  }
+  .scrubber {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 1.65rem;
+  }
+  .scrubber button,
+  .actions button:first-child {
+    background: var(--blue);
+    color: #fff;
+  }
+  .scrubber input {
+    min-width: 0;
+    height: 48px;
+    flex: 1;
+    accent-color: var(--blue);
+    margin: 0;
+  }
+  output {
+    font-variant-numeric: tabular-nums;
+    min-width: 4em;
+    font-weight: 600;
+  }
+  .actions {
+    margin-top: 1.55rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.3rem 1.4rem;
+  }
+  .actions button:first-child {
+    padding: 0.4em 1.22em;
+    border-radius: 10px;
+  }
+  .actions [data-link] {
+    flex-basis: 100%;
+    background: #fff;
+    padding: 0.6em;
+  }
+  :global(.no-js) :is([data-tools], [data-pad], .arc, .read, .take) {
+    display: none;
+  }
+  @media (min-width: 901px) and (max-height: 745px) {
+    .controls {
+      margin-top: 1.4rem;
+    }
+    .pitch p {
+      margin-top: 1.45rem;
+    }
+    .view {
+      min-width: 490px;
+    }
+  }
+  @media (max-width: 1080px) and (min-width: 901px) {
+    .choices {
+      gap: 0.42rem;
+    }
+    .choices button {
+      min-width: auto;
+      padding-inline: 0.56rem;
+    }
+    .choices svg {
+      width: 35px;
+    }
+    .view {
+      min-width: 0;
+      width: 111%;
+    }
+  }
+  @media (max-width: 900px) {
+    .hello {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: calc(100svh - var(--header-height));
+      padding: clamp(1.4rem, 4.2svh, 3rem) var(--page-edge) 1.8rem;
+    }
+    .pitch {
+      padding: 0;
+      text-align: center;
+      margin-inline: auto;
+    }
+    h1 {
+      font-size: clamp(3rem, min(9.55vw, 7.5svh), 4.8rem);
+      text-wrap: balance;
+    }
+    h1 br:first-of-type {
+      display: none;
+    }
+    .pitch p {
+      font-size: clamp(1.07rem, 2.6vw, 1.28rem);
+      margin: 1.1rem auto 0;
+      max-width: 32em;
+    }
+    .portrait {
+      padding: 0;
+      flex: 1;
+      min-height: 0;
+      width: 100%;
+    }
+    .view {
+      margin: 0.6rem 0 -0.4rem;
+      min-width: 0;
+      width: clamp(250px, min(110%, 100svh - 456px), 600px);
+    }
+    .caption {
+      position: static;
+      gap: 0.65rem;
+      font-size: 1rem;
+      min-height: 50px;
+    }
+    .controls {
+      margin: 1.2rem auto 0;
+    }
+    .legend {
+      display: none;
+    }
+    .choices button {
+      font-size: 1rem;
+      min-width: auto;
+      gap: 0.27rem;
+      padding: 0.13rem 0.75rem 0.13rem 0.42rem;
+      border-radius: 12px;
+    }
+    .choices svg {
+      width: 36px;
+      height: 38px;
+    }
+    .read {
+      display: none;
+    }
+    .explain {
+      display: block;
+    }
+    h2 {
+      max-width: 18ch;
+      text-wrap: balance;
+    }
+    .explain p {
+      margin-top: 1.2rem;
+    }
+    .take figure {
+      width: 110%;
+      margin: 1.3rem -5%;
+    }
+    figcaption {
+      margin-top: 0;
+    }
+  }
+  @media (max-width: 520px) {
+    h1 {
+      font-size: min(11.6vw, 6.8svh);
+    }
+    h1 br:first-of-type {
+      display: initial;
+    }
+    .choices {
+      gap: 0.45rem;
+    }
+    .caption {
+      font-size: 1rem;
+      gap: 0.55rem;
+      max-width: 100%;
+    }
+    .controls {
+      margin-top: 0.8rem;
+    }
+  }
+  @media (max-width: 370px) {
+    .choices button {
+      padding: 0.13rem 0.54rem 0.13rem 0.32rem;
+    }
+    .choices svg {
+      width: 29px;
+    }
+  }
+</style>

@@ -1,0 +1,59 @@
+name: Meet Me Halfway
+summary: Take a small rabbit by the paw, reach out to a giant, and see what one short pause changes.
+gesture: Take Bori’s paw, reach toward Mo and stop just before you touch.
+accent: '#ff682e'
+bridge: >-
+  You moved one paw, and the ears, the weight and the bag came along. That is
+  how I want a computer to help me, and AI most of all. Fill in what I left
+  open. Come halfway, then wait for me.
+question: When does waiting for a reply start to feel like being turned away?
+test: >-
+  I’d show people the same reach with different pauses. Each viewer could
+  stop the scene the instant they felt unwelcome, or say that moment never
+  came. Then I’d switch who reaches first. I want to see when two people
+  read the same pause in opposite ways, and whether they change their minds
+  when the giant goes first.
+copy:
+  headline: How would Bori say hello to a giant?
+  intro: >-
+    I’m {name}. I want anyone who imagines a character to be able to make it
+    move like itself.
+  headline_back: How would the giant say it back?
+  picture_one: >-
+    A forest clearing in the last light of the day. Bori, a small orange rabbit
+    with one ear up, one ear down and a blue bag, looks at Mo, a green shaggy
+    giant who lowers its head.
+  picture_two: >-
+    Seen from behind the giant, Bori has come close and touches its nose. Both
+    have closed their eyes.
+  hint_bori: Take Bori’s paw to the light, and wait there.
+  still_bori: Hold the light. Bori waits there until you let go.
+  rushed_bori: Bori didn’t wait. Mo pulled away.
+  startled_bori: Bori waited {seconds} seconds, then came too fast. Mo pulled away.
+  met_bori: Bori waited {seconds} seconds. Mo came the rest of the way.
+  let_bori: Bori came slowly, and Mo let it.
+  far_bori: Mo came as far as it could. Bori stayed out of reach.
+  apart_bori: Bori waited {seconds} seconds and left. They never touched.
+  lead_bori: Now move the paw. Mo will follow it.
+  more_bori: Hold the light to change how long Bori waits.
+  next_bori: Now pull Bori’s ear. The same hello plays again from a bigger body.
+  grown_bori: The same hello, from another body.
+  size_bori: '{size} times its first size'
+  hint_mo: Mo borrows Bori’s timing.
+  still_mo: Hold the light. Mo waits there until you let go.
+  rushed_mo: Mo came too close too soon. Bori hid behind the bag.
+  startled_mo: Mo waited {seconds} seconds, then came closer. Bori hid behind the bag.
+  met_mo: Mo waited {seconds} seconds. Bori came the rest of the way.
+  let_mo: Mo came slowly, and Bori let it.
+  far_mo: Bori came as far as it could. Mo stayed out of reach.
+  apart_mo: Mo waited {seconds} seconds and left. Bori wasn’t ready yet.
+  lead_mo: Now move Mo. Bori will hold on.
+  next_mo: Take Mo by the nose, or hold the light for longer.
+  paw_bori: Bori’s paw. The arrow keys move it, Enter lets go.
+  paw_mo: Mo’s nose. The arrow keys move it, Enter lets go.
+  ear: Bori’s ear. Pull it to change how big Bori is.
+  pull: Pull
+  lamp_bori: Hold to make Bori wait here.
+  lamp_mo: Hold to make Mo wait here.
+  hold: Hold
+  again: Watch it again

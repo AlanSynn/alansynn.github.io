@@ -1,0 +1,610 @@
+---
+import Head from '@/components/directions/Head.astro';
+import Showroom from '@/components/directions/Showroom.astro';
+import ThemeToggle from '@/components/ThemeToggle.astro';
+import { characters, home, program, site } from '@/lib/data';
+const length = Object.values(program.chapters).reduce((sum, chapter) => sum + chapter.seconds, 0);
+const { gallery } = program;
+---
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    <Head
+      preview={true}
+      collection="characters"
+      title={gallery.first + ' ' + gallery.last + ' · ' + site.short_name}
+      description={program.aim}
+    />
+  </head>
+  <body data-pagefind-ignore="all">
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    <header>
+      <nav aria-label="Design gallery">
+        <a href="/" class="brand">
+          <svg width="39" height="44" viewBox="-25 -31 50 54" aria-hidden="true">
+            <g fill="#ff6923">
+              <ellipse cx="-7" cy="-13" rx="4.8" ry="14.2" transform="rotate(-15 -7 -13)" />
+              <path d="M1 -5C0-25 19-28 21-13Q21-6 16-11Q10-19 10-3Z" />
+              <ellipse cy="4" rx="19" ry="15" />
+            </g>
+            <ellipse cy="8" rx="6.6" ry="4.2" fill="#fff1d8" />
+            <g fill="#221023">
+              <ellipse cy="6.7" rx="1.9" ry="1.3" />
+              {[-1, 1].map((s) => (
+                <ellipse cx={s * 7.6} cy="2.5" rx="1.9" ry="2.95" />
+              ))}
+            </g>
+          </svg>
+          <strong>{site.short_name}</strong>
+          <span>{home.field}</span>
+        </a>
+        <a href="/directions/?view=all" class="earlier">
+          Earlier 20 ↗
+        </a>
+        <button class="together" aria-pressed="false" data-columns="3" type="button">
+          <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="currentColor">
+            <path d="M2 3l8 7-8 7ZM10 3l8 7-8 7Z" class="play" />
+            <path d="M3 3h14v14H3Z" class="stop" />
+          </svg>
+          <span class="play">Play all</span>
+          <span class="stop">Stop all</span>
+        </button>
+        <button class="compare" type="button" disabled>
+          Compare <span>0/2</span>
+        </button>
+        <ThemeToggle />
+      </nav>
+    </header>
+    <main id="main">
+      <section class="pitch" aria-labelledby="page-title">
+        <h1 id="page-title">
+          {gallery.first}{' '}
+          <em>
+            {gallery.last}
+            <svg viewBox="0 0 275 29" aria-hidden="true" preserveAspectRatio="none">
+              <path
+                d="M5 19Q134 -4 270 11Q215 13 170 24"
+                fill="none"
+                stroke="#ff9a12"
+                stroke-width="6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </em>
+        </h1>
+        <p>{program.aim}</p>
+        <a href="/characters/tour.mp4" class="tour">
+          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+            <path fill="currentColor" d="M3 1 16 9 3 17Z" />
+          </svg>
+          Watch the tour <span>{length}s</span>
+        </a>
+      </section>
+      {program.order.map((slug, i) => {
+        const d = characters[slug];
+        const href = '/characters/' + slug + '/';
+        return (
+          <article id={slug} style={'--color:' + d.accent}>
+            <div class="sample-frame">
+              <a href={href} class="image" aria-label={'Open ' + d.name}>
+                <img
+                  width="1080"
+                  height="675"
+                  src={'/characters/previews/' + slug + '.jpg'}
+                  alt={d.gesture}
+                />
+              </a>
+              <button
+                type="button"
+                class="sample"
+                data-sample={slug}
+                aria-pressed="false"
+                aria-label={'Play a preview of ' + d.name}
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  aria-hidden="true"
+                  fill="currentColor"
+                >
+                  <path class="play" d="M5 2L18 10 5 18Z" />
+                  <path class="stop" d="M4 3H8V17H4ZM12 3H16V17H12Z" />
+                </svg>
+              </button>
+            </div>
+            <div class="caption">
+              <a href={href} class="name">
+                <span class="num">{String(i + 1).padStart(2, '0')}</span>
+                <h2>{d.name}</h2>
+              </a>
+              <button
+                class="pick"
+                data-pick={slug}
+                type="button"
+                aria-pressed="false"
+                aria-label={'Select ' + d.name + ' to compare'}
+                title="Select two to compare"
+              >
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 20 20"
+                  aria-hidden="true"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  fill="none"
+                >
+                  <path class="play" d="M10 3V17M3 10H17" />
+                  <path class="stop" d="M3 10L8 15 17 5" />
+                </svg>
+                <span>Select</span>
+              </button>
+            </div>
+            <p>
+              <strong>{program.chapters[slug].focus}</strong> · {d.gesture}
+            </p>
+          </article>
+        );
+      })}
+    </main>
+    <footer>
+      <a href="/">Current homepage ↗</a>
+      <p class="hint">Select two designs to try them side by side.</p>
+      <a href="/directions/?view=all">Earlier 20 designs ↗</a>
+    </footer>
+    <Showroom collection="characters" />
+  </body>
+</html>
+<style>
+  body {
+    --width: min(92%, max(1000px, 150svh), 1580px);
+    --primary: #1446cc;
+  }
+  :global([data-theme='dark']) body {
+    --primary: #93b7ff;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+  }
+  nav,
+  footer,
+  .brand,
+  button,
+  .tour,
+  .caption,
+  .name {
+    display: flex;
+    align-items: center;
+  }
+  nav,
+  footer,
+  main {
+    width: var(--width);
+    margin-inline: auto;
+  }
+  nav {
+    min-height: 72px;
+    gap: clamp(0.6rem, 2.2vw, 2.5rem);
+  }
+  a {
+    text-decoration: none;
+  }
+  .brand {
+    margin-right: auto;
+    gap: 0.7rem;
+  }
+  .brand strong {
+    font-size: 1.42rem;
+    letter-spacing: -0.044em;
+    line-height: 1.1;
+  }
+  .brand span {
+    font-size: var(--step--1);
+    color: var(--muted);
+    border-left: 1px solid var(--line);
+    padding-left: 1rem;
+    margin-left: 0.4rem;
+  }
+  button,
+  .earlier,
+  footer a,
+  .tour {
+    font-size: 1rem;
+    font-weight: 660;
+    letter-spacing: -0.018em;
+  }
+  button {
+    border: 0;
+    background: none;
+    min-height: 44px;
+    justify-content: center;
+    gap: 0.38rem;
+    padding: 0;
+    transition:
+      background 0.16s,
+      color 0.16s;
+  }
+  button:hover,
+  .together[aria-pressed='true'] {
+    color: var(--primary);
+  }
+  .earlier:hover,
+  footer a:hover {
+    text-decoration: underline;
+  }
+  .compare {
+    border-radius: 24px;
+    padding: 0 1.12rem;
+    color: var(--paper);
+    background: var(--ink);
+  }
+  .compare span {
+    font-size: var(--step--1);
+    font-variant-numeric: tabular-nums;
+  }
+  .compare:disabled {
+    cursor: default;
+    background: var(--ground);
+    color: var(--muted);
+  }
+  .compare:enabled:hover {
+    background: var(--primary);
+  }
+  nav :global(.theme-toggle) {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    border: none;
+    padding: 0;
+    background: none;
+    color: inherit;
+    border-radius: 50%;
+  }
+  nav :global(.theme-toggle:hover) {
+    background: var(--ground);
+  }
+  nav :global(.theme-toggle svg) {
+    width: 22px;
+    height: 22px;
+  }
+  :global([data-theme='dark'] .icon-moon),
+  :global(html:not([data-theme='dark']) .icon-sun) {
+    display: none;
+  }
+  main {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.3rem, 3.7vh, 3.5rem) clamp(1.1rem, 2.3vw, 3rem);
+    padding: clamp(1.6rem, 4.2vh, 3.6rem) 0 clamp(2.3rem, 5vh, 4.5rem);
+  }
+  .pitch {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding-bottom: 0.5rem;
+  }
+  h1 {
+    font: 730 clamp(2.75rem, min(4.3vw, 7.2svh), 4.8rem)/1.025 var(--font-body);
+    letter-spacing: -0.063em;
+  }
+  h1 em {
+    font: italic 510 1.19em/1 var(--font-display);
+    display: block;
+    position: relative;
+    letter-spacing: -0.058em;
+    width: fit-content;
+    color: var(--primary);
+  }
+  h1 em svg {
+    position: absolute;
+    bottom: -0.04em;
+    left: 0;
+    width: 100%;
+    height: 0.29em;
+  }
+  .pitch p {
+    font-size: clamp(1.08rem, min(1.47vw, 2.55svh), 1.48rem);
+    margin: clamp(1rem, 2.7vh, 1.8rem) 0.55rem 0 0;
+    max-width: 36ch;
+    line-height: 1.36;
+    letter-spacing: -0.022em;
+    text-wrap: pretty;
+  }
+  .tour {
+    gap: 0.65rem;
+    background: var(--primary);
+    color: var(--paper);
+    padding: 0 1.18rem;
+    height: 46px;
+    border-radius: 26px;
+    margin-top: clamp(1.15rem, 2.7vh, 2.25rem);
+  }
+  .tour:hover {
+    filter: brightness(1.14);
+  }
+  .tour span {
+    font-size: var(--step--1);
+    font-weight: 560;
+    text-decoration: none;
+    opacity: 0.89;
+  }
+  article {
+    position: relative;
+    scroll-margin-top: 90px;
+  }
+  article:target .name {
+    color: var(--primary);
+  }
+  .sample-frame {
+    position: relative;
+  }
+  .image {
+    position: relative;
+    display: block;
+    aspect-ratio: 8/5;
+    overflow: hidden;
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--color) 14%, var(--paper));
+    box-shadow:
+      0 0 0 1px #3030331f,
+      0 3px 10px #10204208;
+    transition: box-shadow 0.25s;
+  }
+  .image:hover,
+  .image:focus-visible {
+    box-shadow:
+      0 0 0 2px var(--color),
+      0 8px 20px #10204213;
+  }
+  .image img,
+  .image :global(video),
+  .image :global(canvas) {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .sample {
+    position: absolute;
+    right: 9px;
+    bottom: 9px;
+    z-index: 1;
+    width: 44px;
+    height: 44px;
+    color: #121722;
+    background: #fffffff0;
+    border: 1px solid #25283a13;
+    border-radius: 50%;
+    box-shadow: 0 2px 12px #0001;
+  }
+  .sample:hover,
+  .sample[aria-pressed='true'] {
+    background: #1d1d1f;
+    color: #fff;
+  }
+  .sample svg {
+    width: 18px;
+  }
+  .caption {
+    justify-content: space-between;
+    gap: 6px;
+    margin-top: 0.54rem;
+  }
+  .name {
+    gap: 0.58rem;
+    line-height: 1.12;
+  }
+  h2 {
+    font-size: clamp(1.12rem, 1.52vw, 1.56rem);
+    font-weight: 710;
+    letter-spacing: -0.036em;
+  }
+  .num {
+    color: var(--muted);
+    font: 500 var(--step--1)/1 var(--font-mono);
+    letter-spacing: -0.02em;
+  }
+  .pick {
+    color: var(--muted);
+    gap: 0.25rem;
+    min-width: 44px;
+  }
+  .pick span {
+    font-size: var(--step--1);
+  }
+  .pick[aria-pressed='true'] {
+    color: var(--primary);
+  }
+  article:has(.pick[aria-pressed='true']) .image {
+    box-shadow: 0 0 0 3px var(--primary);
+  }
+  article > p {
+    line-height: 1.36;
+    color: var(--ink-soft);
+    text-wrap: pretty;
+  }
+  article > p strong {
+    font-weight: 690;
+    color: var(--ink);
+  }
+  button:not([aria-pressed='true']) .stop,
+  [aria-pressed='true'] .play,
+  .no-js :is(.pick, .sample, .compare, .together, .hint),
+  .no-js :global(.theme-toggle) {
+    display: none;
+  }
+  footer {
+    border-top: 1px solid var(--line);
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1.6rem 0 2.2rem;
+  }
+  .hint {
+    color: var(--muted);
+    text-align: center;
+  }
+  @media (max-width: 1190px) {
+    .pick span {
+      display: none;
+    }
+    .pick {
+      margin-right: -7px;
+    }
+    nav {
+      gap: 1.1rem;
+    }
+    .brand span {
+      display: none;
+    }
+  }
+  @media (max-width: 960px) {
+    main {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .brand {
+      gap: 0.35rem;
+    }
+    .brand strong {
+      font-size: 1.22rem;
+    }
+    .earlier {
+      display: none;
+    }
+    .hint {
+      width: 100%;
+      order: -1;
+    }
+    h1 {
+      font-size: 5.6vw;
+    }
+    .pick span {
+      display: block;
+    }
+    .pick {
+      margin-right: 0;
+    }
+  }
+  @media (max-width: 760px) {
+    nav {
+      min-height: 60px;
+      gap: 1rem;
+    }
+    .pick span {
+      display: none;
+    }
+    .pick {
+      margin-right: -6px;
+    }
+    .sample {
+      right: 7px;
+      bottom: 7px;
+    }
+    .pitch p {
+      margin-top: 0.9rem;
+      font-size: 1.05rem;
+    }
+    .tour {
+      margin-top: 0.95rem;
+    }
+    .compare {
+      padding: 0 0.8rem;
+    }
+    .brand svg {
+      width: 33px;
+    }
+  }
+  @media (max-width: 630px) {
+    main {
+      display: block;
+      padding: 0 0 2.4rem;
+    }
+    .pitch {
+      padding: 2.75rem 0 2.25rem;
+    }
+    h1 {
+      font-size: clamp(2.55rem, 11.6vw, 4.2rem);
+    }
+    .pitch p {
+      font-size: 1.18rem;
+      max-width: 37ch;
+      margin-top: 1.2rem;
+    }
+    .tour {
+      margin-top: 1.15rem;
+    }
+    .caption {
+      margin: 0.42rem 0 0.1rem;
+    }
+    .brand strong {
+      font-size: 1.05rem;
+    }
+    .brand svg {
+      width: 30px;
+    }
+    nav {
+      gap: clamp(0.33rem, 2vw, 1rem);
+    }
+    .together svg {
+      display: none;
+    }
+    .together {
+      padding: 0 0.38rem;
+    }
+    nav :global(.theme-toggle) {
+      display: none;
+    }
+    .pick span {
+      display: block;
+    }
+    .pick {
+      margin-right: 0;
+    }
+    h2 {
+      font-size: clamp(1.13rem, 5vw, 1.4rem);
+    }
+    article + article {
+      margin-top: 2rem;
+    }
+    article {
+      scroll-margin-top: 76px;
+    }
+    .hint {
+      text-align: left;
+    }
+  }
+  @media (max-width: 369px) {
+    .pick span,
+    .brand svg {
+      display: none;
+    }
+    .together {
+      padding: 0 0.15rem;
+    }
+    .compare {
+      padding: 0 0.59rem;
+    }
+    .pick {
+      margin-right: -4px;
+    }
+    footer {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  }
+</style>

@@ -1,0 +1,285 @@
+---
+import { characters, site } from '@/lib/data';
+import Plan from './Plan.astro';
+const { copy: c } = characters.table;
+---
+
+<section class="bench" data-bench aria-labelledby="table-title">
+  <picture>
+    <source media="(max-width:859px)" srcset="/characters/table/tall.jpg" />
+    <img src="/characters/table/wide.jpg" alt={c.still} />
+  </picture>
+  <canvas aria-hidden="true"></canvas>
+  <div
+    data-board
+    class="board"
+    role="slider"
+    tabindex="0"
+    aria-label={c.board}
+    aria-valuemin="0"
+    aria-valuemax="100"
+    aria-valuenow="0"
+  ></div>
+  <div class="words" data-words>
+    <h1 id="table-title">
+      {c.title1} <br />
+      {c.title2}
+    </h1>
+    <p>
+      {c.intro} <a href="#profile">{site.short_name}</a>. {c.stance}
+    </p>
+  </div>
+  <div
+    data-wheel="head"
+    class="wheel large"
+    role="slider"
+    tabindex="0"
+    aria-label={c.wheelHead}
+    aria-valuemin="-118"
+    aria-valuemax="118"
+    aria-valuenow="-52"
+  ></div>
+  <div
+    data-wheel="ear"
+    class="wheel"
+    role="slider"
+    tabindex="0"
+    aria-label={c.wheelEar}
+    aria-valuemin="-118"
+    aria-valuemax="118"
+    aria-valuenow="30"
+  ></div>
+  <div
+    data-wheel="paw"
+    class="wheel"
+    role="slider"
+    tabindex="0"
+    aria-label={c.wheelPaw}
+    aria-valuemin="-118"
+    aria-valuemax="118"
+    aria-valuenow="54"
+  ></div>
+  <div
+    data-ear
+    class="ear"
+    role="slider"
+    tabindex="0"
+    aria-orientation="vertical"
+    aria-label={c.pullEar}
+    aria-valuemin="26"
+    aria-valuemax="100"
+    aria-valuenow="86"
+  ></div>
+  <div
+    data-paw
+    class="paw"
+    role="slider"
+    tabindex="0"
+    aria-orientation="vertical"
+    aria-label={c.hand}
+    aria-valuemin="-69"
+    aria-valuemax="60"
+    aria-valuenow="45"
+  ></div>
+  <div class="foot" data-foot>
+    <p data-cue aria-live="polite">
+      {c.pull.replace('{name}', c.defaultName)}
+    </p>
+    <button type="button" data-play>
+      {c.play}
+    </button>
+    <button type="button" data-over hidden>
+      {c.over}
+    </button>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Plan />
+
+<style>
+  .bench {
+    position: relative;
+    height: calc(100svh - var(--header-height));
+    min-height: 540px;
+    background: #cbe7e4;
+    color: #17191c;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  canvas,
+  picture img,
+  .board {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  picture img {
+    object-fit: contain;
+    object-position: 70% bottom;
+  }
+  .bench:not([data-ready]) :is(.foot, .board, .ear, .paw, .wheel) {
+    visibility: hidden;
+  }
+  :global(.no-js) .bench picture img {
+    object-position: center bottom;
+  }
+  .bench :global(canvas) {
+    object-fit: cover;
+    object-position: 70% 100%;
+  }
+  .bench:not([data-ready]) canvas {
+    opacity: 0;
+  }
+  .board {
+    touch-action: pan-y;
+    cursor: grab;
+  }
+  .bench[data-pulling] .board {
+    cursor: grabbing;
+  }
+  .board:focus-visible {
+    outline-offset: -8px;
+    outline-color: #2148c7;
+  }
+  .paw,
+  .ear,
+  .wheel {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    touch-action: none;
+    cursor: grab;
+  }
+  .ear {
+    width: 60px;
+    height: 60px;
+    cursor: move;
+  }
+  .wheel {
+    width: 52px;
+    height: 52px;
+    cursor: ew-resize;
+  }
+  .wheel.large {
+    width: 92px;
+    height: 92px;
+  }
+  .bench[data-cutting] .paw {
+    cursor: grabbing;
+  }
+  .words {
+    position: absolute;
+    left: var(--page-edge);
+    top: clamp(1.6rem, 8svh, 5rem);
+    width: min(43vw, 44rem);
+    pointer-events: none;
+  }
+  .words a {
+    pointer-events: auto;
+    font-weight: 700;
+  }
+  h1 {
+    font: 680 min(7.1vw, 14.5svh) / 0.93 var(--font-body);
+    letter-spacing: -0.056em;
+    margin-left: -0.05em;
+    white-space: nowrap;
+  }
+  .words p {
+    margin-top: clamp(1.1rem, 3.6svh, 2.1rem);
+    max-width: 24em;
+    font-size: clamp(1.06rem, 1.36vw, 1.42rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .foot {
+    position: absolute;
+    inset: auto 0 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 74px;
+    padding: 0 var(--page-edge);
+    pointer-events: none;
+  }
+  [data-cue] {
+    margin-right: auto;
+    font-weight: 700;
+    font-size: clamp(1.15rem, 1.6vw, 1.6rem);
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+  }
+  button {
+    min-height: 48px;
+    padding: 0 1.15rem;
+    border: 0;
+    border-radius: 3px;
+    background: #17191c;
+    color: #fff;
+    font-weight: 650;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  button:hover {
+    background: #2148c7;
+  }
+  [data-over] {
+    background: none;
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.26em;
+  }
+  [data-over]:hover {
+    background: #17191c1c;
+  }
+  @media (max-width: 859px) {
+    .bench picture img {
+      top: auto;
+      height: calc(100% - 7rem);
+      object-position: center bottom;
+    }
+    .bench {
+      min-height: 640px;
+    }
+    .words {
+      top: 1.2rem;
+      right: var(--page-edge);
+      width: auto;
+    }
+    h1 {
+      font-size: min(14.4vw, 6rem);
+    }
+    .words p {
+      margin-top: 0.8rem;
+      font-size: 1.06rem;
+      line-height: 1.38;
+    }
+    .foot {
+      flex-wrap: wrap;
+      gap: 0 0.5rem;
+      min-height: 0;
+      padding-block: 0.7rem 0.8rem;
+    }
+    [data-cue] {
+      flex-basis: 100%;
+      margin-bottom: 0.5rem;
+      font-size: 1.12rem;
+    }
+  }
+</style>
+
+<script>
+  import { home } from './home';
+  import { Maker } from './maker';
+  import { plan } from './plan';
+  import { start } from './table';
+  const maker = new Maker(document.querySelector<HTMLInputElement>('#table-name')!.defaultValue);
+  start(document.querySelector<HTMLElement>('[data-bench]')!, maker);
+  plan(document.querySelector<HTMLElement>('[data-plan]')!, maker);
+  home(document.querySelector<HTMLElement>('[data-home]')!, maker);
+</script>

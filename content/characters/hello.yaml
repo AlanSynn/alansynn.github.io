@@ -1,0 +1,53 @@
+name: A Hello of Your Own
+summary: Invent a greeting with your hand. Lend it to a rabbit, a bird and a little robot.
+gesture: Draw a wave over Bori, then give the same wave to another character.
+accent: '#1751db'
+bridge: >-
+  The rabbit’s ears settle late. The robot’s joints stop short.
+  I want you to be able to decide whether the gesture still belongs to
+  the character, even when you can’t say which detail makes it work.
+question: How much of a gesture belongs to the body that performs it?
+test: >-
+  I’d ask people to invent a greeting for one character and direct it again
+  in a second body. I’d compare a version that follows the hand exactly
+  with one that preserves a moment the maker chose, like a pause before
+  a wave. Could someone who saw the original recognize the character in
+  either take? I’d look closely at the times the maker and the viewer
+  disagree.
+copy:
+  first: How would
+  middle: your character
+  last: say
+  word: hello?
+  intro: I’m {name}. I build tools so anyone can invent a character and give it a way of moving all its own.
+  cast: Give the same greeting to
+  bori: Bori
+  pip: Pip
+  kit: Kit
+  rabbit: Rabbit with one floppy ear and a blue mailbag
+  bird: Little blue bird with a yellow bill
+  robot: Pocket robot with a glass face
+  draw: Drag across {name} to wave
+  drawMore: Drag across {name} to perform a greeting. Use the arrow keys to wave, or press Enter to replay.
+  wave: Wave to {name}
+  audition: Try another body
+  recording: Take your time
+  send: Copy greeting link
+  copied: Link copied
+  manual: Copy this link
+  replay: Replay
+  pause: Pause
+  reset: Start over
+  live: Your hand is leading. Release to watch it back.
+  yours: Your greeting, performed by {name}.
+  received: Someone sent you a wave.
+  firstTake: See what follows the hand.
+  compare: One gesture, three bodies.
+  explain: >-
+    I kept the timing of the hand. Bori’s ear follows through, Pip has
+    a short wing, and Kit has a stop at the elbow. Look at the instant
+    they change direction.
+  scrub: Find a moment in the greeting
+  save: Save the poses
+  printTitle: One gesture, three bodies
+  printNote: Alan Synn · alansynn.com

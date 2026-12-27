@@ -5,198 +5,205 @@ import { mkdir, writeFile, access, copyFile } from 'node:fs/promises';
 import { spawn, execFileSync } from 'node:child_process';
 import { once } from 'node:events';
 import { fileURLToPath } from 'node:url';
+import { characterShots } from './character-shots.mjs';
 
 const origin = process.env.PREVIEW_URL || 'http://localhost:4321';
 if (!['localhost', '127.0.0.1'].includes(new URL(origin).hostname))
   throw new Error('Use a local preview');
 const phone = process.argv.includes('--phone');
+const characters = process.argv.includes('--characters');
+const collection = characters ? 'characters' : 'directions';
 const suffix = phone ? '-phone' : '';
 const cache = fileURLToPath(
-  new URL('../node_modules/.cache/direction-tour' + suffix + '/', import.meta.url),
+  new URL(
+    '../node_modules/.cache/' + (characters ? 'character' : 'direction') + '-tour' + suffix + '/',
+    import.meta.url,
+  ),
 );
-const destination = new URL('../public/directions/tour' + suffix + '.mp4', import.meta.url);
+const destination = new URL('../public/' + collection + '/tour' + suffix + '.mp4', import.meta.url);
 const fps = 25;
-const duration = 4 * fps;
 const ease = (t) => t * t * (3 - 2 * t);
 const plus = ([x, y], u, v) => [x + u, y + v];
 
-const shots = {
-  async equal({ point, move, click }) {
-    await move(19, await point('[data-side="1"] .choose'));
-    await click();
-    await move(42, await point('#silks .trade'));
-    await click();
-    await move(69, await point('#silks .paths'));
-    await click();
-  },
-  async after({ point, move, click, dragTo }) {
-    const slider = '#skyline input[name=now]';
-    await move(20, await point(slider, 0, 0.29));
-    await dragTo(52, await point(slider, 0, 0.72));
-    await move(68, await point('#skyline .take'));
-    await click();
-    await move(91, await point('#skyline .go'));
-  },
-  async duet({ point, move, click }) {
-    await move(15, await point('.duet .lead'));
-    await click();
-    await move(45, await point('.duet .offer'));
-    await click();
-  },
-  async signal({ point, move, click }) {
-    await move(15, await point('.signals .send-wave'));
-    await click();
-  },
-  async spark({ point, move, drag, page }) {
-    const flower = '[data-night] [data-pad]';
-    const p = await point(flower);
-    const radius = phone ? 140 : 258;
-    await move(17, p);
-    await drag(41, (t) => {
-      const angle = 0.65 + 1.18 * Math.sin(t * 3.5);
-      return plus(p, radius * t * Math.cos(angle), -radius * t * Math.sin(angle));
-    });
-    if ((await page.locator('[data-night]').getAttribute('data-state')) === 'still')
-      throw new Error('The flower did not take the new stroke.');
-  },
-  async puppet({ point, move, click, drag }) {
-    const grip = '[data-stage="first"] [data-grip]';
-    const sock = await point(grip);
-    await move(12, sock);
-    const reach = phone ? 96 : 188;
-    const lift = phone ? 210 : 365;
-    await drag(45, (t) =>
-      plus(
-        sock,
-        -reach * Math.sin(t * 2 * Math.PI),
-        -lift * Math.sin(t * Math.PI * 0.82) - 0.18 * lift * Math.sin(t * 4 * Math.PI),
-      ),
-    );
-    if (phone) await move(51, await point(grip));
-    await click();
-  },
-  async proof({ point, move, click, dragTo }) {
-    const sheet = '[data-wave] [data-stage]';
-    const left = await point(sheet, 0, 0.08, 0.61);
-    const right = await point(sheet, 0, 0.94, 0.61);
-    await move(10, left);
-    await dragTo(35, right);
-    await dragTo(59, left);
-    await move(73, await point('[data-unfold]'));
-    await click();
-  },
-  async return({ point, move, click, until, page }) {
-    // The 25 cm pendulum crosses the line roughly twice a second.
-    const line = await point(
-      '[data-hero] [data-tap]',
-      0,
-      phone ? 0.57 : 0.715,
-      phone ? 0.76 : 0.88,
-    );
-    await move(7, line);
-    for (let pass = 0; pass < 8; pass++) {
-      await until(7 + Math.round(pass * Math.PI * Math.sqrt(25 / 981) * fps));
-      await click();
-    }
-    if (!(await page.locator('[data-hero] [data-again]').isVisible()))
-      throw new Error('The taps did not bring the shadow into step.');
-  },
-  async glance({ point, move, click }) {
-    await move(18, await point('[data-land]', 0, 0.51, 0.47));
-    await click();
-    await move(42, await point('[data-trace]'));
-    await click();
-  },
-  async beside({ point, move, click }) {
-    await move(13, await point('[data-lift]'));
-    await click();
-    await move(52, await point('[data-keep]'));
-    await click();
-    await move(76, await point('#bs-height', 0, 0.09));
-    await click();
-  },
-  async ink({ point, dragTo, move }) {
-    const p = await point('#swim .node', 1);
-    await move(17, p);
-    await dragTo(45, phone ? plus(p, -41, -49) : plus(p, -86, -105));
-    await move(68, await point('#swim .node', 2));
-    const q = await point('#swim .node', 2);
-    await dragTo(92, phone ? plus(q, 55, 12) : plus(q, 115, 28));
-  },
-  async volume({ point, move, click }) {
-    await move(37, await point('[data-apart]'));
-    await click();
-    await move(70, await point('[data-apart]'));
-    await click();
-  },
-  async reel({ point, move, drag, click }) {
-    const hub = await point('.crank');
-    const handle = await point('[data-knob] i');
-    const r = Math.hypot(handle[0] - hub[0], handle[1] - hub[1]);
-    const a = Math.atan2(handle[1] - hub[1], handle[0] - hub[0]);
-    await move(14, handle);
-    await drag(63, (t) => plus(hub, r * Math.cos(a - 6.6 * t), r * Math.sin(a - 6.6 * t)));
-    await move(76, await point('.frame.elephant'));
-    await click();
-  },
-  async linkage({ point, move, dragTo }) {
-    const p = await point('#drafter .handle');
-    await move(15, p);
-    await dragTo(43, plus(p, phone ? 25 : 52, -6));
-    await move(65, await point('#pen-turns', 0, 0.66));
-    await dragTo(89, await point('#pen-turns', 0, 0.42));
-  },
-  async score({ point, move, click, dragTo }) {
-    const p = await point('.handle', 1);
-    await move(15, p);
-    await dragTo(42, plus(p, phone ? 67 : 230, 0));
-    await move(62, await point('button.compare'));
-    await click();
-  },
-  async studio({ point, move, click }) {
-    await move(15, await point('button[data-turn]'));
-    await click();
-    await move(50, await point('label:has(input[name="board"][value="angel"])'));
-    await click();
-    await move(74, await point('button[data-turn]'));
-    await click();
-  },
-  async type({ point, move, dragTo, click, until }) {
-    const p = await point('[data-word]', 1, 0.38, 0.78);
-    await move(15, p);
-    if (phone) {
-      await click();
-      // The expanded word moves the other five targets.
-      await until(61);
-    } else await dragTo(44, plus(p, 0, 230));
-    await move(65, await point('[data-word]', 4));
-    await click();
-  },
-  async lesson({ point, move, dragTo, click }) {
-    const p = await point('[data-handle]');
-    await move(16, p);
-    await dragTo(40, phone ? plus(p, -80, -55) : plus(p, -164, -110));
-    await move(56, await point('[data-pick=left]'));
-    await click();
-  },
-  async fold({ point, move, click, until }) {
-    await move(21, await point('.grip'));
-    await click();
-    await move(41, await point('[data-link]'));
-    await click();
-    await until(62);
-    await move(77, await point('.grip', 1));
-    await click();
-  },
-  async intentions({ point, move, click }) {
-    await move(32, await point('[data-compare]'));
-    await click();
-    await move(61, await point('[data-linger]'));
-    await click();
-  },
-};
+const shots = characters
+  ? characterShots
+  : {
+      async equal({ point, move, click }) {
+        await move(19, await point('[data-side="1"] .choose'));
+        await click();
+        await move(42, await point('#silks .trade'));
+        await click();
+        await move(69, await point('#silks .paths'));
+        await click();
+      },
+      async after({ point, move, click, dragTo }) {
+        const slider = '#skyline input[name=now]';
+        await move(20, await point(slider, 0, 0.29));
+        await dragTo(52, await point(slider, 0, 0.72));
+        await move(68, await point('#skyline .take'));
+        await click();
+        await move(91, await point('#skyline .go'));
+      },
+      async duet({ point, move, click }) {
+        await move(15, await point('.duet .lead'));
+        await click();
+        await move(45, await point('.duet .offer'));
+        await click();
+      },
+      async signal({ point, move, click }) {
+        await move(15, await point('.signals .send-wave'));
+        await click();
+      },
+      async spark({ point, move, drag, page }) {
+        const flower = '[data-night] [data-pad]';
+        const p = await point(flower);
+        const radius = phone ? 140 : 258;
+        await move(17, p);
+        await drag(41, (t) => {
+          const angle = 0.65 + 1.18 * Math.sin(t * 3.5);
+          return plus(p, radius * t * Math.cos(angle), -radius * t * Math.sin(angle));
+        });
+        if ((await page.locator('[data-night]').getAttribute('data-state')) === 'still')
+          throw new Error('The flower did not take the new stroke.');
+      },
+      async puppet({ point, move, click, drag }) {
+        const grip = '[data-stage="first"] [data-grip]';
+        const sock = await point(grip);
+        await move(12, sock);
+        const reach = phone ? 96 : 188;
+        const lift = phone ? 210 : 365;
+        await drag(45, (t) =>
+          plus(
+            sock,
+            -reach * Math.sin(t * 2 * Math.PI),
+            -lift * Math.sin(t * Math.PI * 0.82) - 0.18 * lift * Math.sin(t * 4 * Math.PI),
+          ),
+        );
+        if (phone) await move(51, await point(grip));
+        await click();
+      },
+      async proof({ point, move, click, dragTo }) {
+        const sheet = '[data-wave] [data-stage]';
+        const left = await point(sheet, 0, 0.08, 0.61);
+        const right = await point(sheet, 0, 0.94, 0.61);
+        await move(10, left);
+        await dragTo(35, right);
+        await dragTo(59, left);
+        await move(73, await point('[data-unfold]'));
+        await click();
+      },
+      async return({ point, move, click, until, page }) {
+        // The 25 cm pendulum crosses the line roughly twice a second.
+        const line = await point(
+          '[data-hero] [data-tap]',
+          0,
+          phone ? 0.57 : 0.715,
+          phone ? 0.76 : 0.88,
+        );
+        await move(7, line);
+        for (let pass = 0; pass < 8; pass++) {
+          await until(7 + Math.round(pass * Math.PI * Math.sqrt(25 / 981) * fps));
+          await click();
+        }
+        if (!(await page.locator('[data-hero] [data-again]').isVisible()))
+          throw new Error('The taps did not bring the shadow into step.');
+      },
+      async glance({ point, move, click }) {
+        await move(18, await point('[data-land]', 0, 0.51, 0.47));
+        await click();
+        await move(42, await point('[data-trace]'));
+        await click();
+      },
+      async beside({ point, move, click }) {
+        await move(13, await point('[data-lift]'));
+        await click();
+        await move(52, await point('[data-keep]'));
+        await click();
+        await move(76, await point('#bs-height', 0, 0.09));
+        await click();
+      },
+      async ink({ point, dragTo, move }) {
+        const p = await point('#swim .node', 1);
+        await move(17, p);
+        await dragTo(45, phone ? plus(p, -41, -49) : plus(p, -86, -105));
+        await move(68, await point('#swim .node', 2));
+        const q = await point('#swim .node', 2);
+        await dragTo(92, phone ? plus(q, 55, 12) : plus(q, 115, 28));
+      },
+      async volume({ point, move, click }) {
+        await move(37, await point('[data-apart]'));
+        await click();
+        await move(70, await point('[data-apart]'));
+        await click();
+      },
+      async reel({ point, move, drag, click }) {
+        const hub = await point('.crank');
+        const handle = await point('[data-knob] i');
+        const r = Math.hypot(handle[0] - hub[0], handle[1] - hub[1]);
+        const a = Math.atan2(handle[1] - hub[1], handle[0] - hub[0]);
+        await move(14, handle);
+        await drag(63, (t) => plus(hub, r * Math.cos(a - 6.6 * t), r * Math.sin(a - 6.6 * t)));
+        await move(76, await point('.frame.elephant'));
+        await click();
+      },
+      async linkage({ point, move, dragTo }) {
+        const p = await point('#drafter .handle');
+        await move(15, p);
+        await dragTo(43, plus(p, phone ? 25 : 52, -6));
+        await move(65, await point('#pen-turns', 0, 0.66));
+        await dragTo(89, await point('#pen-turns', 0, 0.42));
+      },
+      async score({ point, move, click, dragTo }) {
+        const p = await point('.handle', 1);
+        await move(15, p);
+        await dragTo(42, plus(p, phone ? 67 : 230, 0));
+        await move(62, await point('button.compare'));
+        await click();
+      },
+      async studio({ point, move, click }) {
+        await move(15, await point('button[data-turn]'));
+        await click();
+        await move(50, await point('label:has(input[name="board"][value="angel"])'));
+        await click();
+        await move(74, await point('button[data-turn]'));
+        await click();
+      },
+      async type({ point, move, dragTo, click, until }) {
+        const p = await point('[data-word]', 1, 0.38, 0.78);
+        await move(15, p);
+        if (phone) {
+          await click();
+          // The expanded word moves the other five targets.
+          await until(61);
+        } else await dragTo(44, plus(p, 0, 230));
+        await move(65, await point('[data-word]', 4));
+        await click();
+      },
+      async lesson({ point, move, dragTo, click }) {
+        const p = await point('[data-handle]');
+        await move(16, p);
+        await dragTo(40, phone ? plus(p, -80, -55) : plus(p, -164, -110));
+        await move(56, await point('[data-pick=left]'));
+        await click();
+      },
+      async fold({ point, move, click, until }) {
+        await move(21, await point('.grip'));
+        await click();
+        await move(41, await point('[data-link]'));
+        await click();
+        await until(62);
+        await move(77, await point('.grip', 1));
+        await click();
+      },
+      async intentions({ point, move, click }) {
+        await move(32, await point('[data-compare]'));
+        await click();
+        await move(61, await point('[data-linger]'));
+        await click();
+      },
+    };
 
-async function film(browser, slug) {
+async function film(browser, slug, duration) {
   const page = await browser.newPage({
     viewport: phone ? { width: 390, height: 844 } : { width: 1440, height: 900 },
     deviceScaleFactor: phone ? 2 : 0.8,
@@ -211,10 +218,33 @@ async function film(browser, slug) {
     const time = new Date();
     await page.clock.install({ time });
     await page.clock.pauseAt(new Date(time.getTime() + 1000));
-    const response = await page.goto(origin + '/directions/' + slug + '/', {
+    const response = await page.goto(origin + '/' + collection + '/' + slug + '/', {
       waitUntil: 'networkidle',
+      timeout: 90000,
     });
     if (!response?.ok()) throw new Error(slug + ' returned ' + response?.status());
+    await page.addStyleTag({ content: 'astro-dev-toolbar{display:none!important}' });
+    if (characters && slug === 'hello')
+      await page.locator('[data-renderer="studio"]').waitFor({ state: 'attached', timeout: 60000 });
+    if (characters && slug === 'stage') {
+      // Sculpting runs on real worker clocks. Advance the paused document
+      // clock too, so the page can finish loading before its first shot.
+      const deadline = Date.now() + 90000;
+      while (!(await page.locator('[data-film][data-live]').count())) {
+        if (
+          errors.length ||
+          Date.now() > deadline ||
+          (await page.locator('[data-film][data-still]').count())
+        ) {
+          throw new Error(
+            errors.join('\n') ||
+              'The 3D scene could not start. Check WebGL 2 and the sculpting workers.',
+          );
+        }
+        await page.waitForTimeout(240);
+        await page.clock.runFor(16);
+      }
+    }
     await page.evaluate(async (mobile) => {
       document.querySelector('astro-dev-toolbar')?.remove();
       await document.fonts.ready;
@@ -234,15 +264,17 @@ async function film(browser, slug) {
         document.addEventListener(kind, show, true);
     }, phone);
     await page.clock.runFor(
-      slug === 'volume'
-        ? 125
-        : slug === 'ink'
-          ? 40
-          : slug === 'type'
-            ? 2400
-            : slug === 'return'
-              ? 720
-              : 900,
+      characters
+        ? 40
+        : slug === 'volume'
+          ? 125
+          : slug === 'ink'
+            ? 40
+            : slug === 'type'
+              ? 2400
+              : slug === 'return'
+                ? 720
+                : 900,
     );
     const out = spawn(
       'ffmpeg',
@@ -266,7 +298,7 @@ async function film(browser, slug) {
         '-preset',
         'medium',
         '-threads',
-        '4',
+        characters ? '2' : '4',
         '-movflags',
         '+faststart',
         slug + '.mp4',
@@ -330,7 +362,7 @@ async function film(browser, slug) {
     };
     try {
       await until(6);
-      await shots[slug]({ point, until, move, click, drag, dragTo, page });
+      await shots[slug]({ point, until, move, click, down, up, drag, dragTo, page });
       await until(duration);
       if (errors.length) throw new Error(errors.join('\n'));
     } finally {
@@ -341,8 +373,11 @@ async function film(browser, slug) {
     console.log(slug, i + ' frames');
     if (!phone) {
       // Hover previews are separate from the tour so one visitor action only
-      // downloads four seconds of video, even over a slow connection.
-      const preview = new URL('../public/directions/previews/' + slug + '.mp4', import.meta.url);
+      // downloads the requested scene, even over a slow connection.
+      const preview = new URL(
+        '../public/' + collection + '/previews/' + slug + '.mp4',
+        import.meta.url,
+      );
       await mkdir(new URL('.', preview), { recursive: true });
       execFileSync('ffmpeg', [
         '-v',
@@ -384,8 +419,10 @@ function contactSheet(names, columns) {
   const layout = names
     .map((_, i) => (i % columns) * width + '_' + Math.floor(i / columns) * height)
     .join('|');
-  filters.push(tiles + 'xstack=inputs=' + names.length + ':layout=' + layout + ':fill=white');
-  const sheet = fileURLToPath(new URL('../public/directions/sheet.mp4', import.meta.url));
+  filters.push(
+    tiles + 'xstack=inputs=' + names.length + ':layout=' + layout + ':fill=white:shortest=1',
+  );
+  const sheet = fileURLToPath(new URL('../public/' + collection + '/sheet.mp4', import.meta.url));
   execFileSync(
     'ffmpeg',
     [
@@ -421,17 +458,24 @@ const browser = await chromium.launch({
 try {
   const gallery = await browser.newPage();
   await gallery.routeWebSocket(/.*/, () => {});
-  await gallery.goto(origin + '/directions/', { waitUntil: 'domcontentloaded' });
-  const names = await gallery
-    .locator('[data-pick]')
-    .evaluateAll((buttons) => buttons.map((b) => b.dataset.pick));
+  await gallery.goto(origin + '/' + collection + '/', {
+    waitUntil: 'domcontentloaded',
+    timeout: 90000,
+  });
+  const chapters = await gallery.locator('#tour option').evaluateAll((options) =>
+    options.map((option) => ({
+      slug: option.value.split('/').filter(Boolean).at(-1),
+      seconds: Number(option.dataset.seconds),
+    })),
+  );
+  const names = chapters.map((chapter) => chapter.slug);
   const columns = Number(await gallery.locator('button.together').getAttribute('data-columns'));
   await gallery.close();
   if (!names.length) throw new Error('No designs found');
-  const subset = process.argv.slice(2).filter((arg) => arg !== '--phone');
+  const subset = process.argv.slice(2).filter((arg) => arg !== '--phone' && arg !== '--characters');
   for (const slug of subset.length ? subset : names) {
     if (!names.includes(slug) || !shots[slug]) throw new Error('No shot for ' + slug);
-    await film(browser, slug);
+    await film(browser, slug, chapters[names.indexOf(slug)].seconds * fps);
   }
   const missing = [];
   for (const slug of names) {
@@ -465,7 +509,7 @@ try {
     );
     await copyFile(cache + 'tour.mp4', destination);
     if (!phone) contactSheet(names, columns);
-    console.log('Tour assembled · ' + (names.length * duration) / fps + 's');
+    console.log('Tour assembled · ' + chapters.reduce((sum, c) => sum + c.seconds, 0) + 's');
   }
 } finally {
   await browser.close();
