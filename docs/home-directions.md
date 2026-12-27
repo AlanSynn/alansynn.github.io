@@ -24,7 +24,7 @@ node scripts/direction-tour.mjs --characters
 node scripts/direction-tour.mjs --characters --phone
 ```
 
-Commit the resulting files under `public/characters/`.
+Use `--assemble` with either tour command to reuse the cached recordings when changing the video encoding. The player shows the opening frame while the movie loads. Each chapter starts on a keyframe for direct seeking. Commit the resulting files under `public/characters/`.
 
 ## Earlier designs
 

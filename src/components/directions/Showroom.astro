@@ -29,6 +29,7 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
     </select>
   </form>
   <video
+    data-cover={character ? '' : undefined}
     controls
     playsinline
     muted
@@ -159,7 +160,11 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
     e.preventDefault();
     if (!video.src) {
       const portrait = window.matchMedia('(max-aspect-ratio: 4/5)').matches;
-      video.src = portrait ? link.href.replace(/tour\.mp4$/, 'tour-phone.mp4') : link.href;
+      const movie = new URL(link.href);
+      if (portrait) movie.pathname = movie.pathname.replace(/tour\.mp4$/, 'tour-phone.mp4');
+      if (video.hasAttribute('data-cover'))
+        video.poster = movie.pathname.replace(/\.mp4$/, '.jpg') + movie.search;
+      video.src = movie.href;
       if (portrait) {
         video.width = 780;
         video.height = 1688;

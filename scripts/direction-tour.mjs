@@ -12,6 +12,7 @@ if (!['localhost', '127.0.0.1'].includes(new URL(origin).hostname))
   throw new Error('Use a local preview');
 const phone = process.argv.includes('--phone');
 const characters = process.argv.includes('--characters');
+const assembleOnly = process.argv.includes('--assemble');
 const collection = characters ? 'characters' : 'directions';
 const suffix = phone ? '-phone' : '';
 const cache = fileURLToPath(
@@ -22,6 +23,59 @@ const cache = fileURLToPath(
 );
 const destination = new URL('../public/' + collection + '/tour' + suffix + '.mp4', import.meta.url);
 const fps = 25;
+
+// The moving fur and grass can take more bytes than all the other chapters
+// together. Cap the delivery bitrate and keep an exact seek point at each cut.
+function deliverCharacters(chapters) {
+  let at = 0;
+  const starts = chapters.map(({ seconds }) => {
+    const start = at;
+    at += seconds;
+    return start;
+  });
+  const file = fileURLToPath(destination);
+  execFileSync('ffmpeg', [
+    '-v',
+    'error',
+    '-y',
+    '-threads',
+    '3',
+    '-i',
+    cache + 'tour.mp4',
+    '-an',
+    '-c:v',
+    'libx264',
+    '-pix_fmt',
+    'yuv420p',
+    '-crf',
+    '24',
+    '-preset',
+    'slow',
+    '-threads',
+    '4',
+    '-maxrate',
+    '2400k',
+    '-bufsize',
+    '3200k',
+    '-force_key_frames',
+    starts.join(','),
+    '-movflags',
+    '+faststart',
+    file,
+  ]);
+  execFileSync('ffmpeg', [
+    '-v',
+    'error',
+    '-y',
+    '-i',
+    file,
+    '-frames:v',
+    '1',
+    '-q:v',
+    '4',
+    file.replace(/\.mp4$/, '.jpg'),
+  ]);
+}
 const ease = (t) => t * t * (3 - 2 * t);
 const plus = ([x, y], u, v) => [x + u, y + v];
 
@@ -472,8 +526,12 @@ try {
   const columns = Number(await gallery.locator('button.together').getAttribute('data-columns'));
   await gallery.close();
   if (!names.length) throw new Error('No designs found');
-  const subset = process.argv.slice(2).filter((arg) => arg !== '--phone' && arg !== '--characters');
-  for (const slug of subset.length ? subset : names) {
+  const subset = process.argv
+    .slice(2)
+    .filter((arg) => !['--phone', '--characters', '--assemble'].includes(arg));
+  if (assembleOnly && subset.length)
+    throw new Error('Use --assemble alone or name the shots to record.');
+  for (const slug of assembleOnly ? [] : subset.length ? subset : names) {
     if (!names.includes(slug) || !shots[slug]) throw new Error('No shot for ' + slug);
     await film(browser, slug, chapters[names.indexOf(slug)].seconds * fps);
   }
@@ -486,6 +544,8 @@ try {
       missing.push(slug);
     }
   }
+  if (missing.length && assembleOnly)
+    throw new Error('Missing recordings for ' + missing.join(', '));
   if (missing.length) console.log('Capture remaining shots to assemble tour:', missing.join(', '));
   else {
     await writeFile(cache + 'shots.txt', names.map((name) => 'file ' + name + '.mp4').join('\n'));
@@ -507,7 +567,8 @@ try {
       ],
       { cwd: cache },
     );
-    await copyFile(cache + 'tour.mp4', destination);
+    if (characters) deliverCharacters(chapters);
+    else await copyFile(cache + 'tour.mp4', destination);
     if (!phone) contactSheet(names, columns);
     console.log('Tour assembled · ' + chapters.reduce((sum, c) => sum + c.seconds, 0) + 's');
   }
