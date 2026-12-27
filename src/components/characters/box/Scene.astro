@@ -1,0 +1,441 @@
+---
+import { characters, site } from '@/lib/data';
+import Drawings from './Drawings.astro';
+const { copy: c } = characters.box;
+const [before, after] = c.intro.split('{name}');
+// A small word stays with the one after it.
+const headline = c.headline.replace(/ (a|in) /g, ' $1\u00a0');
+const stills = '/characters/box/';
+---
+
+<section class="film" data-film data-who="bori" data-side="front" aria-labelledby="box-title">
+  <div class="stage" data-stage>
+    <div class="mark start" data-mark></div>
+    <div class="mark front" data-mark></div>
+    <div class="mark back" data-mark></div>
+    <picture>
+      <source
+        media="(max-width: 720px) and (max-aspect-ratio: 4/3), (max-aspect-ratio: 1/1)"
+        srcset={stills + 'tall.webp'}
+      />
+      <img src={stills + 'wide.webp'} alt={c.picture} loading="lazy" />
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="turner" data-turner></div>
+    <div class="pad" data-pad></div>
+    <button class="paw" type="button" data-paw aria-label={c.paw}></button>
+    <div class="size" aria-hidden="true" data-label>
+      <span>{c.wait}</span>
+      <b data-size></b>
+    </div>
+    <div
+      class="end"
+      data-end
+      role="slider"
+      tabindex="0"
+      aria-label={c.end}
+      aria-valuemin="0"
+      aria-valuemax="6"
+      aria-valuenow="0"
+    >
+      <svg width="24" height="24" viewBox="0 0 26 26" aria-hidden="true">
+        <path
+          d="M9 7 3 13 9 19M17 7 23 13 17 19M4 13H22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </svg>
+    </div>
+    <div class="ring" data-ring></div>
+    <div
+      class="crank"
+      data-crank
+      role="slider"
+      tabindex="0"
+      aria-label={c.crank}
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    ></div>
+  </div>
+  <div class="words" data-paper>
+    <h1 id="box-title">{headline}</h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="words night" data-night aria-hidden="true">
+    <b class="h1">{headline}</b>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="foot">
+    <p data-line role="status"></p>
+    <button type="button" data-flip>
+      {c.see_back}
+    </button>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Drawings />
+
+<script>
+  import './box';
+</script>
+
+<style>
+  .film {
+    --tall: max(var(--least, 420px), calc(100svh - var(--header-height)));
+    --unit: min(var(--tall), 58vw);
+    position: relative;
+    height: var(--tall);
+    background: #0c1b14;
+    color: #16241d;
+    overflow: hidden;
+  }
+  .stage,
+  picture,
+  img,
+  canvas,
+  .turner {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .stage {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  /* The finished picture is for everybody who cannot see the box itself. */
+  picture {
+    display: none;
+  }
+  :global(.no-js) picture,
+  [data-still] picture {
+    display: block;
+  }
+  :global(.no-js) .film,
+  .film[data-still] {
+    background: #cdc5b6;
+  }
+  img {
+    object-fit: cover;
+  }
+  canvas {
+    opacity: 0;
+    transition: opacity 0.5s;
+  }
+  [data-live] canvas {
+    opacity: 1;
+  }
+  .film:not([data-live]) :is(.turner, .pad, .paw, .size, .end, .ring, .crank, .foot) {
+    visibility: hidden;
+  }
+  /* This point of the clearing appears here, and one unit is this wide. */
+  .mark {
+    position: absolute;
+    height: 0;
+  }
+  .start {
+    --point: -0.05 0.93 0;
+    --from: 0 0.05 1;
+    --far: 9;
+    left: 53%;
+    top: 50%;
+    width: max(calc(var(--tall) * 0.52), 30vw);
+  }
+  .front {
+    --point: -0.165 0.38 -0.55;
+    --from: 0.44 0.24 0.9;
+    --far: 11;
+    left: 64.5%;
+    top: 48%;
+    width: calc(var(--unit) * 0.2);
+  }
+  .back {
+    --point: -0.165 0.16 -0.9;
+    --from: 0.41 0.27 -0.9;
+    --far: 10;
+    left: 69%;
+    top: 47.5%;
+    width: calc(var(--unit) * 0.272);
+  }
+
+  .words {
+    position: absolute;
+    left: var(--page-edge);
+    top: clamp(1.2rem, 4.2svh, 2.8rem);
+    width: min(29vw, 34rem);
+    pointer-events: none;
+  }
+  h1,
+  .h1 {
+    display: block;
+    margin: 0;
+    font: 650 min(5.7vw, calc(var(--tall) * 0.115)) / 0.97 var(--font-body);
+    letter-spacing: -0.048em;
+    text-wrap: balance;
+  }
+  .words p {
+    margin-top: 1.1rem;
+    max-width: 22.5rem;
+    font-size: clamp(1.05rem, 1.25vw, 1.42rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .night {
+    color: #fff8ea;
+  }
+  /* Small type would get lost in the fur. */
+  .night p {
+    transition: opacity 0.3s;
+  }
+  [data-live] .night p {
+    opacity: 0;
+  }
+  .film:not([data-live]) [data-paper],
+  :global(.no-js) .night,
+  [data-still] .night {
+    visibility: hidden;
+  }
+  :global(.no-js) .film [data-paper],
+  .film[data-still] [data-paper] {
+    visibility: visible;
+  }
+
+  .turner {
+    touch-action: pan-y;
+    cursor: grab;
+  }
+  [data-turning] .turner {
+    cursor: grabbing;
+  }
+  .pad {
+    position: absolute;
+    touch-action: none;
+    cursor: grab;
+  }
+  [data-hand] .pad {
+    cursor: grabbing;
+  }
+  .film:not([data-side='front'], [data-hand]) :is(.pad, .paw),
+  [data-away] :is(.crank, .ring) {
+    visibility: hidden;
+  }
+  .film:not([data-out]) :is(.pad, .paw, .crank) {
+    pointer-events: none;
+  }
+  .paw,
+  .end {
+    position: absolute;
+    left: -36px;
+    top: -36px;
+    width: 72px;
+    height: 72px;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+    touch-action: none;
+  }
+  .paw {
+    pointer-events: none;
+  }
+  .crank {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 50%;
+    touch-action: none;
+    cursor: grab;
+  }
+  [data-cranking] .crank {
+    cursor: grabbing;
+  }
+  :is(.paw, .crank, .end):focus-visible {
+    outline: 3px solid #fff8ea;
+    outline-offset: -4px;
+    box-shadow: 0 0 0 3px #16241d;
+  }
+  /* A quiet ring says where to take hold. It is gone as soon as somebody did. */
+  .ring {
+    position: absolute;
+    left: -34px;
+    top: -34px;
+    width: 68px;
+    height: 68px;
+    pointer-events: none;
+  }
+  .ring::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 2.5px solid #16241d;
+    border-radius: 50%;
+    box-shadow:
+      0 0 0 2.5px #fff8ea,
+      inset 0 0 0 2.5px #fff8ea;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  [data-out]:not([data-used]) .ring::before {
+    opacity: 1;
+  }
+
+  /* The wait, on the wood beside the discs. */
+  .size {
+    position: absolute;
+    left: 0;
+    top: -0.7em;
+    display: grid;
+    font-size: clamp(1.02rem, 1.4vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.24;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    pointer-events: none;
+  }
+  .size,
+  .end {
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .film:not([data-side='back']) .end {
+    visibility: hidden;
+  }
+  [data-side='back'] :is(.size:not([data-behind]), .end) {
+    opacity: 1;
+  }
+  .end {
+    cursor: grab;
+  }
+  [data-pull] .end {
+    cursor: grabbing;
+  }
+  .end svg {
+    position: absolute;
+    inset: 16px;
+    width: 40px;
+    height: 40px;
+    padding: 8px;
+    border-radius: 50%;
+    background: #16241d;
+    color: #fff8ea;
+  }
+
+  .foot {
+    position: absolute;
+    left: var(--page-edge);
+    bottom: clamp(1.1rem, 4svh, 2.6rem);
+    width: min(29vw, 34rem);
+    display: grid;
+    justify-items: start;
+    gap: 1rem;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.5s;
+  }
+  [data-out] .foot {
+    opacity: 1;
+  }
+  .foot p {
+    /* Behind the box its crank reaches this far. */
+    max-width: 13.4em;
+    font-size: clamp(1.25rem, 1.75vw, 1.95rem);
+    font-weight: 650;
+    line-height: 1.22;
+    letter-spacing: -0.022em;
+    text-wrap: balance;
+  }
+  button:not(.paw) {
+    min-height: 46px;
+    padding: 0 1.15rem;
+    border: 0;
+    border-radius: 4px;
+    background: #16241d;
+    color: #fff8ea;
+    font-weight: 650;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  button:not(.paw):hover {
+    background: #12665a;
+  }
+  @media (max-width: 720px) and (max-aspect-ratio: 4/3), (max-aspect-ratio: 1/1) {
+    .film {
+      --least: 560px;
+      --unit: min(calc(var(--tall) * 0.62), 100vw);
+    }
+    .words {
+      right: var(--page-edge);
+      width: auto;
+      top: 1.1rem;
+    }
+    h1,
+    .h1 {
+      font-size: min(13.6vw, calc(var(--tall) * 0.082));
+    }
+    .words p {
+      margin-top: 0.6rem;
+      max-width: 23em;
+      font-size: 1.05rem;
+      line-height: 1.36;
+    }
+    .start {
+      --point: 0.66 0.93 0;
+      left: 52%;
+      width: max(calc(var(--tall) * 0.52), 54vw);
+    }
+    .front {
+      --from: 0.56 0.25 0.83;
+      left: 47%;
+      top: 57%;
+      width: calc(var(--unit) * 0.192);
+    }
+    .back {
+      left: 53%;
+      top: 58%;
+      width: calc(var(--unit) * 0.21);
+    }
+    .foot {
+      right: var(--page-edge);
+      bottom: 0.9rem;
+      width: auto;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 0.8rem;
+    }
+    .foot p {
+      min-height: 2.5em;
+      font-size: 1.16rem;
+    }
+    .end {
+      left: -30px;
+      top: -30px;
+      width: 60px;
+      height: 60px;
+    }
+    .end svg {
+      inset: 13px;
+      width: 34px;
+      height: 34px;
+      padding: 7px;
+    }
+    .size {
+      max-width: 6.4em;
+      font-size: 0.95rem;
+      white-space: normal;
+    }
+  }
+</style>

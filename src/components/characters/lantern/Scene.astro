@@ -1,0 +1,297 @@
+---
+import { characters, site } from '@/lib/data';
+import Drawing from './Drawing.astro';
+const { copy: c } = characters.lantern;
+const [before, after] = c.intro.split('{name}');
+const stills = '/characters/lantern/';
+const weights = [
+  ['mo', c.weight_mo],
+  ['bori', c.weight_bori],
+];
+---
+
+<section class="film" data-film aria-labelledby="lantern-title">
+  <div class="stage" data-stage>
+    <div class="mark" data-mark></div>
+    <picture>
+      <source media="(max-width: 720px), (max-aspect-ratio: 1/1)" srcset={stills + 'tall.webp'} />
+      <img src={stills + 'wide.webp'} alt={c.picture} fetchpriority="high" />
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <button class="lamp" type="button" data-lamp aria-label={c.lamp}></button>
+    {weights.map(([who, label]) => (
+      <div
+        class="weight"
+        data-weight={who}
+        role="slider"
+        tabindex="0"
+        aria-label={label}
+        aria-valuemin="0"
+        aria-valuemax="100"
+        aria-valuenow="0"
+      >
+        <svg width="96" height="96" viewBox="-48 -48 96 96" aria-hidden="true">
+          <path d="M-31-7-38 0-31 7M31-7 38 0 31 7" />
+        </svg>
+        <b />
+      </div>
+    ))}
+  </div>
+  <div class="words">
+    <h1 id="lantern-title">{c.headline}</h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="foot" data-foot>
+    <p data-line role="status"></p>
+    <button type="button" data-swap>
+      {c.swap}
+    </button>
+    <button type="button" data-hold class="main">
+      {c.hold}
+    </button>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Drawing say={c} />
+
+<script>
+  import './lantern';
+</script>
+
+<style>
+  .film {
+    --tall: max(560px, calc(100svh - var(--header-height)));
+    position: relative;
+    height: var(--tall);
+    background: #040a0c;
+    color: #fff;
+    overflow: hidden;
+  }
+  .stage,
+  picture,
+  img,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .stage {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    touch-action: pan-y;
+  }
+  img {
+    object-fit: cover;
+  }
+  canvas {
+    opacity: 0;
+    transition: opacity 0.45s;
+  }
+  [data-live] canvas {
+    opacity: 1;
+  }
+  /* By day the words at the bottom stand on grass. */
+  .stage::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: 8rem;
+    background: linear-gradient(transparent, #040a0cc0);
+    pointer-events: none;
+  }
+  /* This point of the clearing appears here, and one unit is this wide. */
+  .mark {
+    --point: 0.9 0 0;
+    --nose: -0.42 0.93 0.05;
+    --from: 0 0.14 1;
+    --far: 8;
+    --start: 0.64 1.36;
+    --reach: 0.42;
+    --hang: 0.235;
+    position: absolute;
+    left: 71%;
+    top: 91%;
+    width: calc(var(--tall) * 0.35);
+    height: 0;
+  }
+  .words {
+    position: absolute;
+    inset: clamp(1.1rem, 3.6svh, 2.4rem) var(--page-edge) auto;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 23rem);
+    justify-content: space-between;
+    align-items: start;
+    gap: 2rem;
+    pointer-events: none;
+  }
+  h1 {
+    margin: 0;
+    font: 650 min(5.85vw, 12.4svh) / 0.98 var(--font-body);
+    letter-spacing: -0.048em;
+  }
+  .words p {
+    padding-top: 0.7rem;
+    font-size: clamp(1.05rem, 1.3vw, 1.5rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .film:not([data-live]) :is(.lamp, .weight, .foot button) {
+    visibility: hidden;
+  }
+  /* The light is the pointer, until somebody leaves it hanging somewhere. */
+  @media (hover: hover) and (pointer: fine) {
+    [data-live]:not([data-free]) :is(.stage, .lamp) {
+      cursor: none;
+    }
+  }
+  .lamp {
+    position: absolute;
+    left: -58px;
+    top: -70px;
+    width: 116px;
+    height: 140px;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    touch-action: none;
+    cursor: grab;
+  }
+  .weight {
+    position: absolute;
+    left: -30px;
+    top: -30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    pointer-events: none;
+    touch-action: none;
+    cursor: grab;
+  }
+  .weight[data-lit] {
+    pointer-events: auto;
+  }
+  .weight:active {
+    cursor: grabbing;
+  }
+  .weight svg {
+    position: absolute;
+    inset: -18px;
+    rotate: var(--way, 0rad);
+    fill: none;
+    stroke: #fff;
+    stroke-width: 3.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    filter: drop-shadow(0 0 2px #000);
+  }
+  .weight b {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(
+      max(calc(-50% + var(--nx, 0) * (50% + 30px)), calc(6px - var(--x, 0px))),
+      calc(-50% + var(--ny, 1) * (50% + 30px))
+    );
+    padding: 0.1rem 0.45rem;
+    border-radius: 3px;
+    background: #040a0cc9;
+    font-size: 1.06rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .weight :is(svg, b) {
+    opacity: 0;
+    transition: opacity 0.25s;
+    pointer-events: none;
+  }
+  [data-used] .weight:is([data-lit], :focus-visible) :is(svg, b) {
+    opacity: 1;
+  }
+  :is(.lamp, .weight):focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -4px;
+  }
+  .foot {
+    position: absolute;
+    inset: auto var(--page-edge) clamp(0.7rem, 2svh, 1.4rem);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    pointer-events: none;
+  }
+  .foot p {
+    margin-right: auto;
+    font-size: clamp(1.12rem, 1.5vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  .foot button {
+    min-height: 46px;
+    padding: 0 1.1rem;
+    border: 1px solid #ffffff70;
+    border-radius: 4px;
+    background: #040a0c80;
+    color: #fff;
+    font-weight: 650;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  .foot button:hover {
+    background: #ffffff1f;
+  }
+  .foot .main {
+    border-color: #fff;
+    background: #fff;
+    color: #101a15;
+  }
+  .foot .main:hover {
+    background: #ffe3b0;
+    border-color: #ffe3b0;
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .words {
+      display: block;
+    }
+    h1 {
+      font-size: min(14.2vw, 8svh);
+    }
+    .words p {
+      max-width: 23em;
+      padding-top: 0.55rem;
+      font-size: 1.05rem;
+      line-height: 1.36;
+    }
+    .mark {
+      --nose: -0.15 1.3 0.08;
+      --start: 0.6 1.38;
+      --reach: 0.46;
+      --hang: 0.36;
+      left: 81.5%;
+      top: 80%;
+      width: min(calc(var(--tall) * 0.165), 32vw);
+    }
+    .foot {
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .foot p {
+      flex-basis: 100%;
+      min-height: 2.6em;
+      font-size: 1.08rem;
+    }
+    .foot button {
+      flex: 1;
+      padding: 0 0.6rem;
+    }
+  }
+</style>

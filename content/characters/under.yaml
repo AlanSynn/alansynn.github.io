@@ -1,0 +1,71 @@
+name: Under the Clearing
+summary: Bori meets a giant. Under the grass, a board is cut in the shape of the distance between them.
+gesture: Wait with Bori, then pull the wait longer or shorter.
+accent: '#2148c7'
+bridge: >-
+  The flat part looks like waste. Nothing moves there, and it takes the most
+  wood. Cut it short and Mo pulls away. A program that only scores how closely
+  a machine follows a path would cut there first. I want tools that show people
+  what a shorter wait would cost, then let them decide.
+question: Which part of a gesture looks empty to a machine?
+test: >-
+  I’d ask people to fit a finished meeting into a shorter box. Some would see
+  only the board. Others would see both characters move while they cut. I’d
+  compare where each group takes wood away, then ask people who weren’t there
+  whether it is still the same hello.
+copy:
+  headline: How long is a hello?
+  intro: >-
+    I’m {name}. I want anyone who can imagine a character to be able to make
+    it move like itself.
+  picture: >-
+    A forest clearing, cut open in front. Bori, a small orange rabbit, holds a
+    paw out to Mo, a green shaggy giant. Under the grass two brass wheels run in
+    the slot of a long blue board.
+  bori: Bori
+  mo: Mo
+  first: '{lead}'
+  second: '{other}'
+  between: The distance between them
+  hint: Take Bori’s paw to the light, and wait there.
+  cutting: '{cm} cm of wood'
+  wood: '{lead} waited {seconds} seconds. That is {cm} cm of wood where nothing moves.'
+  small: Reach a little farther. Mo has to see it.
+  pull: Pull the end of the wait. Mo answers right away.
+  size: '{seconds} seconds, {cm} cm'
+  came: 'After {seconds} seconds, {other} comes the rest of the way.'
+  fled: 'After {seconds} seconds it is still too soon. {other} pulls away.'
+  rushed: '{lead} didn’t wait. {other} pulled away.'
+  fast: Too fast for {other}. Go slowly, and stop at the light.
+  unsure: 'After {seconds} seconds {other} isn’t ready yet.'
+  next: Pull the wait again, or slide the board and take your time.
+  same: '{lead} goes first now, with the same wait.'
+  turn: 'Let {other} go first'
+  again: Say it again
+  paw_bori: Bori’s paw. The arrow keys move it, Enter lets go.
+  paw_mo: Mo’s nose. The arrow keys move it, Enter lets go.
+  end: How long the one who goes first waits
+  wheels: Slide the wheels along the board
+  board: Pull the board
+  toyTitle: What you cut away is the distance between them.
+  toyText: >-
+    Stand the board on its end and you don’t need the wires. Each figure rides
+    on its own edge of the slot. Pull the strip down and they come together at
+    the pace you gave them. Two sheets of card, two fasteners, two small rubber
+    bands.
+  toyNote: I haven’t built this one yet. How well card slides on card still needs a try.
+  toySize: Your wait is {mm} mm long on paper, and {cm} cm long in wood.
+  toyPull: Pull the strip up or down
+  toyPlay: Pull it for me
+  toyPrint: Print the toy
+  toySave: Save the drawings
+  toyFile: bori-and-mo
+  toySheet: Bori and Mo meet halfway
+  toyPullHere: Pull here
+  toyStrap: Glue both ends behind the clearing. The strip slides in between.
+  toySteps: >-
+    Cut along the blue lines. Cut out the slot and the slit. | Glue the strap
+    behind the clearing and slide the strip in from below. | Push a fastener
+    through each figure, the slit and the slot. | Hook a small rubber band from
+    each fastener to the notch on its own side.
+  toyCheck: Print at actual size. This line is 5 cm long.

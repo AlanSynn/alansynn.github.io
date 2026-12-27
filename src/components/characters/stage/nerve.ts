@@ -27,6 +27,14 @@ export class Nerve {
     this.enter('waiting');
     this.fear = this.courage = this.came = 0;
   }
+  /** Feels what was felt before. */
+  recall(then: { state: State; since: number; fear: number; courage: number; came: number }) {
+    this.state = then.state;
+    this.t = then.since;
+    this.fear = then.fear;
+    this.courage = then.courage;
+    this.came = then.came;
+  }
   private enter(state: State) {
     this.state = state;
     this.t = this.lost = 0;

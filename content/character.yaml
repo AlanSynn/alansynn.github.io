@@ -1,14 +1,28 @@
-# Five independent homepages with one research program and the same example character.
-# The order here controls the gallery and both films.
-chapters:
-  hello: { focus: Motion transfer, seconds: 8 }
-  pencil: { focus: Character design, seconds: 8 }
-  audition: { focus: AI for creators, seconds: 8 }
-  table: { focus: Robotics & fabrication, seconds: 8 }
-  stage: { focus: Nonverbal interaction, seconds: 12 }
-gallery:
-  first: One character.
-  last: Five hellos.
+# Two series of independent homepages with one research program and the same two characters.
+# The order here numbers the designs. The gallery opens with the last series, and each series has a film of its own.
+series:
+  - id: hellos
+    film: tour
+    first: One character.
+    last: Five hellos.
+    text: Bori is an orange rabbit with a mailbag. Each of these gives you another way to direct the same small wave.
+    chapters:
+      hello: { focus: Motion transfer, seconds: 8 }
+      pencil: { focus: Character design, seconds: 8 }
+      audition: { focus: AI for creators, seconds: 8 }
+      table: { focus: Robotics & fabrication, seconds: 8 }
+      stage: { focus: Nonverbal interaction, seconds: 12 }
+  - id: halfway
+    film: halfway
+    first: One meeting.
+    last: Five machines.
+    text: Bori meets a giant. Each of these opens up a different machine behind the same hello.
+    chapters:
+      under: { focus: Time as a length of wood, seconds: 12 }
+      twin: { focus: Robots that wait, seconds: 28 }
+      box: { focus: A crank and two cams, seconds: 12 }
+      lantern: { focus: Temperament as mechanism, seconds: 12 }
+      yours: { focus: Your own character, seconds: 12 }
 aim: I want anyone who can imagine a character to be able to make it move like itself.
 bio: >-
   I work in human-computer interaction and computer graphics. I build tools

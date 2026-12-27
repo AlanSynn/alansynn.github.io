@@ -1,0 +1,378 @@
+---
+import { characters, site } from '@/lib/data';
+import Twelve from './Twelve.astro';
+const { copy: c } = characters.twin;
+const [before, after] = c.intro.split('{name}');
+const stills = '/characters/twin/';
+---
+
+<section class="film" data-film data-who="bori" aria-labelledby="twin-title">
+  <div class="stage" data-stage>
+    <div class="mark" data-mark></div>
+    <picture>
+      <source media="(max-width: 720px), (max-aspect-ratio: 1/1)" srcset={stills + 'tall.webp'} />
+      <img src={stills + 'wide.webp'} alt={c.picture} fetchpriority="high" />
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="span" data-span aria-hidden="true">
+      <b></b>
+    </div>
+    <div class="pad" data-pad></div>
+    <button class="shy" type="button" data-shy aria-label={c.bori}></button>
+    <button class="paw" type="button" data-paw aria-label={c.paw}></button>
+    <div
+      class="wire"
+      data-wire
+      role="slider"
+      tabindex="0"
+      aria-label={c.wire}
+      aria-valuemin="1"
+      aria-valuemax="10.4"
+      aria-valuenow="1.5"
+    >
+      <b></b>
+    </div>
+  </div>
+  <div class="words">
+    <h1 id="twin-title">{c.headline}</h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="foot">
+    <p data-line role="status"></p>
+    <ol data-nights aria-label={c.nights}></ol>
+    <div class="row">
+      <button type="button" data-fit>
+        {c.put_on}
+      </button>
+      <button type="button" data-alone class="main">
+        {c.alone}
+      </button>
+    </div>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Twelve />
+
+<script>
+  import './twin';
+</script>
+
+<style>
+  .film {
+    --tall: max(560px, calc(100svh - var(--header-height)));
+    --unit: calc(var(--tall) * 0.35);
+    position: relative;
+    height: var(--tall);
+    background: #0a1d15;
+    color: #fff;
+    overflow: hidden;
+  }
+  .stage,
+  picture,
+  img,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .stage {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  img {
+    object-fit: cover;
+  }
+  canvas {
+    opacity: 0;
+    transition: opacity 0.45s;
+  }
+  [data-live] canvas {
+    opacity: 1;
+  }
+  /* The lower edge gets darker, so that captions stay readable over the grass. */
+  .stage::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: 9.5rem;
+    background: linear-gradient(#04120c00, #04120cb3 62%);
+    pointer-events: none;
+  }
+  /* This point of the clearing appears here, and one unit of it is this wide. */
+  .mark {
+    --point: 0.86 0 0;
+    --nose: -0.42 0.95 0.05;
+    --from: 0 0.16 1;
+    --far: 8;
+    position: absolute;
+    left: 64%;
+    top: 86%;
+    width: var(--unit);
+    height: 0;
+  }
+  .words {
+    position: absolute;
+    inset: calc(var(--tall) * 0.042) var(--page-edge) auto;
+    display: grid;
+    grid-template-columns: max-content minmax(0, 23rem);
+    justify-content: space-between;
+    align-items: start;
+    gap: 2rem;
+    pointer-events: none;
+  }
+  h1 {
+    margin: 0;
+    max-width: 10em;
+    font: 650 min(6.4vw, calc(var(--tall) * 0.128)) / 0.98 var(--font-body);
+    letter-spacing: -0.048em;
+  }
+  .words p {
+    padding-top: 0.7rem;
+    font-size: clamp(1.05rem, 1.3vw, 1.5rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .film:not([data-live]) :is(.pad, .paw, .shy, .wire, .span, .row, ol) {
+    visibility: hidden;
+  }
+  .pad {
+    position: absolute;
+    touch-action: none;
+    cursor: grab;
+  }
+  [data-hand] .pad {
+    cursor: grabbing;
+  }
+  .paw,
+  .shy,
+  .wire {
+    position: absolute;
+    left: -38px;
+    top: -38px;
+    width: 76px;
+    height: 76px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+  }
+  .paw {
+    pointer-events: none;
+  }
+  .wire {
+    left: -30px;
+    top: -30px;
+    width: 60px;
+    height: 60px;
+    touch-action: none;
+    cursor: grab;
+  }
+  /* In the grass it can be held wherever it is. */
+  .film:not([data-on]) .wire {
+    --long: max(96px, calc(var(--unit) * 0.68));
+    left: calc(var(--long) / -2);
+    width: var(--long);
+    border-radius: 30px;
+  }
+  [data-wire] .wire {
+    cursor: grabbing;
+  }
+  .wire b {
+    position: absolute;
+    left: calc(50% + 0.2rem);
+    bottom: calc(50% + 0.7rem);
+    opacity: 0;
+    font-size: clamp(1rem, 1.3vw, 1.4rem);
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    transition: opacity 0.2s;
+  }
+  [data-on] .wire:is(:hover, :focus-visible) b,
+  [data-wire][data-on] .wire b {
+    opacity: 1;
+  }
+  /* The button for the whisker comes with the first evening. */
+  .film:not([data-went], [data-on]) [data-fit] {
+    display: none;
+  }
+  /* A quiet ring says where to take hold. It is gone as soon as somebody did. */
+  .paw::before {
+    content: '';
+    position: absolute;
+    inset: 11px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  [data-live]:not([data-used], [data-busy]) .paw::before {
+    opacity: 0.92;
+  }
+  :is(.paw, .shy, .wire):focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -6px;
+  }
+  /* The flat part, measured like a part on a drawing. */
+  .span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 0;
+    border-top: 2px solid #fff;
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+  [data-flat] .span {
+    opacity: 1;
+  }
+  .span::before,
+  .span::after {
+    content: '';
+    position: absolute;
+    top: -8px;
+    left: -1px;
+    height: 14px;
+    border-left: 2px solid #fff;
+  }
+  .span::after {
+    left: auto;
+    right: -1px;
+  }
+  /* With a whisker there is nothing to measure, only something to count. */
+  [data-on] .span {
+    border-color: transparent;
+  }
+  [data-on] .span::before,
+  [data-on] .span::after {
+    display: none;
+  }
+  .film[data-on] .span b {
+    top: 0.9rem;
+  }
+  .span b {
+    position: absolute;
+    left: 50%;
+    top: 0.3rem;
+    transform: translateX(-50%);
+    font-size: clamp(1rem, 1.3vw, 1.4rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .foot {
+    position: absolute;
+    inset: auto var(--page-edge) clamp(0.7rem, 2svh, 1.4rem);
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    pointer-events: none;
+  }
+  .foot p {
+    flex: 1;
+    font-size: clamp(1.12rem, 1.5vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  ol {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  ol :global(button) {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 46px;
+    padding: 0;
+    border: 0;
+    border-radius: 4px;
+    background: none;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  ol :global(button:hover) {
+    background: #ffffff1f;
+  }
+  .row {
+    display: flex;
+    gap: 0.6rem;
+  }
+  .row button {
+    min-height: 46px;
+    padding: 0 1.1rem;
+    border: 1px solid #ffffff70;
+    border-radius: 4px;
+    background: none;
+    color: #fff;
+    font-weight: 650;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  .row button:hover {
+    background: #ffffff1f;
+  }
+  .row .main {
+    border-color: #fff;
+    background: #fff;
+    color: #101a15;
+  }
+  .row .main:hover {
+    background: #dfe7fb;
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .film {
+      --unit: min(calc(var(--tall) * 0.19), 28.6vw);
+    }
+    .words {
+      display: block;
+    }
+    h1 {
+      font-size: min(12.6vw, calc(var(--tall) * 0.082));
+      text-wrap: balance;
+    }
+    .words p {
+      max-width: 23em;
+      padding-top: 0.55rem;
+      font-size: 1.05rem;
+      line-height: 1.36;
+    }
+    .mark {
+      --point: 0.32 0 0;
+      --nose: -0.42 0.97 0.05;
+      left: 50%;
+      top: 71%;
+    }
+    .foot {
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .foot p {
+      flex: 1 0 100%;
+      min-height: 2.6em;
+      font-size: 1.08rem;
+    }
+    ol {
+      flex: 1 0 100%;
+      min-height: 46px;
+    }
+    .row {
+      flex: 1 0 100%;
+    }
+    .row button {
+      flex: 1;
+      padding: 0 0.6rem;
+    }
+  }
+</style>

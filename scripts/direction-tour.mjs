@@ -13,6 +13,8 @@ if (!['localhost', '127.0.0.1'].includes(new URL(origin).hostname))
 const phone = process.argv.includes('--phone');
 const characters = process.argv.includes('--characters');
 const assembleOnly = process.argv.includes('--assemble');
+// Only takes the named shots, so that several of them can be filmed at the same time.
+const recordOnly = process.argv.includes('--record');
 const collection = characters ? 'characters' : 'directions';
 const suffix = phone ? '-phone' : '';
 const cache = fileURLToPath(
@@ -21,19 +23,20 @@ const cache = fileURLToPath(
     import.meta.url,
   ),
 );
-const destination = new URL('../public/' + collection + '/tour' + suffix + '.mp4', import.meta.url);
+const destination = (film) =>
+  new URL('../public/' + collection + '/' + film + suffix + '.mp4', import.meta.url);
 const fps = 25;
 
 // The moving fur and grass can take more bytes than all the other chapters
 // together. Cap the delivery bitrate and keep an exact seek point at each cut.
-function deliverCharacters(chapters) {
+function deliverCharacters(film, chapters) {
   let at = 0;
   const starts = chapters.map(({ seconds }) => {
     const start = at;
     at += seconds;
     return start;
   });
-  const file = fileURLToPath(destination);
+  const file = fileURLToPath(destination(film));
   execFileSync('ffmpeg', [
     '-v',
     'error',
@@ -41,22 +44,22 @@ function deliverCharacters(chapters) {
     '-threads',
     '3',
     '-i',
-    cache + 'tour.mp4',
+    cache + film + '.film.mp4',
     '-an',
     '-c:v',
     'libx264',
     '-pix_fmt',
     'yuv420p',
     '-crf',
-    '24',
+    '28',
     '-preset',
     'slow',
     '-threads',
     '4',
     '-maxrate',
-    '2400k',
+    '1200k',
     '-bufsize',
-    '3200k',
+    '2400k',
     '-force_key_frames',
     starts.join(','),
     '-movflags',
@@ -280,7 +283,7 @@ async function film(browser, slug, duration) {
     await page.addStyleTag({ content: 'astro-dev-toolbar{display:none!important}' });
     if (characters && slug === 'hello')
       await page.locator('[data-renderer="studio"]').waitFor({ state: 'attached', timeout: 60000 });
-    if (characters && slug === 'stage') {
+    if (characters && (await page.locator('[data-film]').count())) {
       // Sculpting runs on real worker clocks. Advance the paused document
       // clock too, so the page can finish loading before its first shot.
       const deadline = Date.now() + 90000;
@@ -520,6 +523,7 @@ try {
     options.map((option) => ({
       slug: option.value.split('/').filter(Boolean).at(-1),
       seconds: Number(option.dataset.seconds),
+      film: option.closest('optgroup').dataset.film,
     })),
   );
   const names = chapters.map((chapter) => chapter.slug);
@@ -528,7 +532,7 @@ try {
   if (!names.length) throw new Error('No designs found');
   const subset = process.argv
     .slice(2)
-    .filter((arg) => !['--phone', '--characters', '--assemble'].includes(arg));
+    .filter((arg) => !['--phone', '--characters', '--assemble', '--record'].includes(arg));
   if (assembleOnly && subset.length)
     throw new Error('Use --assemble alone or name the shots to record.');
   for (const slug of assembleOnly ? [] : subset.length ? subset : names) {
@@ -536,7 +540,7 @@ try {
     await film(browser, slug, chapters[names.indexOf(slug)].seconds * fps);
   }
   const missing = [];
-  for (const slug of names) {
+  for (const slug of recordOnly ? [] : names) {
     if (!/^[a-z-]+$/.test(slug)) throw new Error('Unexpected design name');
     try {
       await access(cache + slug + '.mp4');
@@ -547,30 +551,39 @@ try {
   if (missing.length && assembleOnly)
     throw new Error('Missing recordings for ' + missing.join(', '));
   if (missing.length) console.log('Capture remaining shots to assemble tour:', missing.join(', '));
-  else {
-    await writeFile(cache + 'shots.txt', names.map((name) => 'file ' + name + '.mp4').join('\n'));
-    execFileSync(
-      'ffmpeg',
-      [
-        '-v',
-        'error',
-        '-y',
-        '-f',
-        'concat',
-        '-i',
-        'shots.txt',
-        '-c',
-        'copy',
-        '-movflags',
-        '+faststart',
-        'tour.mp4',
-      ],
-      { cwd: cache },
-    );
-    if (characters) deliverCharacters(chapters);
-    else await copyFile(cache + 'tour.mp4', destination);
+  else if (!recordOnly) {
+    for (const film of new Set(chapters.map((chapter) => chapter.film))) {
+      const scenes = chapters.filter((chapter) => chapter.film === film);
+      // A film without a new shot stays as it is.
+      if (subset.length && !scenes.some(({ slug }) => subset.includes(slug))) continue;
+      await writeFile(
+        cache + 'shots.txt',
+        scenes.map(({ slug }) => 'file ' + slug + '.mp4').join('\n'),
+      );
+      const joined = film + '.film.mp4';
+      execFileSync(
+        'ffmpeg',
+        [
+          '-v',
+          'error',
+          '-y',
+          '-f',
+          'concat',
+          '-i',
+          'shots.txt',
+          '-c',
+          'copy',
+          '-movflags',
+          '+faststart',
+          joined,
+        ],
+        { cwd: cache },
+      );
+      if (characters) deliverCharacters(film, scenes);
+      else await copyFile(cache + joined, destination(film));
+      console.log(film + ' assembled · ' + scenes.reduce((sum, c) => sum + c.seconds, 0) + 's');
+    }
     if (!phone) contactSheet(names, columns);
-    console.log('Tour assembled · ' + chapters.reduce((sum, c) => sum + c.seconds, 0) + 's');
   }
 } finally {
   await browser.close();

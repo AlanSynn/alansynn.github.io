@@ -1,6 +1,7 @@
 // Regenerate the static alternatives from the running pages, including the
 // transparent WebGL frame used when scripting is unavailable on the first one.
 import { chromium } from 'playwright';
+import sharp from 'sharp';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 
@@ -11,6 +12,39 @@ const subset = process.argv.slice(2);
 const browser = await chromium.launch({
   args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'],
 });
+
+/** What stands in for a scene without a graphics card: the first picture, without the words and handles on it. */
+async function stills(slug) {
+  const folder = new URL(slug + '/', out);
+  await mkdir(folder, { recursive: true });
+  const formats = [
+    ['wide', 1440, 900, 4 / 3],
+    ['tall', 390, 844, 2],
+  ];
+  await Promise.all(
+    formats.map(async ([format, width, height, deviceScaleFactor]) => {
+      const page = await browser.newPage({
+        viewport: { width, height },
+        deviceScaleFactor,
+        reducedMotion: 'reduce',
+      });
+      await page.routeWebSocket(/.*/, () => {});
+      await page.goto(new URL('/characters/' + slug + '/', base).href, { waitUntil: 'load' });
+      await page.locator('[data-film][data-live]').waitFor({ state: 'attached', timeout: 90000 });
+      await page.addStyleTag({
+        content:
+          'astro-dev-toolbar{display:none!important} body *{visibility:hidden!important} [data-stage] canvas{visibility:visible!important;transition:none!important;opacity:1!important}',
+      });
+      await page.waitForTimeout(900);
+      const picture = await page.locator('[data-stage] canvas').first().screenshot();
+      const file = new URL(format + '.webp', folder);
+      await writeFile(file, await sharp(picture).webp({ quality: 82 }).toBuffer());
+      console.log(fileURLToPath(file));
+      await page.close();
+    }),
+  );
+}
+
 try {
   await mkdir(new URL('previews/', out), { recursive: true });
   const index = await browser.newPage();
@@ -48,7 +82,7 @@ try {
       await document.fonts.ready;
       document.querySelector('astro-dev-toolbar')?.remove();
     });
-    if (slug === 'stage')
+    if (!gallery && (await page.locator('[data-film]').count()))
       await page.locator('[data-film][data-live]').waitFor({ state: 'attached', timeout: 90000 });
     if (slug === 'table')
       await page.locator('[data-bench][data-ready]').waitFor({ state: 'attached' });
@@ -80,6 +114,8 @@ try {
         );
       }
     }
+    if (await page.locator(`[data-film] img[src="/characters/${slug}/wide.webp"]`).count())
+      await stills(slug);
     if (slug === 'hello') {
       await page.setViewportSize({ width: 1920, height: 1360 });
       await page.addStyleTag({

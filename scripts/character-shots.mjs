@@ -1,6 +1,17 @@
+import box from './character-shots/box.mjs';
+import lantern from './character-shots/lantern.mjs';
+import twin from './character-shots/twin.mjs';
+import under from './character-shots/under.mjs';
+import yours from './character-shots/yours.mjs';
+
 // The pointer in each film drives the same controls a visitor can use.
 // Coordinates are relative to the live stage, including at phone size.
 export const characterShots = {
+  under,
+  twin,
+  box,
+  lantern,
+  yours,
   async table({ point, move, drag, dragTo, until, click, page }) {
     const board = '[data-bench] [data-board]';
     const paw = '[data-bench] [data-paw]';

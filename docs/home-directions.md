@@ -1,5 +1,19 @@
 # Interactive homepage designs
 
+## One meeting, five machines
+
+The newest series in [the character gallery](https://alansynn.com/characters/) starts from *05 · Meet Me Halfway* and adds the idea of *04 · A Hello You Can Hold*. Bori still has to wait for Mo. Now each homepage also opens up a machine behind that hello, and the visitor finds it by using it. On a board that moves 15 cm a second, a wait is a length of wood. The slot between its two edges is the distance between the two characters. A [76-second film](https://alansynn.com/characters/halfway.mp4) shows all five.
+
+| Homepage | Try it | Where the machine is |
+| --- | --- | --- |
+| [06 · Under the Clearing](https://alansynn.com/characters/under/) | Wait with Bori and watch a board being cut. Pull the wait shorter and see Mo’s answer at once. Let Mo go first. | Under the grass |
+| [07 · The Wooden Twin](https://alansynn.com/characters/twin/) | Teach a wooden rabbit a hello, let it go alone, then give it a whisker so that it waits for Mo and not for a number of seconds. | On a cart, in Bori’s place |
+| [08 · The Forest in a Box](https://alansynn.com/characters/box/) | Turn a crank through the meeting, turn it back into a goodbye, and turn the box around to find two cams. Say your own hello and the box cuts two new ones. | Behind the scenery |
+| [09 · By Lantern Light](https://alansynn.com/characters/lantern/) | Carry a light. Inside its circle the fur is gone. Move the weight you find there and a shy character becomes a bold one. | Inside the fur |
+| [10 · Somebody You Imagined](https://alansynn.com/characters/yours/) | Draw somebody in one line. They stand up and greet Mo in their own time. Print them as a paper toy. | In a toy made of paper |
+
+All five play the same simulation of two listeners. `rehearse()` in [meeting/tape.ts](../src/components/characters/meeting/tape.ts) runs a whole meeting in about a millisecond, so every edit gets its answer while the hand is still moving. The drawings can be saved or printed. None of the machines has been built yet, and the pages say so.
+
 ## One character, five hellos
 
 In [the character gallery](https://alansynn.com/characters/), each homepage starts with the same question. How can someone make a character move like itself? Each gives the visitor a different way to direct Bori, an orange rabbit with a mailbag. Try a greeting, then follow Lu Lyu’s shy elephant from the first sketch to a working automaton in [Research](https://alansynn.com/characters/pencil/#research). The photos, film and choice of linkage come from [MotionSmith](https://alansynn.com/projects/motionsmith/#cases). The AI requests and proposed studies describe work to pursue.
@@ -16,7 +30,9 @@ In [the character gallery](https://alansynn.com/characters/), each homepage star
 
 The order, research questions, captions and shared profile text live in [content/character.yaml](../content/character.yaml) and [content/characters/](../content/characters/). Set `active: pencil` or another filename stem in [content/home.yaml](../content/home.yaml) to use one of these designs at the root. The gallery and demo URLs stay unlisted. Setting `active: classic` restores the original homepage.
 
-With the built site running locally, regenerate these previews with Playwright and FFmpeg. The 3D pages need WebGL 2 for recording. The same local origin and cache options as the earlier galleries apply.
+Each series in [content/character.yaml](../content/character.yaml) has its own film. The gallery shows the last series first and keeps the numbers.
+
+With the built site running locally, regenerate the previews with Playwright and FFmpeg. The 3D pages need WebGL 2 for recording. The same local origin and cache options as the earlier galleries apply. The first command also makes the pictures that stand in for designs 06 to 10 when there is no graphics card.
 
 ```sh
 node scripts/character-previews.mjs
@@ -24,7 +40,7 @@ node scripts/direction-tour.mjs --characters
 node scripts/direction-tour.mjs --characters --phone
 ```
 
-Use `--assemble` with either tour command to reuse the cached recordings when changing the video encoding. The player shows the opening frame while the movie loads. Each chapter starts on a keyframe for direct seeking. Commit the resulting files under `public/characters/`.
+Name one or more designs to retake only those. With `--record` a command only takes its shots, so several can run at the same time. Use `--assemble` afterwards, or whenever only the video encoding changes. The player shows the opening frame while the movie loads. Each chapter starts on a keyframe for direct seeking. Commit the resulting files under `public/characters/`.
 
 ## Earlier designs
 

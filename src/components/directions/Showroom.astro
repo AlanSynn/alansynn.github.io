@@ -9,10 +9,12 @@ const { collection, secondsPerScene = 4 } = Astro.props;
 const character = collection === 'characters';
 const designs = character ? characters : directions;
 const sequence = character ? program.order : studies;
-const tourOrder = character ? program.order : studyTour;
-const lengths = tourOrder.map((slug) =>
-  character ? program.chapters[slug].seconds : secondsPerScene,
-);
+// Every film has its own scenes. The directions share a single one.
+const films = character
+  ? program.shown.map(({ film, first, last, slugs }) => ({ film, name: first + ' ' + last, slugs }))
+  : [{ film: 'tour', name: 'All designs', slugs: studyTour }];
+const seconds = (slug: string) => (character ? program.chapters[slug].seconds : secondsPerScene);
+const [start] = films[0].slugs;
 const url = (slug: string) => '/' + collection + '/' + slug + '/';
 const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, '0');
 ---
@@ -21,10 +23,18 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
   <form method="dialog" class="tour-tools">
     <button autofocus>← Gallery</button>
     <select aria-label="Choose a scene">
-      {tourOrder.map((slug, i) => (
-        <option value={url(slug)} data-gesture={designs[slug].gesture} data-seconds={lengths[i]}>
-          {number(slug)} · {designs[slug].name}
-        </option>
+      {films.map(({ film, name, slugs }) => (
+        <optgroup label={name} data-film={film}>
+          {slugs.map((slug) => (
+            <option
+              value={url(slug)}
+              data-gesture={designs[slug].gesture}
+              data-seconds={seconds(slug)}
+            >
+              {number(slug)} · {designs[slug].name}
+            </option>
+          ))}
+        </optgroup>
       ))}
     </select>
   </form>
@@ -39,8 +49,8 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
     aria-label="Silent screen recording of each interactive homepage"
   ></video>
   <div class="tour-tools">
-    <p>{designs[tourOrder[0]].gesture}</p>
-    <a href={url(tourOrder[0])} target="_blank" rel="noopener">
+    <p>{designs[start].gesture}</p>
+    <a href={url(start)} target="_blank" rel="noopener">
       Open this design ↗
     </a>
   </div>
@@ -137,17 +147,32 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
 <script>
   import './compare';
   import './samples';
-  const link = document.querySelector<HTMLAnchorElement>('a.tour')!;
-  document.querySelector('.tour-link')?.addEventListener('click', () => link.click());
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('a.tour')];
+  document.querySelector('.tour-link')?.addEventListener('click', () => links[0].click());
   const tour = document.querySelector<HTMLDialogElement>('#tour')!;
   const video = tour.querySelector('video')!;
   const chapters = tour.querySelector('select')!;
-  let elapsed = 0;
-  const starts = Array.from(chapters.options, (option) => {
-    const start = elapsed;
-    elapsed += Number(option.dataset.seconds);
-    return start;
+  const portrait = window.matchMedia('(max-aspect-ratio: 4/5)');
+  /** Where each scene is: in which film, and from which second on. */
+  const elapsed: Record<string, number> = {};
+  const scenes = Array.from(chapters.options, (option) => {
+    const film = option.closest('optgroup')!.dataset.film!;
+    const from = elapsed[film] ?? 0;
+    elapsed[film] = from + Number(option.dataset.seconds);
+    return { film, from };
   });
+  let film = '';
+  const load = (name: string) => {
+    if (film === name) return;
+    film = name;
+    const link = links.find((a) => (a.dataset.film ?? 'tour') === name)!;
+    const movie = new URL(link.href);
+    if (portrait.matches) movie.pathname = movie.pathname.replace(/\.mp4$/, '-phone.mp4');
+    if (video.hasAttribute('data-cover'))
+      video.poster = movie.pathname.replace(/\.mp4$/, '.jpg') + movie.search;
+    video.src = movie.href;
+    [video.width, video.height] = portrait.matches ? [780, 1688] : [1152, 720];
+  };
   const open = tour.querySelector('a')!;
   const action = tour.querySelector('p')!;
   const update = () => {
@@ -155,32 +180,38 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
     open.href = chapter.value;
     action.textContent = chapter.dataset.gesture!;
   };
-  link.addEventListener('click', (e) => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    e.preventDefault();
-    if (!video.src) {
-      const portrait = window.matchMedia('(max-aspect-ratio: 4/5)').matches;
-      const movie = new URL(link.href);
-      if (portrait) movie.pathname = movie.pathname.replace(/tour\.mp4$/, 'tour-phone.mp4');
-      if (video.hasAttribute('data-cover'))
-        video.poster = movie.pathname.replace(/\.mp4$/, '.jpg') + movie.search;
-      video.src = movie.href;
-      if (portrait) {
-        video.width = 780;
-        video.height = 1688;
-      }
-    }
-    tour.showModal();
+  const play = () =>
     video.play().catch(() => {
       /* The native controls stay available. */
     });
-  });
+  for (const link of links)
+    link.addEventListener('click', (e) => {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      const name = link.dataset.film ?? 'tour';
+      if (film !== name) {
+        load(name);
+        chapters.selectedIndex = scenes.findIndex((scene) => scene.film === name);
+        update();
+      }
+      tour.showModal();
+      play();
+    });
   chapters.addEventListener('change', () => {
-    video.currentTime = starts[chapters.selectedIndex];
+    const scene = scenes[chapters.selectedIndex];
+    const other = film !== scene.film;
+    load(scene.film);
+    video.currentTime = scene.from;
     update();
+    if (other) play();
   });
   video.addEventListener('timeupdate', () => {
-    const index = starts.reduce((i, at, n) => (video.currentTime >= at ? n : i), 0);
+    // A new film reports the time of the old one until its first picture is there.
+    if (!video.readyState) return;
+    const index = scenes.reduce(
+      (i, scene, n) => (scene.film === film && video.currentTime >= scene.from ? n : i),
+      scenes.findIndex((scene) => scene.film === film),
+    );
     if (index !== chapters.selectedIndex) {
       chapters.selectedIndex = index;
       update();

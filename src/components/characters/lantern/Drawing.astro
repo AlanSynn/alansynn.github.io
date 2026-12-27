@@ -1,0 +1,300 @@
+---
+// The insides as a drawing, made from the same parts. It can be read without any script.
+import drawing from './drawing.json';
+import type { Figure } from './drawing';
+import { START } from './shelf';
+import { moving, numbers } from './plate';
+interface Props {
+  say: Record<string, string>;
+}
+const { say } = Astro.props;
+const figures = drawing as unknown as Record<'mo' | 'bori', Figure>;
+const views = (['mo', 'bori'] as const).map((name) => {
+  const f: Figure = figures[name];
+  const now = moving(name, f, START[name]);
+  const [x, y, w, h] = f.box;
+  const spot = ([a, b]: [number, number]) =>
+    `left:${(((a - x) / w) * 100).toFixed(2)}%;top:${(((b - y) / h) * 100).toFixed(2)}%`;
+  return { name, f, now, grip: spot(now.at), far: spot(now.middle) };
+});
+const rows = [say.pace, say.patience, say.slow];
+const values = { mo: numbers(say, START.mo), bori: numbers(say, START.bori) };
+const small = Object.fromEntries(
+  Object.entries(figures).map(([name, { box, dots, track, pivot }]) => [
+    name,
+    { box, dots, track, pivot },
+  ]),
+);
+---
+
+<section class="sheet" data-sheet aria-labelledby="sheet-title">
+  <div class="text">
+    <h2 id="sheet-title">{say.drawTitle}</h2>
+    <div>
+      <p>{say.drawText}</p>
+      <div class="row">
+        <button type="button" class="main" data-print>
+          {say.print}
+        </button>
+        <button type="button" data-save>
+          {say.save}
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="figures">
+    {views.map(({ name, f, now, grip, far }) => (
+      <figure class={name} data-figure={name}>
+        <svg viewBox={f.box.join(' ')} aria-hidden="true">
+          <path class="skin" d={f.skin} />
+          <path class="ink" d={f.ink} />
+          <path class="fine" d={f.fine} />
+          {f.dots.map(({ at, r }) => (
+            <ellipse cx={at[0]} cy={at[1]} rx={r[0]} ry={r[1]} />
+          ))}
+          <path class="dimension" data-dimension d={now.lines} />
+          <g class="brass" data-weight set:html={now.weight} />
+        </svg>
+        <b class="far" data-far style={far}>
+          {say.mm.replace('{n}', now.far.toFixed(0))}
+        </b>
+        <div
+          class="grip"
+          data-grip
+          style={grip}
+          role="slider"
+          tabindex="0"
+          aria-label={say[`weight_${name}`]}
+          aria-valuemin="0"
+          aria-valuemax="100"
+          aria-valuenow={Math.round(START[name] * 100)}
+        />
+      </figure>
+    ))}
+    <table>
+      <thead>
+        <tr>
+          <td></td>
+          <th scope="col">{say.mo}</th>
+          <th scope="col">{say.bori}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map((row, i) => (
+          <tr>
+            <th scope="row">{row}</th>
+            <td data-of="mo">{values.mo[i]}</td>
+            <td data-of="bori">{values.bori[i]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+  <p class="note">{say.drawNote}</p>
+  <script is:inline type="application/json" data-sheet-say set:html={JSON.stringify(say)}></script>
+  <script is:inline type="application/json" data-figures set:html={JSON.stringify(small)}></script>
+</section>
+
+<script>
+  import { sheet } from './sheet';
+  sheet(document.querySelector<HTMLElement>('[data-sheet]')!);
+</script>
+
+<style>
+  .sheet {
+    padding: clamp(2.5rem, 7svh, 5rem) var(--page-edge) clamp(2rem, 5svh, 3.5rem);
+    background: #f7f0e2;
+    color: #17202c;
+    overflow: hidden;
+  }
+  .text {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: clamp(1.5rem, 5vw, 6rem);
+    align-items: start;
+  }
+  h2 {
+    font: 650 clamp(2.1rem, 4.1vw, 4.3rem) / 1.02 var(--font-body);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  .text p,
+  .note {
+    max-width: 36em;
+    font-size: clamp(1.06rem, 1.25vw, 1.3rem);
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .note {
+    margin-top: 1.2rem;
+    max-width: 42em;
+    color: #5a5342;
+    font-size: 1rem;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.2rem;
+  }
+  button {
+    min-height: 46px;
+    padding: 0 1.15rem;
+    border: 1px solid #17202c66;
+    border-radius: 4px;
+    background: none;
+    font-weight: 650;
+  }
+  button:hover {
+    background: #17202c12;
+  }
+  .sheet:not([data-ready]) button {
+    visibility: hidden;
+  }
+  .main {
+    border-color: #17202c;
+    background: #17202c;
+    color: #fff;
+  }
+  .main:hover {
+    background: #8a5200;
+    border-color: #8a5200;
+  }
+  /* Both drawings have the same scale, and the giant comes in from the edge of the page. */
+  .figures {
+    position: relative;
+    display: grid;
+    grid-template-columns: 540fr 184fr;
+    margin: clamp(1.5rem, 5svh, 3rem) 0 0 calc(var(--page-edge) * -1);
+  }
+  figure {
+    position: relative;
+    margin: 0;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    fill: none;
+    stroke: #17202c;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    pointer-events: none;
+  }
+  svg :global(path),
+  svg :global(rect) {
+    vector-effect: non-scaling-stroke;
+    stroke-width: 1.3px;
+  }
+  svg .skin {
+    stroke: #a59d8b;
+    stroke-width: 1.6px;
+  }
+  svg .fine,
+  svg .dimension {
+    stroke-width: 1px;
+  }
+  svg .dimension {
+    stroke: #8a5200;
+  }
+  svg ellipse {
+    fill: #17202c;
+    stroke: none;
+  }
+  .brass {
+    fill: #f0a62e;
+  }
+  .brass :global(.slide) {
+    fill: none;
+    stroke: #8a5200;
+    stroke-width: 2px;
+  }
+  .far {
+    position: absolute;
+    padding: 0 0.4rem;
+    background: #f7f0e2;
+    color: #8a5200;
+    font-size: clamp(0.95rem, 1.2vw, 1.2rem);
+    font-weight: 700;
+    line-height: 1.3;
+    white-space: nowrap;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    font-variant-numeric: tabular-nums;
+  }
+  .bori .far {
+    transform: translate(-50%, -50%) rotate(-90deg);
+  }
+  .grip {
+    position: absolute;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    cursor: ew-resize;
+    touch-action: pan-y;
+  }
+  .bori .grip {
+    cursor: ns-resize;
+    touch-action: none;
+  }
+  .grip:focus-visible {
+    outline: 3px solid #8a5200;
+    outline-offset: -2px;
+  }
+  table {
+    position: absolute;
+    left: 33.6%;
+    bottom: 0;
+    width: 38%;
+    border-collapse: collapse;
+    font-size: clamp(1rem, 1.18vw, 1.25rem);
+    line-height: 1.25;
+    font-variant-numeric: tabular-nums;
+  }
+  th,
+  td {
+    padding: 0.42em 0.8em 0.42em 0;
+    text-align: left;
+  }
+  tbody th {
+    font-weight: 450;
+  }
+  tbody tr {
+    border-top: 1px solid #17202c40;
+  }
+  tbody td {
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  @media (max-width: 860px) {
+    .text,
+    .figures {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .text {
+      gap: 1rem;
+    }
+    .mo svg :global(:is(path, rect)) {
+      stroke-width: 1px;
+    }
+    .bori {
+      width: 56%;
+      margin: 0.6rem auto 0;
+      left: calc(var(--page-edge) * 0.5);
+    }
+    table {
+      position: static;
+      width: auto;
+      margin: 1rem 0 0 var(--page-edge);
+    }
+    th,
+    td {
+      padding-right: 0.8em;
+    }
+    tbody td {
+      white-space: normal;
+      text-wrap: balance;
+    }
+  }
+</style>

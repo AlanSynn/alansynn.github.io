@@ -1,0 +1,347 @@
+---
+// One board and twelve evenings: how long should it wait? And the drawings of the rabbit that carries the hello.
+// Everything in the figure is worked out in the browser, with the same rules as the clearing.
+import { characters } from '@/lib/data';
+const { copy: c } = characters.twin;
+const [before, after] = c.plan_text.split('{table}');
+---
+
+<section class="twelve" data-twelve aria-labelledby="twelve-title">
+  <header>
+    <h2 id="twelve-title">{c.twelve}</h2>
+    <p>{c.twelve_text}</p>
+  </header>
+  <div class="cut" data-cut>
+    <svg data-art aria-hidden="true"></svg>
+    <div
+      class="end"
+      data-end
+      role="slider"
+      tabindex="0"
+      aria-label={c.end}
+      aria-valuemin="0"
+      aria-valuemax="5"
+      aria-valuenow="2.1"
+    >
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <path
+          d="M9 7 3 13 9 19M17 7 23 13 17 19M4 13H22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </svg>
+    </div>
+  </div>
+  <div class="bar">
+    <p class="count" data-count role="status"></p>
+    <label>
+      <input type="checkbox" data-with /> {c.with_wire}
+    </label>
+    <button type="button" data-more>
+      {c.more}
+    </button>
+  </div>
+  <ol data-tiles></ol>
+  <p class="note">{c.simulated}</p>
+</section>
+
+<section class="plan" data-plan aria-labelledby="plan-title">
+  <div>
+    <h2 id="plan-title">{c.plan}</h2>
+    <p>
+      {before}
+      <a href="/characters/table/">{characters.table.name}</a>
+      {after}
+      <span data-plan-size></span>
+    </p>
+    <div class="row">
+      <button type="button" class="main" data-print>
+        {c.print}
+      </button>
+      <button type="button" data-save>
+        {c.save}
+      </button>
+    </div>
+    <p class="note">{c.unbuilt}</p>
+  </div>
+  <div class="sheets" data-sheets aria-hidden="true"></div>
+  <script
+    is:inline
+    type="application/json"
+    data-labels
+    set:html={JSON.stringify(characters.table.copy)}
+  ></script>
+</section>
+
+<noscript>
+  <style is:inline>
+    [data-twelve] :is([data-cut], .bar, ol),
+    [data-plan] :is(.row, [data-sheets]) {
+      display: none;
+    }
+  </style>
+</noscript>
+
+<script>
+  import './twelve';
+</script>
+
+<style>
+  .twelve {
+    padding: clamp(2.5rem, 7svh, 5rem) var(--page-edge) clamp(2.5rem, 6svh, 4.5rem);
+    background: #f3ecdc;
+    color: #1c1a14;
+  }
+  header {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: end;
+    gap: 1.2rem clamp(1.5rem, 5vw, 6rem);
+  }
+  h2 {
+    margin: 0;
+    font: 650 clamp(2.1rem, 4.1vw, 4.3rem) / 1.02 var(--font-body);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  header p,
+  .plan p {
+    max-width: 33em;
+    font-size: clamp(1.06rem, 1.25vw, 1.3rem);
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .cut {
+    position: relative;
+    height: 190px;
+    margin-top: clamp(1.2rem, 3svh, 2.2rem);
+    touch-action: pan-y;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+  .cut > svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+  }
+  .end {
+    position: absolute;
+    left: -32px;
+    top: -32px;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    touch-action: none;
+    cursor: ew-resize;
+  }
+  .end svg {
+    position: absolute;
+    inset: 9px;
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+    border-radius: 50%;
+    background: #1c1a14;
+    color: #fff;
+  }
+  .end:focus-visible {
+    outline: 3px solid #1c1a14;
+    outline-offset: -1px;
+  }
+  .twelve:not([data-live]) .cut,
+  [data-with-wire] .end {
+    visibility: hidden;
+  }
+  .bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1.4rem;
+    margin-top: 1.1rem;
+  }
+  .count {
+    margin-right: auto;
+    font-size: clamp(1.25rem, 1.9vw, 1.9rem);
+    font-weight: 650;
+    letter-spacing: -0.02em;
+  }
+  label {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 46px;
+    font-weight: 650;
+    cursor: pointer;
+  }
+  input {
+    width: 24px;
+    height: 24px;
+    margin: 0;
+    accent-color: #2148c7;
+  }
+  .bar button,
+  .row button {
+    min-height: 46px;
+    padding: 0 1.1rem;
+    border: 1px solid #1c1a1466;
+    border-radius: 4px;
+    background: none;
+    font-weight: 650;
+  }
+  .bar button:hover,
+  .row button:hover {
+    background: #1c1a1412;
+  }
+  ol {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 1rem;
+    margin: 1.2rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  ol :global(li button) {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.1rem 0.5rem;
+    width: 100%;
+    padding: 0 0 0.35rem;
+    border: 0;
+    background: none;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  ol :global(li svg) {
+    grid-column: 1 / -1;
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+    background: #173a2d;
+    overflow: hidden;
+  }
+  ol :global(li button:hover svg) {
+    background: #1f4a39;
+  }
+  ol :global(li button:focus-visible) {
+    outline: 3px solid #2148c7;
+    outline-offset: 3px;
+  }
+  ol :global(.ground) {
+    fill: #2b6447;
+  }
+  ol :global(.light) {
+    fill: #ffd77a;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  ol :global([data-met] .light) {
+    opacity: 0.85;
+  }
+  .twelve:not([data-with-wire]) ol :global(.wire) {
+    display: none;
+  }
+  ol :global(li span),
+  ol :global(li b) {
+    padding-top: 0.3rem;
+    font-size: 0.98rem;
+    line-height: 1.3;
+  }
+  ol :global(li b) {
+    text-align: right;
+    font-weight: 650;
+  }
+  .note {
+    margin-top: 1.1rem;
+    color: #57503f;
+    font-size: 1rem;
+  }
+  .plan {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: 2rem clamp(1.5rem, 5vw, 6rem);
+    padding: clamp(2.5rem, 7svh, 5rem) var(--page-edge);
+    background: #dbe4f7;
+    color: #141b38;
+  }
+  .plan p {
+    margin-top: 1.1rem;
+  }
+  .plan a {
+    color: inherit;
+    text-underline-offset: 0.18em;
+  }
+  .plan .note {
+    color: #3f4a70;
+    font-size: 1rem;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.4rem;
+  }
+  .row .main {
+    border-color: #141b38;
+    background: #141b38;
+    color: #fff;
+  }
+  .row .main:hover {
+    border-color: #2148c7;
+    background: #2148c7;
+  }
+  .sheets {
+    display: flex;
+    justify-content: center;
+    gap: clamp(0.8rem, 2vw, 2rem);
+    min-height: 12rem;
+  }
+  .sheets :global(svg) {
+    flex: 1;
+    min-width: 0;
+    max-width: 19rem;
+    height: auto;
+    padding: 3.5%;
+    background: #fff;
+    box-shadow: 0 8px 22px #141b382e;
+  }
+  .sheets :global(svg:nth-child(1)) {
+    transform: rotate(-2deg) translateY(0.6rem);
+  }
+  .sheets :global(svg:nth-child(2)) {
+    z-index: 1;
+    margin-inline: -6%;
+  }
+  .sheets :global(svg:nth-child(3)) {
+    transform: rotate(1.8deg) translateY(1.1rem);
+  }
+  @media (max-width: 860px) {
+    header,
+    .plan {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .cut {
+      height: 150px;
+    }
+    ol {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.7rem;
+    }
+    ol :global(li button) {
+      grid-template-columns: 1fr;
+    }
+    ol :global(li b) {
+      padding-top: 0;
+      text-align: left;
+    }
+    .count {
+      flex: 1 0 100%;
+    }
+  }
+</style>

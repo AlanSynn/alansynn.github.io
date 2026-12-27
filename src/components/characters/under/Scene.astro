@@ -1,0 +1,380 @@
+---
+import { characters, site } from '@/lib/data';
+import Toy from '../meeting/Toy.astro';
+import { toyWords } from '../meeting/words';
+const { copy: c } = characters.under;
+const [before, after] = c.intro.split('{name}');
+const stills = '/characters/under/';
+const named = (text: string) => text.replaceAll('{lead}', c.bori).replaceAll('{other}', c.mo);
+---
+
+<section class="film" data-film data-who="bori" aria-labelledby="under-title">
+  <div class="stage" data-stage>
+    <div class="mark" data-mark></div>
+    <picture>
+      <source media="(max-width: 720px), (max-aspect-ratio: 1/1)" srcset={stills + 'tall.webp'} />
+      <img src={stills + 'wide.webp'} alt={c.picture} fetchpriority="high" />
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="board" data-board></div>
+    <div class="pad" data-pad></div>
+    <button class="paw" type="button" data-paw aria-label={c.paw_bori}></button>
+    <b class="name" data-name>
+      {c.bori}
+    </b>
+    <b class="name" data-name>
+      {c.mo}
+    </b>
+    <b class="name between" data-name>
+      {c.between}
+    </b>
+    <div
+      class="wheels"
+      data-wheels
+      role="slider"
+      tabindex="0"
+      aria-label={c.wheels}
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    ></div>
+    <div class="span" data-span aria-hidden="true">
+      <b></b>
+    </div>
+    <div
+      class="end"
+      data-end
+      role="slider"
+      tabindex="0"
+      aria-label={c.end}
+      aria-valuemin="0"
+      aria-valuemax="6"
+      aria-valuenow="0"
+    >
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+        <path
+          d="M9 7 3 13 9 19M17 7 23 13 17 19M4 13H22"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.4"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        ></path>
+      </svg>
+    </div>
+  </div>
+  <div class="words">
+    <h1 id="under-title">{c.headline}</h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="foot" data-foot>
+    <p data-line role="status"></p>
+    <button type="button" data-turn>
+      {named(c.turn)}
+    </button>
+    <button type="button" data-again class="main">
+      {c.again}
+    </button>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Toy title={c.toyTitle} text={c.toyText} note={c.toyNote} say={toyWords(c)} />
+
+<script>
+  import './under';
+</script>
+
+<style>
+  .film {
+    --tall: max(560px, calc(100svh - var(--header-height)));
+    position: relative;
+    height: var(--tall);
+    background: #0a1711;
+    color: #fff;
+    overflow: hidden;
+  }
+  .stage,
+  picture,
+  img,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .stage {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  img {
+    object-fit: cover;
+  }
+  canvas {
+    opacity: 0;
+    transition: opacity 0.45s;
+  }
+  [data-live] canvas {
+    opacity: 1;
+  }
+  /* This point of the clearing appears here, and one unit is this wide. */
+  .mark {
+    --point: 0.2 0 0.66;
+    --nose: -0.42 0.93 0.05;
+    --from: 0 0.15 1;
+    --far: 9;
+    position: absolute;
+    left: 54%;
+    top: 53.5%;
+    width: calc(var(--tall) * 0.202);
+    height: 0;
+  }
+  .words {
+    position: absolute;
+    inset: clamp(1.1rem, 3.6svh, 2.4rem) var(--page-edge) auto;
+    display: grid;
+    grid-template-columns: 1fr minmax(0, 23rem);
+    align-items: start;
+    gap: 2rem;
+    pointer-events: none;
+  }
+  h1 {
+    margin: 0;
+    font: 650 min(6.6vw, 12.4svh) / 0.98 var(--font-body);
+    letter-spacing: -0.048em;
+  }
+  .words p {
+    padding-top: 0.7rem;
+    font-size: clamp(1.05rem, 1.3vw, 1.5rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+  }
+  .film:not([data-live]) :is(.pad, .paw, .board, .wheels, .span, .end, .name, button) {
+    visibility: hidden;
+  }
+  .pad,
+  .board {
+    position: absolute;
+    touch-action: none;
+    cursor: grab;
+  }
+  .board {
+    left: 0;
+    right: 0;
+    touch-action: pan-y;
+    cursor: ew-resize;
+  }
+  [data-hand] .pad {
+    cursor: grabbing;
+  }
+  .paw,
+  .wheels,
+  .end {
+    position: absolute;
+    left: -38px;
+    top: -38px;
+    width: 76px;
+    height: 76px;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+    touch-action: none;
+  }
+  .paw {
+    pointer-events: none;
+  }
+  .wheels {
+    left: -26px;
+    width: 52px;
+    cursor: ew-resize;
+  }
+  /* A quiet ring says where to take hold. It is gone as soon as somebody did. */
+  .paw::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.4s;
+  }
+  [data-live]:not([data-used], [data-busy]) .paw::before {
+    opacity: 0.9;
+  }
+  :is(.paw, .wheels, .end):focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -6px;
+  }
+  .name {
+    position: absolute;
+    left: 0;
+    top: -0.72em;
+    font-size: clamp(1rem, 1.3vw, 1.4rem);
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
+    pointer-events: none;
+    white-space: nowrap;
+    transition: opacity 0.18s;
+  }
+  .name[data-off] {
+    opacity: 0;
+  }
+  .between {
+    color: #cfd6c4;
+    font-weight: 500;
+  }
+  /* The wait, measured like a part on a drawing. */
+  .span,
+  .end {
+    opacity: 0;
+    transition: opacity 0.3s;
+    pointer-events: none;
+  }
+  [data-show] :is(.span, .end) {
+    opacity: 1;
+  }
+  [data-show] .end {
+    pointer-events: auto;
+  }
+  .span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 0;
+    border-top: 2px solid #fff;
+  }
+  .span::before,
+  .span::after {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: -1px;
+    height: 18px;
+    border-left: 2px solid #fff;
+  }
+  .span::after {
+    left: auto;
+    right: -1px;
+  }
+  .span b {
+    position: absolute;
+    left: 50%;
+    top: 0.45rem;
+    transform: translateX(-50%);
+    font-size: clamp(1rem, 1.3vw, 1.4rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    transition: top 0.12s;
+  }
+  .span[data-tight] b {
+    top: 1.55rem;
+  }
+  .end {
+    cursor: ew-resize;
+  }
+  .end svg {
+    position: absolute;
+    inset: 15px;
+    padding: 10px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background: #fff;
+    color: #17309b;
+  }
+  .foot {
+    position: absolute;
+    inset: auto var(--page-edge) clamp(0.7rem, 2svh, 1.4rem);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    pointer-events: none;
+  }
+  .foot p {
+    margin-right: auto;
+    font-size: clamp(1.12rem, 1.5vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+  }
+  button {
+    min-height: 46px;
+    padding: 0 1.1rem;
+    border: 1px solid #ffffff70;
+    border-radius: 4px;
+    background: none;
+    color: #fff;
+    font-weight: 650;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  button:hover {
+    background: #ffffff1f;
+  }
+  .foot .main {
+    border-color: #fff;
+    background: #fff;
+    color: #101a15;
+  }
+  .foot .main:hover {
+    background: #dfe7fb;
+  }
+  @media (max-height: 740px) {
+    .mark {
+      top: 51%;
+    }
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .words {
+      display: block;
+    }
+    h1 {
+      font-size: min(14.2vw, 8svh);
+    }
+    .words p {
+      max-width: 23em;
+      padding-top: 0.55rem;
+      font-size: 1.05rem;
+      line-height: 1.36;
+    }
+    .mark {
+      --point: 0.25 0 0.66;
+      --nose: -0.4 1 0.05;
+      left: 52%;
+      top: 54%;
+      width: min(calc(var(--tall) * 0.147), 27vw);
+    }
+    .foot {
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .foot p {
+      flex-basis: 100%;
+      min-height: 2.6em;
+      font-size: 1.08rem;
+    }
+    button {
+      flex: 1;
+      padding: 0 0.6rem;
+    }
+    .end svg {
+      inset: 19px;
+      width: 38px;
+      height: 38px;
+      padding: 8px;
+    }
+    .span[data-tight] b {
+      top: 1.2rem;
+      line-height: 1.25;
+    }
+  }
+</style>

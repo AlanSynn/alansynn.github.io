@@ -324,7 +324,7 @@ export class Mo {
   fear = 0;
   joy = 0;
   private time = 0;
-  private readonly point: Spring3;
+  protected readonly point: Spring3;
   private readonly look = new Spring3([4, 0.6, 1.8], 6);
   private readonly tilt = new Spring(0, 4, 0.8);
   private readonly ears = new Spring(0, 9, 0.7);

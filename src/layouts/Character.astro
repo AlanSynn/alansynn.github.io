@@ -37,7 +37,7 @@ const next = sequence[(sequence.indexOf(slug) + 1) % sequence.length];
     </main>
     {preview && (
       <nav class="browse" aria-label="Explore designs">
-        <a href={'/characters/#' + slug}>All five designs</a>
+        <a href={'/characters/#' + slug}>All designs</a>
         <a href={'/characters/' + next + '/'}>Next · {characters[next]?.name} →</a>
       </nav>
     )}

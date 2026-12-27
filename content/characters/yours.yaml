@@ -1,0 +1,82 @@
+name: Somebody You Imagined
+summary: Draw somebody in one line. They get a coat, come off the paper and meet a giant.
+gesture: Draw somebody in one line, then take any part of them and say hello to Mo.
+accent: '#c02f63'
+bridge: >-
+  You drew a line and nothing else. How long Mo waits, how slowly a long neck
+  follows your hand and what swings behind it all came from that line. I want
+  tools to work out this much by themselves and leave the hello to you.
+question: How much of the way a character moves is already in its outline?
+test: >-
+  I’d ask people to draw somebody, act out a hello with it, and say what feels
+  wrong. Half would get the timing that my rules read from the drawing, half
+  the timing of somebody else’s drawing. If the two groups complain equally
+  often, the outline says less than I think.
+copy:
+  headline: Who would you send to meet a giant?
+  intro: >-
+    I’m {name}. I want anyone who can imagine a character to be able to make
+    it move like itself.
+  picture: >-
+    A forest clearing. Mo, a green shaggy giant, leans over to look at a large
+    sheet of white paper that stands in the grass. Somebody has drawn a rabbit
+    on it in one line. Beside the paper stands Bori, the same rabbit with an
+    orange coat.
+  hint: Draw somebody on the paper, in one line.
+  drawing: Let go when you’re done. I’ll close the line.
+  nobody: That is still a dot. Draw a line around somebody.
+  coat: Now the coat.
+  bigger: '{size} times as big as Bori. Mo will need {need} seconds instead of {hers}.'
+  same: About as big as Bori. Mo will need {need} seconds.
+  smaller: Smaller than Bori. Mo will need {need} seconds instead of {hers}.
+  take: Take any part of it to the light, and wait there. That part says hello.
+  late: This part stays {late} seconds behind your hand.
+  wait: Now hold it still by the light. Mo needs {need} seconds.
+  rushed: Too fast for Mo. Go slowly, and stop at the light.
+  startled: It waited {seconds} seconds, then came too fast. Mo pulled away.
+  met: It waited {seconds} seconds. Mo came the rest of the way.
+  let: It came slowly, and Mo let it.
+  far: Mo came as far as it could. It stayed out of reach.
+  apart: It waited {seconds} seconds. Mo needs {need}.
+  lead: Now move it. Mo will follow.
+  other: Try another part, or draw somebody else.
+  face: The eyes and the mouth move too.
+  paper: The paper. Draw with a mouse, a pen or a finger, or borrow a drawing below.
+  paw: The part that says hello. The arrow keys move it, Enter lets go.
+  eye: An eye. The arrow keys move it.
+  mouth: The mouth. The arrow keys move it.
+  friend: Bori. Touch her and she waves.
+  crayons: Crayons
+  raspberry: Pink
+  sun: Yellow
+  sky: Blue
+  mint: Green
+  cocoa: Brown
+  borrow: Or borrow one
+  bird: A small bird
+  tall: Somebody with a long neck
+  many: Somebody with five arms
+  new: Draw somebody else
+  again: Say it again
+  toyTitle: Your line, cut out of card.
+  toyText: >-
+    Your somebody is the figure on the right now. Pull the strip down and the
+    two of them meet at the pace you gave them. The pause is the part where the
+    slot runs straight. Two sheets of card, two fasteners, two small rubber
+    bands.
+  toyNote: I haven’t built this one yet. How well card slides on card still needs a try.
+  toySize: Your wait is {mm} mm long on paper, and {cm} cm long in wood.
+  toyPull: Pull the strip up or down
+  toyPlay: Pull it for me
+  toyPrint: Print the toy
+  toySave: Save the drawings
+  toyFile: somebody-and-mo
+  toySheet: Somebody you imagined meets Mo
+  toyPullHere: Pull here
+  toyStrap: Glue both ends behind the clearing. The strip slides in between.
+  toySteps: >-
+    Cut along the blue lines. Cut out the slot and the slit. | Glue the strap
+    behind the clearing and slide the strip in from below. | Push a fastener
+    through each figure, the slit and the slot. | Hook a small rubber band from
+    each fastener to the notch on its own side.
+  toyCheck: Print at actual size. This line is 5 cm long.

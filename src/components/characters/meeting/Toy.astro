@@ -1,0 +1,145 @@
+---
+// The part of the page that leaves the screen: the meeting as a paper toy that can be pulled here and printed.
+interface Props {
+  title: string;
+  text: string;
+  note: string;
+  say: Record<string, string>;
+}
+const { title, text, note, say } = Astro.props;
+---
+
+<section class="toy" data-toy aria-labelledby="toy-title">
+  <div class="text">
+    <h2 id="toy-title">{title}</h2>
+    <p>{text}</p>
+    <p class="size" data-size></p>
+    <div class="row">
+      <button type="button" class="main" data-print>
+        {say.print}
+      </button>
+      <button type="button" data-save>
+        {say.save}
+      </button>
+      <button type="button" data-toy-play>
+        {say.play}
+      </button>
+    </div>
+    <p class="note">{note}</p>
+  </div>
+  <div class="table">
+    <svg viewBox="-98 -116 196 232" aria-hidden="true">
+      <g data-art></g>
+    </svg>
+    <div
+      class="pull"
+      data-pull
+      role="slider"
+      tabindex="0"
+      aria-orientation="vertical"
+      aria-label={say.pull}
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+    ></div>
+  </div>
+  <script is:inline type="application/json" data-toy-say set:html={JSON.stringify(say)}></script>
+</section>
+
+<script>
+  import { toy } from './toy';
+  toy(document.querySelector<HTMLElement>('[data-toy]')!);
+</script>
+
+<style>
+  .toy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.02fr);
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 6rem);
+    padding: clamp(2.5rem, 7svh, 5.5rem) var(--page-edge);
+    background: #dfe8e0;
+    color: #15231b;
+    overflow: hidden;
+  }
+  h2 {
+    font: 650 clamp(2.1rem, 4.1vw, 4.3rem) / 1.02 var(--font-body);
+    letter-spacing: -0.045em;
+    text-wrap: balance;
+  }
+  .text p {
+    margin-top: 1.2rem;
+    max-width: 31em;
+    font-size: clamp(1.06rem, 1.25vw, 1.3rem);
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+  .text .size {
+    font-weight: 650;
+  }
+  .text .note {
+    margin-top: 1rem;
+    color: #41554a;
+    font-size: 1rem;
+  }
+  .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-top: 1.5rem;
+  }
+  button {
+    min-height: 46px;
+    padding: 0 1.15rem;
+    border: 1px solid #15231b66;
+    border-radius: 4px;
+    background: none;
+    font-weight: 650;
+  }
+  button:hover {
+    background: #15231b12;
+  }
+  .main {
+    border-color: #15231b;
+    background: #15231b;
+    color: #fff;
+  }
+  .main:hover {
+    background: #2148c7;
+    border-color: #2148c7;
+  }
+  .table {
+    position: relative;
+    max-width: 40rem;
+    justify-self: center;
+    width: 100%;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+  }
+  .pull {
+    position: absolute;
+    inset: 0;
+    cursor: grab;
+    touch-action: pan-x;
+    border-radius: 6px;
+  }
+  .pull:active {
+    cursor: grabbing;
+  }
+  @media (max-width: 860px) {
+    .toy {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .table {
+      order: -1;
+      max-width: 27rem;
+    }
+    .pull {
+      inset: 0 22%;
+    }
+  }
+</style>

@@ -1,0 +1,73 @@
+name: By Lantern Light
+summary: At night a lantern shows what Bori and Mo are made of. One brass weight is what makes the giant shy.
+gesture: Hold the light between them, then slide the brass weight in Mo’s neck.
+accent: '#a8680c'
+bridge: >-
+  You moved a piece of brass and met somebody else. Animators know this from
+  spacing and holds. I want to give a character’s temper a handle that anyone
+  can take hold of, and let them feel what it does before they read what it is
+  called.
+question: Can someone find a character’s temper by hand before they can name it?
+test: >-
+  I’d give people a character that moves the wrong way and two weights without
+  any labels. They’d slide them until it moves the way they imagine it, then
+  write down one word for that place. Someone else would only see the motion and
+  pick a word. I want to know where the two words agree, and what the hands
+  found that neither of them could name.
+copy:
+  headline: What makes a giant shy?
+  intro: >-
+    I’m {name}. I want anyone who can imagine a character to be able to make
+    it move like itself.
+  picture: >-
+    A forest clearing at night. A small lantern hangs next to Bori, an orange
+    rabbit. Where it shines there is no fur, only wooden hoops, a rail and a
+    brass weight. Mo, a green shaggy giant, watches from the dark.
+  hint: Take the light halfway to Mo, and hold it still.
+  fast_mo: Too fast for Mo. Come back slowly.
+  fast_bori: Too fast for Bori. Come back slowly.
+  loom_bori: Mo came too fast for Bori. Hold the light still.
+  loom_mo: Bori came too fast for Mo. Hold the light still.
+  far_mo: Mo can’t reach the light there. Bring it closer.
+  far_bori: Bori can’t reach that high. Hold it a little lower.
+  first_bori: Bori came after {bori} seconds. Mo took {mo}.
+  first_mo: Mo came after {mo} seconds. Bori took {bori}.
+  to_bori: You brought the light to Bori. Mo came after {mo} seconds.
+  to_mo: You brought the light to Mo. Bori came after {bori} seconds.
+  same: Both of them came after {bori} seconds.
+  why_mo: Why does Mo take so long? Look inside with the light.
+  why_bori: Bori has a weight like that, too. It is in the ear that stands up.
+  more: Two weights, and four ways to meet. Try another one.
+  look_mo: A brass weight on a rail, far out on Mo’s neck. Slide it.
+  look_bori: A brass weight on a rail in Bori’s ear. Slide it.
+  slid_mo: Mo now waits {seconds} seconds. Hold the light between them again.
+  slid_bori: Bori now waits {seconds} seconds. Hold the light between them again.
+  swapped: Now Bori has Mo’s weight, and Mo has Bori’s. Hold the light between them.
+  tag: waits {seconds} s
+  waits: Waits {seconds} seconds
+  lamp: The light. The arrow keys carry it.
+  weight_mo: The weight in Mo’s neck. Farther out is shyer.
+  weight_bori: The weight in Bori’s ear. Farther out is shyer.
+  hold: Hold it for me
+  swap: Swap the weights
+  drawTitle: Here, shy is three numbers.
+  drawText: >-
+    One weight sets all three. Slide it outward and nothing may come close so
+    fast, everything has to stay still for longer, and the last part of the way
+    takes more time. Mo and Bori follow the same rule.
+  drawNote: >-
+    Both of them are simulated. The wood, the brass and the springs are a
+    drawing of what I’d put inside. I haven’t built it.
+  mo: Mo
+  bori: Bori
+  pace: Lets things come at up to
+  patience: Wants them still for
+  slow: Then takes
+  cm: '{n} cm a second'
+  s: '{n} seconds'
+  mm: '{n} mm'
+  scale: 'Lengths are in millimetres. Drawn at 1 : {n}.'
+  print: Print the drawing
+  save: Save as SVG
+  file: bori-and-mo-inside
+  sheet: What makes a giant shy?

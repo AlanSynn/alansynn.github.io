@@ -1,0 +1,105 @@
+name: The Wooden Twin
+summary: Bori is too shy to go first, so a wooden rabbit does it for her. It can only wait as long as somebody cut it to.
+gesture: Teach the wooden rabbit a hello, then let it go alone.
+accent: '#b8470f'
+bridge: >-
+  A board can copy your hand to the tenth of a second and still be wrong the
+  next evening. You didn’t wait two seconds. You waited for Mo. The board kept
+  the number and lost the reason. I want tools that let people say what a
+  character waits for, not only how long.
+question: When somebody performs a pause, how can a tool know what they were waiting for?
+test: >-
+  I’d ask people to teach the twin one hello, then play it on evenings they
+  haven’t seen. One group could only change how long it waits. The other could
+  also give it something to wait for. I’d compare how often the two still
+  touch, and ask each person whether it is still the hello they meant.
+copy:
+  headline: Can a wooden rabbit wait for a giant?
+  intro: >-
+    I’m {name}. I want anyone who can imagine a character to be able to make
+    it move like itself.
+  picture: >-
+    A forest clearing. A wooden rabbit sits on a small cart, across from Mo, a
+    green shaggy giant. Bori, the rabbit it was made after, hides behind it
+    and holds up her bag.
+  bori: Bori hides behind the twin
+  paw: The paw of the wooden rabbit. The arrow keys roll it and lift its arm, Enter lets go.
+  wire: How far the whisker reaches in front of the paw, in centimeters
+  nights: Evenings so far
+  hint: Take the wooden paw to the light, and wait there.
+  rushed: The twin didn’t wait. Mo pulled away.
+  cutting: The board is cut while you move.
+  stay: Stay there. The flat part is getting longer.
+  taught: You waited {wait} seconds, and Mo came. Now it’s in the wood.
+  now: Let the twin do it alone.
+  hasty: Too fast for Mo. Go slowly, and stop at the light.
+  pushed: After {wait} seconds it was still too soon. Mo pulled away.
+  far: That was too far away. Go as far as the light.
+  early: You left before Mo came. The twin would leave too.
+  alone: Let it go alone
+  another: Another evening
+  evening: Evening {n}
+  awake: Mo is wide awake.
+  usual: Mo is in the usual mood.
+  tired: Mo is a little sleepy.
+  sleepy: Mo is half asleep.
+  met_board: Mo needed {need} seconds. The board waits {wait}. They touched.
+  startled_board: Mo needed {need} seconds. The board waits {wait}. Mo pulled away.
+  left_board: Mo needed {need} seconds. The board waits {wait}. The twin left too early.
+  met_wire: The twin waited {wait} seconds, until Mo touched the whisker.
+  startled_wire: The whisker felt Mo too early, {cm} cm away. The paw came, and Mo pulled away.
+  left_wire: The whisker felt Mo too early, {cm} cm away. The twin left again.
+  fast_wire: Mo touched the whisker, but then the paw came too fast. Mo pulled away.
+  hurry: The twin comes as fast as you showed it. Mo pulled away.
+  away: The twin stopped too far away, and Mo never came.
+  luck: It worked this time. Try another evening.
+  find: There’s a brass whisker in the grass. Drag it onto the twin.
+  mounted: Now the board stops at the flat part, until Mo’s nose touches the whisker.
+  ready: Let it go alone again.
+  length: Pull the tip of the whisker. Longer feels Mo earlier.
+  shorter: Pull the tip of the whisker back. It should feel Mo later.
+  calmer: Show the twin a hello that ends more slowly.
+  dares: Bori saw that.
+  herself: Now she did it herself.
+  yours: You can take her paw now.
+  hers: This time it’s her own paw.
+  together: You and Bori did that, without a board.
+  poked: She’s shy.
+  repeat: Try this evening again.
+  put_on: Put the whisker on
+  take_off: Take the whisker off
+  'off': Without it the twin waits for a number again.
+  lying: It lies in the grass. Press Enter to put it on.
+  long: The whisker reaches {cm} cm in front of the paw.
+  twelve: How long should it wait?
+  twelve_text: >-
+    A board can’t tell one evening from another. Here are twelve of them, under
+    the same board. Pull the end of the flat part past a dot, and the two of
+    them touch on that evening.
+  end: How long the flat part is, in seconds
+  size: '{s} seconds, {cm} cm of wood'
+  size_wire: '{cm} cm of flat wood, and a whisker'
+  count: They touch on {n} of 12 evenings.
+  with_wire: With the whisker
+  more: Twelve others
+  touched: They touch
+  never: They don’t meet
+  short: '{s} s too short'
+  waited: Waited {s} s
+  too_early: Too early
+  simulated: >-
+    These evenings are simulated, with the same rules as the clearing above.
+    I made up how long Mo hesitates, and I let two slow evenings come first.
+    Pick one to watch it there.
+  plan: Take the hello with you.
+  plan_text: >-
+    The twin is the rabbit from another page of mine, {table}. Its drawings now
+    carry this hello.
+  plan_size: It takes {cm} cm of board, and nothing moves for {flat} cm of it.
+  unbuilt: >-
+    I haven’t built it yet. The drawings show the rabbit, its bridge and the
+    board. The cart and the whisker still have to be worked out.
+  print: Print it in paper
+  save: Save the cut file
+  file: wooden-twin
+  rabbit: Bori

@@ -9,11 +9,23 @@ import { z } from 'astro/zod';
 const text = z.string().trim().min(1);
 export const characterProgramSchema = z
   .object({
-    chapters: z.record(
-      z.string().regex(/^[a-z]+$/),
-      z.object({ focus: text, seconds: z.number().int().positive() }).strict(),
-    ),
-    gallery: z.object({ first: text, last: text }).strict(),
+    series: z
+      .array(
+        z
+          .object({
+            id: z.string().regex(/^[a-z]+$/),
+            film: z.string().regex(/^[a-z]+$/),
+            first: text,
+            last: text,
+            text,
+            chapters: z.record(
+              z.string().regex(/^[a-z]+$/),
+              z.object({ focus: text, seconds: z.number().int().positive() }).strict(),
+            ),
+          })
+          .strict(),
+      )
+      .min(1),
     aim: text,
     bio: text,
     conviction: text,
@@ -65,6 +77,8 @@ export const characterProgramSchema = z
 
 // Zod 4 treats an enum-keyed record as exhaustive. A missing button label or
 // an unused spelling in a scene should fail at build time, even in client code.
+const toyFields = `toyTitle toyText toyNote toySize toyPull toyPlay toyPrint toySave toyFile toySheet
+  toyPullHere toyStrap toySteps toyCheck`;
 const characterFields: Record<string, string> = {
   hello: `first middle last word intro cast bori pip kit rabbit bird robot draw drawMore wave
     audition recording send copied manual replay pause reset live yours received firstTake
@@ -91,6 +105,26 @@ const characterFields: Record<string, string> = {
     startled_bori met_bori let_bori far_bori apart_bori lead_bori more_bori next_bori
     grown_bori size_bori hint_mo still_mo rushed_mo startled_mo met_mo let_mo far_mo
     apart_mo lead_mo next_mo paw_bori paw_mo ear pull lamp_bori lamp_mo hold again`,
+  under: `headline intro picture bori mo first second between hint cutting wood small pull size
+    came fled rushed fast unsure next same turn again paw_bori paw_mo end wheels board ${toyFields}`,
+  twin: `headline intro picture bori paw wire nights hint rushed cutting stay taught now hasty pushed
+    far early alone another evening awake usual tired sleepy met_board startled_board left_board
+    met_wire startled_wire left_wire fast_wire hurry away luck find mounted ready length shorter calmer
+    dares herself yours hers together poked repeat put_on take_off off lying long twelve
+    twelve_text end size size_wire count with_wire more touched never short waited too_early simulated
+    plan plan_text plan_size unbuilt print save file rabbit`,
+  box: `headline intro picture bori mo hint goodbye around own hello still calmed machine pull wait size came
+    fled rushed fast unsure again writing small cut soon yours see_back see_front paw crank moment end
+    drawTitle drawText drawSize drawNote drawPrint drawSave drawSpin drawFile drawSheet drawUnbuilt
+    drawStart drawCheck drawHow drawRods partMo partBori partWheel partLantern partRoller partCrank
+    partLever partFront partRight partLeft partLid partFloor partWall partStage partClock`,
+  lantern: `headline intro picture hint fast_mo fast_bori loom_bori loom_mo far_mo far_bori
+    first_bori first_mo to_bori to_mo same why_mo why_bori more look_mo look_bori
+    slid_mo slid_bori swapped tag waits lamp weight_mo weight_bori hold swap drawTitle drawText
+    drawNote mo bori pace patience slow cm s mm scale print save file sheet`,
+  yours: `headline intro picture hint drawing nobody coat bigger same smaller take late wait
+    rushed startled met let far apart lead other face paper paw eye mouth friend crayons raspberry sun
+    sky mint cocoa borrow bird tall many new again ${toyFields}`,
 };
 export function characterSchema(slug: string) {
   if (!Object.hasOwn(characterFields, slug))

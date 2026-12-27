@@ -1,0 +1,99 @@
+name: The Forest in a Box
+summary: Bori meets a giant inside a wooden box. Turn its crank back, then turn the whole box around.
+gesture: Turn the crank forwards, then backwards.
+accent: '#12665a'
+bridge: >-
+  Turned backwards, every pose is still there, and the hello is a goodbye. So
+  what they say isn’t in the poses. It is in their order, and in how long each
+  one lasts. Most tools let people draw a pose and leave the time between two of
+  them to a curve. I want people to be able to take hold of that time as easily
+  as they take hold of a paw.
+question: What is left of a gesture when you play it backwards?
+test: >-
+  I’d show people short meetings forwards and backwards, without saying which is
+  which, and ask who is arriving and who is leaving. Then I’d let them turn the
+  crank themselves and make the unclear ones clear. I’d like to see whether they
+  change the poses or only the pace.
+copy:
+  headline: What’s a hello in reverse?
+  intro: >-
+    I’m {name}. I want anyone who can imagine a character to be able to make
+    it move like itself.
+  picture: >-
+    A wooden box on a table, with a clock on its front and a crank on its side.
+    Inside it is a forest, where Bori, a small orange rabbit, holds a paw out to
+    Mo, a green shaggy giant.
+  bori: Bori
+  mo: Mo
+  hint: Turn the crank back.
+  goodbye: Backwards it is a goodbye.
+  around: Now drag the box around, and see what the crank turns.
+  own: Take Bori’s paw to the light, and wait there. The box keeps your hello.
+  hello: Forwards they meet.
+  still: They wait for as long as you do.
+  calmed: Backwards, Mo is calm before Bori comes.
+  machine: The orange disc is Bori’s paw. The green one is Mo’s nose.
+  pull: The pale part is the wait. Pull its end to make it shorter.
+  wait: The wait
+  size: '{seconds} seconds, {degrees}°'
+  came: After {seconds} seconds, Mo comes the rest of the way.
+  fled: After {seconds} seconds it is still too soon. Mo pulls away.
+  rushed: Bori didn’t wait. Mo pulled away.
+  fast: Too fast for Mo. Go slowly, and stop at the light.
+  unsure: After {seconds} seconds Mo isn’t ready yet.
+  again: Pull it again, or turn the crank as slowly as you like.
+  writing: The box writes this down.
+  small: Reach a little farther. Mo has to see it.
+  cut: You waited {seconds} seconds. That is {degrees} degrees of the disc.
+  soon: Mo came before you had to wait.
+  yours: Now turn your own hello back.
+  see_back: See the back
+  see_front: See the front
+  paw: Bori’s paw. The arrow keys move it, Enter lets go.
+  crank: The crank. The arrow keys turn it both ways.
+  moment: '{now} of {long} seconds'
+  end: How long Bori waits
+  drawTitle: One hello, two discs.
+  drawText: >-
+    Outwards is the way from Bori to Mo. The paw rides on the edge of the orange
+    disc, the nose on the edge of the green one, and the green between them is
+    the distance that is left. Where Bori waits, the edge is perfectly round.
+    You turn the disc, and nothing moves.
+  drawSize: This wait takes {seconds} seconds, or {degrees}° of the disc.
+  drawNote: >-
+    I haven’t built this box yet. The drawings have the measures of the one
+    above, but whether two thin wires can carry Bori and Mo still needs a try.
+  drawPrint: Print the machine
+  drawSave: Save the cut file
+  drawSpin: Turn the discs. The box above turns with them.
+  drawFile: the-forest-in-a-box
+  drawSheet: The forest in a box
+  drawUnbuilt: A prototype that nobody has built yet.
+  drawStart: start
+  drawCheck: Print at actual size. This line is 5 cm long.
+  drawHow: >-
+    Both discs sit on one shaft, with their flat sides and the word start in the
+    same direction. | A little wheel rides on top of each edge, and hangs under a
+    lever. | A wire goes from the end of the orange lever to Bori, and from the
+    end of the green one to Mo. | The crank turns the small wheel with six pins,
+    and that turns the big one with 27 pegs. | Four and a half turns of the crank
+    are one hello. Turned the other way, they are a goodbye.
+  drawRods: >-
+    Also needed: one rod of 6 mm, {shaft} mm long, and one of {axle} mm. | Two
+    posts of 4 mm, {long} mm and {short} mm long from the wall of the machine. |
+    27 pegs and 6 pins of 3 mm, and some steel wire of 2 mm.
+  partMo: Mo’s disc
+  partBori: Bori’s disc
+  partWheel: Big wheel for 27 pegs
+  partLantern: Small wheel for 6 pins
+  partRoller: Little wheel
+  partCrank: Crank
+  partLever: Lever
+  partFront: Front
+  partRight: Side with the crank
+  partLeft: Other side
+  partLid: Lid
+  partFloor: Floor
+  partWall: Wall of the machine
+  partStage: Floor of the forest
+  partClock: Clock

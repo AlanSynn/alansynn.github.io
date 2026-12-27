@@ -3,21 +3,22 @@ import { Bori, Mo, type Mood } from './acts';
 import { FLAP } from './bori';
 import { aim, type Shot, type View } from './camera';
 import { add, along, between, clamp, dot, ease, long, mix, mul, sub, unit, type V3 } from './math';
-import { Nerve } from './nerve';
-import { FIELD, type Actor, type Coat, type Painter } from './paint';
+import { Nerve, type State } from './nerve';
+import { FIELD, type Actor, type Coat, type Painter, type Picture } from './paint';
 import type { Rig } from './rig';
 import type { Creature } from './sculpt';
 import { hear, plain, read, type Hello, type Moment } from './take';
 
 export type Who = 'bori' | 'mo';
-const HOME = 0.9;
+export const HOME = 0.9,
+  NOSE: V3 = [-0.42, 0.93, 0.05];
 /** How far the camera steps back from a bigger Bori. */
 const BACK = 0.36;
 /** How small and how big Bori can get. */
 export const SMALL = 0.65,
   BIG = 1.6;
 /** The first take: straight in, without a thought. */
-const RUSH: Hello = {
+export const RUSH: Hello = {
   path: [
     { t: 0, s: 0, h: 0 },
     { t: 0.24, s: -0.07, h: 0.02 },
@@ -35,11 +36,27 @@ export interface Report {
   wait: number;
 }
 
+/** One moment of a meeting, for both of them. */
+export interface Beat {
+  s: number;
+  h: number;
+  /** Whether anybody is performing. */
+  there: boolean;
+  state: State;
+  since: number;
+  fear: number;
+  courage: number;
+  came: number;
+  /** How far the performer has come along the way, and how much of the way is still open. */
+  lead: number;
+  open: number;
+}
+
 export class Film {
-  readonly bori = new Bori(HOME);
-  readonly mo = new Mo([-0.42, 0.93, 0.05]);
+  readonly bori: Bori;
+  readonly mo: Mo;
   /** Where a hello begins and where it would end, for each of them. */
-  private readonly way: Record<Who, [V3, V3]> = {
+  readonly way: Record<Who, [V3, V3]> = {
     bori: [
       [0.45, 0.45, 0.24],
       [-0.42, 0.93, 0.05],
@@ -57,33 +74,39 @@ export class Film {
   view!: View;
 
   /** Who listens to Bori is Mo, and the other way around. */
-  private readonly listeners = {
+  readonly listeners = {
     bori: new Nerve({ pace: 0.95, patience: 0.5, slow: 1.35 }),
     mo: new Nerve({ pace: 0.75, patience: 1.7, slow: 2.0 }),
   };
-  private readonly actors: Actor[];
+  protected readonly actors: Actor[];
   private readonly ground = new Uint8Array(FIELD.w * FIELD.h);
-  private time = 0;
-  private hand: Moment | null = null;
+  protected time = 0;
+  protected hand: Moment | null = null;
   private raw: Moment[] = [];
-  private playing: {
+  protected playing: {
     hello: Hello;
     t: number;
     waited: number;
     held: boolean | null;
     after: number;
   } | null = null;
-  private target: Moment = { t: 0, s: 0, h: 0 };
-  private going: V3 = [0, 0, 0];
-  private quiet = 0;
+  protected target: Moment = { t: 0, s: 0, h: 0 };
+  protected going: V3 = [0, 0, 0];
+  /** Where the performer reaches, and how far apart the two of them still are. */
+  protected wants: V3 = [0, 0, 0];
+  gap = 1;
+  /** While this is set, both of them do what was written down, whatever they would feel like. */
+  written: Beat | null = null;
+  private there = false;
+  protected quiet = 0;
   /** Whether what happens now becomes the next hello. */
-  private live = false;
-  private said = false;
+  protected live = false;
+  protected said = false;
   private touched = 0;
   private led = false;
-  private rest = 0;
-  private glow = 0;
-  private spot: Moment = { t: 0, s: 0.6, h: 0 };
+  protected rest = 0;
+  protected glow = 0;
+  protected spot: Moment = { t: 0, s: 0.6, h: 0 };
   private glance = 3;
   private pet: V3 | null = null;
 
@@ -91,7 +114,10 @@ export class Film {
   constructor(
     public painter: Painter | null,
     cast: { bori: Creature; mo: Creature } | null,
+    bodies = { bori: new Bori(HOME), mo: new Mo(NOSE) },
   ) {
+    this.bori = bodies.bori;
+    this.mo = bodies.mo;
     const actor = (coat: Coat, rig: Rig, creature?: Creature, flap?: V3): Actor => ({
       body: painter && creature ? painter.add(creature, coat, flap) : 0,
       size: 1,
@@ -139,16 +165,16 @@ export class Film {
     this.press(-3.1, -0.6, 1.5, 200);
   }
 
-  private get nerve() {
+  get nerve() {
     return this.listeners[this.who];
   }
   /** Nobody pulls back or pushes on when the other one is about to arrive. */
-  private get expected() {
+  protected get expected() {
     const { state, came } = this.nerve;
     return state === 'coming' && came > 0.62;
   }
   /** The point on the way that `m` describes, for whoever performs now. */
-  private point({ s, h }: Moment): V3 {
+  protected point({ s, h }: Moment): V3 {
     const [a, b] = this.way[this.who];
     return add(between(a, b, s), [0, h, 0]);
   }
@@ -199,7 +225,7 @@ export class Film {
     this.begin();
     this.hand = { t: 0, s: this.target.s - at.s, h: this.target.h - at.h };
   }
-  private begin() {
+  protected begin() {
     this.stop();
     this.nerve.reset();
     this.said = this.led = false;
@@ -228,7 +254,7 @@ export class Film {
       h: clamp(this.goal.h + h, -0.6, 0.8),
     };
   }
-  private goal: Moment = { t: 0, s: 0, h: 0 };
+  protected goal: Moment = { t: 0, s: 0, h: 0 };
   /** Lets go. The paw stays out for a moment, and for as long as the other one is on its way to it. */
   let() {
     if (!this.hand) return;
@@ -236,7 +262,7 @@ export class Film {
     this.rest = 0.5;
   }
   /** Remembers what the hand just did. The wait is over as soon as they touch. */
-  private keep() {
+  protected keep() {
     const heard = hear(this.raw);
     if (!heard) return;
     if (this.touched) heard.wait = clamp(this.touched - this.raw[0].t - heard.stop, 0, heard.wait);
@@ -247,7 +273,7 @@ export class Film {
   }
 
   /** Where the present hello waits. There is always some way left for the other one. */
-  private get pause(): Moment {
+  protected get pause(): Moment {
     const { path, stop } = this.hello[this.who];
     const { t, s, h } = read(path, stop);
     // And Mo has to stay low enough for Bori.
@@ -275,6 +301,10 @@ export class Film {
   get busy() {
     return this.playing !== null;
   }
+  /** Whether the performer is back where it began. */
+  get idle() {
+    return !this.playing && !this.hand && this.rest <= 0 && Math.abs(this.target.s) < 0.012;
+  }
   opening() {
     this.play(RUSH);
   }
@@ -299,7 +329,7 @@ export class Film {
     return came > 0.3 ? 'near' : 'rest';
   }
 
-  private tell(what?: Report['what'], wait = this.hello[this.who].wait) {
+  protected tell(what?: Report['what'], wait = this.hello[this.who].wait) {
     if (this.said) return;
     const { state } = this.nerve;
     this.said = true;
@@ -322,11 +352,42 @@ export class Film {
 
   step(seconds: number, idle: boolean) {
     this.time += seconds;
-    const { bori, mo, nerve } = this;
-    const lead = this.who;
-
-    // What the performer wants at this moment.
     const before = { ...this.target };
+    const there = this.direct(seconds, before);
+    this.sense(seconds, before, there);
+    this.act(seconds, idle, there);
+    this.light(seconds);
+    this.dress();
+  }
+
+  /** This moment, so that it can be written down. */
+  get beat(): Beat {
+    const { state, t, fear, courage, came } = this.nerve;
+    const [a, b] = this.way[this.who];
+    const way = sub(b, a);
+    const { s, h } = this.target;
+    return {
+      s,
+      h,
+      there: this.there,
+      state,
+      since: t,
+      fear,
+      courage,
+      came,
+      lead: dot(sub(this.tip, a), way) / dot(way, way),
+      open: this.gap / long(way),
+    };
+  }
+
+  /** What the performer wants at this moment. Says whether anybody is performing. */
+  protected direct(seconds: number, before: Moment): boolean {
+    const { nerve, written } = this;
+    if (written) {
+      this.target = { t: 0, s: written.s, h: written.h };
+      return written.there;
+    }
+    const lead = this.who;
     let there = false;
     if (this.hand) {
       const k = 1 - Math.exp(-seconds * 30);
@@ -383,6 +444,13 @@ export class Film {
       const k = 1 - Math.exp(-seconds * 4);
       this.target = { t: 0, s: mix(before.s, 0, k), h: mix(before.h, 0, k) };
     }
+    return there;
+  }
+
+  /** How the other one takes it. */
+  protected sense(seconds: number, before: Moment, there: boolean) {
+    const { bori, mo, nerve } = this;
+    const lead = this.who;
     // What the other one sees is the movement that comes out, and a heavy head cannot rush.
     const smooth = 1 - Math.exp(-seconds * 11);
     const seen = this.point(this.target),
@@ -391,26 +459,22 @@ export class Film {
     this.going = between(this.going, pushed, smooth);
     const { going } = this;
 
-    let wants = this.point(this.target);
-    if (lead === 'bori') {
-      // A paw stays in front of its owner's face, and leaves room there for a nose.
-      const [x, y, room] = [bori.x - 0.05, 0.84 * bori.size, 0.56 * bori.size];
-      const [across, high] = [wants[0] - x, (wants[1] - y) * 0.8];
-      if (Math.hypot(across, high) < room)
-        wants = [x - Math.sqrt(room * room - high * high), wants[1], wants[2]];
-    }
-    const tip = lead === 'bori' ? bori.reach : mo.nose;
+    const wants = this.point(this.target);
+    this.wants = lead === 'bori' ? this.clear(wants) : wants;
+    const { tip } = this;
     const other =
       lead === 'bori'
         ? mo.nose
         : nerve.state === 'waiting' || nerve.state === 'startled'
           ? bori.face
           : bori.reach;
-    const gap = Math.max(
+    const gap = (this.gap = Math.max(
       0,
       long(sub(other, tip)) - (lead === 'bori' ? 0.02 : nerve.state === 'waiting' ? 0.12 : 0.02),
-    );
+    ));
     const { size } = bori;
+    this.there = there;
+    if (this.written) return nerve.recall(this.written);
     nerve.step(
       seconds,
       gap,
@@ -443,9 +507,24 @@ export class Film {
         }
       } else this.touched = 0;
     }
+  }
 
-    // Everybody else's part follows from that.
-    const near = clamp(1.1 - gap, 0, 1);
+  /** A paw stays in front of its owner's face, and leaves room there for a nose. */
+  protected clear(wants: V3): V3 {
+    const { bori } = this;
+    const [x, y, room] = [bori.x - 0.05, 0.84 * bori.size, 0.56 * bori.size];
+    const [across, high] = [wants[0] - x, (wants[1] - y) * 0.8];
+    return Math.hypot(across, high) < room
+      ? [x - Math.sqrt(room * room - high * high), wants[1], wants[2]]
+      : wants;
+  }
+
+  /** Everybody else's part follows from that. */
+  protected act(seconds: number, idle: boolean, there: boolean) {
+    const { bori, mo, nerve, wants } = this;
+    const { size } = bori;
+    const lead = this.who;
+    const near = clamp(1.1 - this.gap, 0, 1);
     const active = there || this.target.s > 0.08;
     this.glance -= seconds;
     if (this.glance < -1.3) this.glance = 3.5 + 3 * Math.random();
@@ -492,12 +571,10 @@ export class Film {
       mo.step(seconds, mood, goal, this.hand ? 7 : 5.5);
       this.shrink(seconds, near, joy, active, toward(bori.head));
     }
-    this.light(seconds, there);
-    this.dress();
   }
 
   /** Mo listens. */
-  private listen(
+  protected listen(
     seconds: number,
     paw: V3,
     near: number,
@@ -588,7 +665,7 @@ export class Film {
   }
 
   /** A light hangs in the air where the hello waited, and grows with the wait. */
-  private light(seconds: number, there: boolean) {
+  protected light(seconds: number) {
     const moving = long(this.going);
     const { playing } = this;
     const hello = this.hello[this.who];
@@ -601,7 +678,6 @@ export class Film {
     }
     const want = this.hand && this.quiet < 0.12 ? 0.25 : 1;
     this.glow += (want - this.glow) * Math.min(1, seconds * 6);
-    void there;
   }
   /** How big Bori has to be for the tip of its ear to appear `k` times as high above the ground as it was at `size`. */
   static tall(size: number, k: number) {
@@ -616,7 +692,7 @@ export class Film {
   get lamp() {
     return this.view.place(this.lampAt);
   }
-  private get lampAt(): V3 {
+  protected get lampAt(): V3 {
     const { nerve, tip } = this;
     // While someone waits, the light sits right at the tip of the paw.
     const near =
@@ -653,7 +729,7 @@ export class Film {
     this.pet = null;
   }
 
-  private press(x: number, z: number, r: number, amount: number) {
+  protected press(x: number, z: number, r: number, amount: number) {
     const { w, h, width, depth } = FIELD;
     const [cx, cy, rx, ry] = [
       (x / width + 0.5) * w,
@@ -669,10 +745,10 @@ export class Film {
       }
   }
   private tick = 0;
-  private push = 0;
+  protected push = 0;
 
   /** Tells the painter who touches whom, and who throws light on whom. */
-  private dress() {
+  protected dress() {
     const { bori, mo } = this;
     const [small, big] = this.actors;
     small.size = bori.size;
@@ -717,6 +793,11 @@ export class Film {
         );
   }
 
+  /** The camera steps back a little from a bigger Bori. */
+  protected get farther() {
+    return 1 + BACK * (this.bori.size - 1);
+  }
+
   frame(shots: [Shot, Shot], width: number, height: number, dpr: number) {
     const [a, b] = shots;
     const k = this.cut;
@@ -727,8 +808,7 @@ export class Film {
       from: unit(between(unit(a.from), unit(b.from), k)),
       far: mix(a.far, b.far, k),
     };
-    // The camera steps back a little from a bigger Bori.
-    shot.scale /= 1 + BACK * (this.bori.size - 1);
+    shot.scale /= this.farther;
     this.view = aim(shot, width, height);
     if (this.push > 0.001) {
       // Closer, around the place where they touch, so that nothing slips away under the hand.
@@ -762,6 +842,9 @@ export class Film {
       0.8,
       1.2 * this.glow,
     ];
+    const lights = this.lights(),
+      more = this.props(),
+      [left, right, back] = more.ends ?? [-99, 99, -99];
     for (let i = 0; i < 9; i++) {
       const t = this.time * 0.12 + i * 7.3;
       const p: V3 = [
@@ -769,6 +852,7 @@ export class Film {
         0.45 + 0.75 * (0.5 + 0.5 * Math.sin(t + i * 2.1)),
         -0.5 + 0.8 * Math.cos(t * 0.9 + i),
       ];
+      if (p[0] < left || p[0] > right || p[2] < back) continue;
       sparks.push(
         ...p,
         0.016,
@@ -778,6 +862,7 @@ export class Film {
         0.38 * (0.5 + 0.5 * Math.sin(this.time * 0.9 + i * 1.7)),
       );
     }
+    sparks.push(...lights);
     this.painter.paint({
       width,
       height,
@@ -789,6 +874,15 @@ export class Film {
       actors: this.actors,
       ground: this.ground,
       sparks: new Float32Array(sparks),
+      ...more,
     });
+  }
+  /** Other small lights: eight numbers each, a place and a size, a colour and how bright it is. */
+  protected lights(): number[] {
+    return [];
+  }
+  /** What else there is to see. */
+  protected props(): Partial<Picture> {
+    return {};
   }
 }

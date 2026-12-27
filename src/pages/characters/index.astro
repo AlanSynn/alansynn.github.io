@@ -4,13 +4,15 @@ import Head from '@/components/directions/Head.astro';
 import Showroom from '@/components/directions/Showroom.astro';
 import ThemeToggle from '@/components/ThemeToggle.astro';
 import { characters, home, program, site } from '@/lib/data';
-const length = Object.values(program.chapters).reduce((sum, chapter) => sum + chapter.seconds, 0);
-const { gallery } = program;
+const [newest] = program.shown;
 // Both orientations use the same link. Refresh it when either export changes
 // so the CDN can keep serving cached movies between edits to the site.
-const revision = ['tour.mp4', 'tour-phone.mp4']
-  .map((file) => statSync('public/characters/' + file).size)
-  .join('-');
+const movie = (film: string) => {
+  const sizes = ['.mp4', '-phone.mp4'].map(
+    (end) => statSync('public/characters/' + film + end).size,
+  );
+  return '/characters/' + film + '.mp4?v=' + sizes.join('-');
+};
 ---
 
 <!doctype html>
@@ -19,7 +21,7 @@ const revision = ['tour.mp4', 'tour-phone.mp4']
     <Head
       preview={true}
       collection="characters"
-      title={gallery.first + ' ' + gallery.last + ' · ' + site.short_name}
+      title={newest.first + ' ' + newest.last + ' · ' + site.short_name}
       description={program.aim}
     />
   </head>
@@ -65,98 +67,108 @@ const revision = ['tour.mp4', 'tour-phone.mp4']
       </nav>
     </header>
     <main id="main">
-      <section class="pitch" aria-labelledby="page-title">
-        <h1 id="page-title">
-          {gallery.first}{' '}
-          <em>
-            {gallery.last}
-            <svg viewBox="0 0 275 29" aria-hidden="true" preserveAspectRatio="none">
-              <path
-                d="M5 19Q134 -4 270 11Q215 13 170 24"
-                fill="none"
-                stroke="#ff9a12"
-                stroke-width="6"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </em>
-        </h1>
-        <p>{program.aim}</p>
-        <a href={'/characters/tour.mp4?v=' + revision} class="tour">
-          <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
-            <path fill="currentColor" d="M3 1 16 9 3 17Z" />
-          </svg>
-          Watch the tour <span>{length}s</span>
-        </a>
-      </section>
-      {program.order.map((slug, i) => {
-        const d = characters[slug];
-        const href = '/characters/' + slug + '/';
+      {program.shown.map((series, turn) => {
+        const Title = turn ? 'h2' : 'h1';
         return (
-          <article id={slug} style={'--color:' + d.accent}>
-            <div class="sample-frame">
-              <a href={href} class="image" aria-label={'Open ' + d.name}>
-                <img
-                  width="1080"
-                  height="675"
-                  src={'/characters/previews/' + slug + '.jpg'}
-                  alt={d.gesture}
-                />
-              </a>
-              <button
-                type="button"
-                class="sample"
-                data-sample={slug}
-                aria-pressed="false"
-                aria-label={'Play a preview of ' + d.name}
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 20 20"
-                  aria-hidden="true"
-                  fill="currentColor"
-                >
-                  <path class="play" d="M5 2L18 10 5 18Z" />
-                  <path class="stop" d="M4 3H8V17H4ZM12 3H16V17H12Z" />
+          <>
+            <section class="pitch" id={series.id} aria-labelledby={series.id + '-title'}>
+              <Title class="title" id={series.id + '-title'}>
+                {series.first}{' '}
+                <em>
+                  {series.last}
+                  <svg viewBox="0 0 275 29" aria-hidden="true" preserveAspectRatio="none">
+                    <path
+                      d="M5 19Q134 -4 270 11Q215 13 170 24"
+                      fill="none"
+                      stroke="#ff9a12"
+                      stroke-width="6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </em>
+              </Title>
+              {!turn && <p class="aim">{program.aim}</p>}
+              <p>{series.text}</p>
+              <a href={movie(series.film)} data-film={series.film} class="tour">
+                <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true">
+                  <path fill="currentColor" d="M3 1 16 9 3 17Z" />
                 </svg>
-              </button>
-            </div>
-            <div class="caption">
-              <a href={href} class="name">
-                <span class="num">{String(i + 1).padStart(2, '0')}</span>
-                <h2>{d.name}</h2>
+                Watch the tour <span>{series.seconds}s</span>
               </a>
-              <button
-                class="pick"
-                data-pick={slug}
-                type="button"
-                aria-pressed="false"
-                aria-label={'Select ' + d.name + ' to compare'}
-                title="Select two to compare"
-              >
-                <svg
-                  width="20"
-                  height="20"
-                  viewBox="0 0 20 20"
-                  aria-hidden="true"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linejoin="round"
-                  stroke-linecap="round"
-                  fill="none"
-                >
-                  <path class="play" d="M10 3V17M3 10H17" />
-                  <path class="stop" d="M3 10L8 15 17 5" />
-                </svg>
-                <span>Select</span>
-              </button>
-            </div>
-            <p>
-              <strong>{program.chapters[slug].focus}</strong> · {d.gesture}
-            </p>
-          </article>
+            </section>
+            {series.slugs.map((slug) => {
+              const d = characters[slug];
+              const href = '/characters/' + slug + '/';
+              return (
+                <article id={slug} style={'--color:' + d.accent}>
+                  <div class="sample-frame">
+                    <a href={href} class="image" aria-label={'Open ' + d.name}>
+                      <img
+                        width="1080"
+                        height="675"
+                        src={'/characters/previews/' + slug + '.jpg'}
+                        alt={d.gesture}
+                      />
+                    </a>
+                    <button
+                      type="button"
+                      class="sample"
+                      data-sample={slug}
+                      aria-pressed="false"
+                      aria-label={'Play a preview of ' + d.name}
+                    >
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 20 20"
+                        aria-hidden="true"
+                        fill="currentColor"
+                      >
+                        <path class="play" d="M5 2L18 10 5 18Z" />
+                        <path class="stop" d="M4 3H8V17H4ZM12 3H16V17H12Z" />
+                      </svg>
+                    </button>
+                  </div>
+                  <div class="caption">
+                    <a href={href} class="name">
+                      <span class="num">
+                        {String(program.order.indexOf(slug) + 1).padStart(2, '0')}
+                      </span>
+                      <h2>{d.name}</h2>
+                    </a>
+                    <button
+                      class="pick"
+                      data-pick={slug}
+                      type="button"
+                      aria-pressed="false"
+                      aria-label={'Select ' + d.name + ' to compare'}
+                      title="Select two to compare"
+                    >
+                      <svg
+                        width="20"
+                        height="20"
+                        viewBox="0 0 20 20"
+                        aria-hidden="true"
+                        stroke="currentColor"
+                        stroke-width="1.8"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        fill="none"
+                      >
+                        <path class="play" d="M10 3V17M3 10H17" />
+                        <path class="stop" d="M3 10L8 15 17 5" />
+                      </svg>
+                      <span>Select</span>
+                    </button>
+                  </div>
+                  <p>
+                    <strong>{program.chapters[slug].focus}</strong> · {d.gesture}
+                  </p>
+                </article>
+              );
+            })}
+          </>
         );
       })}
     </main>
@@ -303,11 +315,12 @@ const revision = ['tour.mp4', 'tour-phone.mp4']
     align-items: flex-start;
     padding-bottom: 0.5rem;
   }
-  h1 {
+  .title {
     font: 730 clamp(2.75rem, min(4.3vw, 7.2svh), 4.8rem)/1.025 var(--font-body);
     letter-spacing: -0.063em;
   }
-  h1 em {
+  .title em {
+    text-wrap: balance;
     font: italic 510 1.19em/1 var(--font-display);
     display: block;
     position: relative;
@@ -315,7 +328,7 @@ const revision = ['tour.mp4', 'tour-phone.mp4']
     width: fit-content;
     color: var(--primary);
   }
-  h1 em svg {
+  .title em svg {
     position: absolute;
     bottom: -0.04em;
     left: 0;
@@ -496,7 +509,7 @@ const revision = ['tour.mp4', 'tour-phone.mp4']
       width: 100%;
       order: -1;
     }
-    h1 {
+    .title {
       font-size: 5.6vw;
     }
     .pick span {
@@ -543,7 +556,7 @@ const revision = ['tour.mp4', 'tour-phone.mp4']
     .pitch {
       padding: 2.75rem 0 2.25rem;
     }
-    h1 {
+    .title {
       font-size: clamp(2.55rem, 11.6vw, 4.2rem);
     }
     .pitch p {

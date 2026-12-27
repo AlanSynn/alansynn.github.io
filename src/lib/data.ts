@@ -56,7 +56,23 @@ const cv = parseFile(cvSchema, cvRaw, 'cv.yaml');
 
 export const home = parseFile(homeSchema, homeRaw, 'home.yaml');
 const characterContent = parseFile(characterProgramSchema, programRaw, 'character.yaml');
-export const program = { ...characterContent, order: Object.keys(characterContent.chapters) };
+const chapters = Object.assign({}, ...characterContent.series.map((s) => s.chapters)) as Record<
+  string,
+  (typeof characterContent.series)[number]['chapters'][string]
+>;
+const newest = [...characterContent.series].reverse();
+export const program = {
+  ...characterContent,
+  chapters,
+  /** Every design in the order it was made, which is also the order of their numbers. */
+  order: Object.keys(chapters),
+  /** The series as the gallery shows them, with the newest first. */
+  shown: newest.map(({ chapters: own, ...s }) => ({
+    ...s,
+    slugs: Object.keys(own),
+    seconds: Object.values(own).reduce((sum, { seconds }) => sum + seconds, 0),
+  })),
+};
 const characterFiles = import.meta.glob('../../content/characters/*.yaml', {
   eager: true,
   import: 'default',

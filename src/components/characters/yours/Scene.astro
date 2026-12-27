@@ -1,0 +1,405 @@
+---
+import { characters, site } from '@/lib/data';
+import Toy from '../meeting/Toy.astro';
+import { toyWords } from '../meeting/words';
+import { bird, many, tall, type Dot } from './ready';
+
+const { copy: c } = characters.yours;
+const [before, after] = c.intro.split('{name}');
+const stills = '/characters/yours/';
+const crayons = ['raspberry', 'sun', 'sky', 'mint', 'cocoa'];
+const borrowed: [string, Dot[]][] = [
+  ['bird', bird],
+  ['tall', tall],
+  ['many', many],
+];
+/** A drawing as an icon, all of them at the same scale. */
+const icon = (line: Dot[]) => {
+  const [xs, ys] = [0, 1].map((k) => line.map((p) => p[k]));
+  const [left, top] = [Math.min(...xs), Math.max(...ys)];
+  return {
+    box: `-0.06 -0.06 ${(Math.max(...xs) - left + 0.12).toFixed(2)} ${(top + 0.12).toFixed(2)}`,
+    path:
+      'M' +
+      line
+        .filter((_, i) => i % 2 === 0)
+        .map(([x, y]) => `${(x - left).toFixed(3)} ${(top - y).toFixed(3)}`)
+        .join('L') +
+      'Z',
+  };
+};
+---
+
+<section class="film" data-film data-phase="paper" aria-labelledby="yours-title">
+  <div class="stage" data-stage>
+    <div class="mark draw" data-mark></div>
+    <div class="mark meet" data-mark></div>
+    <picture>
+      <source media="(max-width: 720px), (max-aspect-ratio: 1/1)" srcset={stills + 'tall.webp'} />
+      <img src={stills + 'wide.webp'} alt={c.picture} fetchpriority="high" />
+    </picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="paper" data-paper role="img" aria-label={c.paper}></div>
+    <button class="friend" type="button" data-friend aria-label={c.friend}></button>
+    <div class="crayons" role="group" aria-label={c.crayons}>
+      {crayons.map((name, i) => (
+        <button
+          type="button"
+          data-crayon={i}
+          aria-label={c[name]}
+          aria-pressed={i ? 'false' : 'true'}
+        />
+      ))}
+    </div>
+    <div class="pad" data-pad></div>
+    <button class="paw" type="button" data-paw aria-label={c.paw}></button>
+    <button class="spot" type="button" data-spot aria-label={c.eye}></button>
+    <button class="spot" type="button" data-spot aria-label={c.eye}></button>
+    <button class="spot" type="button" data-spot aria-label={c.mouth}></button>
+  </div>
+  <div class="words">
+    <h1 id="yours-title">{c.headline}</h1>
+    <p>
+      {before}
+      <strong>{site.short_name}</strong>
+      {after}
+    </p>
+  </div>
+  <div class="foot">
+    <p data-line role="status">
+      {c.hint}
+    </p>
+    <div class="ready" role="group" aria-label={c.borrow}>
+      <b aria-hidden="true">{c.borrow}</b>
+      {borrowed.map(([name, line]) => {
+        const { box, path } = icon(line);
+        return (
+          <button type="button" data-ready={name} aria-label={c[name]}>
+            <svg viewBox={box} aria-hidden="true">
+              <path d={path} />
+            </svg>
+          </button>
+        );
+      })}
+    </div>
+    <button type="button" class="late" data-again>
+      {c.again}
+    </button>
+    <button type="button" class="late main" data-new>
+      {c.new}
+    </button>
+  </div>
+  <script is:inline type="application/json" data-say set:html={JSON.stringify(c)}></script>
+</section>
+<Toy title={c.toyTitle} text={c.toyText} note={c.toyNote} say={toyWords(c)} />
+
+<script>
+  import './yours';
+</script>
+
+<style>
+  .film {
+    --tall: max(560px, calc(100svh - var(--header-height)));
+    position: relative;
+    height: var(--tall);
+    background: #0a1d15;
+    color: #fff;
+    overflow: hidden;
+  }
+  .stage,
+  picture,
+  img,
+  canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .stage {
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  img {
+    object-fit: cover;
+  }
+  canvas {
+    opacity: 0;
+    transition: opacity 0.45s;
+  }
+  [data-live] canvas {
+    opacity: 1;
+  }
+  /* The lower edge gets darker, so that captions stay readable over grass and wool. */
+  .stage::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: 8rem;
+    background: linear-gradient(#04120c00, #04120ca6 72%);
+    pointer-events: none;
+  }
+  /* Two shots: the paper, and the meeting. This point appears here, and one unit is this wide. */
+  .mark {
+    --from: 0 0.16 1;
+    --far: 8;
+    position: absolute;
+    height: 0;
+  }
+  .draw {
+    --point: 1.75 0 -0.62;
+    --nose: 0.24 0.98 0.1;
+    --sheet: 1.75;
+    --friend: 3.26 0.8;
+    left: 58.5%;
+    top: 88%;
+    width: min(calc(var(--tall) * 0.333), 19.6vw);
+  }
+  .meet {
+    --point: 0.9 0 0;
+    --nose: -0.42 0.93 0.05;
+    left: 60%;
+    top: 91%;
+    width: calc(var(--tall) * 0.35);
+  }
+  .words {
+    position: absolute;
+    inset: clamp(1.1rem, 3.6svh, 2.4rem) var(--page-edge) auto;
+    pointer-events: none;
+  }
+  h1 {
+    position: relative;
+    z-index: 1;
+    margin: 0;
+    font: 650 min(5.75vw, 12svh) / 0.98 var(--font-body);
+    letter-spacing: -0.045em;
+  }
+  .words p {
+    max-width: min(17.5em, 28vw);
+    padding-top: 1rem;
+    font-size: clamp(1.05rem, 1.35vw, 1.6rem);
+    line-height: 1.42;
+    text-wrap: pretty;
+    text-shadow: 0 0 6px #04120c;
+    isolation: isolate;
+    position: relative;
+  }
+  /* Mo stands right behind these words. */
+  .words p::before {
+    content: '';
+    position: absolute;
+    inset: -1.5rem -5rem -2.5rem -7rem;
+    z-index: -1;
+    background: radial-gradient(closest-side, #04120cc9 45%, #04120c00);
+  }
+  .film:not([data-live]) :is(.pad, .paw, .paper, .spot, .friend, .crayons, .ready, button) {
+    visibility: hidden;
+  }
+  .paper,
+  .pad {
+    position: absolute;
+    touch-action: none;
+  }
+  .paper {
+    cursor: none;
+  }
+  .film:not([data-phase='paper']) .paper {
+    cursor: pointer;
+  }
+  .pad {
+    cursor: grab;
+  }
+  .film:not([data-phase='here']) :is(.pad, .paw, .spot, .late) {
+    visibility: hidden;
+  }
+  [data-hand] .pad {
+    cursor: grabbing;
+  }
+  .paw,
+  .spot,
+  .friend,
+  .crayons button {
+    position: absolute;
+    left: 0;
+    top: 0;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: inherit;
+  }
+  .paw {
+    left: -38px;
+    top: -38px;
+    width: 76px;
+    height: 76px;
+    pointer-events: none;
+  }
+  /* A quiet ring says where to take hold. It goes to whatever is under the pointer: a part, an eye or the mouth. */
+  :is(.paw, .spot)::before {
+    content: '';
+    position: absolute;
+    inset: 12px;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+  .spot::before {
+    inset: 8px;
+  }
+  [data-ring]:not([data-busy]) .paw::before,
+  .spot[data-near]::before {
+    opacity: 0.9;
+  }
+  .spot {
+    left: -22px;
+    top: -22px;
+    width: 44px;
+    height: 44px;
+    cursor: grab;
+    pointer-events: none;
+    touch-action: none;
+  }
+  .friend {
+    border-radius: 30%;
+    cursor: pointer;
+  }
+  .crayons button {
+    border-radius: 12px;
+    cursor: pointer;
+    touch-action: none;
+  }
+  :is(.paw, .spot, .friend, .crayons button):focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: -4px;
+    box-shadow: 0 0 0 6px #04120c;
+  }
+  .foot {
+    position: absolute;
+    inset: auto var(--page-edge) clamp(0.7rem, 2svh, 1.4rem);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    pointer-events: none;
+  }
+  .foot p {
+    margin-right: auto;
+    font-size: clamp(1.12rem, 1.5vw, 1.5rem);
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.012em;
+    text-wrap: balance;
+    text-shadow: 0 0 3px #04120c;
+  }
+  .ready {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .ready b {
+    margin-right: 0.3rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .foot button {
+    min-height: 46px;
+    padding: 0 1.1rem;
+    border: 1px solid #ffffff70;
+    border-radius: 4px;
+    background: #0a1d15aa;
+    color: #fff;
+    font-weight: 650;
+    white-space: nowrap;
+    pointer-events: auto;
+  }
+  .foot button:hover {
+    background: #2b4236;
+  }
+  .foot .main {
+    border-color: #fff;
+    background: #fff;
+    color: #101a15;
+  }
+  .foot .main:hover {
+    background: #fbdde7;
+  }
+  .foot .ready button {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    padding: 0;
+    border-color: #fff;
+    background: #fffdf6;
+  }
+  .foot .ready button:hover {
+    background: #fbdde7;
+  }
+  .ready svg {
+    width: 40px;
+    height: 34px;
+    fill: none;
+    stroke: #a3174a;
+    stroke-width: 0.075;
+    stroke-linejoin: round;
+  }
+  .film:not([data-phase='here']) .late,
+  [data-phase='here'] .ready {
+    display: none;
+  }
+  :global(.no-js) .foot {
+    display: none;
+  }
+  @media (max-width: 1100px) {
+    .ready b {
+      display: none;
+    }
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    h1 {
+      font-size: min(12.4vw, 5.9svh);
+      max-width: 8.2em;
+    }
+    .words p {
+      max-width: 23em;
+      padding-top: 0.5rem;
+      font-size: clamp(1.02rem, 2.5vw, 1.5rem);
+      line-height: 1.36;
+    }
+    .words p::before {
+      inset: -0.6rem -3rem -0.7rem -4rem;
+    }
+    .draw {
+      --nose: 1 1.66 0.42;
+      --friend: 2.66 0.52;
+      left: 50%;
+      top: calc(100% - 9.6rem);
+      width: min(calc(var(--tall) * 0.38 - 7.8rem), 38vw);
+    }
+    .meet {
+      --nose: 0.1 1.42 0.12;
+      --from: 0 0.14 1;
+      left: 70%;
+      top: calc(100% - 9.6rem);
+      width: min(calc(var(--tall) * 0.21), 42vw);
+    }
+    .foot {
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .foot p {
+      flex-basis: 100%;
+      min-height: 2.6em;
+      font-size: 1.08rem;
+    }
+    .foot button {
+      flex: 1;
+      padding: 0 0.6rem;
+    }
+    .ready {
+      flex: 1;
+    }
+  }
+</style>
