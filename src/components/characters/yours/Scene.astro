@@ -402,4 +402,11 @@ const icon = (line: Dot[]) => {
       flex: 1;
     }
   }
+  /* On a short phone the question takes fewer lines, so that nobody stands behind the words. */
+  @media (max-width: 720px) and (max-height: 760px) {
+    h1 {
+      max-width: none;
+      font-size: min(10.3vw, 8svh);
+    }
+  }
 </style>
