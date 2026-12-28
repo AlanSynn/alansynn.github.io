@@ -1,0 +1,44 @@
+name: Tell the Others
+summary: A sheet, a light and two puppets. The little ones missed the hello, so somebody has to show them.
+gesture: Hold a puppet close to the light until its shadow is a giant, and tell the story again.
+accent: '#2750ee'
+bridge: >-
+  You cut out a shape, held it up to the light and somebody was there. A
+  character needs very little before it can act. I want people to get to that
+  moment first and to the perfect puppet later.
+question: What do people add to a story when they have to act it out themselves?
+test: >-
+  I’d show one group the hello between Bori and Mo and ask them to tell it with
+  puppets. The next group sees only their play and tells it on. After five
+  groups I’d look for what survived. My guess is the wait.
+copy:
+  on: What happens next
+  then: Now it is your turn
+  waits: Now Mo is the one who waits.
+  next: How would they tell the others?
+  last: How does your story go?
+  picture_next: At night, Bori holds a small wooden rabbit between a lamp and a white sheet. Its shadow is as big as a giant, and the little ones look up at it.
+  picture_last: Little rabbits sit in the grass with their backs to us and watch two shadows meet on a glowing sheet.
+  wood: The wooden puppet on its stick. The right arrow takes it to the lamp, the left one takes it back.
+  hint_wood: Take the puppet to the lamp.
+  small: Closer to the lamp. Mo is bigger than that.
+  big: Hold it there. Let them look.
+  ducked: Too fast. That gave them a fright.
+  came: You waited {seconds} seconds, and the smallest one came.
+  mine: Your puppet. Left and right make it walk, up and down make it grow and shrink.
+  rabbit: Take Bori’s rabbit
+  puppet: Take puppet {n}
+  hint_draw: Draw somebody on the sheet, in one line.
+  draw: Draw here
+  dot: That is still a dot. Draw a line around somebody.
+  hint_play: Walk it over to Mo, and wait there. Pull it up and it grows.
+  closer: A little closer, and then wait.
+  pulled: Mo pulled back. Come slower, and wait.
+  met: You waited {seconds} seconds, and they met.
+  touched: One of them had to touch it.
+  more: Draw another
+  print: Print it
+  make: Print yours, cut it out and tape it to a straw. The light of a phone is enough.
+  page_title: For a sheet, a lamp and somebody to watch
+  page_how: Cut along the lines and punch out the eyes. Tape a straw to the back, and hold it between a lamp and a sheet. Close to the lamp it is a giant.
+  page_straw: straw

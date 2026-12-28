@@ -4,6 +4,7 @@ import { chromium } from 'playwright';
 import sharp from 'sharp';
 import { mkdir, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { characterShots } from './character-shots.mjs';
 
 const base = new URL(process.env.PREVIEW_URL || 'http://127.0.0.1:4321');
 if (!['127.0.0.1', 'localhost'].includes(base.hostname)) throw new Error('Use a local preview');
@@ -13,14 +14,68 @@ const browser = await chromium.launch({
   args: ['--use-angle=metal', '--enable-gpu', '--ignore-gpu-blocklist'],
 });
 
+const formats = [
+  ['wide', 1440, 900, 4 / 3],
+  ['tall', 390, 844, 2],
+];
+const bare =
+  'astro-dev-toolbar{display:none!important} body *{visibility:hidden!important} [data-stage] canvas{visibility:visible!important;transition:none!important;opacity:1!important}';
+
+/** A busy graphics card sometimes hands over a picture of one color, so this asks again. */
+async function take(target) {
+  for (let i = 0; i < 8; i++) {
+    const picture = await target.screenshot();
+    const { channels } = await sharp(picture).stats();
+    if (channels.some(({ stdev }) => stdev > 1)) return picture;
+  }
+  throw new Error('The graphics card only gave empty pictures');
+}
+
+/**
+ * A story that goes on after 05 shows what is new: one picture of each new scene, at a moment that its shots choose, and
+ * the first of them with its words for the gallery.
+ */
+async function scenes(slug) {
+  const folder = new URL(slug + '/', out);
+  await mkdir(folder, { recursive: true });
+  for (const [format, width, height, deviceScaleFactor] of formats)
+    for (const name of ['next', 'last']) {
+      const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor });
+      await page.routeWebSocket(/.*/, () => {});
+      // The clock only moves when it is told to, so a busy computer takes the same picture.
+      await page.clock.install();
+      await page.goto(new URL('/characters/' + slug + '/', base).href, { waitUntil: 'load' });
+      await page.clock.pauseAt(Date.now() + 1000);
+      while (!(await page.locator('[data-film][data-live]').count())) {
+        if (await page.locator('[data-film][data-still]').count())
+          throw new Error('The scene could not start');
+        await page.waitForTimeout(200);
+        await page.clock.runFor(16);
+      }
+      await page.evaluate((name) => {
+        document.getElementById(name).scrollIntoView({ behavior: 'instant' });
+      }, name);
+      await characterShots[slug].still[name](page);
+      if (format === 'wide' && name === 'next') {
+        await page.addStyleTag({ content: 'astro-dev-toolbar{display:none!important}' });
+        const card = new URL('previews/' + slug + '.jpg', out);
+        const picture = sharp(await take(page)).resize(1080);
+        await writeFile(card, await picture.jpeg({ quality: 93 }).toBuffer());
+        console.log(fileURLToPath(card));
+      }
+      await page.addStyleTag({ content: bare });
+      const picture = await take(page.locator('[data-stage] canvas').first());
+      const file = new URL(format + '-' + name + '.webp', folder);
+      await writeFile(file, await sharp(picture).webp({ quality: 82 }).toBuffer());
+      console.log(fileURLToPath(file));
+      await page.close();
+    }
+}
+
 /** What stands in for a scene without a graphics card: the first picture, without the words and handles on it. */
 async function stills(slug) {
   const folder = new URL(slug + '/', out);
   await mkdir(folder, { recursive: true });
-  const formats = [
-    ['wide', 1440, 900, 4 / 3],
-    ['tall', 390, 844, 2],
-  ];
   await Promise.all(
     formats.map(async ([format, width, height, deviceScaleFactor]) => {
       const page = await browser.newPage({
@@ -31,10 +86,7 @@ async function stills(slug) {
       await page.routeWebSocket(/.*/, () => {});
       await page.goto(new URL('/characters/' + slug + '/', base).href, { waitUntil: 'load' });
       await page.locator('[data-film][data-live]').waitFor({ state: 'attached', timeout: 90000 });
-      await page.addStyleTag({
-        content:
-          'astro-dev-toolbar{display:none!important} body *{visibility:hidden!important} [data-stage] canvas{visibility:visible!important;transition:none!important;opacity:1!important}',
-      });
+      await page.addStyleTag({ content: bare });
       await page.waitForTimeout(900);
       const picture = await page.locator('[data-stage] canvas').first().screenshot();
       const file = new URL(format + '.webp', folder);
@@ -62,6 +114,10 @@ try {
   for (const slug of views) {
     if (!/^[a-z]+$/.test(slug) || (slug !== 'gallery' && !names.includes(slug)))
       throw new Error('Invalid preview name');
+    if (characterShots[slug]?.still) {
+      await scenes(slug);
+      continue;
+    }
     const gallery = slug === 'gallery';
     const page = await browser.newPage({
       viewport: { width: 1440, height: 900 },

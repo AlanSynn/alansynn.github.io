@@ -5,6 +5,11 @@
 // abbr∈venues, featured→selected, and only/except target ids ∈ targets.yaml.
 
 import { z } from 'astro/zod';
+import { words as acorns } from '../components/characters/acorns/words';
+import { words as meadow } from '../components/characters/meadow/words';
+import { words as seesaw } from '../components/characters/seesaw/words';
+import { words as send } from '../components/characters/send/words';
+import { words as shadows } from '../components/characters/shadows/words';
 
 const text = z.string().trim().min(1);
 export const characterProgramSchema = z
@@ -15,6 +20,8 @@ export const characterProgramSchema = z
           .object({
             id: z.string().regex(/^[a-z]+$/),
             film: z.string().regex(/^[a-z]+$/),
+            /** The scene where the gallery opens these designs, if it is not the first one. */
+            opens: z.enum(['next']).optional(),
             first: text,
             last: text,
             text,
@@ -79,6 +86,8 @@ export const characterProgramSchema = z
 // an unused spelling in a scene should fail at build time, even in client code.
 const toyFields = `toyTitle toyText toyNote toySize toyPull toyPlay toyPrint toySave toyFile toySheet
   toyPullHere toyStrap toySteps toyCheck`;
+/** What every story after 05 says: how to get there, its two questions, and what its two pictures show. */
+const after = 'on then waits next last picture_next picture_last';
 const characterFields: Record<string, string> = {
   hello: `first middle last word intro cast bori pip kit rabbit bird robot draw drawMore wave
     audition recording send copied manual replay pause reset live yours received firstTake
@@ -101,6 +110,11 @@ const characterFields: Record<string, string> = {
     inner stem tip rest mitten glueBack glueFront window back behind skewerPaw
     skewerHead feet flags lead tail boardHow needs step1 step2 step3 step4 step5 step6
     step7 check onCard onPaper unbuilt`,
+  send: `${after} ${send}`,
+  seesaw: `${after} ${seesaw}`,
+  meadow: `${after} ${meadow}`,
+  acorns: `${after} ${acorns}`,
+  shadows: `${after} ${shadows}`,
   stage: `headline intro headline_back picture_one picture_two hint_bori still_bori rushed_bori
     startled_bori met_bori let_bori far_bori apart_bori lead_bori more_bori next_bori
     grown_bori size_bori hint_mo still_mo rushed_mo startled_mo met_mo let_mo far_mo
@@ -129,7 +143,7 @@ const characterFields: Record<string, string> = {
 export function characterSchema(slug: string) {
   if (!Object.hasOwn(characterFields, slug))
     throw new Error(`[content/characters/${slug}.yaml] Unknown design`);
-  const fields = characterFields[slug].split(/\s+/);
+  const fields = characterFields[slug].trim().split(/\s+/);
   return z
     .object({
       name: text,

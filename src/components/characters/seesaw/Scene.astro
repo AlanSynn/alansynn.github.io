@@ -1,0 +1,96 @@
+---
+import { characters } from '@/lib/data';
+import Shot from '../after/Shot.astro';
+import Story from '../after/Story.astro';
+const { copy: c } = characters.seesaw;
+---
+
+<Story slug="seesaw">
+  <Shot slug="seesaw" name="next" />
+  <Shot slug="seesaw" name="last">
+    <p>{c.table}</p>
+  </Shot>
+  <Fragment slot="hands">
+    <button class="grip in-2" type="button" data-nose aria-label={c.nose}>
+      <span>{c.press_here}</span>
+    </button>
+    <div
+      class="grip in-after"
+      data-log
+      role="slider"
+      tabindex="0"
+      aria-label={c.log}
+      aria-valuenow="5"
+    >
+      <span>{c.roll_here}</span>
+    </div>
+    {Array.from({ length: 6 }, (_, i) => (
+      <button
+        class="grip small in-3"
+        type="button"
+        data-friend
+        aria-label={i < 5 ? c.small : c.friend}
+      >
+        <span>{c.take_me}</span>
+      </button>
+    ))}
+  </Fragment>
+</Story>
+
+<script>
+  import './scene';
+</script>
+
+<style is:global>
+  .story .next .mark {
+    --point: 0.5 0 0;
+    --from: 0.04 0.2 1;
+    --far: 8;
+    left: 50%;
+    top: 79svh;
+    width: 23svh;
+  }
+  .story .last .mark {
+    --point: 0.6 0 0.3;
+    --from: 0.06 0.42 1;
+    --far: 8;
+    left: 50%;
+    top: 74svh;
+    width: 23svh;
+  }
+  @media (min-width: 721px) and (min-aspect-ratio: 1/1) {
+    /* Beside the raised end of the plank. */
+    .story .last .ask p {
+      margin: -3.6vw 0 0 74%;
+    }
+  }
+  /* A little one is as tall as this. The ring goes around all of it. */
+  .story .small {
+    --tall: 15svh;
+    --wide: max(44px, 7svh);
+    left: calc(var(--wide) / -2);
+    top: calc(var(--tall) / -2);
+    width: var(--wide);
+    height: var(--tall);
+  }
+  /* On the plank already. */
+  .story .small[aria-pressed='true'] span {
+    display: none;
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .story .next .mark {
+      --from: 0.3 0.24 1;
+      top: 69svh;
+      width: 24vw;
+    }
+    .story .last .mark {
+      --from: 0.3 0.5 1;
+      top: 64svh;
+      width: 24vw;
+    }
+    .story .small {
+      --tall: 21vw;
+      --wide: 15vw;
+    }
+  }
+</style>

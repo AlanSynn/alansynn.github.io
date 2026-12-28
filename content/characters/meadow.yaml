@@ -1,0 +1,42 @@
+name: One Line, Two Sizes
+summary: Four branches and four pins tie a small paw to a giant pen. Whatever Bori draws appears in the grass, up to five times as big.
+gesture: Draw with Bori’s paw and watch the same line grow through the grass.
+accent: '#8a7410'
+bridge: >-
+  You drew something small, and a machine made it big without changing who
+  drew it. That is how I want tools to add their strength. They carry the
+  line, and the line stays yours.
+question: How much can a machine change a drawing before it belongs to somebody else?
+test: >-
+  I’d ask people to draw through arms that enlarge, smooth or lean a little,
+  and to stop when the line no longer feels like theirs. The arm would change
+  so slowly that nobody notices the beginning. I’d like to know whether the
+  hand notices before the eye.
+copy:
+  on: What happens next
+  then: See it from above
+  waits: Now Mo is the one who waits.
+  next: What would a rabbit draw with a giant?
+  last: What would you leave for the others to find?
+  picture_next: Bori moves one end of an arm made of branches, and the other end presses a large drawing into the grass.
+  picture_last: The clearing from above at dusk. Fireflies sit on a drawing in the grass, and little rabbits run along the line.
+  draw: Take Bori’s paw and draw.
+  drawing: One step for the paw, {times} for the giant.
+  drawn: Mo drew that, and so did you. Go on, or move the pin.
+  pinned: Now the big line is {times} times as long as yours.
+  scale: '{times} times'
+  hers: Bori drew this one. Draw on, right in the grass.
+  yours: Your line is still here. Draw on, right in the grass.
+  empty: The meadow is empty. Draw right in the grass.
+  above: Wherever you draw, they will run.
+  ended: This is where the line stops. What comes after it?
+  fresh: New drawing
+  save: Save the picture
+  saved: Saved. You keep the picture, and they keep the path.
+  file: one-line-two-sizes
+  table: >-
+    At your table, two knotted rubber bands do the same. Hold one end, put a
+    pencil in the other, and lead the knot along a picture.
+  small: Bori’s paw on the small end. The arrow keys move it, and it draws.
+  pin: A tie on the branches. The arrow keys move it, and the drawing gets bigger or smaller.
+  field: The meadow. Draw with a mouse, a pen or a finger, or with the arrow keys.

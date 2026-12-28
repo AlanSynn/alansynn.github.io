@@ -1,4 +1,4 @@
-# Two series of independent homepages with one research program and the same two characters.
+# Three series of independent homepages with one research program and the same two characters.
 # The order here numbers the designs. The gallery opens with the last series, and each series has a film of its own.
 series:
   - id: hellos
@@ -23,6 +23,19 @@ series:
       box: { focus: A crank and two cams, seconds: 12 }
       lantern: { focus: Temperament as mechanism, seconds: 12 }
       yours: { focus: Your own character, seconds: 12 }
+  - id: after
+    film: after
+    # Their first two scenes are those of 05, so the gallery opens them at the scene after those.
+    opens: next
+    first: They have met.
+    last: Now what?
+    text: The hello between Bori and Mo is over, and the two of them stay. Each of these tells you what they make next, and leaves some of it to you.
+    chapters:
+      send: { focus: A robot that goes first, seconds: 30 }
+      seesaw: { focus: 'Levers, found by playing', seconds: 24 }
+      meadow: { focus: A machine that draws, seconds: 18 }
+      acorns: { focus: A first program, seconds: 19 }
+      shadows: { focus: Puppets and light, seconds: 24 }
 aim: I want anyone who can imagine a character to be able to make it move like itself.
 bio: >-
   I work in human-computer interaction and computer graphics. I build tools

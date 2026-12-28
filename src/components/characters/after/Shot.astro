@@ -1,0 +1,28 @@
+---
+// One scene that comes after 05: its question, a sentence if it needs one, the mark that says where the camera stands,
+// and the finished picture for whoever has no graphics card.
+import { characters } from '@/lib/data';
+interface Props {
+  slug: string;
+  /** "next" for the scene right after 05, "last" for the one after that. */
+  name: 'next' | 'last';
+}
+const { slug, name } = Astro.props;
+const { copy: c } = characters[slug];
+const stills = '/characters/' + slug + '/';
+---
+
+<section class={'shot ' + name} id={name} aria-labelledby={name + '-title'}>
+  <picture class="whole">
+    <source
+      media="(max-width: 720px), (max-aspect-ratio: 1/1)"
+      srcset={stills + 'tall-' + name + '.webp'}
+    />
+    <img src={stills + 'wide-' + name + '.webp'} alt={c['picture_' + name]} loading="lazy" />
+  </picture>
+  <div class="ask">
+    <h2 id={name + '-title'}>{c[name]}</h2>
+    <slot />
+  </div>
+  <div class="mark" data-mark></div>
+</section>

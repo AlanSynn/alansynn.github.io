@@ -66,6 +66,12 @@ export const program = {
   chapters,
   /** Every design in the order it was made, which is also the order of their numbers. */
   order: Object.keys(chapters),
+  /** Where the gallery opens each design. */
+  links: Object.fromEntries(
+    newest.flatMap(({ chapters: own, opens }) =>
+      Object.keys(own).map((slug) => [slug, `/characters/${slug}/${opens ? '#' + opens : ''}`]),
+    ),
+  ),
   /** The series as the gallery shows them, with the newest first. */
   shown: newest.map(({ chapters: own, ...s }) => ({
     ...s,

@@ -1,0 +1,136 @@
+---
+import { characters } from '@/lib/data';
+import Shot from '../after/Shot.astro';
+import Story from '../after/Story.astro';
+const { copy: c } = characters.acorns;
+---
+
+<Story slug="acorns">
+  <Shot slug="acorns" name="next" />
+  <Shot slug="acorns" name="last">
+    <p>{c.table}</p>
+  </Shot>
+  <Fragment slot="hands">
+    <div class="holes in-after" data-holes role="application" tabindex="0" aria-label={c.log}></div>
+    <span class="grip here in-after" data-here aria-hidden="true">
+      <span>{c.here}</span>
+    </span>
+    <span class="grip in-after" data-heap aria-hidden="true"></span>
+    <button
+      class="grip in-after"
+      type="button"
+      data-crank
+      role="slider"
+      aria-label={c.crank}
+      aria-valuemin="-60"
+      aria-valuemax="60"
+      aria-valuenow="0"
+    >
+      <span>{c.turn}</span>
+    </button>
+  </Fragment>
+  <Fragment slot="does">
+    <button class="sound in-after" type="button" data-sound aria-label={c.hush}>
+      <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+        <path d="M3 8.4h3.4L11 4.6v12.8l-4.6-3.8H3Z" fill="currentColor"></path>
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <path class="loud" d="M14 8.2q2 2.8 0 5.6M16.8 5.9q3.8 5.1 0 10.2"></path>
+          <path class="hushed" d="M14.2 8.6l5 5M19.2 8.6l-5 5"></path>
+        </g>
+      </svg>
+    </button>
+    <button class="main in-3" type="button" data-copy>
+      {c.copy}
+    </button>
+  </Fragment>
+</Story>
+
+<script>
+  import './scene';
+</script>
+
+<style is:global>
+  /* --nose says where Mo rests its nose, --bori where Bori stands, and --heap where the acorns lie. */
+  .story :is(.next, .last) .mark {
+    --point: 0.55 0.5 0.8;
+    --nose: -0.74 0.86 0.45;
+    --bori: 2.02 0 1.1;
+    --heap: -0.8 0 1.35;
+    --from: 0.06 0.55 1;
+    --far: 6.4;
+    left: 50.5%;
+    top: 53svh;
+    width: 32.5svh;
+  }
+  .story .last .mark {
+    --point: 0.55 0.5 0.6;
+    --from: 0.02 0.62 1;
+    left: 49%;
+    top: 57svh;
+    width: 28.8svh;
+  }
+  .story .holes {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+    cursor: pointer;
+  }
+  .story .holes[data-acorn] {
+    cursor: grab;
+  }
+  .story .holes:focus-visible {
+    outline: none;
+  }
+  .story .here {
+    pointer-events: none;
+  }
+  .story .here::before {
+    inset: 14px;
+  }
+  .story .here:not([data-ring]) {
+    visibility: hidden;
+  }
+  .story .does {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+  }
+  .story .does .sound {
+    display: grid;
+    place-items: center;
+    width: 46px;
+    padding: 0;
+  }
+  .story:is([data-scene='0'], [data-scene='1']) .does .sound,
+  .story:not([data-quiet]) .hushed,
+  .story[data-quiet] .loud {
+    display: none;
+  }
+  /* In a small window the button for the sound would cover the crank. */
+  @media (max-width: 1100px) and (max-height: 640px) {
+    .story .last .mark {
+      left: 44%;
+    }
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .story :is(.next, .last) .mark {
+      --point: 0.62 0.5 0.8;
+      --nose: 0.05 1.35 -0.15;
+      --bori: 1.9 0 1.12;
+      --heap: 1.42 0 1.72;
+      --from: 0.02 0.56 1;
+      --far: 4.6;
+      left: 40%;
+      top: 60svh;
+      width: 16.8svh;
+    }
+    .story .last .mark {
+      --point: 0.62 0.5 0.7;
+      --nose: 0.06 1.55 -0.3;
+      --from: -0.2 0.62 1;
+      top: 61.5svh;
+    }
+  }
+</style>

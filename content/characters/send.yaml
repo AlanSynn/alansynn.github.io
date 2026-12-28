@@ -1,0 +1,60 @@
+name: Someone to Send
+summary: The little ones hide from a giant, so Bori and Mo build somebody small who can go first.
+gesture: Pull the legs of a wooden walker, let it go, and hold it still until the little ones come out.
+accent: '#b0661a'
+bridge: >-
+  You pulled one leg and got a different walk. Nobody told the machine how to
+  limp. I want people to find out what a body does by building it, and to
+  keep the walk that looks like somebody.
+question: When does a machine that goes in my place start to say something I never meant?
+test: >-
+  I’d ask pairs to build a walker that says hello for one of them. The other
+  one says who seems to be coming. Then I’d swap a single leg and ask again.
+  If a stranger still recognizes the sender, the walk carried more than the
+  builder decided.
+copy:
+  on: What happens next
+  then: Everyone wants one
+  waits: Now Mo is the one who waits.
+  next: How would a giant say hello to everyone else?
+  last: Who would you send?
+  picture_next: >-
+    The clearing. Bori holds up a small wooden walker with four legs and a tuft
+    of green hair. Three little rabbits hide from Mo behind a log.
+  picture_last: >-
+    Wooden walkers on long and short legs go around the clearing. Every little
+    rabbit follows its own.
+  table: >-
+    Try it at a table. A paper cup on three pens walks too, as soon as a small
+    wobbly motor sits on top.
+  leg: Leg {n}. The arrow keys pull it out and push it in.
+  long: '{cm} centimeters'
+  still: The walker. Hold Enter to keep it still.
+  hold: Hold
+  let: Let it go
+  back: Bring it back
+  start: The little ones hide from Mo. Send them somebody their own size.
+  pull: One of its legs is too short. Pull on it.
+  lights: The lights show where it would walk. Can it get to the log?
+  walk: It {pace} {way}.
+  quick: hurries
+  easy: strolls
+  slow: takes its time and goes
+  straight: straight on
+  left: off to its left
+  right: off to its right
+  round: around in a circle
+  stays: It walks and walks and gets nowhere.
+  fell_walk: Not for long, say the lights. Let us see.
+  fell: It fell over. Bori helps it up.
+  lost: That was the wrong way. Bori goes and gets it.
+  seen: They have seen it. Hold it still.
+  wait: Now wait with it.
+  ducked: Too close, too soon. They ducked.
+  came: '{seconds} seconds without a step, and somebody comes over the log.'
+  mo: The walker only had to go first.
+  ready: Pull on a leg. The lights show where it would walk.
+  want: Now everybody wants one. Whose legs are these?
+  same: You can pull at any of them, even while they walk.
+  another: Somebody is waiting for the next one. Make it walk like somebody you know.
+  brings: Bori goes and gets it.

@@ -1,0 +1,52 @@
+name: Something to Dance To
+summary: Put acorns into a turning log. Each one plucks a note and moves somebody.
+gesture: Put acorns into a log, turn it, and find out what a giant dances to.
+accent: '#9a4a22'
+bridge: >-
+  You wrote a program with acorns. When something went wrong, you could see
+  it, take it out and put it somewhere else. I want the first step into
+  programming and robots to feel like that.
+question: What do people try next when they can pick a mistake up with their fingers?
+test: >-
+  I’d give the same tune to two groups, one with acorns and one with a screen,
+  and hide a mistake in it. I’d count how many ideas each group tries before
+  they find it, and how many they keep because they like them better.
+copy:
+  on: What happens next
+  then: Everyone wants to dance
+  waits: Now Mo is the one who waits.
+  next: What would a giant dance to?
+  last: What would you teach them?
+  picture_next: Bori turns a log full of acorns with a crank. Wooden tongues pluck, and Mo nods.
+  picture_last: Three little rabbits dance on a fallen trunk behind the log, each to a row of its own.
+  turn: Turn
+  here: Tap
+  first: Tok. That sounded good. Turn the crank.
+  gap: One note is missing. Tap the hole.
+  wait: It plays when it comes around.
+  rang: There it is. Take acorns out, put others in.
+  more: The longest tongue belongs to Mo. Leave a giant some time.
+  back: It works backwards too.
+  dizzy: That is too much for a giant. Turn more slowly, or take one of Mo’s acorns out.
+  spun: Bori had to let go of the crank.
+  silent: No acorns, no dance.
+  hint_last: One row for each of them. Tap a hole and see who moves.
+  for_mo: That one is for Mo. A giant likes some time between two notes.
+  for_snow: That one makes the white one jump.
+  for_cocoa: That one makes the brown one turn around.
+  for_dove: That one makes the grey one throw up both paws.
+  for_bori: That one makes Bori hop.
+  table: >-
+    Try it on a table: one pencil taps Mo’s row, the other one Bori’s, and a
+    friend dances.
+  copy: Copy a link to your dance
+  copied: Copied. Whoever opens it sees and hears your dance.
+  kept: The link is in the address bar now.
+  received: Somebody made this dance for you. Tap anywhere to hear it.
+  crank: The crank. The right and left arrow keys turn it faster, slower and backwards. Enter stops it and starts it.
+  log: The log with its holes. The arrow keys go from hole to hole. Enter puts an acorn in or takes it out.
+  sound: Turn the sound on
+  hush: Turn the sound off
+  hole: Row {row} of 5, hole {step} of 12, {state}
+  full: with an acorn
+  free: empty

@@ -1,8 +1,22 @@
 # Interactive homepage designs
 
+## They have met. Now what?
+
+The newest series in [the character gallery](https://alansynn.com/characters/) goes on where the story of *05 · Meet Me Halfway* ends. Bori and Mo have met, and the two of them stay. Each homepage begins with both scenes of 05, unchanged. Then the camera travels on through the same clearing without a cut, and Bori and Mo make something together. In the last scene the little ones of the forest join in, and the next one is the visitor’s to make. A [115-second film](https://alansynn.com/characters/after.mp4) shows all five.
+
+| Homepage | What Bori and Mo make | Try it | What is left to the visitor |
+| --- | --- | --- | --- |
+| [11 · Someone to Send](https://alansynn.com/characters/send/#next) | A wooden walker that goes ahead, because the little ones hide from a giant | Pull its short leg and see in the grass where it would walk. Let it go, and hold it still until they dare to come out. | A walker for every little one, each with a walk of its own |
+| [12 · A Lift for a Giant](https://alansynn.com/characters/seesaw/#next) | A plank on a log, so that Bori sees what a giant sees | Lean Mo on the plank. Then roll the log closer to Mo and try again. | How few friends it takes to lift a giant |
+| [13 · One Line, Two Sizes](https://alansynn.com/characters/meadow/#next) | An arm of four branches that ties a small paw to a giant pen | Take Bori’s paw and draw. Mo draws the same line in the grass, three times as big. Move the pin to change that. | A drawing for the others to run along, and a picture of it to keep |
+| [14 · Something to Dance To](https://alansynn.com/characters/acorns/#next) | A music box from a hollow log and some acorns | Turn the crank and put in the acorn that is missing. | A dance for the little ones, and a link that plays it for somebody else |
+| [15 · Tell the Others](https://alansynn.com/characters/shadows/#next) | A shadow theatre with a sheet and an oil lamp | Carry a small wooden rabbit to the lamp until its shadow is a giant. Then wait. | A puppet drawn in one line, its first meeting with Mo, and a page to print it |
+
+Every last scene also says how to try the same thing at a table, with a ruler and a few coins or two rubber bands. The walker, the plank, the arm, the log and the lamp follow their own lengths, weights and angles, so a visitor can find out something that nobody has scripted. None of them has been built in wood yet. The scenes share [after/](../src/components/characters/after/) and the listeners of 05.
+
 ## One meeting, five machines
 
-The newest series in [the character gallery](https://alansynn.com/characters/) starts from *05 · Meet Me Halfway* and adds the idea of *04 · A Hello You Can Hold*. Bori still has to wait for Mo. Now each homepage also opens up a machine behind that hello, and the visitor finds it by using it. On a board that moves 15 cm a second, a wait is a length of wood. The slot between its two edges is the distance between the two characters. A [76-second film](https://alansynn.com/characters/halfway.mp4) shows all five.
+The second series starts from *05 · Meet Me Halfway* too and adds the idea of *04 · A Hello You Can Hold*. Bori still has to wait for Mo. Now each homepage also opens up a machine behind that hello, and the visitor finds it by using it. On a board that moves 15 cm a second, a wait is a length of wood. The slot between its two edges is the distance between the two characters. A [76-second film](https://alansynn.com/characters/halfway.mp4) shows all five.
 
 | Homepage | Try it | Where the machine is |
 | --- | --- | --- |
@@ -32,7 +46,7 @@ The order, research questions, captions and shared profile text live in [content
 
 Each series in [content/character.yaml](../content/character.yaml) has its own film. The gallery shows the last series first and keeps the numbers.
 
-With the built site running locally, regenerate the previews with Playwright and FFmpeg. The 3D pages need WebGL 2 for recording. The same local origin and cache options as the earlier galleries apply. The first command also makes the pictures that stand in for designs 06 to 10 when there is no graphics card.
+With the built site running locally, regenerate the previews with Playwright and FFmpeg. The 3D pages need WebGL 2 for recording. The same local origin and cache options as the earlier galleries apply. The first command also makes the pictures that stand in for designs 06 to 15 when there is no graphics card.
 
 ```sh
 node scripts/character-previews.mjs

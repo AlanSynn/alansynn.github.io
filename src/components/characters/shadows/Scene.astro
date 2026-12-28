@@ -1,0 +1,135 @@
+---
+import { characters } from '@/lib/data';
+import Shot from '../after/Shot.astro';
+import Story from '../after/Story.astro';
+const { copy: c } = characters.shadows;
+---
+
+<Story slug="shadows">
+  <Shot slug="shadows" name="next" />
+  <Shot slug="shadows" name="last">
+    <p>{c.make}</p>
+  </Shot>
+  <Fragment slot="hands">
+    <button class="grip in-2" type="button" data-wood aria-label={c.wood}></button>
+    <div class="linen in-3" data-sheet></div>
+    <button class="grip in-3" type="button" data-mine aria-label={c.mine}></button>
+    <div class="grip pencil in-3" data-here>
+      <span>{c.draw}</span>
+    </div>
+    <div class="shelf in-3" data-row></div>
+  </Fragment>
+  <Fragment slot="does">
+    <button class="in-3" type="button" data-more>
+      {c.more}
+    </button>
+    <button class="main in-3" type="button" data-print>
+      {c.print}
+    </button>
+  </Fragment>
+</Story>
+
+<script>
+  import './scene';
+</script>
+
+<style is:global>
+  /* Where the camera stands, and where Mo keeps its nose. */
+  .story .next .mark {
+    --point: 0.6 0 -0.25;
+    --from: 0.82 0.27 0.52;
+    --far: 6;
+    --nose: -0.42 0.98 0.6;
+    left: 49.5%;
+    top: 75svh;
+    width: 39svh;
+  }
+  .story .last .mark {
+    --point: 0.6 0.7 -0.25;
+    --from: -0.7 0.07 0.71;
+    --far: 4.4;
+    --nose: -0.92 0.95 0.3;
+    left: 56%;
+    top: 46svh;
+    width: 47svh;
+  }
+  /* The sentence stands next to the question, so that the sheet stays free. */
+  .story .last .ask p {
+    position: absolute;
+    top: 0.2em;
+    right: 0;
+    margin: 0;
+    width: 26vw;
+  }
+  /* The whole sheet can be drawn on. */
+  .story .linen {
+    position: absolute;
+    touch-action: none;
+    cursor: crosshair;
+  }
+  .story .pencil {
+    cursor: crosshair;
+  }
+  .story:not([data-played]) :is([data-more], [data-print], .shelf) {
+    display: none;
+  }
+  /* Everybody who has been cut out waits here. */
+  .story .shelf {
+    position: absolute;
+    z-index: 2;
+    left: var(--page-edge);
+    bottom: calc(var(--header-height) + 1.6rem);
+    display: flex;
+    gap: 0.3rem;
+    max-width: min(24vw, 21rem);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .story .shelf button {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    padding: 4px;
+    border: 1px solid #ffffff00;
+    border-radius: 4px;
+    background: none;
+  }
+  .story .shelf button:hover {
+    background: #1b3a2c;
+  }
+  .story .shelf button[aria-pressed='true'] {
+    border-color: #ffffff99;
+  }
+  .story .shelf svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: #ffd796;
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    .story .next .mark {
+      --from: 0.82 0.44 0.5;
+      --nose: -0.04 1.42 0.3;
+      left: 45%;
+      top: 67svh;
+      width: min(14svh, 30vw);
+    }
+    .story .last .mark {
+      --from: -0.7 0.2 0.71;
+      --nose: -0.34 1.34 -0.02;
+      left: 51%;
+      top: 48svh;
+      width: min(23svh, 49vw);
+    }
+    /* Next to the buttons there is room for two, and the others are a swipe away. */
+    .story .shelf {
+      bottom: calc(var(--header-height) + 1rem);
+      max-width: calc(100% - 2 * var(--page-edge) - 15.4rem);
+    }
+    .story .last .ask p {
+      position: relative;
+      margin: 0.7rem 0 0;
+      width: auto;
+    }
+  }
+</style>

@@ -1,5 +1,10 @@
+import acorns from './character-shots/acorns.mjs';
 import box from './character-shots/box.mjs';
 import lantern from './character-shots/lantern.mjs';
+import meadow from './character-shots/meadow.mjs';
+import seesaw from './character-shots/seesaw.mjs';
+import send from './character-shots/send.mjs';
+import shadows from './character-shots/shadows.mjs';
 import twin from './character-shots/twin.mjs';
 import under from './character-shots/under.mjs';
 import yours from './character-shots/yours.mjs';
@@ -12,6 +17,11 @@ export const characterShots = {
   box,
   lantern,
   yours,
+  send,
+  seesaw,
+  meadow,
+  acorns,
+  shadows,
   async table({ point, move, drag, dragTo, until, click, page }) {
     const board = '[data-bench] [data-board]';
     const paw = '[data-bench] [data-paw]';

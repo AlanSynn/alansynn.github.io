@@ -15,7 +15,7 @@ const films = character
   : [{ film: 'tour', name: 'All designs', slugs: studyTour }];
 const seconds = (slug: string) => (character ? program.chapters[slug].seconds : secondsPerScene);
 const [start] = films[0].slugs;
-const url = (slug: string) => '/' + collection + '/' + slug + '/';
+const url = (slug: string) => (character ? program.links[slug] : '/directions/' + slug + '/');
 const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, '0');
 ---
 
@@ -127,7 +127,7 @@ const number = (slug: string) => String(sequence.indexOf(slug) + 1).padStart(2, 
         <div class="bar">
           <select aria-label={'Design ' + id.toUpperCase()}>
             {sequence.map((slug) => (
-              <option value={slug} data-gesture={designs[slug].gesture}>
+              <option value={slug} data-href={url(slug)} data-gesture={designs[slug].gesture}>
                 {number(slug)} · {designs[slug].name}
               </option>
             ))}

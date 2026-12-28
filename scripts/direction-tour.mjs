@@ -418,6 +418,8 @@ async function film(browser, slug, duration) {
       await up();
     };
     try {
+      // Some films begin in the middle of a page.
+      await shots[slug].before?.(page);
       await until(6);
       await shots[slug]({ point, until, move, click, down, up, drag, dragTo, page });
       await until(duration);
@@ -521,7 +523,7 @@ try {
   });
   const chapters = await gallery.locator('#tour option').evaluateAll((options) =>
     options.map((option) => ({
-      slug: option.value.split('/').filter(Boolean).at(-1),
+      slug: new URL(option.value, location.href).pathname.split('/').filter(Boolean).at(-1),
       seconds: Number(option.dataset.seconds),
       film: option.closest('optgroup').dataset.film,
     })),

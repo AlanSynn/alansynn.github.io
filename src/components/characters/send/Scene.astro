@@ -1,0 +1,107 @@
+---
+import { characters } from '@/lib/data';
+import Shot from '../after/Shot.astro';
+import Story from '../after/Story.astro';
+const { copy: c } = characters.send;
+---
+
+<Story slug="send">
+  <Shot slug="send" name="next" />
+  <Shot slug="send" name="last">
+    <p>{c.table}</p>
+  </Shot>
+  <Fragment slot="hands">
+    {Array.from({ length: 4 }, () => (
+      <div class="reach in-after" data-reach />
+    ))}
+    {[1, 2, 3, 4, 5, 6].map((n) => (
+      <button
+        class="grip leg in-after"
+        type="button"
+        role="slider"
+        aria-orientation="vertical"
+        aria-label={c.leg.replace('{n}', String(n))}
+        data-leg
+      />
+    ))}
+    <button class="grip still in-2" type="button" aria-label={c.still} data-still>
+      <span>{c.hold}</span>
+    </button>
+  </Fragment>
+  <button class="main in-after" type="button" slot="does" data-let>
+    {c.let}
+  </button>
+</Story>
+
+<script>
+  import './scene';
+</script>
+
+<style is:global>
+  .story .next .mark {
+    --point: 0.95 0 0.2;
+    --from: 0.04 0.26 1;
+    --far: 7.4;
+    left: 48%;
+    top: 82svh;
+    width: min(30svh, 18.7vw);
+  }
+  .story .last .mark {
+    --point: 0.8 0 0.3;
+    --from: 0.02 0.52 1;
+    --far: 7;
+    left: 47%;
+    top: 75svh;
+    width: min(31svh, 19.4vw);
+  }
+  .story .reach {
+    position: absolute;
+    touch-action: none;
+    cursor: ns-resize;
+  }
+  .story .leg {
+    left: -24px;
+    top: -24px;
+    width: 48px;
+    height: 48px;
+    pointer-events: none;
+  }
+  .story .leg::before {
+    inset: 3px;
+  }
+  .story :is(.reach, .grip)[hidden] {
+    display: none;
+  }
+  .story .still {
+    left: -60px;
+    top: -60px;
+    width: 120px;
+    height: 120px;
+    cursor: pointer;
+  }
+  .story .still:active {
+    cursor: pointer;
+  }
+  .story .does [data-let][data-off] {
+    visibility: hidden;
+  }
+  @media (max-width: 720px), (max-aspect-ratio: 1/1) {
+    /* Over the shoulders of the little ones. */
+    .story .next .mark {
+      --point: 1.3 0 0.2;
+      --from: 1.5 0.6 0.8;
+      --far: 5;
+      left: 47%;
+      top: 68svh;
+      width: 15svh;
+    }
+    .story .last .mark {
+      --point: 1.2 0 0.3;
+      --from: 1.3 0.75 1;
+      --far: 5.4;
+      left: 48%;
+      top: 65svh;
+      width: 14svh;
+    }
+  }
+</style>

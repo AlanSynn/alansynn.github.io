@@ -1,0 +1,61 @@
+name: A Lift for a Giant
+summary: One plank and one log. The giant lifts Bori, and then a few little ones lift the giant.
+gesture: Move the log, press Mo’s nose down on the plank, and bring Bori up to the giant’s eyes.
+accent: '#2f7d54'
+bridge: >-
+  You moved a log and found the place where a rabbit can lift a giant. No
+  formula came first. I want machines to be something people push around until
+  they understand them.
+question: What do people know about a machine once they have felt it give way?
+test: >-
+  I’d let two groups lift the same giant. One plays with the log, the other
+  one reads how a lever works. Then both get a longer plank and a heavier
+  giant, and I’d watch where they put the log on the first try.
+copy:
+  on: What happens next
+  then: Now the other way around
+  waits: Now Mo is the one who waits.
+  next: How would Bori get to see what a giant sees?
+  last: How many friends does it take to lift a giant?
+  picture_next: Bori stands on one end of a plank that lies across a log. Mo presses the other end down with its chin.
+  picture_last: Little rabbits crowd one end of the plank, and Mo’s head rises on the other.
+  nose: Mo’s nose. The down arrow presses it onto the plank, the up arrow lifts it.
+  log: The log under the plank. The arrow keys roll it one step.
+  small: A little one. Enter lets it hop onto the plank, or back down.
+  friend: Bori. Enter lets her hop onto the plank, or back down.
+  press_here: Press
+  roll_here: Roll
+  take_me: Take me
+  sent: Somebody sent a plank and a log. Mo can see who it was. Bori can’t.
+  press: Take Mo by the nose and lean on the plank.
+  level: Same height. Nobody looks up, nobody looks down.
+  up: Now Mo is the one who looks up.
+  higher: Higher than before.
+  more: And one step closer?
+  lower: Lower than before.
+  seen: There they are, behind the old log.
+  roll: Now roll the log closer to Mo. Bori goes higher.
+  light: The log is too close to Mo. From here Bori is too heavy.
+  rock: Nobody pushes any more. They rock by themselves.
+  flew: That was fast. Bori flew.
+  turn: Mo wants to go up too. Put somebody on the other end.
+  numbers: one two three four five
+  one_friend: friend
+  friends: friends
+  bori_too: Bori
+  bori_and: Bori and {friends}
+  step: 1 step from the log.
+  steps: '{n} steps from the log.'
+  up_to: up to {n} steps from the log.
+  above: right above the log.
+  wrong: on Mo’s side of the log.
+  mo_step: Mo, 1 step on the other side.
+  mo_steps: Mo, {n} steps on the other side.
+  stays: Mo stays down.
+  floats: Mo floats.
+  rises: Up goes Mo.
+  closer: They are too few from here. Roll the log closer to Mo.
+  fewer: Would fewer friends do? Tap one, and it hops down.
+  few: Two little ones lifted a giant. The log did the rest.
+  far: Far from the log, even a little one counts for a lot.
+  table: Try it at a table. A ruler, a pencil and a few coins are enough.

@@ -99,7 +99,7 @@ const movie = (film: string) => {
             </section>
             {series.slugs.map((slug) => {
               const d = characters[slug];
-              const href = '/characters/' + slug + '/';
+              const href = program.links[slug];
               return (
                 <article id={slug} style={'--color:' + d.accent}>
                   <div class="sample-frame">

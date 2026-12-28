@@ -77,21 +77,21 @@ export class Bori {
   fear = 0;
   /** 1 while it hides behind the bag. */
   hidden = 0;
-  private hop: { from: number; to: number; t: number; high: number } | null = null;
+  protected hop: { from: number; to: number; t: number; high: number } | null = null;
   private time = 0;
   private readonly yaw = new Spring(-0.8, 7);
   private readonly lean = new Spring(0, 9, 0.8);
   private readonly squash = new Spring(0, 24, 0.34);
-  private readonly look = new Spring3([0, 0.9, 6], 9);
+  protected readonly look = new Spring3([0, 0.9, 6], 9);
   private readonly tilt = new Spring(0, 7, 0.8);
   private readonly ears = new Spring(0, 11, 0.6);
   private readonly shield = new Spring(0, 11, 0.85);
   private readonly lids = new Spring(1, 26);
   private readonly smile = new Spring(0, 14);
-  private readonly paw = new Spring3([0.5, 0.4, 0.3], 40);
-  private readonly tips = [new Spring3([0, 1.5, 0], 20, 0.26), new Spring3([0, 1, 0], 21, 0.36)];
-  private readonly bag = new Spring3([0, 0.2, 0], 13, 0.22);
-  private readonly body = new Spring(1, 13, 0.32);
+  protected readonly paw = new Spring3([0.5, 0.4, 0.3], 40);
+  protected readonly tips = [new Spring3([0, 1.5, 0], 20, 0.26), new Spring3([0, 1, 0], 21, 0.36)];
+  protected readonly bag = new Spring3([0, 0.2, 0], 13, 0.22);
+  protected readonly body = new Spring(1, 13, 0.32);
   private readonly step_ = new Spring3([0, 0, 0], 11);
   private short: V3 = [0, 0, 0];
   private readonly blink = new Blink(0.2, 3.4);
@@ -108,12 +108,12 @@ export class Bori {
     this.hop = { from: this.x, to: x, t: 0, high };
   }
   /** From its own scale to the world, and back. */
-  private out = (p: V3): V3 => [
+  protected out = (p: V3): V3 => [
     this.x + (p[0] - this.x) * this.size,
     p[1] * this.size,
     p[2] * this.size,
   ];
-  private own = (p: V3): V3 => [
+  protected own = (p: V3): V3 => [
     this.x + (p[0] - this.x) / this.size,
     p[1] / this.size,
     p[2] / this.size,

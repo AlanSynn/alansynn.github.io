@@ -33,7 +33,9 @@ viewButton?.addEventListener('click', () => {
 });
 const key = collection === 'directions' ? 'direction-comparison' : 'character-comparison';
 let selected: string[] = [];
-let section = 'top';
+/** The section both frames have jumped to. As long as there is none, each design stands where it opens. */
+let section = '';
+const place = (frame: HTMLIFrameElement) => section || new URL(frame.src).hash.slice(1) || 'top';
 function readSelection(raw: string | null) {
   return Array.from(new Set((raw || '').split(',').filter((slug) => slugs.includes(slug)))).slice(
     0,
@@ -76,7 +78,7 @@ function resize() {
     // When both pages are aligned, keep that alignment as the text reflows.
     // Leave a visitor's manual scroll alone if they have since moved on.
     const doc = iframe.contentDocument;
-    const target = doc?.getElementById(section);
+    const target = doc?.getElementById(place(iframe));
     const rect = target?.getBoundingClientRect();
     if (
       doc &&
@@ -112,7 +114,7 @@ groupButtons.forEach((b) =>
 const windows = new ResizeObserver(resize);
 panes.querySelectorAll('.window').forEach((pane) => windows.observe(pane));
 function moveToSection(frame: HTMLIFrameElement) {
-  const target = frame.contentDocument?.getElementById(section);
+  const target = frame.contentDocument?.getElementById(place(frame));
   if (target) target.scrollIntoView({ behavior: 'instant', block: 'start' });
 }
 // Replace whole frames when changing designs. Setting the src of a live
@@ -170,11 +172,12 @@ function updateFrames() {
     const slug = selected[i];
     const pane = select.closest('section')!;
     select.value = slug;
-    const url = '/' + collection + '/' + slug + '/';
+    const { href, gesture } = select.selectedOptions[0].dataset;
     const frame = pane.querySelector('iframe')!;
-    pane.querySelector('a')!.href = url;
-    pane.querySelector('.gesture')!.textContent = select.selectedOptions[0].dataset.gesture!;
-    if (frame.getAttribute('src') !== url) loadPreview(frame, url, select.selectedOptions[0].text);
+    pane.querySelector('a')!.href = href!;
+    pane.querySelector('.gesture')!.textContent = gesture!;
+    if (frame.getAttribute('src') !== href)
+      loadPreview(frame, href!, select.selectedOptions[0].text);
   });
   showSelection();
   view();
@@ -192,7 +195,7 @@ function openPair() {
   if (selected.length !== 2 || dialog.open) return;
   panes.dataset.size = phone.matches ? 'phone' : 'full';
   panes.dataset.view = 'a';
-  section = 'top';
+  section = '';
   dialog.showModal();
   updateFrames();
 }
