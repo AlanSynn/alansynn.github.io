@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           # Full history, not the default depth-1: the sitemap-lastmod
           # integration (astro.config.mjs) derives each URL's <lastmod> from
